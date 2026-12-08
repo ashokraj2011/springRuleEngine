@@ -2659,7 +2659,7 @@
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
-      "generation": 1,
+      "generation": 2,
       "generatedBy": {
         "name": "Ashok Raj",
         "email": "88361104+ashokraj2011@users.noreply.github.com",
@@ -2702,6 +2702,41 @@
           },
           "generation": 1,
           "publishedAt": "2026-12-08T08:59:34.731Z"
+        },
+        {
+          "schemaVersion": 1,
+          "producer": "governed-agent",
+          "channel": "copilot-host",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "governedAgentContext": {
+            "agentId": "architect"
+          },
+          "kernelModel": {
+            "invoked": false,
+            "status": "exact",
+            "invocationIds": []
+          },
+          "externalAiUse": {
+            "value": "unknown",
+            "status": "unavailable"
+          },
+          "changeOrigins": [
+            "copilot"
+          ],
+          "source": {
+            "kind": "in-place",
+            "filename": "plan.md",
+            "mediaType": "text/markdown",
+            "sha256": "df7e7ff58aeb90e1a5b3e66833a7514813d181ed36ccdaff9c1a30e78609d336",
+            "bytes": 4261
+          },
+          "generation": 2,
+          "publishedAt": "2026-12-08T09:02:42.154Z"
         }
       ],
       "usage": [
@@ -2725,6 +2760,27 @@
           "completedAt": "2026-12-08T08:59:34.731Z",
           "agent": "architect",
           "generation": 1
+        },
+        {
+          "status": "unavailable",
+          "source": "copilot-otel-unavailable",
+          "provider": null,
+          "model": null,
+          "requestedModel": null,
+          "resolvedModel": null,
+          "resolvedModelAssurance": "unavailable",
+          "inputTokens": null,
+          "outputTokens": null,
+          "cachedInputTokens": null,
+          "cacheWriteInputTokens": null,
+          "totalTokens": null,
+          "providerCost": null,
+          "costStatus": "unavailable",
+          "spans": null,
+          "startedAt": "2026-12-08T09:02:42.154Z",
+          "completedAt": "2026-12-08T09:02:42.154Z",
+          "agent": "architect",
+          "generation": 2
         }
       ],
       "telemetry": [
@@ -2747,6 +2803,26 @@
             "omittedSections": 0
           },
           "captureGap": "no-metered-session"
+        },
+        {
+          "generation": 2,
+          "path": "telemetry/planning-gen2.json",
+          "sha256": "ec73694a2e9ed31782712d9c0fa62ce2b29305e8b520f4c9661418152b211e55",
+          "status": "pending",
+          "models": [],
+          "providerCost": null,
+          "prompt": {
+            "source": "sflow-composition",
+            "bytes": 23164,
+            "estimatedTokens": 5791,
+            "estimation": "UTF-8 bytes divided by four, rounded up",
+            "maximumBytes": 72000,
+            "maximumEstimatedTokens": 18000,
+            "budgetMode": "observe",
+            "originalBytes": 23164,
+            "omittedSections": 0
+          },
+          "captureGap": "no-metered-session"
         }
       ],
       "approvals": [],
@@ -2762,6 +2838,19 @@
           "record": {
             "path": "context/generation-publications/planning-gen1.json",
             "sha256": "sha256:c940a3502a5e888b7ee14d0fb97b58de5c21a1067e699a1466a19d25e233e250"
+          }
+        },
+        {
+          "generation": 2,
+          "publishedAt": "2026-12-08T09:02:42.154Z",
+          "changeSetDigest": null,
+          "resultDigest": "sha256:3c733220cd3d49743b2670630788393367d52b1574078563d34a1379bb1d8201",
+          "resultDigestVersion": 3,
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "record": {
+            "path": "context/generation-publications/planning-gen2.json",
+            "sha256": "sha256:17a5d17926426dc3cea47bff92eae63963e290262eed61c3389cf59dd476a2f7"
           }
         }
       ],
@@ -2789,18 +2878,18 @@
         "bytes": 6310
       },
       "inputContext": {
-        "generation": 1,
-        "path": "context/inputs-planning-gen1.json",
-        "sha256": "f0798a8172ca1dd7aa0fc128081253898e6f07b11d23b78034c854026d81bd6b",
+        "generation": 2,
+        "path": "context/inputs-planning-gen2.json",
+        "sha256": "df8396737f33946fc2efa338f81cc91e9a9cff5dac0608277d71a1139f954a8b",
         "renderedSha256": "21b0ae3948b3d1604d84057dfe071e89e3ddad1194baaf9e70577ea9b696120e",
         "mode": "enforce"
       },
-      "sourceCommit": "bfdef9442d0c0681c36c6799900b9f4b4413cf07",
+      "sourceCommit": "6f5dd030622a02362893a8d6412bb4163a45a33b",
       "sidecars": [
         {
-          "path": "context/sidecars/planning-gen1-docs-stories-story-2-planning-plan.md.json",
+          "path": "context/sidecars/planning-gen2-docs-stories-story-2-planning-plan.md.json",
           "artifact": "docs/stories/story-2/planning/plan.md",
-          "integritySha256": "a3bf7fc80dd507c3a8bc99dae7e4d5a4aedfe7da94541f2a76ff0c6e6cbf3e4d"
+          "integritySha256": "f9e2d2c8641d6c0cd13704aa7d6986649bc00040f28415cf495b644d15c7baee"
         }
       ],
       "agentBriefs": [
@@ -2836,6 +2925,39 @@
           "sourceBytes": 7636,
           "renderedSha256": "9b82a7f075875acaad08b9cbddba58b6b65b15f9082f77832b4c98d531f4fa50",
           "integritySha256": "3fe912d646c88c320f9c78d1b19dc39f80b28554120aab74676703a9bb81c638"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "convergence",
+          "status": "ready",
+          "path": "context/briefs/planning-gen2-for-convergence.json",
+          "renderedPath": "context/briefs/planning-gen2-for-convergence.md",
+          "sourceSha256": "d9f1a8b7d3024fbc15948d16154070f63e078511a8587651007f43505395dd9a",
+          "sourceBytes": 7636,
+          "renderedSha256": "6b4131d514e5e92ec42b2817c09ecf951004664b810f8017a2eeb990ebf33426",
+          "integritySha256": "e040ac8bc728ca0af7fa02ce806cade4f2135fbc882543abfc89713514d5c1be"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "implementation",
+          "status": "ready",
+          "path": "context/briefs/planning-gen2-for-implementation.json",
+          "renderedPath": "context/briefs/planning-gen2-for-implementation.md",
+          "sourceSha256": "d9f1a8b7d3024fbc15948d16154070f63e078511a8587651007f43505395dd9a",
+          "sourceBytes": 7636,
+          "renderedSha256": "2cf0d68d40c04226f6b96e1a3f325434f495eaae822e733ea723ea2640dd3c69",
+          "integritySha256": "551c1aab41a5b5db10048b5f7541cbcb0ad54fc804180d2580ef903b99e8f816"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "verification",
+          "status": "ready",
+          "path": "context/briefs/planning-gen2-for-verification.json",
+          "renderedPath": "context/briefs/planning-gen2-for-verification.md",
+          "sourceSha256": "d9f1a8b7d3024fbc15948d16154070f63e078511a8587651007f43505395dd9a",
+          "sourceBytes": 7636,
+          "renderedSha256": "56102742370d6b61d727253e772401314228199ffbe4c0fd4ee74cd688c83d10",
+          "integritySha256": "11c65deb01e9a06adb10d8bf67d12104db110a4b3ac163846b4200e071ed03bf"
         }
       ],
       "artifactSet": {
@@ -2871,15 +2993,18 @@
         ],
         "bundleSha256": "20c397df9c14c45931558821a6dc17758ac29d5f5cea38f1c515fdca39ed4392",
         "missingRequired": [],
-        "generation": 1,
-        "preserved": [],
+        "generation": 2,
+        "preserved": [
+          "docs/stories/story-2/planning/plan.md",
+          "docs/stories/story-2/planning/tasks.md"
+        ],
         "changed": []
       },
       "claimMaps": {
         "planned": {
-          "generation": 1,
-          "path": "context/claims/planning-gen1-planned.json",
-          "sha256": "a6ca5da05d5a9ee82b37db8f56ed735c55075c70d0a7c5091de1ee1c1fcd0e86"
+          "generation": 2,
+          "path": "context/claims/planning-gen2-planned.json",
+          "sha256": "1abce179eb1da939004b7403d846e9097fc2783fff2cbf48520fcab0d1f037ac"
         }
       },
       "dependencyRecords": [
@@ -2887,6 +3012,11 @@
           "generation": 1,
           "path": "context/dependencies/planning-gen1.json",
           "recordSha256": "sha256:f007e62295b1f7d24195eda36734b8542eb328fc6b35181cab7316ae6700c6c4"
+        },
+        {
+          "generation": 2,
+          "path": "context/dependencies/planning-gen2.json",
+          "recordSha256": "sha256:602beb78a2fa63cfb56a8e9563efffb57fb34fc05141b9aa968bab79f433f805"
         }
       ],
       "reworkRevalidation": {
@@ -3399,9 +3529,9 @@
   "usage": {
     "mode": "exact-or-unavailable",
     "totalTokens": 0,
-    "records": 2,
+    "records": 3,
     "exactRecords": 0,
-    "unavailableRecords": 2,
+    "unavailableRecords": 3,
     "byPhase": {
       "specification": {
         "records": 1,
@@ -3410,9 +3540,9 @@
         "totalTokens": 0
       },
       "planning": {
-        "records": 1,
+        "records": 2,
         "exactRecords": 0,
-        "unavailableRecords": 1,
+        "unavailableRecords": 2,
         "totalTokens": 0
       }
     },
@@ -3424,25 +3554,25 @@
         "totalTokens": 0
       },
       "architect": {
-        "records": 1,
+        "records": 2,
         "exactRecords": 0,
-        "unavailableRecords": 1,
+        "unavailableRecords": 2,
         "totalTokens": 0
       }
     },
     "byWorkType": {
       "spec-driven-standard": {
-        "records": 2,
+        "records": 3,
         "exactRecords": 0,
-        "unavailableRecords": 2,
+        "unavailableRecords": 3,
         "totalTokens": 0
       }
     },
     "byWorkItem": {
       "story-2": {
-        "records": 2,
+        "records": 3,
         "exactRecords": 0,
-        "unavailableRecords": 2,
+        "unavailableRecords": 3,
         "totalTokens": 0
       }
     }
@@ -3561,6 +3691,14 @@
       "event": "version_opened",
       "phase": "planning",
       "detail": "version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)"
+    },
+    {
+      "at": "2026-12-08T09:02:42.218Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "phase_generated",
+      "phase": "planning",
+      "detail": "generation 2"
     }
   ],
   "measurement": {
@@ -4964,6 +5102,138 @@
         },
         "createdAt": "2026-12-08T09:01:30.949Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "2a630a54-cc79-4b66-bd11-c150c96f608e",
+        "type": "artifact-generated",
+        "subject": {
+          "kind": "story",
+          "id": "story-2",
+          "branch": "story-2"
+        },
+        "phaseId": "planning",
+        "generation": 2,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-08T09:02:41.238Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "2a630a54-cc79-4b66-bd11-c150c96f608e",
+        "eventType": "artifact-generated",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "story-2"
+          ],
+          "branch": "story-2",
+          "canonicalBranch": "story-2",
+          "createdAt": "2026-12-08T08:54:26.678Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 2,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 4,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 2
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "cos (copy)",
+          "updatedAt": "2026-12-08T09:02:42.218Z",
+          "workId": "story-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "4ce768d2ff896ae73a5db15be5cf8893190edf23551791b16e108a24630b8eda",
+          "lifecycleEventId": "2a630a54-cc79-4b66-bd11-c150c96f608e",
+          "lifecyclePayload": {
+            "decision": null,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "8ac870c047c0155d5ca4ca7391a11acb7310b52aae746d66f40e1d77ecdb14ec",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "2a630a54-cc79-4b66-bd11-c150c96f608e",
+            "type": "artifact-generated",
+            "subject": {
+              "kind": "story",
+              "id": "story-2",
+              "branch": "story-2"
+            },
+            "phaseId": "planning",
+            "generation": 2,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-08T09:02:41.238Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/story-2",
+            "parent": "1566a537e9ea1152d4ecc80ddc2d2ebc597f32d3"
+          }
+        },
+        "createdAt": "2026-12-08T09:02:41.239Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5137,6 +5407,49 @@
       ],
       "blockedCode": null,
       "recordSha256": "c55ac827c497f0bab6f2d07fa05864b700f8c3b17ac4bd7aade3248f6c5fd569"
+    },
+    "WT-587b812825b6312d628e796530d9dd011e5d56f3720bf327260367ced9aa5ca5": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "story-2",
+      "phaseId": "planning",
+      "generation": 2,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "8d0048ac2bdbfb524bfdbed761a8a2fe06d928c3e38cd9ac1dfa64bbf8cc1f00",
+      "id": "WT-587b812825b6312d628e796530d9dd011e5d56f3720bf327260367ced9aa5ca5",
+      "inputSha256": "8801ec6277f528b65abdbe555fae37d11c2a8a9fab082cd6230a7347de85f577",
+      "revision": 5,
+      "state": "complete",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "validation",
+          "inputSha256": "8801ec6277f528b65abdbe555fae37d11c2a8a9fab082cd6230a7347de85f577",
+          "fingerprint": "70b766e4f69c2ed00c626272ad5c0a77101f2a63022e14ebe0a4eb8fee9a9bca"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "8801ec6277f528b65abdbe555fae37d11c2a8a9fab082cd6230a7347de85f577",
+          "fingerprint": "8801ec6277f528b65abdbe555fae37d11c2a8a9fab082cd6230a7347de85f577"
+        },
+        {
+          "kind": "prepared",
+          "inputSha256": "8801ec6277f528b65abdbe555fae37d11c2a8a9fab082cd6230a7347de85f577",
+          "fingerprint": "21b0ae3948b3d1604d84057dfe071e89e3ddad1194baaf9e70577ea9b696120e"
+        },
+        {
+          "kind": "publication",
+          "inputSha256": "8801ec6277f528b65abdbe555fae37d11c2a8a9fab082cd6230a7347de85f577",
+          "fingerprint": "939fee617d3cbbd7ecf2cc375de835c1a0f64ff0c9f344c41d59476109747860"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "7a0cccced1ddfaa3d6587998acb54d97a7132ac4cb1422e95538859e536a96d4"
     }
   },
   "askedFor": [
