@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "planning",
+  "generation": 1,
+  "reportSha256": "9904aabdae7dacfed09ab18e87551b99e49b795142eed71e3e0ef04286e28ee6",
+  "lifecycleEventId": "ec76f5f6-8e7d-4dfb-888b-d812a344812c",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "planning",
+    "binding": {
+      "workId": "story-2",
+      "phase": "planning",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": ".sflow-state/USER-STORY.md",
+          "textSha256": "21e16098e149fb23171672271c0d11e7481628c9154c889e8f3c8e4079905617",
+          "originalSha256": "fc4999f4f625ce5ffa20dc9f01f21ffa5c782c50d3f02a03c8eb3bae089afdf8"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:approved-scope",
+          "phase": "specification",
+          "generation": 1,
+          "path": "context/clarifications-specification-gen1.json",
+          "sha256": "d3bb16dd03d0c111b48abde93961b068a5a2ae4d18fc197e8fe03d8d0ab889c7"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/story-2/planning/plan.md",
+        "sha256": "df7e7ff58aeb90e1a5b3e66833a7514813d181ed36ccdaff9c1a30e78609d336"
+      },
+      "upstreamSpec": {
+        "path": "docs/stories/story-2/specification/spec.md",
+        "sha256": "578d210e2e6ff075ca095bb8fd69ff7a9ed6b41c7d32799c38fe3e0811aaa7bd"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:approved-scope"
+    ],
+    "rows": [
+      {
+        "clauseId": "STORY-2:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/CosFunction.java"
+        ],
+        "plannedTests": [
+          "src/test/java/com/ruleengine/engine/CosFunctionTest.java"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "The authorized rule-expression interface evaluates `cos(x)` in radians to the standard cosine value.",
+        "assessment": "unsupported"
+      },
+      {
+        "clauseId": "STORY-2:AC-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/CosFunction.java"
+        ],
+        "plannedTests": [
+          "src/test/java/com/ruleengine/engine/CosFunctionTest.java"
+        ],
+        "testDisposition": "applicable",
+        "testReason": null,
+        "fulfillment": "new",
+        "observableResult": "A unit test verifies that evaluating `cos(x)` for a radian input returns the standard cosine result.",
+        "assessment": "unsupported"
+      }
+    ],
+    "findings": [
+      {
+        "id": "planning-cos-interface-unresolved",
+        "severity": "blocking",
+        "message": "Both planned rows are unsupported. The candidate src/main/java/com/ruleengine/engine/CosFunction.java is not integrated into a function-call surface, and the plan does not identify a resolved expression interface. The approved specification requires numeric cos(x) behavior while excluding expression-syntax changes; the inspected model is a field/operator/value predicate (ConditionNode.java:18-19) and RuleEvaluator.java:231 dispatches a comparison operator to a boolean outcome. The proposed unit test could verify an isolated cosine helper but would not prove invocation through the rule engine. UPI-001 is open against STORY-2:REQ-001. The plan must be revised after specification approvers resolve that contract conflict."
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "f2a8f258879995267b59bd7dd8125cc0a3f78333938435b95d312642bdd6a07d",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "architect",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-08T09:00:46.922Z",
+  "recordSha256": "0384be38c1b03da4ac5d9df22b9dfdae5ca798914f2ee12f6a2678bf4c0d620f"
+}
