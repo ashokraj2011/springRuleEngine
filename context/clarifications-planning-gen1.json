@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "cos",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "2c8cb48d31a52c333e9f85da0788084ab6e03a5a18c9f825749b2ac0efded0e3",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "eeb22c9d71c72aab8cc0d542cb19f4c64212bec19723fab50bd6bef9d1175eb8",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The current API’s `/api/evaluate` response keeps `matched` boolean and returns a separate `output` map from rule templates. For the new numeric result path, where should `cos(angle)` be exposed? I recommend extending rule output expressions so a rule can place the float in its output without changing boolean matching; a standalone numeric endpoint is an alternative.",
+      "answer": "rule_output",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-08T07:53:29.458Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}

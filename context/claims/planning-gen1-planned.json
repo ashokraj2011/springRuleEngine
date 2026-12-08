@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-08T07:55:32.411Z",
+  "claims": {
+    "COS:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/OutputTemplateResolverTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Unit tests assert `Float` results for 0, 60, and 90 degree inputs."
+    },
+    "COS:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/OutputTemplateResolver.java",
+        "src/main/java/com/ruleengine/model/NumericOperator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/engine/OutputTemplateResolverTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "A degree angle resolves through `COS` to a float in rule output without changing boolean matching."
+    },
+    "COS:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/NumericOperator.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The existing operator-list API includes `COS` and output templates invoke it using the established expression convention."
+    }
+  },
+  "workId": "cos",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/cos/planning/plan.md",
+    "sha256": "4824c46b9f12f9d1363febf57dd1efff303aa173d456d9ae8d24c77069d95972",
+    "bytes": 10024
+  }
+}
