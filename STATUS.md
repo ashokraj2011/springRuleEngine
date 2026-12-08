@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-08T08:58:55.195Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-001 against specification (STORY-2:REQ-001): The approved requirement specifies a numeric cos(x) function wherever expressions support functions, but the verified repository rule model has only field/operator/value predicates: ConditionNode stores a ComparisonOperator and RuleEvaluator returns boolean matches. No expression function-call surface exists, while the specification explicitly excludes expression syntax changes. Thus no implementation can provide the specified numeric cosine result within the approved contract. Please amend the specification to define the intended interface and whether introducing function-expression support is in scope.
 - 2026-12-08T08:58:03.857Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-12-08T08:58:00.548Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-08T08:57:21.569Z — **source_review_submitted** (specification) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: 5e858b4e6b9dc5c40213ef2221a4432c151147aeddfa4a2c93a292b36323424e
