@@ -3,27 +3,51 @@
   "workId": "story-2",
   "workType": "spec-driven-standard",
   "phase": "planning",
-  "generation": 0,
+  "generation": 1,
   "status": "in_progress",
-  "generatedBy": null,
-  "generatedAgent": null,
+  "generatedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "generatedAgent": "architect",
   "authorship": {
     "schemaVersion": 1,
-    "producer": "legacy-unspecified",
-    "channel": "legacy",
-    "governedAgentContext": null,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "architect"
+    },
     "kernelModel": {
       "invoked": false,
-      "status": "unavailable",
+      "status": "exact",
       "invocationIds": []
     },
     "externalAiUse": {
       "value": "unknown",
       "status": "unavailable"
     },
-    "source": null
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "plan.md",
+      "mediaType": "text/markdown",
+      "sha256": "66db94d90a57a0fb9c773f37800e961be8185226563c3fe7e18c710af67b2c5e",
+      "bytes": 7812
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-08T08:59:34.731Z"
   },
-  "sourceCommit": null,
+  "sourceCommit": "bfdef9442d0c0681c36c6799900b9f4b4413cf07",
   "generationCommit": null,
   "publicationCommit": null,
   "configSha256": "4ce768d2ff896ae73a5db15be5cf8893190edf23551791b16e108a24630b8eda",
@@ -37,7 +61,7 @@
   "inputs": {
     "generation": 1,
     "path": "context/inputs-planning-gen1.json",
-    "sha256": "bb1f8d132508c987eb8c9bd07da94c00382a2814502a367126045de270f69f90",
+    "sha256": "f0798a8172ca1dd7aa0fc128081253898e6f07b11d23b78034c854026d81bd6b",
     "renderedSha256": "21b0ae3948b3d1604d84057dfe071e89e3ddad1194baaf9e70577ea9b696120e",
     "mode": "enforce"
   },
@@ -47,9 +71,52 @@
   },
   "remoteAgent": null,
   "clarification": null,
-  "telemetry": [],
+  "telemetry": [
+    {
+      "generation": 1,
+      "path": "telemetry/planning-gen1.json",
+      "sha256": "45ca4afa5430e7796536767ccc4a9af5ec4e74a5c3efbddd1a018395316309c5",
+      "status": "pending",
+      "models": [],
+      "providerCost": null,
+      "prompt": {
+        "source": "sflow-composition",
+        "bytes": 24618,
+        "estimatedTokens": 6155,
+        "estimation": "UTF-8 bytes divided by four, rounded up",
+        "maximumBytes": 72000,
+        "maximumEstimatedTokens": 18000,
+        "budgetMode": "observe",
+        "originalBytes": 24618,
+        "omittedSections": 0
+      },
+      "captureGap": "no-metered-session"
+    }
+  ],
   "remoteOutputs": [],
-  "usage": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-08T08:59:34.731Z",
+      "completedAt": "2026-12-08T08:59:34.731Z",
+      "agent": "architect",
+      "generation": 1
+    }
+  ],
   "sequenceOverrides": [],
   "approvals": [],
   "selfApproval": false,
