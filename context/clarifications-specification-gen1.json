@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "cos",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "a0241c1c18803b8c294a802d6d6530bb3241556d325ca3ac668085894a4552e3",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "39defb4b7ef83b687984fdc35435c52a7ccd19d76ca6a1c852944b304ac22f39",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The pinned request is only “Add cos opertoar to rul eneigne” and asks for unit tests, so the operator’s intended meaning and contract are open. What should `cos` do and how should users invoke it? Please specify the accepted expression syntax/inputs, expected numeric behavior (including angle units and any edge cases), and any scope limits; “unknown” or deferred is okay.",
+      "answer": "it will be in degress and return the value of it in float",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Thanks, I’ve recorded that `cos` takes degrees and returns a float. One material part is still unclear for the specification: what expression/operator syntax should invoke it, and which input values should unit tests cover (for example 0°, 60°, 90°)? If the syntax is already established in the rule engine or you want the implementation to follow its existing operator convention, say so; unknown/deferred is okay.",
+      "answer": "follow the engine’s existing operator convention",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "I found a contract conflict: the current rule-engine operator convention is a boolean condition (`field` + `operator` + `value`), while you specified that `cos` returns a float. Should this add a numeric transformation/result path that returns `cos(angleInDegrees)` as a float, rather than a boolean condition operator?",
+      "answer": "Add numeric result path",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-08T07:51:35.823Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

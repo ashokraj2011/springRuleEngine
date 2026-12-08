@@ -1,0 +1,74 @@
+{
+  "clauses": [
+    {
+      "anchor": "[COS:REQ-001]",
+      "body": "The cosine operation accepts an angle in degrees and returns its cosine as a float through a numeric result path, rather than a boolean condition result. *(S1)*",
+      "bodySha256": "eb9442a324835ba97a810c2b422e582f2a19b73ff348bf7012535bb8ed730afc",
+      "dependsOn": [],
+      "id": "COS:REQ-001",
+      "namespace": "COS",
+      "number": 1,
+      "source": {
+        "line": 61,
+        "path": "docs/stories/cos/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[COS:REQ-002]",
+      "body": "The cosine operation is invoked through the rule engine's established operator convention. *(S1)*",
+      "bodySha256": "e06489ff79672aa19a872c71622416bd1d9d7bdab6b9d2c921023dfe0a9c8e9e",
+      "dependsOn": [],
+      "id": "COS:REQ-002",
+      "namespace": "COS",
+      "number": 2,
+      "source": {
+        "line": 62,
+        "path": "docs/stories/cos/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[COS:AC-001]",
+      "body": "Unit tests verify float results of 1.0, 0.5, and 0.0 for inputs of 0, 60, and 90 degrees respectively. *(S2)* [scope:SRI-302075ced360]",
+      "bodySha256": "d0fe32ad97da4153de0b40c03a880b766f9bb915441f16a1e78ff17433ff2f96",
+      "dependsOn": [],
+      "id": "COS:AC-001",
+      "namespace": "COS",
+      "number": 1,
+      "source": {
+        "line": 64,
+        "path": "docs/stories/cos/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "COS:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "e75cb8824b4362a080d30f6364a71168b2895c4f11a6f0dc6a7cecbe2a800a0b",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 3477,
+    "path": "docs/stories/cos/specification/spec.md",
+    "sha256": "fa4e3ff023e348299a89071ce9e9e37edc0bbe99f139621cf8a1a90ca5ce14da"
+  },
+  "workId": "cos"
+}
