@@ -1,0 +1,666 @@
+version: 4
+# SFlow's step agents live in singularity/agents; .github/agents is the team's own.
+agentPromptsRoot: singularity/agents
+inputsMode: enforce
+
+# Keep large governed results bounded in model context and allow exact expansion
+# only through registered, hash-bound sfref handles.
+harnessImports:
+  mode: record
+  previewTextBytes: 16384
+  totalEnvelopeBytes: 32768
+  knowledge:
+    enabled: true
+    maximumBytes: 8192
+  conformance:
+    questionPrecedesMutation: warn
+    maximumActions: observe
+
+# Rotate Copilot only after a durable lifecycle decision. `new` prints `/clear`
+# followed by `/sflow-next`; the new conversation reconstructs its prompt from
+# approved Git artifacts, governed agent guidance, inputs, and the Repository brief.
+contextPolicy:
+  onApproval: new
+  onRejection: keep
+  # Per-phase values may be keep, compact, or new.
+  phaseOverrides: {}
+
+# Sequence gates are immutable per work item. Soft gates ask for an explicit
+# interactive confirmation and audit the override; hard gates exit immediately.
+sequenceGates:
+  default: soft
+  completion: hard
+  currentPhase: hard
+  freshGeneration: hard
+  generationCommit: hard
+  remoteGeneration: hard
+  publicationPending: hard
+defaultBaseBranch: main
+workItemRoot: singularity/work-items
+idPattern: '^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$'
+
+# Auto is deliberately opt-in twice: once here and once on each work type allowed to use it.
+# Enabling planning never authorizes execution; start still requires the exact ratification-packet SHA-256.
+auto:
+  enabled: false
+  # Story Auto is the dependency-free core. `auto-select` currently resolves to Story, and an
+  # explicit SGOS selection fails locally without making ordinary Story work unavailable.
+  profile:
+    default: story
+    allowed: [story]
+  defaultPace: phase
+  defaultUntil: first-human-boundary
+  workIdAllocator: ulid
+  planTtlMinutes: 30
+  execution:
+    allowedHosts: [copilot-cli]
+    requireManagedWorktree: true
+    automaticResume: false
+    allowPolicyWaivers: false
+    allowClarificationAnswers: false
+    allowSequenceOverrides: false
+    allowScopeExpansion: false
+  # Refusals produce an exact Repair Plan. Nothing retries until a person confirms that Plan.
+  repair:
+    policy: ask
+    maximumAttempts: 1
+
+# Work may begin without a Story. Direct landing remains bounded: the first release accepts one
+# repository, at most twenty resources, no protected path, one deterministic test command, and an
+# exact human-confirmed reverse-converged packet. Larger work is preserved and promoted.
+adhoc:
+  enabled: true
+  entry:
+    allowExplicitStart: true
+    allowUnstartedLanding: true
+    defaultMode: in-place
+  baseline:
+    requireExactRevision: true
+    dirtyStart: ask
+    upstreamUse: confirm-if-commits-ahead
+  localWork:
+    allowed: true
+  executionUnits:
+    allowed: true
+    default: null
+  scope:
+    maximumTouchedResources: 20
+    maximumRepositoriesForDirectLanding: 1
+  externalEffects:
+    mode: governed-device-only
+    outsideGovernanceBehavior: promote-or-reconcile
+  protectedPaths:
+    behavior: promote
+  directLanding:
+    enabled: true
+    maximumRisk: low
+    requireIntentConfirmation: true
+    requireDispositionCoverage: true
+    requireVerification: true
+    requireHumanDecision: policy
+  promotion:
+    triggers:
+      repositoriesGreaterThan: 1
+      protectedPathTouched: true
+      architectureDecisionRequired: true
+      externalEffectRequired: true
+      estimatedRemainingTasksGreaterThan: 3
+      uncertainEffect: true
+  executionCeilings:
+    activeMinutes: 480
+    modelInvocations: 30
+    deviceCalls: 100
+  discard:
+    backup: required
+    backupRetentionDays: 14
+  telemetry:
+    contentFree: true
+    individualScoring: false
+
+git:
+  remote: origin
+  publish: required
+
+# Flow Ledger. Every lifecycle commit carries a durable intent on the work
+# branch and is then appended to the unrelated state orphan branch. A fresh
+# clone can replay missing appends. Story discovery, resume and return on
+# another machine, and the approval inbox read Stories from it and never scan
+# application branches, so it is on by default; with it off they refuse and
+# name `ledger init`.
+ledger:
+  enabled: true
+  branch: state
+  remote: origin
+
+templatesRoot: singularity/templates
+
+noModel:
+  # Legacy string commands have unknown model behavior. Skip them with a visible
+  # warning in model-disabled mode; set this to block for stricter repositories.
+  unknownExternalCommands: warn
+
+# Intake explicitly chooses whether to reuse, run, or defer existing-test baseline observation.
+# Intake never installs dependencies or runs tests. Copilot configures and runs the selected
+# checks during coding/verification; publication requires fresh structured evidence or an
+# eligible human risk decision. Optional exact-base observations remain historical context.
+repositoryReadiness:
+  requiredBeforeStory: false
+  # Explicit intake may defer baseline observation. Later code/publication tests stay required.
+  baselinePolicy: choice
+  # Approved, test-only Node compatibility flags; never alter source or the shell environment.
+  testRuntime:
+    nodeOptions: []
+  dependencyHydration: when-detected
+  build: off
+  structuredTests: required-for-code
+  applicationStart: off
+  receiptScope: git-private-exact-base
+
+# One canonical boundary and evidence contract for every phase whose generation task is code.
+codeDelivery:
+  schemaVersion: 2
+  mode: enforce
+  generationBoundary:
+    requireBegin: true
+    dirtyStart: block
+  changeSet:
+    renameDetection: required
+    includeCommitted: true
+    includeIndex: true
+    includeWorktree: true
+    includeUntracked: true
+    symlinks: reject
+  tests:
+    requireExecutableSource: true
+    minimumDiscovered: 1
+    minimumPassed: 1
+    executionAssurance: module
+    stringCommands: reject
+    unknownModelPolicy: block
+    requireResultAdapter: true
+    requireAffectedModuleCoverage: true
+  traceability:
+    source: pinned-spec-index
+    requireNamespaceQualifiedIds: true
+    bareIdCompatibility: unique-only
+    sourceBindings: enforce
+  publication:
+    idempotency: generation-intent
+  display:
+    source: reference-preview
+    previewBytes: 4096
+    fullDocumentMaximumBytes: 65536
+  model:
+    # Copilot-hosted authoring has no kernel model audit. Raise this only when the selected host
+    # emits a generation-bound observation receipt that satisfies the configured assurance floor.
+    minimumAssurance: unavailable
+
+planning:
+  enabled: true
+  promptSource: singularity/prompts/copilot-planning.md
+  maxContextBytes: 1048576
+
+worldModel:
+  # A design, plan or code step's prompt gets the Repository brief, read from the source with no build
+  # and no model: the rules that apply, contracts, flows, what the Story's change touches and the risky
+  # places. Intake, requirements, verification and release steps get none by default; the prompt receipt
+  # says why. A work type's `intelligence.worldModel: on` gives it to every step and `off` to none.
+  # `knowledge.prompt` may name steps (`{ intake: slice, design: off }`); `off` leaves it out everywhere.
+  # See what a step receives with `singularity-flow wm brief --phase PHASE`.
+  knowledge:
+    prompt: slice
+  # Large monorepos should list only the application directories the brief and AST intelligence
+  # read. Shared contracts may be listed separately. Omit both to read the whole application tree.
+  # sourceRoots: [apps/payments, services/checkout]
+  # sharedRoots: [packages/contracts, packages/observability]
+
+# Optional structural intelligence. The kernel always retains a bounded text-assurance fallback;
+# syntax and semantic assurance require an explicitly installed out-of-process adapter. Text
+# symbols are advisory discovery only; every required symbol-exists predicate needs syntax or
+# semantic assurance.
+ast:
+  mode: auto
+  fallback: host-and-text
+  # Story creation is published first. This derived-cache job then runs independently and can
+  # never block or roll back the Story when a parser, binding, language, or local cache is absent.
+  warmOnStoryStart:
+    mode: background
+    scope: configured-roots
+  # Recorded prompt context may keep immutable identities, but AST evidence never participates in
+  # lifecycle authorization. The logical store ID never contains credentials or machine paths.
+  evidence:
+    mode: replayable
+    store: local-directory
+  budgets:
+    maxFiles: 500
+    maxBytes: 20971520
+    maxFileBytes: 2097152
+
+# Trusted kernel-owned model providers. Arguments are passed directly without a
+# shell; credentials remain in the provider/host environment and are never stored here.
+# The Copilot adapter owns cwd, private ACP prompt transport, model, and tool-policy flags. Keep
+# arguments free of -C, -p/--prompt, --acp, --stdio, --attachment, --model,
+# --max-ai-credits, and
+# --allow*/--available-tools. `attachment` is explicit legacy compatibility only.
+models:
+  defaultProvider: copilot-cli
+  providers:
+    copilot-cli:
+      type: copilot-cli
+      executable: copilot
+      promptTransport: auto
+      arguments: []
+
+tokens:
+  mode: exact-or-unavailable
+  # Optional rates per million tokens, keyed by the exact provider model name.
+  # No pricing is assumed when this map is omitted.
+  # pricing:
+  #   provider-model-name: { input: 3, output: 15, cachedInput: 0.3 }
+  # Optional Copilot premium-request multipliers, keyed by model name, for the report's estimate
+  # (requests times multiplier). GitHub publishes and changes them; none are assumed.
+  # premiumMultipliers:
+  #   premium-model-name: 1
+  #   included-model-name: 0
+
+# Closed-loop context accounting starts in observe mode: packets and local metadata are measured,
+# but the host's agent context is not changed until a repository explicitly selects assist/enforce.
+tokenEconomy:
+  enabled: true
+  mode: observe
+  # TKR remains explicitly opt-in until its paired quality benchmark passes. Existing Stories
+  # retain legacy-v1 through their saved workflow resolution.
+  composer: legacy-v1
+  profile: standard
+  profiles:
+    standard:
+      # Estimated prompt-text budget only; provider context admission is recorded separately.
+      maximumEstimatedPromptTokens: 18000
+      reservedOutputTokens: 6000
+      maxExpansionTokens: 8000
+      observationCapsuleTokens: 3000
+      policyOnBudgetBreach: refuse
+  observationFirewall: true
+  progressiveRetrieval: true
+  historicalMemory: false
+  cacheStableComposition: true
+  providerTelemetry: optional
+  ast: optional
+
+# Stable clause anchors such as [APP:REQ-001] are indexed at publication time.
+# Recording is non-blocking for new repositories; switch mode/coverage to enforce
+# once existing specification templates and claim maps have been adopted.
+spec:
+  mode: record
+  coverage: record
+  acceptance: presence
+  conformanceRows: qualified
+  compositionCache: local
+  testCommands: {}
+  excludes: []
+
+# Faults are evidence, not authority. Local and IDE failures may enter a guided repair; CI may
+# propose only, and production may diagnose only. Bounded automation stays off until an approved
+# patch adapter and its capabilities are configured.
+faultRepair:
+  enabled: true
+  maxAttempts: 3
+  maxMinutes: 20
+  maxTokens: 30000
+  leaseMinutes: 60
+  boundedAuto: false
+  environmentCeilings:
+    local: guided
+    ide: guided
+    copilot: guided
+    ci: propose
+    integration: propose
+    staging: propose
+    production: diagnose
+  protectedPaths:
+    - .git
+    - singularity
+    - infra/production
+
+documents:
+  storage: { allowed: [local], default: local }
+  allowedPhases: []
+  maxFileBytes: 26214400
+  maxPreviewBytes: 1048576
+
+# Optional storage providers let `documents fetch` pull governed bytes from shared
+# corporate storage. OneDrive for Business is a SharePoint library under Microsoft
+# Graph. Bytes are materialized into inputs/DOC-nnn/ and committed, so the document
+# stays Git-transferable. See HELP.md → "Fetch documents from a storage provider".
+# storage:
+#   defaultProvider: onedrive
+#   providers:
+#     onedrive:
+#       type: sharepoint
+#       tenantId: <azure-tenant-guid>
+#       clientId: <app-registration-guid>
+#       siteId: <graph-site-id>
+#       driveId: <graph-drive-id>
+
+collaboration:
+  # Assignments coordinate people but never grant agent or approval authority.
+  assignmentMode: suggested
+  approvalReminderAfterHours: 24
+  # Add teams-webhook to summon reviewers after publication. The URL stays local
+  # in VS Code SecretStorage or SINGULARITY_FLOW_TEAMS_WEBHOOK_URL; it is never committed.
+  notifications: [terminal]
+
+# Activity logging. The log is written to .git/singularity-flow/logs/activity.log, so it
+# stays machine-local and is never committed. Read it with `singularity-flow logs`.
+#   level   controls the log file: off, error, warn, info, debug, trace (alias: all)
+#   console controls stderr only, so the terminal stays quiet unless something is wrong
+# Raise either for a single command without editing this file:
+#   SINGULARITY_FLOW_LOG_LEVEL=all   SINGULARITY_FLOW_LOG_CONSOLE=debug
+logging:
+  level: info
+  console: warn
+  maxBytes: 5242880
+  keep: 3
+
+session:
+  # Work-item selection remains explicit and local. Each phase activates its
+  # configured governed agent automatically; /sf-agent is an audited override.
+  workItemSelection: prompt
+  requireBeforeTools: false
+
+# MCP transports and credentials are owned by VS Code or Copilot CLI. This
+# governed registry only decides which server/tool namespaces an agent may use,
+# in which phases, and what provenance must be recorded. Configure the matching
+# host server explicitly with `singularity-flow mcp scaffold playwright` or the
+# host's MCP UI. Corporate npm registries are honored through normal npm/.npmrc
+# configuration; no registry or credential is stored here.
+mcpServers:
+  playwright:
+    label: Playwright browser automation
+    hostReference: playwright
+    agents: [qa]
+    phases: [verification]
+    tools: [browser_navigate, browser_snapshot, browser_click, browser_fill_form, browser_hover, browser_press_key, browser_resize, browser_take_screenshot, browser_console_messages, browser_network_requests]
+    required: false
+    approval: confirm
+    evidence:
+      captureToolCalls: true
+      captureResults: true
+
+# Human approval groups are matched against the real Git/GitHub identity.
+approvalSecurity:
+  # Self approval and first-use enrollment keep the default usable for a lone developer. Disable
+  # either control in People & approvals when independent review or managed membership is required.
+  # Regulated additionally requires every authority group to list named members.
+  profile: team
+  allowSelfApproval: true
+  autoEnrollNewIdentities: true
+approvalAuthorities:
+  product-approvers:
+    label: Product approvers
+    allowAnyGitIdentity: false
+    members:
+      - name: Ashok Raj
+        email: 88361104+ashokraj2011@users.noreply.github.com
+        githubLogin: ashokraj2011
+  architecture-reviewers:
+    label: Architecture reviewers
+    allowAnyGitIdentity: false
+    members:
+      - name: Ashok Raj
+        email: 88361104+ashokraj2011@users.noreply.github.com
+        githubLogin: ashokraj2011
+  engineering-reviewers:
+    label: Engineering reviewers
+    allowAnyGitIdentity: false
+    members:
+      - name: Ashok Raj
+        email: 88361104+ashokraj2011@users.noreply.github.com
+        githubLogin: ashokraj2011
+  quality-reviewers:
+    label: Quality reviewers
+    allowAnyGitIdentity: false
+    members:
+      - name: Ashok Raj
+        email: 88361104+ashokraj2011@users.noreply.github.com
+        githubLogin: ashokraj2011
+  design-reviewers:
+    label: Design reviewers
+    allowAnyGitIdentity: false
+    members:
+      - name: Ashok Raj
+        email: 88361104+ashokraj2011@users.noreply.github.com
+        githubLogin: ashokraj2011
+
+# Typed artifact sets [SPK:REQ-110]. The primary member is the human-facing document; supporting
+# members are individually hashed and catalogued. `tasks.md` is advisory and can never gate a
+# transition [SPK:CON-046].
+artifactSets:
+  spec-driven-specification:
+    primary: spec.md
+    members:
+      - { path: spec.md, role: specification, required: true }
+      # Advisory, not required, and deliberately so. The governed record of the reviewer's checklist
+      # is the approval decision itself [SPK:REQ-060] — one decision per article, bound to a human
+      # identity the kernel authenticated. A required Markdown file beside the specification would
+      # be a second copy of those decisions that the author writes about themselves, which is the
+      # provenance problem the protected sidecars exist to avoid. This member is a place to write
+      # review notes, and it is never the evidence.
+      - { path: checklists/requirements.md, role: specification-quality, required: false, authority: advisory }
+  spec-driven-planning:
+    primary: plan.md
+    members:
+      - { path: plan.md, role: implementation-plan, required: true }
+      - { path: tasks.md, role: advisory-task-map, required: false, authority: advisory }
+  spec-driven-verification:
+    primary: conformance.md
+    members:
+      - { path: conformance.md, role: conformance, required: true }
+      - { path: verification/, role: evidence-collection, required: true }
+
+workTypes:
+  
+  spec-driven-standard:
+    label: Spec-Driven Standard
+    # This profile promises clause-level continuity. Display-only labels such as "AC-001" must be
+    # replaced with stable [WORK-ID:AC-001] anchors before its specification can be approved.
+    spec: { mode: enforce, coverage: enforce }
+    sourceReview: { mode: enforce, phases: [specification, planning], reviewerAgent: sflow-source-reviewer }
+    # Supporting documents belong to the phases that read sources: the specification cites them
+    # and planning checks the plan against them.
+    documents: { allowedPhases: [specification, planning] }
+    plannedClaims:
+      mode: required
+      clausePhases: [specification]
+      owners: { implementation: planning }
+    # specification -> planning -> implementation -> convergence -> verification -> release
+    # [SPK:REQ-031]
+    phases: [specification, planning, implementation, convergence, verification, release]
+    # The five verbs, and the milestone each one proves from workflow state [SPK:REQ-012..016].
+    # A milestone is reached only when the state proves it — never because a command returned
+    # successfully [SPK:CON-011].
+    fastPath:
+      specify: { milestone: specification-approved }
+      plan: { milestone: planning-approved }
+      implement: { milestone: implementation-published }
+      converge: { milestone: convergence-advanced }
+      # Verification owns the terminal release phase as well. Keeping release outside every verb
+      # lets the five-verb rail report its final milestone while a Story still has governed work
+      # remaining. The milestone is therefore reached only when both phases are complete.
+      verify: { milestone: release-approved, phases: [verification, release] }
+    # One constitution per approved configuration [SPK:REQ-090]. Shipped at `warn` rather than
+    # `enforce` because `init` does not create one and the shipped examples must never become
+    # active policy on installation [SPK:REQ-099] — so `enforce` out of the box would refuse every
+    # Story on a fresh repository. Copy examples/constitution/constitution.md, write your own
+    # articles, then set `enforce`: from that point a missing or hand-edited constitution, or a
+    # citation to an article the Story did not pin, is a refusal rather than a warning.
+    constitution:
+      path: singularity/constitution.md
+      mode: warn
+    templateOverrides:
+      specification: spec-driven/spec.md
+      planning: spec-driven/plan.md
+      convergence: spec-driven/convergence.md
+    # Conservative defaults [SPK:REQ-033]: phase-specific clarification, approved upstream inputs,
+    # required publication, and advancement out of convergence by SFlow's clean check, else a person
+    # [owner, 2026-11-21]. Large upstream artifacts
+    # are projected into approval-bound agent briefs. Exact wording remains available through the
+    # source artifact's hash-bound sfref handle; older pinned work items retain their full inputs.
+    # Every reviewed step may return the Story to any earlier step or to itself.
+    # Approve twice [owner, 2026-11-19]: people approve the plan and every step that may change source files;
+    # the steps marked automatic are approved by SFlow when their reviewer says ready and nothing is open.
+    phaseOverrides:
+      specification: { approval: { automatic: when-ready } }
+      planning:
+        inputs:
+          - { phase: specification, projection: approved-summary, preserve: [Actors, User scenarios, Failure and empty states, Permissions, Boundary conditions, Requirements, Non-functional requirements, Assumptions, Out of scope], maximumSummaryBytes: 32768, expansion: hash-bound-reference, fallback: block }
+      implementation:
+        inputs:
+          - { phase: specification, projection: approved-summary, preserve: [Actors, User scenarios, Failure and empty states, Permissions, Boundary conditions, Requirements, Non-functional requirements, Assumptions, Out of scope], maximumSummaryBytes: 32768, expansion: hash-bound-reference, fallback: block }
+          - { phase: planning, projection: approved-summary, preserve: [Test strategy, Risks and rollback], maximumSummaryBytes: 24576, expansion: hash-bound-reference, fallback: block }
+        approval: { rejectTo: [specification, planning, implementation] }
+      convergence:
+        inputs:
+          - { phase: specification, projection: approved-summary, preserve: [Actors, User scenarios, Failure and empty states, Permissions, Boundary conditions, Requirements, Non-functional requirements, Assumptions, Out of scope], maximumSummaryBytes: 32768, expansion: hash-bound-reference, fallback: block }
+          - { phase: planning, projection: approved-summary, preserve: [Test strategy, Risks and rollback], maximumSummaryBytes: 24576, expansion: hash-bound-reference, fallback: block }
+          - { phase: implementation, projection: approved-summary, preserve: [Changed components and decisions, Tests and operational notes], maximumSummaryBytes: 24576, expansion: hash-bound-reference, fallback: block }
+      verification:
+        inputs:
+          - { phase: specification, projection: approved-summary, preserve: [Actors, User scenarios, Failure and empty states, Permissions, Boundary conditions, Requirements, Non-functional requirements, Assumptions, Out of scope], maximumSummaryBytes: 32768, expansion: hash-bound-reference, fallback: block }
+          - { phase: planning, projection: approved-summary, preserve: [Test strategy, Risks and rollback], maximumSummaryBytes: 24576, expansion: hash-bound-reference, fallback: block }
+          - { phase: implementation, projection: approved-summary, preserve: [Changed components and decisions, Tests and operational notes], maximumSummaryBytes: 24576, expansion: hash-bound-reference, fallback: block }
+        writeScope: artifact-only
+        approval: { automatic: when-ready, rejectTo: [specification, planning, implementation, convergence, verification] }
+      release:
+        inputs:
+          - { phase: convergence }
+          - { phase: verification, projection: approved-summary, preserve: [Acceptance and specification results, "Negative, regression, security, and non-functional checks"], maximumSummaryBytes: 24576, expansion: hash-bound-reference, fallback: block }
+          - { phase: implementation }
+        testEvidenceFrom: implementation
+        approval: { automatic: when-ready }
+# Clarification is `required` only at a Story's intake; later steps proceed on the approved documents and ask
+# only when something is truly unclear (`when-needed`) [owner, 2026-11-19].
+#
+# Every step says what it is for (`intent:`, step intents spec §3). In this version 4 file each workflow derives
+# the settings its steps leave unset from their intents (profile 1). A step that sets a framework setting to
+# something other than its intent gives says why under `because:`; every setting below resolves as it did
+# before step intents (test/step-intents-shipped.test.mjs).
+phases:
+  implementation:
+    intent: code
+    label: Implementation
+    defaultTemplate: common/implementation.md
+    artifact: { path: artifacts/implementation/implementation-summary.md, kind: implementation-summary, minimumBytes: 250 }
+    clarification: { mode: when-needed, maxQuestions: 3, topics: [approved deviations, implementation blockers] }
+    generation: { task: code }
+    writeScope: source-and-artifact
+    # Shared by many work types, so each packaged work type names its own earlier return targets in
+    # its phaseOverrides. The same holds for verification, testing and conformance below.
+    approval: { authorities: [engineering-reviewers], minimum: 1, rejectTo: [implementation] }
+    qualityCommands: []
+  verification:
+    intent: test
+    label: Verification
+    defaultTemplate: common/verification.md
+    artifact: { path: artifacts/verification/test-evidence.md, kind: test-evidence, minimumBytes: 300 }
+    clarification: { mode: when-needed, maxQuestions: 3, topics: [test gaps, environment, evidence, deviations] }
+    # A test step changes no source code [owner, 2026-11-20, D1; adopted in Stage 7]: the code step writes the tests,
+    # verification runs them and reports. A failing test goes back to the code step on its own, which starts its next
+    # version with the failures as its task, under the workflow's review brake; SFlow approves a clean run.
+    writeScope: artifact-only
+    approval: { authorities: [quality-reviewers], minimum: 1, rejectTo: [implementation, verification] }
+    qualityCommands: []
+    # Submission also runs the repository's own tests (npm test, mvn test, go test, ...), found from
+    # its build files, unless the step names its own test command. A failing run goes back to the code
+    # step (above); a repository with no test command gets a note, not a refusal.
+    # Set off to rely on the code step's tests alone.
+    repositoryTests: run
+    testEvidenceFrom: false
+    because:
+      testEvidenceFrom: It runs the repository's tests itself, reusing the code step's run on unchanged code, so a failing test goes back to the code step on its own (D1) instead of only reading the code step's results.
+
+  # ---------------------------------------------------------------------------------------------
+  # Spec-driven phases. Ordinary phases in every respect: they use the same generation, input,
+  # approval, Repository brief, sequence-gate, evidence and publication machinery as every other phase,
+  # with no profile-specific engine branch [SPK:CON-020]. The constitution is pinned configuration
+  # rather than a phase [SPK:CON-018], and the task map is an advisory planning member rather than a
+  # phase [SPK:CON-019].
+  specification:
+    intent: requirements
+    label: Specification
+    defaultTemplate: spec-driven/spec.md
+    artifact: { path: artifacts/specification/spec.md, kind: requirements, minimumBytes: 400 }
+    artifactSet: spec-driven-specification
+    clarification:
+      mode: required
+      maxQuestions: 5
+      topics: [scope, acceptance criteria, actors, boundary conditions, non-functional requirements]
+      # Pinned separately from the conversational mode above [SPK:REQ-064]. Under `block` an
+      # unresolved [NEEDS CLARIFICATION: ...] stops publication before any state mutation, so an
+      # honest admission costs only the answer [SPK:REQ-065].
+      markers: { mode: block }
+    # The starter specification phase enforces [SPK:REQ-051].
+    specificationQuality:
+      mode: enforce
+      checklist: requirements-quality-v1
+      scenarioCoverage: required
+      # Keep deterministic quality findings, but do not require the six legacy human checklist
+      # decisions at Specification approval. Existing Stories retain their pinned policy.
+      approvalChecklist: off
+    writeScope: artifact-only
+    approval: { authorities: [product-approvers], minimum: 1, rejectTo: [specification] }
+  planning:
+    intent: plan
+    label: Planning
+    defaultTemplate: spec-driven/plan.md
+    artifact: { path: artifacts/planning/plan.md, kind: design, minimumBytes: 300 }
+    artifactSet: spec-driven-planning
+    # Planning consumes the approved specification without a second mandatory interview: it asks only when something is
+    # truly unclear [owner, 2026-11-20, D2]. Material intent changes return through governed amendment/rework rather than an
+    # ad-hoc response file.
+    clarification: { mode: when-needed }
+    writeScope: artifact-only
+    approval: { authorities: [architecture-reviewers], minimum: 1, rejectTo: [specification, planning] }
+  release:
+    intent: review
+    label: Release
+    defaultTemplate: spec-driven/release.md
+    artifact: { path: artifacts/release/conformance.md, kind: conformance-report, minimumBytes: 300 }
+    artifactSet: spec-driven-verification
+    writeScope: artifact-only
+    approval: { authorities: [quality-reviewers], minimum: 1, rejectTo: [specification, planning, implementation, convergence, verification, release] }
+    # It checks the verified change against the approved specification, and asks only when something is unclear.
+    clarification: { mode: when-needed, maxQuestions: 5 }
+  convergence:
+    intent: review
+    label: Convergence
+    defaultTemplate: spec-driven/convergence.md
+    # The convergence-report kind is what makes a step convergence, whatever it is called: the
+    # engine generates it, and its approval advances it [SPK:REQ-032]; recognised by its kind [E2G-001].
+    artifact: { path: artifacts/convergence/convergence.md, kind: convergence-report, minimumBytes: 200 }
+    generation: { requirement: required, producer: deterministic, task: analyze }
+    writeScope: artifact-only
+    # Convergence folds into the code approval [owner, 2026-11-21]: its spec-versus-code check is SFlow's own, shown with
+    # the code approval, and SFlow approves the step when that check is clean (every requirement delivered, nothing to
+    # decide). A real gap never approves itself: its items go to the decisions card, where its approvers send it back to
+    # the code step or decide it, and then approve it. Advancement fails while blocking findings remain [SPK:REQ-183].
+    # Its approvers may also return the Story to planning or the specification when the defect started there.
+    approval: { automatic: when-ready, authorities: [architecture-reviewers], minimum: 1, rejectTo: [specification, planning, implementation, convergence] }
+    clarification: { mode: off, maxQuestions: 5 }
+    because:
+      generation.producer: SFlow builds the convergence report itself from the specification, the plan and the code.
+      approval.automatic: Convergence folds into the code approval, so SFlow approves a clean spec-versus-code check itself; a gap goes back to the code step or to a person's decision.
+governance:
+  requireAcceptanceCriteriaTags: true
+  protectedPaths:
+    - singularity/workflow.yml
+    - singularity/impact.yml
+    - singularity/agent-mappings.yml
+    - singularity/agents.lock.yml
+    - singularity/templates
+    - singularity/agents
+    - singularity/prompts
+    - .github/agents
+    - plugin/agents
+    - plugin/skills
+    - .github/skills
