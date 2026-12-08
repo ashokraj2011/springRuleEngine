@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "story-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "c5b183988ff133bc00d1fe9a507bc5237b67c1ab54dac0f6d2244b0858bcdd3e",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "54c4b363b138b54dc435b43377d5616da5e946d7a758a9feaca6009b722451b0",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The request says “Add cos operator to rule engine,” but doesn’t define what `cos` should do. Please clarify the expected input/expression syntax and result (for example, whether `cos(x)` returns the cosine of `x`, and whether `x` is in radians), plus where this operator should be usable. The recommendation is to add a `cos(x)` function using radians wherever rule expressions currently support functions, with a focused unit test; you can also defer any details as unknown.",
+      "answer": "Use cos(x) wherever rule expressions support functions; x is in radians; return the standard cosine result.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-08T08:55:36.104Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
