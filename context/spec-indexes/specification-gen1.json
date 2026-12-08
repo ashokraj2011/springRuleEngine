@@ -1,0 +1,114 @@
+{
+  "clauses": [
+    {
+      "anchor": "[OPUS:REQ-001]",
+      "body": "The rule engine shall expose `cos(value)` as an expression operator usable by existing rule authors. *(S1)*",
+      "bodySha256": "8a388bed84bb167edba1b6a7fba96ae4a1af00578fa3afb1b5e5e7ccfc8b2d46",
+      "dependsOn": [],
+      "id": "OPUS:REQ-001",
+      "namespace": "OPUS",
+      "number": 1,
+      "source": {
+        "line": 71,
+        "path": "docs/stories/opus/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "OPUS:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[OPUS:REQ-002]",
+      "body": "When supplied a numeric radian input, the operator shall return the numeric cosine result. *(S1)*",
+      "bodySha256": "a1ec745d23f4fcdd8a529f0b52c1719ee545835a806e4f70380f0dd7f4ad9ca2",
+      "dependsOn": [],
+      "id": "OPUS:REQ-002",
+      "namespace": "OPUS",
+      "number": 2,
+      "source": {
+        "line": 72,
+        "path": "docs/stories/opus/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "OPUS:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[OPUS:AC-003]",
+      "body": "When supplied a missing or non-numeric input, the rule engine shall produce an evaluation error rather than a numeric result. *(S2)*",
+      "bodySha256": "7f10676f1847e347ac943721781fe599ce3e0100648b062e1e3552f684847981",
+      "dependsOn": [],
+      "id": "OPUS:AC-003",
+      "namespace": "OPUS",
+      "number": 3,
+      "source": {
+        "line": 73,
+        "path": "docs/stories/opus/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "OPUS:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[OPUS:AC-001]",
+      "body": "Unit tests shall cover normal numeric inputs, the zero radian input, and invalid inputs. *(S1, S2)* [scope:SRI-302075ced360]",
+      "bodySha256": "1d5da4fc049dc2657d294d55dc6690bd0de509c2893c024e56915db3361d7590",
+      "dependsOn": [],
+      "id": "OPUS:AC-001",
+      "namespace": "OPUS",
+      "number": 1,
+      "source": {
+        "line": 74,
+        "path": "docs/stories/opus/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "OPUS:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[OPUS:AC-002]",
+      "body": "The unit test suite shall verify the expected numeric result for a representative numeric radian input. *(S1)*",
+      "bodySha256": "fc760787ec32105cbc4aefaffe2f913b8b154ab60c241d11929559acd0fe8053",
+      "dependsOn": [],
+      "id": "OPUS:AC-002",
+      "namespace": "OPUS",
+      "number": 2,
+      "source": {
+        "line": 75,
+        "path": "docs/stories/opus/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "OPUS:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "dd5a1279db35a9f74a0f465c3b8788f64c7caad477196b7e8a0bad526c8d02df",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5421,
+    "path": "docs/stories/opus/specification/spec.md",
+    "sha256": "11663c260bb7edba2518cd0a806258c3740acde9523291b52ae074166fdaecfd"
+  },
+  "workId": "opus"
+}
