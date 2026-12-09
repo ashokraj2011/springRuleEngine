@@ -14,10 +14,11 @@
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **approved** | 1 | 0 | unavailable |
-| 6 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 6 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-09T05:15:23.871Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-09T05:15:08.415Z — **phase-approved-automatically** (verification) by sflow-approved-automatically: approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; advanced to release
 - 2026-12-09T05:15:01.734Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-09T05:14:52.818Z — **phase_generated** (verification) by ashokraj2011: generation 1
@@ -32,4 +33,3 @@
 - 2026-12-09T05:12:44.872Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-09T05:11:27.891Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-09T05:11:17.246Z — **work_interval_started** (implementation) by system: baseline ecfe330a0977 at 042f3ef557b1
-- 2026-12-09T05:11:17.127Z — **planning_clarifications_synced** (specification) by unknown: planning version 1 added 1 answer after the approved text of docs/stories/atfer-opt/specification/spec.md; the approved specification text and its hash (f17cf7d1545e) are unchanged.
