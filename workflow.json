@@ -2820,7 +2820,7 @@
     "policySha256": "sha256:b02de3d4e5347b9e8bbe1b4caf2f1cdf5a1f0aa2e8ace7cc5fe82fd49c344228"
   },
   "status": "in_progress",
-  "currentPhase": "convergence",
+  "currentPhase": "verification",
   "phaseOrder": [
     "specification",
     "planning",
@@ -4485,7 +4485,7 @@
       "label": "Convergence",
       "order": 3,
       "defaultAgent": "architect",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "convergence-report",
         "path": "artifacts/convergence/convergence.md",
@@ -4589,7 +4589,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-09T05:14:07.344Z",
       "submittedAt": "2026-12-09T05:14:30.907Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-09T05:14:39.057Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -4671,12 +4671,14 @@
         {
           "path": "docs/stories/atfer-opt/convergence/convergence.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 10961,
           "sha256": "12eb420ba8932550ab062a0cc5e85e005f7526cdf6e8c75d0131f516cbacb970",
           "registeredAt": "2026-12-09T05:14:16.027Z",
-          "updatedAt": "2026-12-09T05:14:30.909Z"
+          "updatedAt": "2026-12-09T05:14:30.909Z",
+          "approvedAt": "2026-12-09T05:14:39.057Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -4705,14 +4707,46 @@
       ],
       "generationCommit": "d3ebd4bef43b7285e9ba596225ed0346724f7a76",
       "publicationCommit": "d3ebd4bef43b7285e9ba596225ed0346724f7a76",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "convergenceClean": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the convergence check found every requirement delivered and nothing to decide",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "convergence": {
+          "iteration": 1,
+          "path": "context/convergence/iteration-1.json",
+          "convergenceSha256": "7c0fa80ecbf554aa794e7d33d3ffa4dafdc60df6498ef897356e5e30bbe88e07",
+          "requirements": 2,
+          "settledByPlan": 0
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:5b348daeea91fd833060ff966a376cf7e5282839ea8dcfd0086927b0bd6e6cc2",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-09T05:14:39.057Z",
+        "reviewPacketSha256": "978b31af20134733a3e5f702231d82f51dda589716295d19689b8a4df6ead2ee",
+        "evidenceCommit": "84db356d15fffd6e7bf147e660ec2003f0cf106e"
+      }
     },
     "verification": {
       "id": "verification",
       "label": "Verification",
       "order": 4,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "test-evidence",
         "path": "artifacts/verification/test-evidence.md",
@@ -4816,7 +4850,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-09T05:14:39.057Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -5208,6 +5242,26 @@
       "event": "phase_submitted",
       "phase": "convergence",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-09T05:14:39.057Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "convergence",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "978b31af20134733a3e5f702231d82f51dda589716295d19689b8a4df6ead2ee",
+      "predicates": {
+        "convergenceClean": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: the convergence check found every requirement delivered and nothing to decide; its checks passed; nothing was open for it; advanced to verification"
     }
   ],
   "measurement": {
@@ -7150,6 +7204,144 @@
           }
         },
         "createdAt": "2026-12-09T05:14:27.962Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "e1e671be-f2d8-4c95-bfd7-c2e938d4a05c",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "atfer-opt",
+          "branch": "atfer-opt"
+        },
+        "phaseId": "convergence",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "978b31af20134733a3e5f702231d82f51dda589716295d19689b8a4df6ead2ee",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-09T05:14:36.771Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "e1e671be-f2d8-4c95-bfd7-c2e938d4a05c",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "atfer-opt"
+          ],
+          "branch": "atfer-opt",
+          "canonicalBranch": "atfer-opt",
+          "createdAt": "2026-12-09T05:06:38.416Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "verification",
+          "generation": 1,
+          "phase": "convergence",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "verification",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "cos (copy)",
+          "updatedAt": "2026-12-09T05:14:39.057Z",
+          "workId": "atfer-opt",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "0a48bf67975c901e8693502be8f2bf293e196e5874636625fab2104a7a9ea95a",
+          "lifecycleEventId": "e1e671be-f2d8-4c95-bfd7-c2e938d4a05c",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "978b31af20134733a3e5f702231d82f51dda589716295d19689b8a4df6ead2ee",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "5f9044e39e6364fd7028c64b311d14df2ac537bc1cf68f5665127c84212d554c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "e1e671be-f2d8-4c95-bfd7-c2e938d4a05c",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "atfer-opt",
+              "branch": "atfer-opt"
+            },
+            "phaseId": "convergence",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "978b31af20134733a3e5f702231d82f51dda589716295d19689b8a4df6ead2ee",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-09T05:14:36.771Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/atfer-opt",
+            "parent": "84db356d15fffd6e7bf147e660ec2003f0cf106e"
+          }
+        },
+        "createdAt": "2026-12-09T05:14:36.772Z"
       }
     }
   ],
