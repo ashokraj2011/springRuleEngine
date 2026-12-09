@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "avg",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "69aa75ab1af8479dd7ea8c7e7dbd47850714f82df09665be0a55175d4a72facf",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "0eda7a77c9cb9b95f51b054556f7d3df103edb9e36932467e3205da641993b0f",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Your answer said both reject non-numeric inputs “for all” and “keep for MODE.” Should MODE accept/count non-numeric values? If so, what should a tied MODE do when its tied values are non-numeric? Suggested conservative option: reject non-numeric values for every type until this is defined.",
+      "answer": "no keep non-numeric for MODE",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Choose the intended rule shape. Suggested default: add a central-tendency condition that names MEAN/MODE/MEDIAN, reads the list from an existing rule data field, then compares the result to an expected value with an existing comparison operator. Or describe another exact shape, including where the list comes from and how the computed result affects matching.",
+      "answer": "yes",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-09T22:58:51.187Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}

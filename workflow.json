@@ -2602,6 +2602,14 @@
         "noSignatureRequired": true
       },
       "detail": "approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning"
+    },
+    {
+      "at": "2026-12-09T22:59:15.582Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "intent_amendment_proposed",
+      "phase": "planning",
+      "detail": "AMD-001 proposes 1 clause change(s): AVG:REQ-001"
     }
   ],
   "measurement": {
@@ -3165,6 +3173,153 @@
         },
         "createdAt": "2026-12-09T22:56:26.075Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "40db2032-780b-45ce-8452-9e52ce189637",
+        "type": "intent-amendment-proposed",
+        "subject": {
+          "kind": "story",
+          "id": "avg",
+          "branch": "avg"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "product-owner",
+        "authorityGroup": null,
+        "payload": {
+          "proposalId": "AMD-001",
+          "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+          "changedClauses": [
+            "AVG:REQ-001"
+          ],
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-09T22:59:15.701Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "40db2032-780b-45ce-8452-9e52ce189637",
+        "eventType": "intent-amendment-proposed",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "avg"
+          ],
+          "branch": "avg",
+          "canonicalBranch": "avg",
+          "createdAt": "2026-12-09T22:51:58.608Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "has non of (copy)",
+          "updatedAt": "2026-12-09T22:59:15.582Z",
+          "workId": "avg",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "product-owner",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "e97fa82fc663923ce3ec6000d74f207d37b3e59c2bce9b45c33e1d2d9d1ef96c",
+          "lifecycleEventId": "40db2032-780b-45ce-8452-9e52ce189637",
+          "lifecyclePayload": {
+            "changedClauses": [
+              "AVG:REQ-001"
+            ],
+            "decision": null,
+            "proposalId": "AMD-001",
+            "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "40db2032-780b-45ce-8452-9e52ce189637",
+            "type": "intent-amendment-proposed",
+            "subject": {
+              "kind": "story",
+              "id": "avg",
+              "branch": "avg"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "product-owner",
+            "authorityGroup": null,
+            "payload": {
+              "proposalId": "AMD-001",
+              "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+              "changedClauses": [
+                "AVG:REQ-001"
+              ],
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-09T22:59:15.701Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/avg",
+            "parent": "fc1a28a30ea99f93f77e58d431f549bd5978011b"
+          }
+        },
+        "createdAt": "2026-12-09T22:59:15.702Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3217,6 +3372,28 @@
       ],
       "blockedCode": null,
       "recordSha256": "c99e31828c19b37bc0c7fd06cd634cd8c1732c83710835196950bcb0fa413b1e"
+    },
+    "WT-6086aae7be90e1fdcf49fd2b96bc02b40772cc93cbda120a3e437a60da2d7161": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "avg",
+      "phaseId": "planning",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "09b78262db55d8639c0e71e46a9f6e28f96d46e890a061ff6028f294d3a4d95e",
+      "id": "WT-6086aae7be90e1fdcf49fd2b96bc02b40772cc93cbda120a3e437a60da2d7161",
+      "inputSha256": "1fad0990f2b1ddb0c6a0683cd0206d30828af13cdc700433c3c522b9787b9fc8",
+      "revision": 1,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [],
+      "blockedCode": null,
+      "recordSha256": "437e2c967eb5ebfd27ae9cefb291eb1b17f90daa4a7a04fba2a3ccebbcb7b6e9"
     }
   },
   "scopeRevisions": [
@@ -3283,6 +3460,30 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:91ea88adb7dd7fc7af7b68e6607b4e01577af6488cfe2d2c5e7bf4b3a0c69633"
+    }
+  ],
+  "intentAmendments": [
+    {
+      "id": "AMD-001",
+      "status": "proposed",
+      "proposedAt": "2026-12-09T22:59:15.582Z",
+      "proposedBy": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "reason": "The person clarified that the method must integrate with rule evaluation using a central-tendency condition over a list-valued data field and compare the result with an expected value.",
+      "sourcePhase": "planning",
+      "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+      "recordPath": ".sflow-state/context/intent-amendments/AMD-001.json",
+      "changedClauses": [
+        "AVG:REQ-001"
+      ],
+      "findingIds": [],
+      "affectedClaims": 0,
+      "class": "editorial",
+      "acknowledgementRequired": false
     }
   ]
 }
