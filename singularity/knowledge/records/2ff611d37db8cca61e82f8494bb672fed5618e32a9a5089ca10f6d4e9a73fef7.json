@@ -1,0 +1,44 @@
+{
+  "createdAt": "2026-12-09T16:02:08.429Z",
+  "createdBy": "88361104+ashokraj2011@users.noreply.github.com",
+  "id": "K-2ff611d37db8",
+  "lesson": {
+    "at": "1110536b68c2d3d55f1e20ce6bb16bce5c4e43db",
+    "kind": "finding",
+    "origin": {
+      "phase": "implementation",
+      "workId": "has_non_of"
+    },
+    "pinned": false,
+    "repeats": 0,
+    "signature": "finding:src/main/java/com/ruleengine/engine/ruleevaluator.java:evaluator+treat:boundary",
+    "topicKey": "src/main/java/com/ruleengine/engine/ruleevaluator.java:evaluator+treat:boundary",
+    "topicKind": "boundary",
+    "trust": "noticed"
+  },
+  "provenance": [
+    {
+      "artifact": "review finding HAS-NON-OF-USE-001",
+      "kind": "story-record",
+      "phase": "implementation",
+      "sha256": "110296adfbd726416799b9f21ab519f64cec9380770a7d3666d2cb290a7545cc",
+      "workId": "has_non_of"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": {
+    "paths": [
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    ],
+    "steps": [
+      "code",
+      "review"
+    ]
+  },
+  "status": "active",
+  "supersedes": null,
+  "text": "When updating src/main/java/com/ruleengine/engine/RuleEvaluator.java, address: The evaluator treats a missing candidate list as an ordinary non-match instead of rejecting it as required by, because review flagged this in has_non_of. Check: verify boundary before submitting.",
+  "type": "gotcha",
+  "validFrom": "2026-12-09T16:02:08.424Z",
+  "validUntil": null
+}
