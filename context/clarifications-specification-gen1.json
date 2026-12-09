@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "avg",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "32af6a8d97ba1dd986adc961c373355277aaee3fc2d862e9c9287f33625c3e5a",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "b2cbf7eef27adf51d3b03dbb1d1064145755f8100969a1a81b3c2ace0918f9ef",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What values should the method accept, and what should it return for an empty list?",
+      "answer": "it can take float or integer ,negative or non negative",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "If multiple values share the highest frequency, what should MODE return?",
+      "answer": "take the mean of that",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should non-numeric entries be rejected, or is another value type intended?",
+      "answer": "Reject non-numnric for all ,but keep for MODE",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Should this be a reusable library method only, or exposed through another interface?",
+      "answer": "yes",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "What should MEAN and MEDIAN do when given an empty list?",
+      "answer": "it can return null",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-09T22:55:13.771Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

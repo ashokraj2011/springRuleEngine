@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "anchor": "[AVG:REQ-001]",
+      "body": "A reusable library method accepts a central-tendency type (MEAN, MODE, or MEDIAN) and a list of values, and returns the selected result. Integer and floating-point values, whether negative or non-negative, are accepted. *(S1)*",
+      "bodySha256": "e114a1e6e03d5bc5d92a1cd59a2107ee99d6586c48a5387b64489da74b08a91a",
+      "dependsOn": [],
+      "id": "AVG:REQ-001",
+      "namespace": "AVG",
+      "number": 1,
+      "source": {
+        "line": 67,
+        "path": "docs/stories/avg/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVG:REQ-002]",
+      "body": "MEAN is the arithmetic mean, MEDIAN is the middle value after ordering (or the mean of the two middle values for an even-sized list), and MODE is the most frequent value. When MODE has multiple values tied for highest frequency, it returns the mean of the tied values. *(S1)*",
+      "bodySha256": "7ac404d01b2f5b0b668e3255a58afef1d0236ada81d57baa1c924bf1e91eb268",
+      "dependsOn": [],
+      "id": "AVG:REQ-002",
+      "namespace": "AVG",
+      "number": 2,
+      "source": {
+        "line": 68,
+        "path": "docs/stories/avg/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVG:REQ-003]",
+      "body": "MEAN and MEDIAN return null for an empty list and reject non-numeric inputs. The clarification's exception for MODE is unresolved; see Upstream discrepancies. *(S2)*",
+      "bodySha256": "2c33f39362f1c17e7ea9b5f9be928de2d0cdf89b76a9174025c529cb663f4e03",
+      "dependsOn": [],
+      "id": "AVG:REQ-003",
+      "namespace": "AVG",
+      "number": 3,
+      "source": {
+        "line": 69,
+        "path": "docs/stories/avg/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVG:AC-001]",
+      "body": "Unit tests exercise MEAN, MODE, and MEDIAN, including negative and floating-point values, empty MEAN/MEDIAN inputs, and tied modes; the unit-test obligation is from the pinned source [scope:SRI-302075ced360]. *(S1)*",
+      "bodySha256": "a3d046d6f2869f6b7e3ad489f0449731c005e3986cb3694b543355513e512aa0",
+      "dependsOn": [],
+      "id": "AVG:AC-001",
+      "namespace": "AVG",
+      "number": 1,
+      "source": {
+        "line": 71,
+        "path": "docs/stories/avg/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "AVG:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "16d88357edf86cd7a8d45b8b551bdf175a0021bc7e4f7b7cf68c83528d335556",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5030,
+    "path": "docs/stories/avg/specification/spec.md",
+    "sha256": "820564d55509e3fcfc3d75b3cc11104273698e748fa8fbf7cd2c4df178f6d0e7"
+  },
+  "workId": "avg"
+}
