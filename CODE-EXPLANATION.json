@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "kind": "sflow-code-explanation-artifact",
   "workId": "atfer-opt",
-  "phase": "implementation",
-  "baseline": "042f3ef557b19f98506d53d3c9e11f27ab2d5234",
-  "explanationSetSha256": "sha256:9b229729f3dc7f384dde93855ca2d11197cbc50508b4229f35baa87ea892bbae",
+  "phase": "convergence",
+  "baseline": "b5510979b346186da936990613781eb71f1ac0dc",
+  "explanationSetSha256": "sha256:1b1afc151c77600d24e244158436cc83d835d5a0e1c676e713ca4033c2279c73",
   "explanation": {
     "schemaVersion": 1,
     "kind": "comprehension-code-explanation",
@@ -16,22 +16,22 @@
     "reason": null,
     "candidate": {
       "binding": "repository-change-set-compatibility",
-      "sha256": "sha256:54f87087d8d6ef3a891c5fcbe868d1e14e9349b1e31e624681a26345a8e2aba0",
+      "sha256": "sha256:bcf449d8cab24a6debd4cdded6ca10b4c4eb98c19d5133e7cfeaecc808b45129",
       "truth": "working-tree",
       "context": {
         "workId": "atfer-opt",
-        "phase": "implementation",
-        "base": "042f3ef557b19f98506d53d3c9e11f27ab2d5234",
-        "source": "generation-intent"
+        "phase": "convergence",
+        "base": "b5510979b346186da936990613781eb71f1ac0dc",
+        "source": "story-base"
       }
     },
     "scope": {
       "policy": "application-code",
-      "hiddenEntries": 2,
+      "hiddenEntries": 4,
       "hiddenGroups": [
         {
           "group": "docs/stories",
-          "entries": 2
+          "entries": 4
         }
       ]
     },
@@ -42,19 +42,19 @@
       "reason": null
     },
     "sources": {
-      "manifestSha256": "sha256:0cb6a9a33cb8356e66486c2f645038cd8542d4a80cc62a2e8e936eefd53cc4a5",
+      "manifestSha256": "sha256:2a37be092fce57a9434d4987934f46f80ffce2653e76235e78172749681d762c",
       "diffPreviewSha256": "sha256:07d42fb59c1a3812deae6b004342487d371d2f213fe4d4709fd8161290b28793",
       "cachedStructureSha256": "sha256:e206f3d53782953d71b15424bed39e68b6b04a1ca558e87352edf79b9414e343",
-      "evidenceProjectionSha256": "sha256:3319ef507a55c19726ccc5c2f1c7380129f4591d5b25068bdb147a3907b088a3",
-      "graphSha256": "sha256:5a45c2a54e1f57923d3089382bfe696382eeb251fe7e30c05cde391437c68d1f"
+      "evidenceProjectionSha256": "sha256:5284c89c7268ba55814a2fe461278b51eef04484516d642f67c9d080bf8ee0ab",
+      "graphSha256": "sha256:455ea0e4a284f427a4b436901669957ad23381947704ab9ea1a98a9d2831af2e"
     },
     "whyEachChange": [
       {
         "unitId": "H-001",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-673082B6301397CDB07C",
-        "regionSha256": "sha256:673082b6301397cdb07ce0d010d98eed84d2fa4f7bbabf565e9fbd9d86ba797e",
+        "regionId": "REG-623E371734C12EFE93BB",
+        "regionSha256": "sha256:623e371734c12efe93bbf105ce5c17b67bb2a913d58004827580e5c9b137a979",
         "sourceChangeId": "sha256:8945f67c401ca5e2aedbb01b0ce92d1e66e73514e58deb71f34326fb37a3ac0a",
         "operation": "added",
         "location": {
@@ -87,14 +87,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:546f3f30b446003e27a9338a78edd89d5e30972d9210492dc48abd1d0c007e58"
+        "explanationUnitSha256": "sha256:299a133308dfa62043a7a3036020023e45baad6538098b96e20ee444f07ee418"
       },
       {
         "unitId": "H-002",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-E648CDAD915C9ED32885",
-        "regionSha256": "sha256:e648cdad915c9ed328855aedc0b267605d09fa8571c05879dcb11d916ec26fc7",
+        "regionId": "REG-0C39FA7F61040434D3BB",
+        "regionSha256": "sha256:0c39fa7f61040434d3bb2fb7bb9cf1ba03e12645a4fe8b411f531a93b660df02",
         "sourceChangeId": "sha256:c7123a369a2e4b8b20d9fe2d59df4e7bb96c3cd759da2e4841303147b0e0ba32",
         "operation": "added",
         "location": {
@@ -127,7 +127,7 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:127e0c5e6a5855de787b866c15570b1b257a5c8fd47ec0a27e931048914983d1"
+        "explanationUnitSha256": "sha256:8107402c0c35482a58299d70f4dd2dfaa4bbd1c7ad42b8ac4a54bc43d8c6c62d"
       }
     ],
     "impact": {
@@ -198,7 +198,7 @@
       ],
       "opaqueUnitIds": []
     },
-    "explanationSetSha256": "sha256:9b229729f3dc7f384dde93855ca2d11197cbc50508b4229f35baa87ea892bbae",
-    "explanationSha256": "sha256:20eb2802c7cd2bec1c6f6b2f529c9a78cfb0b9998f14ba77d53ac200ae1ed9e3"
+    "explanationSetSha256": "sha256:1b1afc151c77600d24e244158436cc83d835d5a0e1c676e713ca4033c2279c73",
+    "explanationSha256": "sha256:5e7cea83b6c8d20fe0de51b84d8df945a397122dc7a8054455842b3a68b4a574"
   }
 }
