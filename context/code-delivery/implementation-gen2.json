@@ -77,7 +77,13 @@
       {
         "clauseId": "HAS_NON_OF:AC-001",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -396,12 +402,20 @@
       "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-722a7e9776c6fcdb52ac",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-722a7e9776c6fcdb52ac.json",
+      "receiptSha256": "874f141e029dd708ee09e3f8de443a2491a00f7890eb64e8d58e1afa15f43f53",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:4215e29e3421c2e7a6c8047c32375af1cbd2870a4170e7ec6eb83a7b0067f8e9",
     "codeTreeSha256": "sha256:92235498255bb757513d9c54ce0ef9c4941216d3b4fe3124defc1b6e7fa8e54d",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "c207bbd800a7f68c6b3e51128782641ec2749c3d",
+    "generationTree": "f9d39520b0e2cfbbb64f1f32152d8f2467a602bf"
   },
   "model": {
     "task": "code",
@@ -420,6 +434,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-09T16:00:24.447Z"
+  "status": "ready",
+  "capturedAt": "2026-12-09T16:00:24.447Z",
+  "validatedAt": "2026-12-09T16:02:03.498Z"
 }

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "has_non_of",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G2-002",
+  "phaseId": "implementation",
+  "generation": 2,
+  "baselineSha256": "1edae8586f4425eb348c86d0d0f90d0700b7ee1dac4b95df899b9e4131c7ca50",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen2-baseline.json",
+    "sha256": "1edae8586f4425eb348c86d0d0f90d0700b7ee1dac4b95df899b9e4131c7ca50",
+    "verified": true,
+    "sourceBaseCommit": "4777d186863ef17dd925c07dff19c7c969173753"
+  },
+  "sourceBaseCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+  "target": {
+    "branch": "has_non_of",
+    "head": "1110536b68c2d3d55f1e20ce6bb16bce5c4e43db",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "status": "present",
+      "sha256": "2cebf4dc96e7269269a8498c8b86033e544a6eeee7f7a957a11f59260e7a58fb",
+      "bytes": 21729,
+      "verdict": "planned",
+      "clauseIds": [
+        "HAS_NON_OF:AC-001",
+        "HAS_NON_OF:REQ-001",
+        "HAS_NON_OF:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "status": "present",
+      "sha256": "1488fcebf7f080aab7df90036a862bfaf896da598742ef39a301fd9300d769b6",
+      "bytes": 7571,
+      "verdict": "planned",
+      "clauseIds": [
+        "HAS_NON_OF:AC-001",
+        "HAS_NON_OF:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "4898e086870dd0a9429d548dee85bcad4f0a91d03d0d17863e09708066f85a8b",
+      "bytes": 10473,
+      "verdict": "planned",
+      "clauseIds": [
+        "HAS_NON_OF:AC-001",
+        "HAS_NON_OF:REQ-001",
+        "HAS_NON_OF:REQ-002"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 3,
+    "planned": 3,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "1848b54a9098abad6f0f6ee0f06c9cf1e575c00681e91b245166d8e3343fc040",
+  "reconciledAt": "2026-12-09T16:02:03.576Z",
+  "final": true,
+  "recordedAt": "2026-12-09T16:02:03.576Z",
+  "path": "context/work-intervals/reconciliations/1848b54a9098abad6f0f6ee0f06c9cf1e575c00681e91b245166d8e3343fc040.json"
+}
