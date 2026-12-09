@@ -81,3 +81,4 @@ Implementation version 2: 4/4 valid synthetic bugs caught.
 - Implementation version 2: Planned property Empty and invalid contracts (HAS_NON_OF:REQ-002) is uncovered: Empty candidate or expected list returns `true`; invalid expected values are rejected before evaluation.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.
+- Verification version 1: No independent source-grounded review report exists.
