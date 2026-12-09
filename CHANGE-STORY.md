@@ -40,7 +40,7 @@ Removed: nothing.
 
 - New test "cosReturnsFloatCosineForRadianAngles", covers `ATFER-OPT:AC-001`
 
-SFlow ran them on the delivered code (Implementation version 1): 6 passed.
+SFlow ran them on the delivered code (Verification version 1): 6 passed.
 
 ## Flags to review
 
