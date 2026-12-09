@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "has_non_of",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "9deba3a1f254082eff66e6e1a89b3da0a44b28841a454e49acfc0aac7fbf6d10",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "87a5df04e34a3683be2bff25323b72785d78b0b6664dd657c94ff675377c31de",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should HAS NONE OF be specified as a library/operator function taking two lists of values, with equality based on the values' normal equality semantics? You may name a different interface or type rule.",
+      "answer": "Library/operator function with two lists of values; compare values using normal equality semantics.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Choose behavior for empty inputs, especially an empty candidate list and an empty comparison list.",
+      "answer": "Standard set semantics: empty candidate list returns true; non-empty candidate list against empty comparison list returns true",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What should happen when either list is null/missing or an input is not a list?",
+      "answer": "Reject with the repository's standard validation/error behavior",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Who invokes this operator, and are there any permission restrictions? If none, confirm it is an internal callable operation with no special permissions.",
+      "answer": "Internal application code invokes it; no special permissions apply.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Any performance, ordering, duplicate-handling, or equality requirements beyond the pinned request? If none, say none.",
+      "answer": "None beyond deterministic boolean output; preserve list order and duplicates as irrelevant to the existence check.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-09T15:30:10.666Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

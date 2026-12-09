@@ -1,0 +1,74 @@
+{
+  "clauses": [
+    {
+      "anchor": "[HAS_NON_OF:REQ-001]",
+      "body": "The operator accepts two lists of values and returns `true` exactly when no candidate value occurs in the comparison list; it returns `false` when at least one candidate value occurs there. *(S1)*",
+      "bodySha256": "767947df4b77469dfc2d66c6705bcc2ed4179f47ee9f3338c8b4270a238fdee5",
+      "dependsOn": [],
+      "id": "HAS_NON_OF:REQ-001",
+      "namespace": "HAS_NON_OF",
+      "number": 1,
+      "source": {
+        "line": 65,
+        "path": "docs/stories/has_non_of/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[HAS_NON_OF:REQ-002]",
+      "body": "The operator applies normal value equality, ignores ordering and duplicates for the existence check, returns `true` for an empty candidate list or an empty comparison list, and rejects null, missing, or non-list inputs using repository-standard validation/error behavior. *(S1, S2)*",
+      "bodySha256": "b3b7cd7e4e7cb3e559fa2873032fe3cdc5b859b6ed0e95e28095633526088e51",
+      "dependsOn": [],
+      "id": "HAS_NON_OF:REQ-002",
+      "namespace": "HAS_NON_OF",
+      "number": 2,
+      "source": {
+        "line": 66,
+        "path": "docs/stories/has_non_of/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[HAS_NON_OF:AC-001]",
+      "body": "Unit tests cover matching and non-matching values, empty-list behavior, duplicate/order independence, and rejection of null, missing, or non-list inputs; all tests pass for the implemented operator. *(S1, S2)* [scope:SRI-302075ced360]",
+      "bodySha256": "a497086001bb3990584ae11738966d67c9d5288a65c524b62f7727f2c533b1fa",
+      "dependsOn": [],
+      "id": "HAS_NON_OF:AC-001",
+      "namespace": "HAS_NON_OF",
+      "number": 1,
+      "source": {
+        "line": 68,
+        "path": "docs/stories/has_non_of/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "HAS_NON_OF:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "7e7589de7991661feeb9d4377ed8d2abea4f84a172c038002d23736a3634fc9b",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5308,
+    "path": "docs/stories/has_non_of/specification/spec.md",
+    "sha256": "fa0cb6fae2dbab3167961df5784a171c3f57bf54992569252eb62bdd845afd23"
+  },
+  "workId": "has_non_of"
+}
