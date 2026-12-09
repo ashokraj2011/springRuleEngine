@@ -96,3 +96,12 @@ This Story does not specify a user interface, changes to rule authoring or stora
 ## Sources
 
 No supporting documents were provided.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The current code already accepts `MATCHES_REGEX` (alias `REGEX`) and applies whole-string matching. The approved specification requires substring matching. To plan the change without silently breaking current behavior, should the existing operator change semantics, or should a new operator provide substring matching while the existing one remains whole-string? _(version 1)_
+  - **Answer:** Add a separate substring operator and preserve MATCHES_REGEX/REGEX whole-string behavior.
+<!-- singularity-flow:planning-clarifications:end -->
