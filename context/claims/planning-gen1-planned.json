@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-09T10:33:13.464Z",
+  "claims": {
+    "AFTER-5:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "A sample `CONTAINS_REGEX` rule is invoked and returns true for a match and false for a non-match."
+    },
+    "AFTER-5:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ComparisonOperator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`CONTAINS_REGEX` returns true for any matching substring and false when none matches; existing regex operators retain whole-string behavior."
+    },
+    "AFTER-5:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleValidator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A malformed `CONTAINS_REGEX` pattern is rejected as a validation error, not returned as a boolean result."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "AFTER-5:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "api-evaluation",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "after-5",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/after-5/planning/plan.md",
+    "sha256": "2deebfd13c9aa0178b26ddcd33cb9026a49aadbc8cf19dc92d5b4b7663429202",
+    "bytes": 11504
+  }
+}

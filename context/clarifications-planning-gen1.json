@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "after-5",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "b151cfb550b96ca0ddad6d105ae9e1bba656e47a649bceb3c3b88c0ba5c499fa",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "a42e0d959e0431126fb0418aeff73c34253be6f46a0843d082490ddde6c3563d",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The current code already accepts `MATCHES_REGEX` (alias `REGEX`) and applies whole-string matching. The approved specification requires substring matching. To plan the change without silently breaking current behavior, should the existing operator change semantics, or should a new operator provide substring matching while the existing one remains whole-string?",
+      "answer": "Add a separate substring operator and preserve MATCHES_REGEX/REGEX whole-string behavior.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-09T10:31:12.449Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
