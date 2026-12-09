@@ -22,6 +22,7 @@ public enum ComparisonOperator {
     NOT_IN(List.of(), true, "Checks if the field value is not present in the expected list of values"),
     CONTAINS_ALL(List.of(), true, "Checks if a collection field contains all elements of the expected list"),
     CONTAINS_ANY(List.of(), true, "Checks if a collection field contains at least one element of the expected list"),
+    HAS_NON_OF(List.of(), true, "Checks if a collection field contains none of the expected list values"),
     SIZE_EQUALS(List.of("SIZE_EQ"), true, "Checks if the length/size of a collection, map, or string equals the expected number"),
     SIZE_GREATER_THAN(List.of("SIZE_GT"), true, "Checks if the length/size of a collection, map, or string is greater than the expected number"),
     SIZE_LESS_THAN(List.of("SIZE_LT"), true, "Checks if the length/size of a collection, map, or string is less than the expected number"),

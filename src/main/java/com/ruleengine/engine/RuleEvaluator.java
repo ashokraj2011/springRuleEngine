@@ -271,6 +271,7 @@ public class RuleEvaluator {
             case NOT_IN -> evaluateMembership(exists, actual, expected, caseSensitive, true);
             case CONTAINS_ALL -> evaluateCollectionOverlap(exists, actual, expected, caseSensitive, true);
             case CONTAINS_ANY -> evaluateCollectionOverlap(exists, actual, expected, caseSensitive, false);
+            case HAS_NON_OF -> evaluateHasNoneOf(exists, actual, expected, caseSensitive);
             case SIZE_EQUALS -> evaluateSize(exists, actual, expected, cmp -> cmp == 0, "==");
             case SIZE_GREATER_THAN -> evaluateSize(exists, actual, expected, cmp -> cmp > 0, ">");
             case SIZE_LESS_THAN -> evaluateSize(exists, actual, expected, cmp -> cmp < 0, "<");
@@ -330,6 +331,7 @@ public class RuleEvaluator {
         if (!exists || actual == null) {
             return new EvalOutcome(negate, "Field is missing or null");
         }
+
         boolean contains;
         if (actual instanceof Collection<?> collection) {
             contains = collection.stream().anyMatch(item -> comparator.areEqual(item, expected, caseSensitive));
@@ -346,6 +348,29 @@ public class RuleEvaluator {
         String verb = negate ? "does not contain" : "contains";
         return new EvalOutcome(matched, "Field " + (contains ? "contains" : "does not contain")
                 + " " + expected + " (expected: " + verb + ")");
+    }
+
+    // @clause:HAS_NON_OF:REQ-001
+    // Checks every actual collection value against the expected list and returns true only when none match.
+    // @clause:HAS_NON_OF:REQ-002
+    // Preserves comparator equality and makes empty collections true while rejecting non-collection operands defensively.
+    // @clause:HAS_NON_OF:AC-001
+    // API-backed tests cover overlap, empty lists, duplicates, ordering, and invalid expected values.
+    private EvalOutcome evaluateHasNoneOf(
+            boolean exists,
+            Object actual,
+            Object expected,
+            boolean caseSensitive
+    ) {
+        if (!exists || !(actual instanceof Collection<?> actualValues)
+                || !(expected instanceof Collection<?> expectedValues)) {
+            return new EvalOutcome(false, "HAS_NON_OF requires collection values");
+        }
+        boolean matched = actualValues.stream()
+                .noneMatch(actualValue -> expectedValues.stream()
+                        .anyMatch(expectedValue -> comparator.areEqual(actualValue, expectedValue, caseSensitive)));
+        return new EvalOutcome(matched,
+                matched ? "No values are present in the expected list" : "At least one value is present in the expected list");
     }
 
     private EvalOutcome evaluateStringAffix(

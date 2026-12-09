@@ -1,15 +1,23 @@
 package com.ruleengine;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
+import org.springframework.test.web.servlet.MvcResult;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.List;
+import java.util.Map;
 
 @SpringBootTest
 @AutoConfigureMockMvc
@@ -17,6 +25,9 @@ class RuleEngineApiTest {
 
     @Autowired
     MockMvc mvc;
+
+    @Autowired
+    ObjectMapper objectMapper;
 
     private String eval(String json) throws Exception {
         return mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(json))
@@ -62,12 +73,120 @@ class RuleEngineApiTest {
                 .andExpect(jsonPath("$.matched").value(true));
     }
 
+    // @property:HAS_NON_OF:REQ-001
+    // @ac:HAS_NON_OF:AC-001
+    @Test
+    void hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs() throws Exception {
+        String body = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":["blocked","suspended"]}},
+             "data":{"tags":["active","pending"]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true));
+
+        String matchingBody = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":["blocked","suspended"]}},
+             "data":{"tags":["active","blocked","active"]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(matchingBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false));
+    }
+
+    // @property:HAS_NON_OF:REQ-002
+    // @ac:HAS_NON_OF:AC-001
+    @Test
+    void hasNoneOfHandlesEmptyAndInvalidExpectedLists() throws Exception {
+        String emptyExpected = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":[]}},
+             "data":{"tags":["active"]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(emptyExpected))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true));
+
+        String emptyActual = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":["blocked"]}},
+             "data":{"tags":[]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(emptyActual))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true));
+
+        String missingActual = """
+            {"rule":{"name":"r","condition":{"field":"missingTags","operator":"HAS_NON_OF","value":["blocked"]}},
+             "data":{}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(missingActual))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false));
+
+        String invalidExpected = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":"blocked"}},
+             "data":{"tags":["active"]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(invalidExpected))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @property:HAS_NON_OF:REQ-001
+    // @property:HAS_NON_OF:REQ-002
+    // @property:HAS_NON_OF:AC-001
+    // @property:REQ-001
+    // @property:REQ-002
+    // @ac:HAS_NON_OF:AC-001
+    @Test
+    void hasNoneOfPreservesTheNoOverlapInvariantAcrossGeneratedValues() throws Exception {
+        List<Object> boundaryValues = List.of(
+                0,
+                -0.0d,
+                1,
+                -1,
+                Integer.MAX_VALUE,
+                Long.MAX_VALUE,
+                "",
+                "café",
+                "東京"
+        );
+
+        for (int seed = 0; seed < 64; seed++) {
+            Object candidate = boundaryValues.get(seed % boundaryValues.size());
+            List<Object> candidates = seed % 3 == 0
+                    ? List.of(candidate, candidate)
+                    : List.of(candidate);
+            List<Object> expected = seed % 2 == 0
+                    ? List.of(candidate)
+                    : List.of("absent-" + seed);
+            boolean expectedMatch = seed % 2 != 0;
+
+            MvcResult result = mvc.perform(post("/api/evaluate")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(hasNoneOfRequest(candidates, expected)))
+                    .andReturn();
+            assertEquals(200, result.getResponse().getStatus());
+            boolean matched = objectMapper.readTree(result.getResponse().getContentAsString()).path("matched").asBoolean();
+            assertEquals(expectedMatch, matched);
+            if (expectedMatch) {
+                assertTrue(matched);
+            } else {
+                assertFalse(matched);
+            }
+        }
+    }
+
     @Test
     void invalidRuleReturns400() throws Exception {
         String body = """
             {"rule":{"name":"bad","condition":{"field":"x","operator":"BETWEEN","value":5}},"data":{}}
             """;
         mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+
+        String nullBound = """
+            {"rule":{"name":"bad","condition":{"field":"x","operator":"BETWEEN","value":[null,20]}},"data":{}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(nullBound))
                 .andExpect(status().isBadRequest());
     }
 
@@ -84,5 +203,16 @@ class RuleEngineApiTest {
         mvc.perform(post("/api/rules/nope/evaluate").contentType(MediaType.APPLICATION_JSON)
                         .content("{\"data\":{}}"))
                 .andExpect(status().isNotFound());
+    }
+
+    private String hasNoneOfRequest(List<?> candidates, List<?> expected) throws Exception {
+        return objectMapper.writeValueAsString(Map.of(
+                "rule", Map.of(
+                        "name", "generated-has-none-of",
+                        "condition", Map.of(
+                                "field", "tags",
+                                "operator", "HAS_NON_OF",
+                                "value", expected)),
+                "data", Map.of("tags", candidates)));
     }
 }

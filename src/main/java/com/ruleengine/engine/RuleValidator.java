@@ -149,7 +149,7 @@ public class RuleValidator {
                     errors.add(path + ": BETWEEN bounds must not be null");
                 }
             }
-            case IN, NOT_IN, CONTAINS_ALL, CONTAINS_ANY -> {
+            case IN, NOT_IN, CONTAINS_ALL, CONTAINS_ANY, HAS_NON_OF -> {
                 if (!(value instanceof Collection<?>)) {
                     errors.add(path + ": operator " + op + " requires a list/array value");
                 }
