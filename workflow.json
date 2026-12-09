@@ -3282,6 +3282,19 @@
           "operationId": "vo-88f7690523b85e2ffb63ac2117ec33dd"
         },
         "openedAt": "2026-12-09T15:32:19.557Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:8f75d9db0e2d1d95734e721b09c7b7f4aedde3ea95b2e8ca5260bb2340636df7",
+        "bytes": 1684
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "2f4fbe01fa54716b642ad66554952b2f60e483f4f90d150b4ddebe34fcfacef2",
+        "renderedSha256": "96c593747d78b9ee070fa297198441fd9c2f5e8db5b5617be605dd8a750e44d7",
+        "mode": "enforce"
       }
     },
     "convergence": {
@@ -3815,6 +3828,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-12-09T15:55:14.038Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "blocker_risk_decided",
+      "phase": "implementation",
+      "detail": "BLK-RISK-001 (BLK-62079e2c81ba): CODE_PROPERTY_TEST_MISSING accepted as risk until 2027-01-01 (not passed). asdasdsad adsaadsa adas asdsa"
     }
   ],
   "measurement": {
@@ -4933,6 +4954,150 @@
         },
         "createdAt": "2026-12-09T15:32:19.598Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "9bfdcf50-47ff-4527-bc37-0045757f1558",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "has_non_of",
+          "branch": "has_non_of"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "decision": "blocker-risk",
+          "reviewPacketSha256": null,
+          "record": "BLK-RISK-001",
+          "blockerId": "BLK-62079e2c81ba",
+          "code": "CODE_PROPERTY_TEST_MISSING",
+          "revoked": false
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-09T15:55:13.112Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "9bfdcf50-47ff-4527-bc37-0045757f1558",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "has_non_of"
+          ],
+          "branch": "has_non_of",
+          "canonicalBranch": "has_non_of",
+          "createdAt": "2026-12-09T15:28:57.640Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "has non of",
+          "updatedAt": "2026-12-09T15:55:14.038Z",
+          "workId": "has_non_of",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": "engineering-reviewers",
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "0a48bf67975c901e8693502be8f2bf293e196e5874636625fab2104a7a9ea95a",
+          "lifecycleEventId": "9bfdcf50-47ff-4527-bc37-0045757f1558",
+          "lifecyclePayload": {
+            "decision": "blocker-risk",
+            "reviewPacketSha256": null,
+            "record": "BLK-RISK-001",
+            "blockerId": "BLK-62079e2c81ba",
+            "code": "CODE_PROPERTY_TEST_MISSING",
+            "revoked": false
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "9bfdcf50-47ff-4527-bc37-0045757f1558",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "has_non_of",
+              "branch": "has_non_of"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": "engineering-reviewers",
+            "payload": {
+              "decision": "blocker-risk",
+              "reviewPacketSha256": null,
+              "record": "BLK-RISK-001",
+              "blockerId": "BLK-62079e2c81ba",
+              "code": "CODE_PROPERTY_TEST_MISSING",
+              "revoked": false
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-09T15:55:13.112Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/has_non_of",
+            "parent": "7645a797153598cc469c6da1a7c58093425fac9d"
+          }
+        },
+        "createdAt": "2026-12-09T15:55:13.112Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -5050,6 +5215,46 @@
       ],
       "blockedCode": null,
       "recordSha256": "ee9549956f5f52510a1225468025dd6494847083df6a5290d7b8bc5f2c4f35e7"
+    },
+    "WT-b9825ccf549adb71f138aa0c9abe3cfd7112946c6c70a0a7e7f8131b2f2dcf45": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "has_non_of",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "99296c7b3ee42f855b8b004ed320f5a6f0fec8014cc33365db2d2c7ecf63af03",
+      "id": "WT-b9825ccf549adb71f138aa0c9abe3cfd7112946c6c70a0a7e7f8131b2f2dcf45",
+      "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+      "revision": 22,
+      "state": "publication-requested",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [
+        "6887d26ecb1b30451ac00b3e6797b1278dec102a65a7f273f3f290fc9ee1f8b4"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "96c593747d78b9ee070fa297198441fd9c2f5e8db5b5617be605dd8a750e44d7"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "cbce8384139a2fc6f995b0247d72c4b3363d42711b5b6417a4fa3812e20701e6"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "94cbd2f5481bc89ea357e0481bd2358865e6f2300bac261577101f6f054057e1"
     }
   },
   "scopeRevisions": [
@@ -5108,6 +5313,43 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:30ee2406e2f53e9114bf3d0e0c5c0236ae21960406832227477d281d9eb6103c"
+    }
+  ],
+  "blockerRiskDecisions": [
+    {
+      "id": "BLK-RISK-001",
+      "blockerId": "BLK-62079e2c81ba",
+      "phase": "implementation",
+      "generation": 1,
+      "code": "CODE_PROPERTY_TEST_MISSING",
+      "message": "2 planned correctness properties have no passing non-hollow property test yet: No candidate occurrence (HAS_NON_OF:REQ-001: uncovered — Result is `true` iff no candidate is comparator-equal to any expected value.); Empty and invalid contracts (HAS_NON_OF:REQ-002: uncovered — Empty candidate or expected list returns `true`; invalid expected values are rejected before evaluation.).",
+      "reason": "asdasdsad adsaadsa adas asdsa",
+      "expires": "2027-01-01",
+      "actor": "ashokraj2011",
+      "authorityGroup": "engineering-reviewers",
+      "identityAssurance": "configured-local",
+      "status": "accepted-risk",
+      "at": "2026-12-09T15:55:14.038Z"
+    }
+  ],
+  "adviceOutcomes": [
+    {
+      "id": "ADV-001",
+      "kind": "active-blocker",
+      "subject": null,
+      "phase": "implementation",
+      "recommended": {
+        "form": "option",
+        "option": "unblock"
+      },
+      "chosen": {
+        "option": "accept-blocker-risk",
+        "outcome": "accept"
+      },
+      "matched": false,
+      "reason": "typed",
+      "surface": "card",
+      "at": "2026-12-09T15:55:14.038Z"
     }
   ]
 }
