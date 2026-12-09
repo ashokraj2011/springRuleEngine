@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "atfer-opt",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "4a4fef2b-f701-4b44-8bef-c8a6ad218e30",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:b162a87e780f0207466720365bd12572fa4eed2ce3e94599d033d6ea997858a9",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/engine/MathFunctions.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/engine/MathFunctionsTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 1,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:c3f8a5f6ced68fb97cd37d2dd8d7c2154bc7994569f68ff78b34ef6843208e7b",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/MathFunctions.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:4a6b73177663249afb513f0cf8fbf1b02cf9271c10b907b811677a96c8d7f2dc",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "ATFER-OPT:AC-001"
+    ],
+    "bound": [
+      "ATFER-OPT:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "ATFER-OPT:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "ATFER-OPT:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.MathFunctionsTest",
+          "methodName": "cosReturnsFloatCosineForRadianAngles",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:709e07085b46e6fb5fab2552004f8f008f06faf0ba7a2c0fa1e7ea1be118d110",
+        "declarationSha256": "sha256:db7d28483665da0ef8172c97f00a89491cdacfd035eebc8793479e9c7d1664d4",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 10,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "ATFER-OPT:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/MathFunctions.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "ATFER-OPT:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/MathFunctions.java",
+        "line": 7,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "ATFER-OPT:REQ-001",
+        "explanation": {
+          "text": "Implements cosine for radian input and returns a float.",
+          "path": "src/main/java/com/ruleengine/engine/MathFunctions.java",
+          "line": 7
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/MathFunctions.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 11
+              }
+            ],
+            "symbols": [
+              {
+                "name": "MathFunctions",
+                "kind": "class",
+                "line": 3
+              },
+              {
+                "name": "cos",
+                "kind": "method",
+                "line": 8
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:fa13841e254e19de9a0c5bd907aa9e66af022cfc853f178508b8b8b9bda4fd04"
+  },
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:460385c754f4f8a3659fbc94fce160730738b4b183a3b6fca31714829d184aea",
+    "codeTreeSha256": "sha256:c5b78cf4d1ac2d6809765d129726d487d0d8da667d78fb1cbbcca3d9762c4147",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-09T05:12:44.453Z"
+}

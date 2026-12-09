@@ -1,0 +1,95 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "atfer-opt",
+  "phase": "implementation",
+  "generation": 1,
+  "publishedAt": "2026-12-09T05:12:44.453Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:64882874062cc220a75a9b3b65ca52378c23a5a39c4c27a697a799abaf91bb55"
+  },
+  "receipt": {
+    "path": "context/implementation-gen1.json",
+    "sha256": "sha256:a17582feddfac0cd67895690988928c0f513d5934657427abaac007ba241d986"
+  },
+  "claimMaps": [
+    {
+      "phase": "planning",
+      "kind": "planned",
+      "generation": 1,
+      "path": "context/claims/planning-gen1-planned.json",
+      "sha256": "6dc46743ae277cb1074ae310ea2c24b8313811c792d43e4a28705ef5e76dde95"
+    }
+  ],
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:b162a87e780f0207466720365bd12572fa4eed2ce3e94599d033d6ea997858a9"
+  },
+  "edges": [
+    {
+      "kind": "input",
+      "clause": "ATFER-OPT:AC-001",
+      "statementSha256": "e555f15dced0799cb63cf9ed81aab8554f67e92cd97bceba3737f8fab3931e26"
+    },
+    {
+      "kind": "input",
+      "clause": "ATFER-OPT:REQ-001",
+      "statementSha256": "014a62d8826204e146bcbda3cd24b9bc17450c2ccf0a72f5f25f55df920c8f61"
+    },
+    {
+      "kind": "claim",
+      "clause": "ATFER-OPT:AC-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "ATFER-OPT:REQ-001"
+    },
+    {
+      "kind": "path",
+      "clause": "ATFER-OPT:AC-001",
+      "path": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "ATFER-OPT:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/MathFunctions.java"
+    },
+    {
+      "kind": "path",
+      "clause": "ATFER-OPT:REQ-001",
+      "path": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java"
+    },
+    {
+      "kind": "test",
+      "clause": "ATFER-OPT:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java"
+    },
+    {
+      "kind": "witness",
+      "clause": "ATFER-OPT:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
+      "line": 10
+    },
+    {
+      "kind": "binding",
+      "clause": "ATFER-OPT:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/MathFunctions.java"
+    },
+    {
+      "kind": "citation",
+      "clause": "ATFER-OPT:AC-001",
+      "path": "docs/stories/atfer-opt/implementation/implementation-summary.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "ATFER-OPT:REQ-001",
+      "path": "docs/stories/atfer-opt/implementation/implementation-summary.md"
+    }
+  ],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:dccb721dcd43640bf4b3f76af02d1d81952ba4e30f489af3567569e6a540c64f"
+}

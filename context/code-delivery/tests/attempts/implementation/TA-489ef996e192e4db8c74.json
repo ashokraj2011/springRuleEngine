@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 5,
+  "kind": "test-execution",
+  "attemptId": "TA-489ef996e192e4db8c74",
+  "nonce": "d0208f81dbb4d77ade99bc08dbd0fdfa",
+  "parentAttemptId": null,
+  "purpose": "preflight",
+  "workId": "atfer-opt",
+  "phase": "implementation",
+  "generation": 1,
+  "actionId": "b9913191-d665-4a35-8990-3ec47c6359e9",
+  "commandId": ".-maven-tests",
+  "commandSha256": "sha256:62a0390bdedcd54c779505ac48c705ddce997353289142b43f5da46001684e2e",
+  "argvSha256": "f0dd930e7bb59b9fef42d9a9c2814789b6df3ebca6edb4bf5aaae66d0ab447ef",
+  "selection": {
+    "selection": "complete",
+    "gaps": [],
+    "selectionSha256": "sha256:2782bfdc2b9f1e16e315331f9f7f9d6471020f44f8b9567594fdc409d8c2cae3"
+  },
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "ci": "1",
+    "removed": [],
+    "declaredSha256": null,
+    "toolchain": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "host": "node 26.12.0"
+  },
+  "environmentSha256": "sha256:52e1ecb86b3dd7833f6a6799dceb1d169619de6cbdd820d83b8179b6955e9532",
+  "platform": "darwin",
+  "workingDirectory": ".",
+  "affectedRoots": [
+    "."
+  ],
+  "adapter": "junit-xml",
+  "profile": "junit5-surefire-v2",
+  "candidate": {
+    "commit": "87f2a515703bab023d32e6e88d7f1fd6f805a5bd",
+    "treeSha256": "sha256:460385c754f4f8a3659fbc94fce160730738b4b183a3b6fca31714829d184aea",
+    "codeTreeSha256": "sha256:c5b78cf4d1ac2d6809765d129726d487d0d8da667d78fb1cbbcca3d9762c4147"
+  },
+  "process": {
+    "status": "passed",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "infrastructureUnavailable": false,
+    "startedAt": "2026-12-09T05:12:32.139Z",
+    "completedAt": "2026-12-09T05:12:42.762Z"
+  },
+  "status": "passed",
+  "terminal": true,
+  "exitCode": 0,
+  "timedOut": false,
+  "skipped": false,
+  "suppressed": false,
+  "tests": {
+    "discovered": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "result": {
+    "path": "target/surefire-reports",
+    "sha256": "01241096b03b1ccef67348d61a20e0876619fce1dd074fcd3e57844f31033575",
+    "bytes": 51490,
+    "files": [
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.engine.MathFunctionsTest.xml",
+        "sha256": "b85326c5c0e0da3b3f81e1f54dec3b17f580954dc4749d96067d0e9981c3079c",
+        "bytes": 24001
+      },
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.RuleEngineApiTest.xml",
+        "sha256": "d523b23f047053b765ea83f41fe459adef64a81e009c975ad4d37db83408176c",
+        "bytes": 27488
+      }
+    ]
+  },
+  "rawReports": [
+    {
+      "path": "context/code-delivery/tests/raw/b85326c5c0e0da3b3f81e1f54dec3b17f580954dc4749d96067d0e9981c3079c.xml",
+      "sha256": "b85326c5c0e0da3b3f81e1f54dec3b17f580954dc4749d96067d0e9981c3079c",
+      "bytes": 24001
+    },
+    {
+      "path": "context/code-delivery/tests/raw/d523b23f047053b765ea83f41fe459adef64a81e009c975ad4d37db83408176c.xml",
+      "sha256": "d523b23f047053b765ea83f41fe459adef64a81e009c975ad4d37db83408176c",
+      "bytes": 27488
+    }
+  ],
+  "occurrences": [
+    {
+      "className": "com.ruleengine.engine.MathFunctionsTest",
+      "name": "cosReturnsFloatCosineForRadianAngles",
+      "outcome": "passed",
+      "durationMs": 16
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "matchesNestedRuleAndResolvesOutput",
+      "outcome": "passed",
+      "durationMs": 1224
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "invalidRuleReturns400",
+      "outcome": "passed",
+      "durationMs": 30
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "doesNotMatchWhenConditionFails",
+      "outcome": "passed",
+      "durationMs": 27
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "storedRuleLifecycle",
+      "outcome": "passed",
+      "durationMs": 57
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "wildcardPathAndAliasOperators",
+      "outcome": "passed",
+      "durationMs": 20
+    }
+  ],
+  "reportError": null,
+  "assurance": "module-executed",
+  "dependencies": {
+    "lockfiles": [],
+    "runtime": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "sha256": "sha256:e67a4ffdb370fa74ba9f3fb4244a9304eeecd3d5a9803b1bb8ede41c1bfec737"
+  },
+  "testPolicySha256": "sha256:26a2d5ca8af4413c0e695401c6191a90ffd2680c92b3b638c8e3fcc69868d153",
+  "pin": {
+    "commandId": ".-maven-tests",
+    "source": {
+      "kind": "inferred"
+    },
+    "argv": [
+      "mvn",
+      "test"
+    ],
+    "workingDirectory": ".",
+    "affectedRoots": [
+      "."
+    ],
+    "adapter": "junit-xml",
+    "definition": [],
+    "definitionVersion": 3,
+    "sha256": "sha256:0d7956a6d96f05c925e996a693a5f49ec2911637ec3d54a0e413d627c0b290c0"
+  },
+  "narrowing": {
+    "reasons": [],
+    "filters": [],
+    "focused": [],
+    "skipped": 0,
+    "discovered": 6,
+    "baseline": null,
+    "shortfall": 0
+  }
+}
