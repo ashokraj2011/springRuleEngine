@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-09T15:32:03.325Z",
+  "claims": {
+    "HAS_NON_OF:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "src/main/java/com/ruleengine/model/ComparisonOperator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Unit tests cover matching/non-matching values, empty lists, duplicate/order independence, and invalid/null/non-list inputs; `mvn test` passes."
+    },
+    "HAS_NON_OF:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ComparisonOperator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "A candidate list with no occurrence in the expected list matches, and one with any occurrence does not."
+    },
+    "HAS_NON_OF:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/RuleValidator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Equality, empty-list, duplicate/order, and list-contract rejection behavior is observable through evaluation responses."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "HAS_NON_OF:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "has-non-of-unit-tests",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "has_non_of",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/has_non_of/planning/plan.md",
+    "sha256": "4d3a3dc0d0e4cbc0851093b762b9b389260de9a49d62f2b62322b13b06645299",
+    "bytes": 11694
+  }
+}
