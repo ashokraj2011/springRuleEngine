@@ -13,11 +13,12 @@
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **approved** | 1 | 0 | unavailable |
-| 5 | Verification (`verification`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 5 | Verification (`verification`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 | 6 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-09T05:15:01.734Z — **phase_submitted** (verification) by ashokraj2011 · agent qa: 1 artifacts
 - 2026-12-09T05:14:52.818Z — **phase_generated** (verification) by ashokraj2011: generation 1
 - 2026-12-09T05:14:39.057Z — **phase-approved-automatically** (convergence) by sflow-approved-automatically: approved automatically: the convergence check found every requirement delivered and nothing to decide; its checks passed; nothing was open for it; advanced to verification
 - 2026-12-09T05:14:30.907Z — **phase_submitted** (convergence) by ashokraj2011: 1 artifacts
@@ -32,4 +33,3 @@
 - 2026-12-09T05:11:17.246Z — **work_interval_started** (implementation) by system: baseline ecfe330a0977 at 042f3ef557b1
 - 2026-12-09T05:11:17.127Z — **planning_clarifications_synced** (specification) by unknown: planning version 1 added 1 answer after the approved text of docs/stories/atfer-opt/specification/spec.md; the approved specification text and its hash (f17cf7d1545e) are unchanged.
 - 2026-12-09T05:11:17.127Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
-- 2026-12-09T05:11:12.139Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts

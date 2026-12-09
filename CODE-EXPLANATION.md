@@ -5,7 +5,7 @@
 - **Story:** atfer-opt
 - **Phase:** verification
 - **Baseline:** `b5510979b346186da936990613781eb71f1ac0dc`
-- **Explanation digest:** `sha256:2ff4ef08379639ace0cb80bc3c26bc3ea6ffd116c776fd427321aedd13e31ff7`
+- **Explanation digest:** `sha256:0ba726500c585b8a76d4202f21248c772eb1baa6b16320bbda3946ce0d59c6ba`
 - **Change units:** 2 total (0 explained, 2 unexplained; 5 SFlow internal files hidden)
 
 ## Evidence Availability
