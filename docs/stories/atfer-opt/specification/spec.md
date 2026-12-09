@@ -73,3 +73,12 @@ No behavior beyond the cosine function's stated signature, radian input, float r
 
 - Pinned Story source: `.sflow-state/source.json` — requests adding the cosine operator and specifies unit tests.
 - Human clarification for specification generation 1: the input is a radian angle represented as a float, the result is a float, and the method is `float cos(float angle)`.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Where should cosine be exposed? _(version 1)_
+  - **Answer:** standalone
+<!-- singularity-flow:planning-clarifications:end -->
