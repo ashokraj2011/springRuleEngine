@@ -11,6 +11,7 @@ import org.springframework.stereotype.Component;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
+import java.util.Objects;
 import java.util.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
 
@@ -152,6 +153,9 @@ public class RuleValidator {
             case IN, NOT_IN, CONTAINS_ALL, CONTAINS_ANY, HAS_NON_OF -> {
                 if (!(value instanceof Collection<?>)) {
                     errors.add(path + ": operator " + op + " requires a list/array value");
+                } else if (op == ComparisonOperator.HAS_NON_OF
+                        && ((Collection<?>) value).stream().anyMatch(Objects::isNull)) {
+                    errors.add(path + ": operator HAS_NON_OF does not accept null list values");
                 }
             }
             case MATCHES_REGEX -> {

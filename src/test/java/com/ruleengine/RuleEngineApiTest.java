@@ -119,8 +119,22 @@ class RuleEngineApiTest {
              "data":{}}
             """;
         mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(missingActual))
+                .andExpect(status().isBadRequest());
+
+        String reorderedExpected = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":["suspended","blocked"]}},
+             "data":{"tags":["active"]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(reorderedExpected))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.matched").value(false));
+                .andExpect(jsonPath("$.matched").value(true));
+
+        String nullExpected = """
+            {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":[null]}},
+             "data":{"tags":["active"]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(nullExpected))
+                .andExpect(status().isBadRequest());
 
         String invalidExpected = """
             {"rule":{"name":"r","condition":{"field":"tags","operator":"HAS_NON_OF","value":"blocked"}},

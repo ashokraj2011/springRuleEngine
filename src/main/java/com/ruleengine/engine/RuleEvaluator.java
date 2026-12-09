@@ -364,7 +364,7 @@ public class RuleEvaluator {
     ) {
         if (!exists || !(actual instanceof Collection<?> actualValues)
                 || !(expected instanceof Collection<?> expectedValues)) {
-            return new EvalOutcome(false, "HAS_NON_OF requires collection values");
+                throw new RuleValidationException(List.of("HAS_NON_OF requires an existing collection field and collection expected value"));
         }
         boolean matched = actualValues.stream()
                 .noneMatch(actualValue -> expectedValues.stream()
