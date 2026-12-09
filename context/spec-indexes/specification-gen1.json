@@ -1,0 +1,79 @@
+{
+  "clauses": [
+    {
+      "anchor": "[AFTER-5:REQ-001]",
+      "body": "Given a regex pattern and an input string, the rule evaluates whether the pattern matches any substring of the string and returns true if it does, or false if it does not. *(S1)*\nFor any: valid regex pattern and input string\nRule: result is true iff the pattern matches a substring of the input string; otherwise result is false.",
+      "bodySha256": "5a2512bfa39b5b72b725e91885e01952ef1a066e9a36b1322785a14018a2c1d5",
+      "dependsOn": [],
+      "id": "AFTER-5:REQ-001",
+      "namespace": "AFTER-5",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "valid regex pattern and input string",
+        "proofKind": "property",
+        "rule": "result is true iff the pattern matches a substring of the input string"
+      },
+      "source": {
+        "line": 61,
+        "path": "docs/stories/after-5/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-5:REQ-002]",
+      "body": "If the supplied regex pattern is malformed, the rule engine reports an error rather than returning true or false. *(S2)*",
+      "bodySha256": "926070c0b77b914caab9085725ccfc2edcd8245e135aea5ed4d01d40a35466fb",
+      "dependsOn": [],
+      "id": "AFTER-5:REQ-002",
+      "namespace": "AFTER-5",
+      "number": 2,
+      "source": {
+        "line": 64,
+        "path": "docs/stories/after-5/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-5:AC-001]",
+      "body": "Provide a sample regex rule and invoke the rule engine with matching and non-matching strings; observe true for the matching string and false for the non-matching string. *(S1)* [scope:SRI-d3fc0ffe49aa]",
+      "bodySha256": "f0913ed6650d3c2de12423859f01f792393e49c33bddefa2ccf497af7cfd344f",
+      "dependsOn": [],
+      "id": "AFTER-5:AC-001",
+      "namespace": "AFTER-5",
+      "number": 1,
+      "source": {
+        "line": 66,
+        "path": "docs/stories/after-5/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "AFTER-5:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "24445e550ff27db25d53f6bc8eb48958534b3ee06cdf1ded05dccb1ea753e0f4",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 3451,
+    "path": "docs/stories/after-5/specification/spec.md",
+    "sha256": "907dc0aa6c4a595e5d160550d34c6681261ddc6dcdcc635aec8fb4ca8a178718"
+  },
+  "workId": "after-5"
+}
