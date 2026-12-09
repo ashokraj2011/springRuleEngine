@@ -51,7 +51,7 @@ Removed: nothing.
 - New test "hasNoneOfPreservesTheNoOverlapInvariantAcrossGeneratedValues", covers `HAS_NON_OF:AC-001`
 - Edited test "invalidRuleReturns400"
 
-SFlow ran them on the delivered code (Implementation version 2): 8 passed.
+SFlow ran them on the delivered code (Verification version 1): 8 passed.
 
 ### Property-based tests
 
