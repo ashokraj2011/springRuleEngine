@@ -64,7 +64,7 @@ Integer and floating-point values may be negative or non-negative. MEAN and MEDI
 
 ## Requirements
 
-- A reusable library method accepts a central-tendency type (MEAN, MODE, or MEDIAN) and a list of values, and returns the selected result. Integer and floating-point values, whether negative or non-negative, are accepted. *(S1)* [AVG:REQ-001]
+- The rule evaluator supports a central-tendency condition that selects MEAN, MODE, or MEDIAN over a list-valued data field and compares the resulting value to the condition's expected value using an existing comparison operator. The reusable method accepts integer and floating-point values, whether negative or non-negative, and returns the selected result. *(S1)* [AVG:REQ-001]
 - MEAN is the arithmetic mean, MEDIAN is the middle value after ordering (or the mean of the two middle values for an even-sized list), and MODE is the most frequent value. When MODE has multiple values tied for highest frequency, it returns the mean of the tied values. *(S1)* [AVG:REQ-002]
 - MEAN and MEDIAN return null for an empty list and reject non-numeric inputs. The clarification's exception for MODE is unresolved; see Upstream discrepancies. *(S2)* [AVG:REQ-003]
 
@@ -106,3 +106,5 @@ No UI, endpoint, persistence, or rule-evaluation orchestration change is specifi
 ## Sources
 
 Pinned Story source and its recorded specification clarification responses; no supporting documents.
+
+
