@@ -65,7 +65,13 @@
       {
         "clauseId": "ATFER-OPT:AC-001",
         "testSource": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -162,12 +168,20 @@
     ],
     "bindingsSha256": "sha256:fa13841e254e19de9a0c5bd907aa9e66af022cfc853f178508b8b8b9bda4fd04"
   },
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-489ef996e192e4db8c74",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-489ef996e192e4db8c74.json",
+      "receiptSha256": "5badfaab8fc3013dd24bcad27e14d9e5687aa29f2f51ded895fdaa06570aea7c",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:460385c754f4f8a3659fbc94fce160730738b4b183a3b6fca31714829d184aea",
     "codeTreeSha256": "sha256:c5b78cf4d1ac2d6809765d129726d487d0d8da667d78fb1cbbcca3d9762c4147",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "eb972a65666fcf32eed5c1acecbe5785373cc483",
+    "generationTree": "be8265d379d4afdf3c9b81f82b990aa69bc806c1"
   },
   "model": {
     "task": "code",
@@ -186,6 +200,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-09T05:12:44.453Z"
+  "status": "ready",
+  "capturedAt": "2026-12-09T05:12:44.453Z",
+  "validatedAt": "2026-12-09T05:13:58.576Z"
 }

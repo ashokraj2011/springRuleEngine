@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "atfer-opt",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "ecfe330a09777fedbcabf9b45dfccff4966c2a63e41bdd35818cb3ee2d75d472",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "ecfe330a09777fedbcabf9b45dfccff4966c2a63e41bdd35818cb3ee2d75d472",
+    "verified": true,
+    "sourceBaseCommit": "042f3ef557b19f98506d53d3c9e11f27ab2d5234"
+  },
+  "sourceBaseCommit": "042f3ef557b19f98506d53d3c9e11f27ab2d5234",
+  "target": {
+    "branch": "atfer-opt",
+    "head": "28598850753ca56c79885b48286c5920976ace65",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/MathFunctions.java",
+      "status": "present",
+      "sha256": "68352612cc6cd16f1f2ec4f038f512c6955f775c0d27cb26708775ff62265246",
+      "bytes": 284,
+      "verdict": "planned",
+      "clauseIds": [
+        "ATFER-OPT:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/engine/MathFunctionsTest.java",
+      "status": "present",
+      "sha256": "fc6fcf39cc645c3a621ae7189ad8513a67e32e697bdb7e558575e94539ede379",
+      "bytes": 522,
+      "verdict": "planned",
+      "clauseIds": [
+        "ATFER-OPT:AC-001",
+        "ATFER-OPT:REQ-001"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 2,
+    "planned": 2,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "0c9920906e117d0d855ee69133a738af1c0eb89d6745a7476b99d1c1d9767d56",
+  "reconciledAt": "2026-12-09T05:13:58.794Z",
+  "final": true,
+  "recordedAt": "2026-12-09T05:13:58.796Z",
+  "path": "context/work-intervals/reconciliations/0c9920906e117d0d855ee69133a738af1c0eb89d6745a7476b99d1c1d9767d56.json"
+}
