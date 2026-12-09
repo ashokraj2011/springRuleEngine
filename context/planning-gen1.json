@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 7,
+  "workId": "opus",
+  "phase": "planning",
+  "generation": 1,
+  "agent": "architect",
+  "modelCommit": null,
+  "matchedRules": 0,
+  "mode": "off",
+  "applied": false,
+  "depth": "standard",
+  "evidence": false,
+  "groundingAvailability": {
+    "status": "unavailable",
+    "reasonCode": "WORLD_MODEL_GROUNDING_DISABLED"
+  },
+  "sourceComparison": {
+    "status": "unavailable",
+    "reasonCode": "WORLD_MODEL_GROUNDING_DISABLED"
+  },
+  "requiredViews": [],
+  "requiredSelections": [],
+  "task": null,
+  "supportingEvidence": [],
+  "references": [],
+  "modelSourceTreeSha256": null,
+  "composedSourceTreeSha256": null,
+  "worldModelCommit": null,
+  "manifestSha256": null,
+  "fresh": true,
+  "renderedSha256": "c20460458d732586a6b35c7fa627452454c9b7d81af92bc1ef31e23feb054514",
+  "promptStudy": null,
+  "promptDefinition": null,
+  "structuralContext": null,
+  "workSource": {
+    "path": ".sflow-state/source.json",
+    "sha256": "a555874f145f56d129228288113184734292665146149af3ad6dadc629dc5f28",
+    "bytes": 919
+  },
+  "promptBudget": {
+    "policy": {
+      "mode": "observe",
+      "profile": "standard",
+      "maximumBytes": 72000,
+      "maximumEstimatedPromptTokens": 18000,
+      "policyOnBudgetBreach": "refuse",
+      "assurance": "estimated-prompt-text"
+    },
+    "admission": {
+      "model": null,
+      "logicalPromptBytes": 28992,
+      "logicalPromptTokens": {
+        "value": 7248,
+        "assurance": "estimated"
+      },
+      "systemAndToolReserveTokens": {
+        "value": null,
+        "assurance": "unavailable"
+      },
+      "historyTokens": {
+        "value": null,
+        "assurance": "unavailable"
+      },
+      "totalAdmissionTokens": {
+        "value": 7248,
+        "assurance": "partial"
+      },
+      "maximumInputTokens": 18000,
+      "safeToEnforce": false,
+      "admitted": null,
+      "policyApprovedConservativeUpperBound": false
+    },
+    "compliance": "compliant",
+    "originalBytes": 28992,
+    "originalEstimatedTokens": 7248,
+    "finalBytes": 28992,
+    "finalEstimatedTokens": 7248,
+    "overflow": false,
+    "warnings": [],
+    "economics": {
+      "prompt": {
+        "candidatePromptBytes": 28992,
+        "deduplicatedPromptBytes": 586,
+        "budgetEvictedPromptBytes": 0,
+        "finalPromptBytes": 28992,
+        "tkrCandidatePromptBytes": null,
+        "tkrCandidateByteDelta": null,
+        "tkrCandidateAssurance": "unavailable",
+        "clauseInputBytesSaved": 848
+      },
+      "provider": {
+        "inputTokens": null,
+        "cachedInputTokens": null,
+        "uncachedInputTokens": null,
+        "assurance": "unavailable"
+      },
+      "system": {
+        "totalSystemTokens": null,
+        "assurance": "unavailable"
+      },
+      "source": {
+        "sourceBytes": 5421,
+        "authoredSourceBytes": 5421,
+        "managedSourceBytesExcluded": 0,
+        "managedReferenceBytesExcluded": 0,
+        "deliveredSourceBytes": 4068,
+        "assurance": "sflow-measured"
+      }
+    },
+    "sections": [
+      {
+        "id": "phase-contract",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 9963,
+        "estimatedTokens": 2491,
+        "sha256": "bd96b7d8a858d0d6450d5e506504e334536723afd8698e808e925ea1313e6229",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "approved-phase-inputs",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 4928,
+        "estimatedTokens": 1232,
+        "sha256": "ddc6fcd51afcb54bb12bd366b61cf4774903fe2ab4d5b776d305408f684565e9",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "work-source",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 1113,
+        "estimatedTokens": 279,
+        "sha256": "4c35e53e7cf68b62c4228d3c5a676b832b17b16f617395b1ecc8d880c5df6edb",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "active-clause-capsule",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 1841,
+        "estimatedTokens": 461,
+        "sha256": "0f0262d09503c40a1ba69e948645bf56a8d8c32bb4c794b70ec9dd9eda27c2f0",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "clarification-protocol",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 3226,
+        "estimatedTokens": 807,
+        "sha256": "668593018d17766b2727357ebf3331d717c887ba8b41ce2d72b1162896bea784",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "governed-agent-policy",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 2430,
+        "estimatedTokens": 608,
+        "sha256": "8fdffca23d9d3d6a3c791e752ef150d0963eddaeb411c2205c314cb338d4f025",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "pinned-constitution",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 279,
+        "estimatedTokens": 70,
+        "sha256": "c2bca305dec54257e342fd76fd3ba28043e73a0c8df132fcba273acddcfc4fe9",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "world-model-grounding",
+        "mandatory": false,
+        "priority": 40,
+        "bytes": 2783,
+        "estimatedTokens": 696,
+        "sha256": "465ce61fdd6f26aac86e3daef407156df87419713e0f7f70404498c6ecc4c7b3",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "governed-execution-evidence",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 1990,
+        "estimatedTokens": 498,
+        "sha256": "f182682b095f59f92ec7709ab30578718bcf5b292daecfedfdc29ff0f25f68aa",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      },
+      {
+        "id": "evidence-consistency",
+        "mandatory": true,
+        "priority": 0,
+        "bytes": 420,
+        "estimatedTokens": 105,
+        "sha256": "a13766396a5476f7219db627b01a11c0085f479e996a732954b585a825f3d0e1",
+        "included": true,
+        "omissionReason": null,
+        "expandHandles": [],
+        "expandability": "unavailable"
+      }
+    ],
+    "omitted": [],
+    "tokenReduction": {
+      "mode": "shadow",
+      "record": {
+        "kind": "tkr/shadow-evaluation",
+        "version": 1,
+        "status": "unavailable",
+        "scope": {
+          "workId": "opus",
+          "phase": "planning",
+          "generation": 1,
+          "sourceRevision": null,
+          "configurationSha256": "0a48bf67975c901e8693502be8f2bf293e196e5874636625fab2104a7a9ea95a",
+          "executionMode": "workflow-snapshot"
+        },
+        "code": "TKR_CONTRACT_UNSUPPORTED",
+        "diagnosticSha256": "sha256:bbc1b387ff023d8937e8a5b0c40df298562be324edfc06f94b67a2867c751bce",
+        "delivery": {
+          "state": "shadow-not-delivered",
+          "candidateDelivered": false
+        },
+        "receiptSha256": null,
+        "shadowSha256": "sha256:8a659006f2e92a3104576a8bed8c33a9cb14ca6838d667dfdc4b83174cd43c58"
+      }
+    },
+    "deduplicatedReferences": [
+      {
+        "handle": "sfref:v1:story:opus:542a4083ba6ce7c446a18cf8e9828404f8d67a6b718aaaed6b7d81cf0be4408f",
+        "path": "docs/stories/opus/specification/spec.md",
+        "rawSha256": "11663c260bb7edba2518cd0a806258c3740acde9523291b52ae074166fdaecfd",
+        "rawBytes": 5421,
+        "previewBytes": 586,
+        "reason": "same-governed-reference-handle"
+      }
+    ],
+    "inputLinearization": {
+      "sourceBytes": 5421,
+      "authoredBytes": 5421,
+      "managedBytesExcluded": 0,
+      "injectedBytes": 4916
+    },
+    "inputProjection": {
+      "renderer": "approved-inputs-v3",
+      "capsuleSha256": "sha256:8accca5ae0f1382a2590ebed48f072e5861a9f760929b2aa73db25281d25c169",
+      "originalSha256": "3966a9417eaaa8af4962b70e11a66c99019de61eb5ea60dbf99fef0914ec8b37",
+      "renderedSha256": "368664fc273f98490eccd6feb7e1774eb7f9831fc85893d281559694b85fc4c3",
+      "originalBytes": 5783,
+      "renderedBytes": 4551,
+      "originalContentBytes": 4916,
+      "renderedContentBytes": 4068,
+      "savedBytes": 848,
+      "metadataBytesSaved": 384,
+      "inputs": [
+        {
+          "phase": "specification",
+          "path": "docs/stories/opus/specification/spec.md",
+          "sourceSha256": "11663c260bb7edba2518cd0a806258c3740acde9523291b52ae074166fdaecfd",
+          "briefSha256": "0d6cb4e68b88f2f1bd47a44d5d8aa5a2908866bece85995e9e60e3aaf48ac106",
+          "originalSha256": "sha256:0d6cb4e68b88f2f1bd47a44d5d8aa5a2908866bece85995e9e60e3aaf48ac106",
+          "renderedSha256": "sha256:03373b18797c3aea5119a5d956b78a6d9a68483b7a2e653ae9ab25d0762ab613",
+          "deduplicatedClauseIds": [
+            "OPUS:REQ-001",
+            "OPUS:REQ-002",
+            "OPUS:AC-003",
+            "OPUS:AC-001",
+            "OPUS:AC-002"
+          ],
+          "savedBytes": 848
+        }
+      ]
+    },
+    "inputDigests": [
+      {
+        "phase": "specification",
+        "path": "docs/stories/opus/specification/spec.md",
+        "status": "captured",
+        "sha256": "11663c260bb7edba2518cd0a806258c3740acde9523291b52ae074166fdaecfd",
+        "briefSha256": "0d6cb4e68b88f2f1bd47a44d5d8aa5a2908866bece85995e9e60e3aaf48ac106"
+      }
+    ],
+    "stakeholderProjection": {
+      "renderer": "stakeholder-requests-v2",
+      "referencedRequestIds": [],
+      "requests": [],
+      "capsuleBytesSaved": 0
+    },
+    "executionEvidence": {
+      "projectionSha256": "sha256:90c2403145ce583f1cdd225f0fd5c4550bf14ee3647b5b1d5d36437f8db81970",
+      "packets": 1,
+      "omittedPackets": 0,
+      "diagnostics": []
+    },
+    "evidenceConsistency": {
+      "projectionSha256": "sha256:497920847730283a2f715e9b9281c1d51469d45e789afe92ce5c9a29950fe2b5"
+    },
+    "skillLoading": [],
+    "structuralContext": null,
+    "referenceRepositories": [],
+    "workSource": {
+      "path": ".sflow-state/source.json",
+      "sha256": "a555874f145f56d129228288113184734292665146149af3ad6dadc629dc5f28",
+      "bytes": 919
+    },
+    "activeClauseCapsule": {
+      "renderer": "clause-capsule-v4",
+      "renderedSha256": "sha256:0f0262d09503c40a1ba69e948645bf56a8d8c32bb4c794b70ec9dd9eda27c2f0",
+      "sha256": "sha256:8accca5ae0f1382a2590ebed48f072e5861a9f760929b2aa73db25281d25c169",
+      "clauses": 5,
+      "openRisks": 0,
+      "clarifications": 0,
+      "clauseRevisions": [
+        {
+          "id": "OPUS:AC-001",
+          "statementSha256": "1d5da4fc049dc2657d294d55dc6690bd0de509c2893c024e56915db3361d7590"
+        },
+        {
+          "id": "OPUS:AC-002",
+          "statementSha256": "fc760787ec32105cbc4aefaffe2f913b8b154ab60c241d11929559acd0fe8053"
+        },
+        {
+          "id": "OPUS:AC-003",
+          "statementSha256": "7f10676f1847e347ac943721781fe599ce3e0100648b062e1e3552f684847981"
+        },
+        {
+          "id": "OPUS:REQ-001",
+          "statementSha256": "8a388bed84bb167edba1b6a7fba96ae4a1af00578fa3afb1b5e5e7ccfc8b2d46"
+        },
+        {
+          "id": "OPUS:REQ-002",
+          "statementSha256": "a1ec745d23f4fcdd8a529f0b52c1719ee545835a806e4f70380f0dd7f4ad9ca2"
+        }
+      ]
+    }
+  },
+  "persistedGrounding": null,
+  "tokenReduction": null,
+  "repositoryBrief": {
+    "renderer": "repository-brief@2",
+    "profile": "design",
+    "budget": 3072,
+    "bytes": 2783,
+    "records": [
+      "C-acbec8995872",
+      "C-fddb3c2afdca",
+      "C-5aadd55bf43a",
+      "C-82cfeb9a7004",
+      "C-079971c051a8",
+      "C-38ce4b972885",
+      "C-2a6776ef56aa",
+      "C-8ec2df712ae4",
+      "R-2b86d90f680c",
+      "R-7b5f54bead58",
+      "K-risk-1d6ab3836acd",
+      "K-risk-13aae3b02095",
+      "K-risk-6f2f8c051fd0",
+      "K-risk-7acea92d6046",
+      "K-risk-d20e498a15d9",
+      "K-risk-cd1f48e701a4",
+      "K-risk-46e5a864adda",
+      "T-5c601817d3a0",
+      "T-30b6609fd989",
+      "T-c830e20e9e43"
+    ],
+    "omitted": 78,
+    "phrasing": {
+      "by": "template"
+    },
+    "reuseKey": "cf3850d81dd0b60f62270c05636f51117fbab28bd32e4126421b719f14282901"
+  },
+  "remoteSkills": [],
+  "executionContext": {
+    "mode": "workflow-snapshot",
+    "snapshotHash": "sha256:6dd64ed4a3dae66c813d6f73c428e40dbd8e1d93a93df20938db14224496244d",
+    "agentId": "architect",
+    "agentBlobSha256": "sha256:fafcbe5654bcde9034a9688ce46700d265574dd89f8effd9cbc9b37c5bd1aded",
+    "dependencies": [],
+    "instructions": [],
+    "parserProfile": "sflow-agent-document-v1",
+    "composerProfile": "story-snapshot-agent-v1",
+    "overrideSha256": null
+  },
+  "compositionCache": {
+    "key": "a016dbdfb11f191a673d6829f3b3cd06eaf422fac06e4faf2f30aa91608c6e15",
+    "promptSha256": "c20460458d732586a6b35c7fa627452454c9b7d81af92bc1ef31e23feb054514"
+  },
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:f084cfe093907cbdf93106e354b8dfd4ac3d487d6338ae54d4b1af744dcab41a",
+    "amendment": null
+  },
+  "promptPath": "context/prompts/planning-gen1.md",
+  "files": [],
+  "injectedAt": "2026-12-08T22:44:46.275Z"
+}

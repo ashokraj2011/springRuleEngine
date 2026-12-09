@@ -10,7 +10,7 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **in_progress** | 1 | 0 | unavailable |
 | 3 | Implementation (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Convergence (`convergence`) | architect | **not_started** | 0 | 0 | unavailable |
 | 5 | Verification (`verification`) | qa | **not_started** | 0 | 0 | unavailable |
@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-09T05:00:25.095Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-08T22:44:30.445Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-12-08T22:44:25.075Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-08T22:44:14.142Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1

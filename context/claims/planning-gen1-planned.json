@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-09T05:00:25.049Z",
+  "claims": {
+    "OPUS:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/ComparisonOperator.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`/api/operators` lists `COS`, and a leaf rule can deserialize and evaluate `operator:\"COS\"`."
+    },
+    "OPUS:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A numeric radian field is transformed with `Math.cos` and compared numerically to the expected value."
+    },
+    "OPUS:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Unit tests cover a representative numeric radian, `0`, and invalid inputs."
+    },
+    "OPUS:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A representative numeric radian produces the expected cosine match; `cos(0)` returns the numeric value `1` internally."
+    },
+    "OPUS:AC-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/RuleValidator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Missing or non-numeric COS inputs return the existing evaluation error and do not match numerically."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "OPUS:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "OPUS:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "OPUS:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "opus",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": "docs/stories/opus/planning/plan.md",
+    "sha256": "a999277bf3045cb33238d810ef7baecf6b41e876f26f6605e93209a198604871",
+    "bytes": 13684
+  }
+}
