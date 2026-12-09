@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "c6f14f6042c90b15ae3ce6065c71baa0615e136a156b1dee304e403edb2cd663",
+  "lifecycleEventId": "b7f3998f-3aaf-4a88-9cc0-65398533393b",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "has_non_of",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "textSha256": "78a7c3d19d4cf8e3181b02e3a1f781c0dcf98d499dd5d175005e2cd476fd30ef"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "textSha256": "73fb450b5a9bb9e780ac7c220d0c1002b338de49305087c311bc77d173254f78"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:ComparisonOperator.java",
+          "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
+          "textSha256": "6f215de2c11051227fdd60f80c9561fbaaec066e87b5e293405a12ee26509591"
+        },
+        {
+          "id": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+          "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+          "textSha256": "760c3ceee03de9b01ea14f1091607191b23c65f90dc2d6b0abe12ec5a5591a86"
+        }
+      ],
+      "artifact": {
+        "path": "docs/stories/has_non_of/implementation/implementation-summary.md",
+        "sha256": "b62c65d607c3a739591b20cda20f78759626209a85138a5bc2916ecaea5bd603"
+      },
+      "plan": {
+        "path": "docs/stories/has_non_of/planning/plan.md",
+        "sha256": "74fbf2a947ddd4d27871a5929a6c994d34b6597c74e4b6aaff3655c7c9cf9243"
+      },
+      "evidenceSha256": "c0dd01d957424172652ac0c8afd82f250a8477de1abf2da8535e65b2130f9cf5"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+      "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+      "code:src:main:java:com:ruleengine:model:ComparisonOperator.java",
+      "code:src:test:java:com:ruleengine:RuleEngineApiTest.java"
+    ],
+    "rows": [
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:ComparisonOperator.java",
+            "line": 25,
+            "quote": "HAS_NON_OF(List.of(), true, \"Checks if a collection field contains none of the expected list values\")"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 274,
+            "quote": "case HAS_NON_OF -> evaluateHasNoneOf(exists, actual, expected, caseSensitive);"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 152,
+            "quote": "case IN, NOT_IN, CONTAINS_ALL, CONTAINS_ANY, HAS_NON_OF -> {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 79,
+            "quote": "void hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs() throws Exception {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 100,
+            "quote": "void hasNoneOfHandlesEmptyAndInvalidExpectedLists() throws Exception {"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 359,
+            "quote": "private EvalOutcome evaluateHasNoneOf("
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 369,
+            "quote": "boolean matched = actualValues.stream()"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 371,
+            "quote": " .anyMatch(expectedValue -> comparator.areEqual(actualValue, expectedValue, caseSensitive)));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 79,
+            "quote": "void hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 365,
+            "quote": "if (!exists || !(actual instanceof Collection<?> actualValues)"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 367,
+            "quote": "return new EvalOutcome(false, \"HAS_NON_OF requires collection values\");"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 153,
+            "quote": "if (!(value instanceof Collection<?>)) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 100,
+            "quote": "void hasNoneOfHandlesEmptyAndInvalidExpectedLists() throws Exception {"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "HAS-NON-OF-USE-001",
+        "severity": "blocking",
+        "check": "use",
+        "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+        "line": 365,
+        "quote": "if (!exists || !(actual instanceof Collection<?> actualValues)",
+        "message": "The evaluator treats a missing candidate list as an ordinary non-match instead of rejecting it as required by clarification specification-v1-Q-003. The guard at src/main/java/com/ruleengine/engine/RuleEvaluator.java:365, \"if (!exists || !(actual instanceof Collection<?> actualValues)\", flows to the false outcome at line 367; the corresponding test at src/test/java/com/ruleengine/RuleEngineApiTest.java:108 asserts the incompatible 200/false behavior. This breaks callers that rely on the repository's standard validation/error response for missing/null list inputs and leaves HAS_NON_OF:REQ-002 and HAS_NON_OF:AC-001 unimplemented.",
+        "runtimeFinding": "missing-list-rejection-not-proven"
+      },
+      {
+        "id": "HAS-NON-OF-TESTS-001",
+        "severity": "blocking",
+        "check": "tests",
+        "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+        "line": 100,
+        "quote": "void hasNoneOfHandlesEmptyAndInvalidExpectedLists() throws Exception {",
+        "message": "The planned API coverage does not prove all HAS_NON_OF:AC-001 cases: src/test/java/com/ruleengine/RuleEngineApiTest.java:97, \"void hasNoneOfHandlesEmptyAndInvalidExpectedLists() throws Exception {\", tests a scalar expected value but no null expected value or expected-list order independence. The generated test at line 139 only varies candidate duplication and expected membership, so the planned tests do not establish the full accepted duplicate/order and invalid-input contract.",
+        "runtimeFinding": "maven-tests-passed-no-counts"
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "d327b54fbf436b64590e014edaafb89e2116de4afe374202c57f589771c0d4c9",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-09T15:58:37.389Z",
+  "recordSha256": "73d7e78e227b66cd0bebe7fec4e59b1ce1d3189eee2acae2a4c586c8eb7f7c39"
+}
