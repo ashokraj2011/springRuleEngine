@@ -3,7 +3,7 @@
   "workId": "avg",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 1,
+  "generation": 2,
   "status": "approved",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -11,7 +11,7 @@
     "login": "ashokraj2011",
     "githubLookup": "resolved"
   },
-  "generatedAgent": "product-owner",
+  "generatedAgent": "architect",
   "authorship": {
     "schemaVersion": 1,
     "producer": "governed-agent",
@@ -23,7 +23,7 @@
       "githubLookup": "resolved"
     },
     "governedAgentContext": {
-      "agentId": "product-owner"
+      "agentId": "architect"
     },
     "kernelModel": {
       "invoked": false,
@@ -38,14 +38,14 @@
       "copilot"
     ],
     "source": {
-      "kind": "in-place",
-      "filename": "spec.md",
-      "mediaType": "text/markdown",
-      "sha256": "4ef11f922a1c5e9cf558e9059b50bf5bae005e03296a3188b14c07cd8ecada43",
-      "bytes": 12031
+      "kind": "intent-amendment",
+      "id": "AMD-001",
+      "path": ".sflow-state/context/intent-amendments/AMD-001-proposed.md",
+      "sha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+      "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c"
     },
-    "generation": 1,
-    "publishedAt": "2026-12-09T22:56:17.154Z"
+    "generation": 2,
+    "publishedAt": "2026-12-09T23:00:12.815Z"
   },
   "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
   "generationCommit": "6b2eaffea3cfd4b949a5029f14bc3ba616aa73a0",
@@ -64,21 +64,7 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": {
-    "generation": 1,
-    "path": "context/clarifications-specification-gen1.json",
-    "sha256": "9164e7dc5437dff2c3ba95d255d75155aab8258d9e2cdde46e4053af2b1578da",
-    "promptSha256": "32af6a8d97ba1dd986adc961c373355277aaee3fc2d862e9c9287f33625c3e5a",
-    "responses": 5,
-    "markers": [],
-    "recordedAt": "2026-12-09T22:55:13.771Z",
-    "recordedBy": {
-      "name": "Ashok Raj",
-      "email": "88361104+ashokraj2011@users.noreply.github.com",
-      "login": null,
-      "githubLookup": "not-checked"
-    }
-  },
+  "clarification": null,
   "telemetry": [
     {
       "generation": 1,
@@ -126,7 +112,39 @@
     }
   ],
   "sequenceOverrides": [],
-  "approvals": [],
-  "selfApproval": false,
+  "approvals": [
+    {
+      "decision": "approved",
+      "at": "2026-12-09T23:00:12.815Z",
+      "actor": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "agent": null,
+      "authorityGroup": "product-approvers",
+      "identityAssurance": "configured-local",
+      "channel": "decisions-card",
+      "reason": "that is correctt",
+      "selfApproval": true,
+      "class": "editorial",
+      "phase": "specification",
+      "generation": 2,
+      "intentAmendmentId": "AMD-001",
+      "changedClauses": [
+        "AVG:REQ-001"
+      ],
+      "artifactSha256": [
+        {
+          "path": "docs/stories/avg/specification/spec.md",
+          "sha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567"
+        }
+      ],
+      "architectureIntent": null,
+      "architectureDecision": null
+    }
+  ],
+  "selfApproval": true,
   "conformanceTree": null
 }

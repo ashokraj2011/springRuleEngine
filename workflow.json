@@ -1874,20 +1874,20 @@
       },
       "qualityCommands": [],
       "startedAt": "2026-12-09T22:51:58.608Z",
-      "submittedAt": "2026-12-09T22:56:22.932Z",
-      "approvedAt": "2026-12-09T22:56:26.898Z",
-      "approvedBy": null,
+      "submittedAt": "2026-12-09T23:00:12.815Z",
+      "approvedAt": "2026-12-09T23:00:12.815Z",
+      "approvedBy": "ashokraj2011",
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
-      "generation": 1,
+      "generation": 2,
       "generatedBy": {
         "name": "Ashok Raj",
         "email": "88361104+ashokraj2011@users.noreply.github.com",
         "login": "ashokraj2011",
         "githubLookup": "resolved"
       },
-      "generatedAgent": "product-owner",
+      "generatedAgent": "architect",
       "authorship": [
         {
           "schemaVersion": 1,
@@ -1923,6 +1923,41 @@
           },
           "generation": 1,
           "publishedAt": "2026-12-09T22:56:17.154Z"
+        },
+        {
+          "schemaVersion": 1,
+          "producer": "governed-agent",
+          "channel": "copilot-host",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "governedAgentContext": {
+            "agentId": "architect"
+          },
+          "kernelModel": {
+            "invoked": false,
+            "status": "exact",
+            "invocationIds": []
+          },
+          "externalAiUse": {
+            "value": "unknown",
+            "status": "unavailable"
+          },
+          "changeOrigins": [
+            "copilot"
+          ],
+          "source": {
+            "kind": "intent-amendment",
+            "id": "AMD-001",
+            "path": ".sflow-state/context/intent-amendments/AMD-001-proposed.md",
+            "sha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+            "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c"
+          },
+          "generation": 2,
+          "publishedAt": "2026-12-09T23:00:12.815Z"
         }
       ],
       "usage": [
@@ -1968,9 +2003,91 @@
             "omittedSections": 0
           },
           "captureGap": "no-metered-session"
+        },
+        {
+          "generation": 2,
+          "path": "telemetry/specification-gen2.json",
+          "sha256": "72e342c82f31d711b050118574d601790263186278fb59c942c9b6af12456ed8",
+          "status": "not-invoked",
+          "models": [],
+          "providerCost": null
         }
       ],
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "approved",
+          "at": "2026-12-09T23:00:12.815Z",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": null,
+          "authorityGroup": "product-approvers",
+          "identityAssurance": "configured-local",
+          "channel": "decisions-card",
+          "reason": "that is correctt",
+          "selfApproval": true,
+          "class": "editorial",
+          "phase": "specification",
+          "generation": 2,
+          "intentAmendmentId": "AMD-001",
+          "changedClauses": [
+            "AVG:REQ-001"
+          ],
+          "artifactSha256": [
+            {
+              "path": "docs/stories/avg/specification/spec.md",
+              "sha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567"
+            }
+          ],
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "agentBriefSource": {
+            "path": "docs/stories/avg/specification/spec.md",
+            "sha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+            "size": 5170,
+            "reference": {
+              "handle": "sfref:v1:story:avg:e9bf55c03f7f4a490a6d9ac30de4be5d4029dcfa7909bf5f24b430b81583084b",
+              "recordHash": "e9bf55c03f7f4a490a6d9ac30de4be5d4029dcfa7909bf5f24b430b81583084b",
+              "sourcePath": ".sflow-state/context/intent-amendments/AMD-001-proposed.md"
+            }
+          },
+          "agentBriefs": [
+            {
+              "consumerPhase": "planning",
+              "status": "ready",
+              "path": "context/briefs/specification-gen2-for-planning.json",
+              "renderedPath": "context/briefs/specification-gen2-for-planning.md",
+              "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+              "sourceBytes": 5170,
+              "renderedSha256": "6b6a24ca40bc3d08be5bd0d7dc544c84237e2b2805d71f84a4195f687a0bae3b",
+              "integritySha256": "3075427b378ade06b9b9b48526bfd208bdf84ab068fcb995ff36cdb4e060c519"
+            },
+            {
+              "consumerPhase": "implementation",
+              "status": "ready",
+              "path": "context/briefs/specification-gen2-for-implementation.json",
+              "renderedPath": "context/briefs/specification-gen2-for-implementation.md",
+              "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+              "sourceBytes": 5170,
+              "renderedSha256": "425b1ef152b32e5a00acf9d79f8fa9c75bdb4483a89e57ee2ad08e72dd10fb91",
+              "integritySha256": "59e9cf52b9227674019809c41c990351ffc9cdd79ffad89e484b992709252dac"
+            },
+            {
+              "consumerPhase": "release",
+              "status": "ready",
+              "path": "context/briefs/specification-gen2-for-release.json",
+              "renderedPath": "context/briefs/specification-gen2-for-release.md",
+              "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+              "sourceBytes": 5170,
+              "renderedSha256": "bcbf23b9831f11cb0b5a0e4487e21de17e9f7b25169d9008f3e70d2891068588",
+              "integritySha256": "19a76f6a2b6afb77ac14b2bd8f8c522a1986ccdb07b71b03243779abd7b33b99"
+            }
+          ]
+        }
+      ],
       "generationPublications": [
         {
           "generation": 1,
@@ -1984,6 +2101,25 @@
             "path": "context/generation-publications/specification-gen1.json",
             "sha256": "sha256:923ef85b10740e9873909511b17199955bafbbcbbbd41b384d527241546ff2dd"
           }
+        },
+        {
+          "generation": 2,
+          "publishedAt": "2026-12-09T23:00:12.815Z",
+          "changeSetDigest": null,
+          "resultDigest": "sha256:c7c8cb8c801342051ffc91ed5ece1bf2a2c3ee551cee7471a42cc97ad2b29e9b",
+          "resultDigestVersion": 3,
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "origin": {
+            "kind": "intent-amendment",
+            "id": "AMD-001",
+            "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+            "decisionSha256": "b44481af3229b9f56cc035a979045c9adcf7b933025dece7f13148cc323d5a0c"
+          },
+          "record": {
+            "path": "context/generation-publications/specification-gen2.json",
+            "sha256": "sha256:340314e5df9fbfd731c7f268a30cf45527d5a235697dfe624343a61520f4ccfb"
+          }
         }
       ],
       "submissionArchitectureDecision": null,
@@ -1995,12 +2131,12 @@
           "kind": "document",
           "status": "approved",
           "exists": true,
-          "size": 5030,
-          "sha256": "820564d55509e3fcfc3d75b3cc11104273698e748fa8fbf7cd2c4df178f6d0e7",
+          "size": 5170,
+          "sha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
           "registeredAt": "2026-12-09T22:56:16.203Z",
           "updatedAt": "2026-12-09T22:56:22.933Z",
-          "approvedAt": "2026-12-09T22:56:26.898Z",
-          "approvedBy": null
+          "approvedAt": "2026-12-09T23:00:12.815Z",
+          "approvedBy": "ashokraj2011"
         }
       ],
       "checks": [],
@@ -2041,7 +2177,7 @@
           "recordedAt": "2026-12-09T22:56:17.154Z"
         }
       ],
-      "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "sourceCommit": "fdb6b971b7ef4e06faabc9597d264993e5a655e1",
       "sidecars": [
         {
           "path": "context/sidecars/specification-gen1-docs-stories-avg-specification-spec.md.json",
@@ -2082,6 +2218,39 @@
           "sourceBytes": 5030,
           "renderedSha256": "0d87d6f17f750ff1543b1644f22c4b185a5ac5eeee7e826e1dc29c671edf91b0",
           "integritySha256": "6218daee7a273242c527faeb7802e556fc17e192b4dfcaa2ee1a1f37cdde144f"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "implementation",
+          "status": "ready",
+          "path": "context/briefs/specification-gen2-for-implementation.json",
+          "renderedPath": "context/briefs/specification-gen2-for-implementation.md",
+          "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+          "sourceBytes": 5170,
+          "renderedSha256": "425b1ef152b32e5a00acf9d79f8fa9c75bdb4483a89e57ee2ad08e72dd10fb91",
+          "integritySha256": "59e9cf52b9227674019809c41c990351ffc9cdd79ffad89e484b992709252dac"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "planning",
+          "status": "ready",
+          "path": "context/briefs/specification-gen2-for-planning.json",
+          "renderedPath": "context/briefs/specification-gen2-for-planning.md",
+          "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+          "sourceBytes": 5170,
+          "renderedSha256": "6b6a24ca40bc3d08be5bd0d7dc544c84237e2b2805d71f84a4195f687a0bae3b",
+          "integritySha256": "3075427b378ade06b9b9b48526bfd208bdf84ab068fcb995ff36cdb4e060c519"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "release",
+          "status": "ready",
+          "path": "context/briefs/specification-gen2-for-release.json",
+          "renderedPath": "context/briefs/specification-gen2-for-release.md",
+          "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567",
+          "sourceBytes": 5170,
+          "renderedSha256": "bcbf23b9831f11cb0b5a0e4487e21de17e9f7b25169d9008f3e70d2891068588",
+          "integritySha256": "19a76f6a2b6afb77ac14b2bd8f8c522a1986ccdb07b71b03243779abd7b33b99"
         }
       ],
       "artifactSet": {
@@ -2122,52 +2291,28 @@
         "changed": []
       },
       "specIndex": {
-        "generation": 1,
-        "path": "context/spec-indexes/specification-gen1.json",
+        "generation": 2,
+        "path": "context/spec-indexes/specification-gen2.json",
         "clauses": 4,
-        "indexSha256": "16d88357edf86cd7a8d45b8b551bdf175a0021bc7e4f7b7cf68c83528d335556",
-        "sourceSha256": "820564d55509e3fcfc3d75b3cc11104273698e748fa8fbf7cd2c4df178f6d0e7"
+        "indexSha256": "cf9e1608bd03eafe5ce819eeaf01ad31f61b59dc571102defea74a330c20a664",
+        "sourceSha256": "b7f6cec527566475c981d1ac764e4724ec43239ae44d625e7799aacb254e2567"
       },
       "dependencyRecords": [
         {
           "generation": 1,
           "path": "context/dependencies/specification-gen1.json",
           "recordSha256": "sha256:11da5fca4a6b1ae12ada7f08b6b2fe62f234fce305958e3b2fe5da1dd4566dcc"
+        },
+        {
+          "generation": 2,
+          "path": "context/dependencies/specification-gen2.json",
+          "recordSha256": "sha256:b3425955bb5b204d0e5bf32fd3ef2b4a3eaca43232ce4741c6c9740d11cec0ae"
         }
       ],
       "generationCommit": "6b2eaffea3cfd4b949a5029f14bc3ba616aa73a0",
       "publicationCommit": "6b2eaffea3cfd4b949a5029f14bc3ba616aa73a0",
       "validationVerdict": "not-required",
-      "approvalDisposition": "approved_automatically",
-      "automaticApproval": {
-        "rule": "when-ready-v1",
-        "predicates": {
-          "reviewReady": true,
-          "checksPassed": true,
-          "nothingOpen": true,
-          "selfApprovalAllowed": true,
-          "outcomeNext": true,
-          "noSourceChange": true,
-          "noSignatureRequired": true
-        },
-        "checked": [
-          "the reviewer said ready",
-          "its checks passed",
-          "nothing was open for it"
-        ],
-        "review": {
-          "status": "ready",
-          "reportSha256": null,
-          "reportPath": null
-        },
-        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "decisionListSha256": "sha256:806f2ce7e588bf6ab41360a7c0061d3ea358dab28b3dc2806029fda0852c112c",
-        "ranBy": "ashokraj2011",
-        "generation": 1,
-        "at": "2026-12-09T22:56:26.898Z",
-        "reviewPacketSha256": "3d0baf64639cf1a0492c879e351ab671396ca1c792750905f12080480404a27c",
-        "evidenceCommit": "dd1e9b602e7e430e0e1c19ffa98c4765a05c3573"
-      }
+      "generatedAt": "2026-12-09T23:00:12.815Z"
     },
     "planning": {
       "id": "planning",
@@ -2610,6 +2755,14 @@
       "event": "intent_amendment_proposed",
       "phase": "planning",
       "detail": "AMD-001 proposes 1 clause change(s): AVG:REQ-001"
+    },
+    {
+      "at": "2026-12-09T23:00:12.815Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "intent_amendment_approved",
+      "phase": "specification",
+      "detail": "AMD-001 created specification generation 2 and scope revision 2; 1 clause(s) stale, 3 standing; 0 phase(s) affected and 0 evidence item(s) preserved; approved as editorial, so the evidence of AVG:REQ-001 is carried and no step runs again"
     }
   ],
   "measurement": {
@@ -3320,6 +3473,150 @@
         },
         "createdAt": "2026-12-09T22:59:15.702Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "48e3de36-0e04-41ca-8272-ab6106664c6f",
+        "type": "intent-amendment-approved",
+        "subject": {
+          "kind": "story",
+          "id": "avg",
+          "branch": "avg"
+        },
+        "phaseId": "specification",
+        "generation": 2,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": "product-approvers",
+        "payload": {
+          "proposalId": "AMD-001",
+          "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+          "decision": "approve",
+          "reviewPacketSha256": null,
+          "syntheticGeneration": true,
+          "decisionSha256": "b44481af3229b9f56cc035a979045c9adcf7b933025dece7f13148cc323d5a0c"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-09T23:00:11.945Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "48e3de36-0e04-41ca-8272-ab6106664c6f",
+        "eventType": "intent-amendment-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "avg"
+          ],
+          "branch": "avg",
+          "canonicalBranch": "avg",
+          "createdAt": "2026-12-09T22:51:58.608Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 2,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "has non of (copy)",
+          "updatedAt": "2026-12-09T23:00:12.815Z",
+          "workId": "avg",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": "product-approvers",
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "e97fa82fc663923ce3ec6000d74f207d37b3e59c2bce9b45c33e1d2d9d1ef96c",
+          "lifecycleEventId": "48e3de36-0e04-41ca-8272-ab6106664c6f",
+          "lifecyclePayload": {
+            "proposalId": "AMD-001",
+            "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+            "decision": "approve",
+            "reviewPacketSha256": null,
+            "syntheticGeneration": true,
+            "decisionSha256": "b44481af3229b9f56cc035a979045c9adcf7b933025dece7f13148cc323d5a0c"
+          },
+          "templateSha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "48e3de36-0e04-41ca-8272-ab6106664c6f",
+            "type": "intent-amendment-approved",
+            "subject": {
+              "kind": "story",
+              "id": "avg",
+              "branch": "avg"
+            },
+            "phaseId": "specification",
+            "generation": 2,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": "product-approvers",
+            "payload": {
+              "proposalId": "AMD-001",
+              "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
+              "decision": "approve",
+              "reviewPacketSha256": null,
+              "syntheticGeneration": true,
+              "decisionSha256": "b44481af3229b9f56cc035a979045c9adcf7b933025dece7f13148cc323d5a0c"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-09T23:00:11.945Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/avg",
+            "parent": "0fab01599884266a2886de38b5a2ae9cd0508d95"
+          }
+        },
+        "createdAt": "2026-12-09T23:00:11.946Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3460,12 +3757,71 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:91ea88adb7dd7fc7af7b68e6607b4e01577af6488cfe2d2c5e7bf4b3a0c69633"
+    },
+    {
+      "schema": "scope-revision/v2",
+      "revision": 2,
+      "clauses": [
+        {
+          "id": "AVG:AC-001",
+          "bodySha256": "a3d046d6f2869f6b7e3ad489f0449731c005e3986cb3694b543355513e512aa0",
+          "definedIn": "specification",
+          "generation": 2
+        },
+        {
+          "id": "AVG:REQ-001",
+          "bodySha256": "3782aca3ce9aeb0f08f951f93b805225418e4aba9f7b57a9456a281d5df67649",
+          "definedIn": "specification",
+          "generation": 2
+        },
+        {
+          "id": "AVG:REQ-002",
+          "bodySha256": "7ac404d01b2f5b0b668e3255a58afef1d0236ada81d57baa1c924bf1e91eb268",
+          "definedIn": "specification",
+          "generation": 2
+        },
+        {
+          "id": "AVG:REQ-003",
+          "bodySha256": "2c33f39362f1c17e7ea9b5f9be928de2d0cdf89b76a9174025c529cb663f4e03",
+          "definedIn": "specification",
+          "generation": 2
+        }
+      ],
+      "clausesSha256": "sha256:af1d9e7a9b1fe369498358e527c7204776f2e2d0b7393f4331cee350ba0c748e",
+      "changes": {
+        "added": [],
+        "revised": [
+          "AVG:REQ-001"
+        ],
+        "removed": []
+      },
+      "origin": {
+        "kind": "intent-amendment",
+        "id": "AMD-001",
+        "phase": "specification",
+        "generation": 2
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": "sha256:91ea88adb7dd7fc7af7b68e6607b4e01577af6488cfe2d2c5e7bf4b3a0c69633",
+      "at": "2026-12-09T23:00:12.815Z",
+      "stale": [
+        {
+          "clause": "AVG:REQ-001",
+          "reason": "revised"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:ec319ecf2c00d4403aa62a86ec5501eb2e390cebc15012bcbfcd46a64df6342e"
     }
   ],
   "intentAmendments": [
     {
       "id": "AMD-001",
-      "status": "proposed",
+      "status": "approved",
       "proposedAt": "2026-12-09T22:59:15.582Z",
       "proposedBy": {
         "name": "Ashok Raj",
@@ -3483,7 +3839,54 @@
       "findingIds": [],
       "affectedClaims": 0,
       "class": "editorial",
-      "acknowledgementRequired": false
+      "acknowledgementRequired": false,
+      "approvals": {
+        "reached": 1,
+        "required": 1,
+        "missingAuthorities": []
+      },
+      "decidedAt": "2026-12-09T23:00:12.815Z",
+      "decision": {
+        "decision": "approved",
+        "at": "2026-12-09T23:00:12.815Z",
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": "product-approvers",
+        "identityAssurance": "configured-local",
+        "channel": "decisions-card",
+        "reason": "that is correctt",
+        "selfApproval": true,
+        "class": "editorial"
+      },
+      "affectedPhases": [],
+      "retainedPhases": [],
+      "scopeRevision": {
+        "revision": 2,
+        "revisionSha256": "sha256:ec319ecf2c00d4403aa62a86ec5501eb2e390cebc15012bcbfcd46a64df6342e"
+      },
+      "staleClauses": [
+        "AVG:REQ-001"
+      ],
+      "standingClauses": [
+        "AVG:AC-001",
+        "AVG:REQ-002",
+        "AVG:REQ-003"
+      ],
+      "preservedEvidence": [],
+      "acknowledgedAt": null,
+      "revalidatedPhases": [],
+      "carried": "editorial",
+      "impactCounts": {
+        "schema": "impact-counts/v1",
+        "widened": [],
+        "setAside": [],
+        "carriedEvidence": 0
+      }
     }
   ]
 }

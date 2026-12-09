@@ -3,7 +3,7 @@
   "resultType": "intent-amendment-proposal",
   "id": "AMD-001",
   "workId": "avg",
-  "status": "proposed",
+  "status": "approved",
   "proposedAt": "2026-12-09T22:59:15.582Z",
   "proposedBy": {
     "name": "Ashok Raj",
@@ -113,7 +113,83 @@
     ],
     "effective": "editorial"
   },
-  "decisions": [],
+  "decisions": [
+    {
+      "decision": "approved",
+      "at": "2026-12-09T23:00:12.815Z",
+      "actor": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "agent": null,
+      "authorityGroup": "product-approvers",
+      "identityAssurance": "configured-local",
+      "channel": "decisions-card",
+      "reason": "that is correctt",
+      "selfApproval": true,
+      "class": "editorial"
+    }
+  ],
   "proposalSha256": "b047bcd4aedffd44295d669c54dcd394241d248a65ffd2251020495019dac04c",
-  "recordPath": ".sflow-state/context/intent-amendments/AMD-001.json"
+  "recordPath": ".sflow-state/context/intent-amendments/AMD-001.json",
+  "approvals": {
+    "reached": 1,
+    "required": 1,
+    "missingAuthorities": []
+  },
+  "decidedAt": "2026-12-09T23:00:12.815Z",
+  "decision": {
+    "decision": "approved",
+    "at": "2026-12-09T23:00:12.815Z",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "agent": null,
+    "authorityGroup": "product-approvers",
+    "identityAssurance": "configured-local",
+    "channel": "decisions-card",
+    "reason": "that is correctt",
+    "selfApproval": true,
+    "class": "editorial"
+  },
+  "application": {
+    "fromSpecificationGeneration": 1,
+    "toSpecificationGeneration": 2,
+    "scopeRevision": {
+      "revision": 2,
+      "revisionSha256": "sha256:ec319ecf2c00d4403aa62a86ec5501eb2e390cebc15012bcbfcd46a64df6342e"
+    },
+    "staleClauses": [
+      "AVG:REQ-001"
+    ],
+    "standingClauses": [
+      "AVG:AC-001",
+      "AVG:REQ-002",
+      "AVG:REQ-003"
+    ],
+    "affectedPhases": [],
+    "retainedPhases": [],
+    "preservedEvidence": [],
+    "acknowledgementRequired": false,
+    "class": {
+      "floor": "editorial",
+      "rules": [
+        "wording-only"
+      ],
+      "effective": "editorial"
+    },
+    "carried": "editorial",
+    "carriedPhases": [],
+    "impactCounts": {
+      "schema": "impact-counts/v1",
+      "widened": [],
+      "setAside": [],
+      "carriedEvidence": 0
+    }
+  }
 }
