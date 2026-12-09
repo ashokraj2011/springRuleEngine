@@ -3224,7 +3224,7 @@
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
-      "generation": 1,
+      "generation": 2,
       "generatedBy": {
         "name": "Ashok Raj",
         "email": "88361104+ashokraj2011@users.noreply.github.com",
@@ -3267,6 +3267,41 @@
           },
           "generation": 1,
           "publishedAt": "2026-12-09T15:57:05.397Z"
+        },
+        {
+          "schemaVersion": 1,
+          "producer": "governed-agent",
+          "channel": "copilot-host",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "governedAgentContext": {
+            "agentId": "developer"
+          },
+          "kernelModel": {
+            "invoked": false,
+            "status": "exact",
+            "invocationIds": []
+          },
+          "externalAiUse": {
+            "value": "unknown",
+            "status": "unavailable"
+          },
+          "changeOrigins": [
+            "copilot"
+          ],
+          "source": {
+            "kind": "in-place",
+            "filename": "implementation-summary.md",
+            "mediaType": "text/markdown",
+            "sha256": "b62c65d607c3a739591b20cda20f78759626209a85138a5bc2916ecaea5bd603",
+            "bytes": 1314
+          },
+          "generation": 2,
+          "publishedAt": "2026-12-09T16:00:24.447Z"
         }
       ],
       "usage": [
@@ -3290,6 +3325,27 @@
           "completedAt": "2026-12-09T15:57:05.397Z",
           "agent": "developer",
           "generation": 1
+        },
+        {
+          "status": "unavailable",
+          "source": "copilot-otel-unavailable",
+          "provider": null,
+          "model": null,
+          "requestedModel": null,
+          "resolvedModel": null,
+          "resolvedModelAssurance": "unavailable",
+          "inputTokens": null,
+          "outputTokens": null,
+          "cachedInputTokens": null,
+          "cacheWriteInputTokens": null,
+          "totalTokens": null,
+          "providerCost": null,
+          "costStatus": "unavailable",
+          "spans": null,
+          "startedAt": "2026-12-09T16:00:24.447Z",
+          "completedAt": "2026-12-09T16:00:24.447Z",
+          "agent": "developer",
+          "generation": 2
         }
       ],
       "telemetry": [
@@ -3312,6 +3368,26 @@
             "omittedSections": 0
           },
           "captureGap": "no-metered-session"
+        },
+        {
+          "generation": 2,
+          "path": "telemetry/implementation-gen2.json",
+          "sha256": "7ff1576f97658e05f18fed58d5c56311ff593bc9e9488f24d1565ff89fd508cf",
+          "status": "pending",
+          "models": [],
+          "providerCost": null,
+          "prompt": {
+            "source": "sflow-composition",
+            "bytes": 30213,
+            "estimatedTokens": 7554,
+            "estimation": "UTF-8 bytes divided by four, rounded up",
+            "maximumBytes": 72000,
+            "maximumEstimatedTokens": 18000,
+            "budgetMode": "observe",
+            "originalBytes": 30213,
+            "omittedSections": 0
+          },
+          "captureGap": "no-metered-session"
         }
       ],
       "approvals": [],
@@ -3327,6 +3403,19 @@
           "record": {
             "path": "context/generation-publications/implementation-gen1.json",
             "sha256": "sha256:383a9cd194a26f1f7e41fb84f8b46fa6843e8ddc457cc440485220aca5fda8a1"
+          }
+        },
+        {
+          "generation": 2,
+          "publishedAt": "2026-12-09T16:00:24.447Z",
+          "changeSetDigest": "sha256:bfb689b8feaf351c075eaf74a83ea6f9efaf67eca89e3eed9d125d18e7c85547",
+          "resultDigest": "sha256:2bec55c63d86512b031e0d1ecb64c7255469d0c9503d0b8fc0db8c1bdec209a8",
+          "resultDigestVersion": 3,
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "record": {
+            "path": "context/generation-publications/implementation-gen2.json",
+            "sha256": "sha256:b4e518627dc51c3ddbf6898b769561495437432f37d311b14d384bfe6e1a17c8"
           }
         }
       ],
@@ -3349,20 +3438,20 @@
           "kind": "code",
           "status": "pending",
           "exists": true,
-          "size": 21671,
-          "sha256": "78a7c3d19d4cf8e3181b02e3a1f781c0dcf98d499dd5d175005e2cd476fd30ef",
+          "size": 21729,
+          "sha256": "2cebf4dc96e7269269a8498c8b86033e544a6eeee7f7a957a11f59260e7a58fb",
           "registeredAt": "2026-12-09T15:56:25.630Z",
-          "updatedAt": "2026-12-09T15:57:05.449Z"
+          "updatedAt": "2026-12-09T16:00:24.494Z"
         },
         {
           "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
           "kind": "code",
           "status": "pending",
           "exists": true,
-          "size": 7296,
-          "sha256": "73fb450b5a9bb9e780ac7c220d0c1002b338de49305087c311bc77d173254f78",
+          "size": 7571,
+          "sha256": "1488fcebf7f080aab7df90036a862bfaf896da598742ef39a301fd9300d769b6",
           "registeredAt": "2026-12-09T15:56:25.636Z",
-          "updatedAt": "2026-12-09T15:57:05.454Z"
+          "updatedAt": "2026-12-09T16:00:24.500Z"
         },
         {
           "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
@@ -3379,10 +3468,10 @@
           "kind": "test",
           "status": "pending",
           "exists": true,
-          "size": 9741,
-          "sha256": "760c3ceee03de9b01ea14f1091607191b23c65f90dc2d6b0abe12ec5a5591a86",
+          "size": 10473,
+          "sha256": "4898e086870dd0a9429d548dee85bcad4f0a91d03d0d17863e09708066f85a8b",
           "registeredAt": "2026-12-09T15:56:25.648Z",
-          "updatedAt": "2026-12-09T15:57:05.465Z"
+          "updatedAt": "2026-12-09T16:00:24.505Z"
         }
       ],
       "checks": [],
@@ -3390,7 +3479,7 @@
       "generationIntent": {
         "id": "d9ce0de7-845e-477b-bc25-cb09a32e1114",
         "generation": 2,
-        "status": "open",
+        "status": "consumed",
         "path": "context/generation-start/implementation-gen2.json",
         "receiptSha256": "sha256:6290ecc57982789c8bec99d6dfb56e5f38c3e6ceae551c9d57fe0bc3d5dcf0c5",
         "baseline": {
@@ -3415,7 +3504,18 @@
           "revisionSha256": "sha256:30ee2406e2f53e9114bf3d0e0c5c0236ae21960406832227477d281d9eb6103c",
           "amendment": null
         },
-        "publication": null
+        "publication": {
+          "generation": 2,
+          "changeSetDigest": "sha256:bfb689b8feaf351c075eaf74a83ea6f9efaf67eca89e3eed9d125d18e7c85547",
+          "resultDigest": "sha256:2bec55c63d86512b031e0d1ecb64c7255469d0c9503d0b8fc0db8c1bdec209a8",
+          "resultDigestVersion": 3,
+          "generationStartSha256": "sha256:6290ecc57982789c8bec99d6dfb56e5f38c3e6ceae551c9d57fe0bc3d5dcf0c5",
+          "record": {
+            "path": "context/generation-publications/implementation-gen2.json",
+            "sha256": "sha256:b4e518627dc51c3ddbf6898b769561495437432f37d311b14d384bfe6e1a17c8"
+          }
+        },
+        "consumedAt": "2026-12-09T16:00:24.447Z"
       },
       "versionOpening": {
         "operationId": "vo-012ea76f0439f8e5454831b708a2856d",
@@ -3442,9 +3542,9 @@
         "bytes": 1684
       },
       "inputContext": {
-        "generation": 1,
-        "path": "context/inputs-implementation-gen1.json",
-        "sha256": "91e63d3367bd69331e6e74bf090e46bd70ac425ab40b3ca969370068bf03595a",
+        "generation": 2,
+        "path": "context/inputs-implementation-gen2.json",
+        "sha256": "a52a8a25ae0db8277f5ed1b6de20aedcb2da2fa18e9eaf0499d0803dfe558775",
         "renderedSha256": "96c593747d78b9ee070fa297198441fd9c2f5e8db5b5617be605dd8a750e44d7",
         "mode": "enforce"
       },
@@ -3452,23 +3552,23 @@
       "publicationCommit": null,
       "deliveryEvidence": {
         "requirement": "source-and-tests",
-        "baselineCommit": "e64e44bfd05be96387ada0611c7c7e5fdf873d0e",
-        "generationIntentId": "335c3d7d-1119-4e10-b157-4b1782f5a57f",
+        "baselineCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+        "generationIntentId": "d9ce0de7-845e-477b-bc25-cb09a32e1114",
         "changeSet": {
           "schemaVersion": 1,
           "kind": "repository-change-set",
           "subject": {
             "workId": "has_non_of",
             "phase": "implementation",
-            "generation": 1,
-            "generationIntentId": "335c3d7d-1119-4e10-b157-4b1782f5a57f"
+            "generation": 2,
+            "generationIntentId": "d9ce0de7-845e-477b-bc25-cb09a32e1114"
           },
           "base": {
-            "commit": "e64e44bfd05be96387ada0611c7c7e5fdf873d0e",
-            "tree": "946f20cb330f78d9dd08e14347a4765ba04bdba5"
+            "commit": "4777d186863ef17dd925c07dff19c7c969173753",
+            "tree": "7740037c87d9cc9324bbf2b7123cc8ab14a777c2"
           },
           "target": {
-            "head": "e64e44bfd05be96387ada0611c7c7e5fdf873d0e",
+            "head": "4777d186863ef17dd925c07dff19c7c969173753",
             "includesIndex": true,
             "includesWorktree": true,
             "includesUntracked": true,
@@ -3476,37 +3576,20 @@
           },
           "entries": [
             {
-              "status": "added",
-              "similarity": null,
-              "oldPath": null,
-              "newPath": "docs/stories/has_non_of/implementation/implementation-summary.md",
-              "oldMode": "000000",
-              "newMode": "100644",
-              "oldObject": null,
-              "newObject": null,
-              "untracked": true,
-              "newContent": {
-                "kind": "regular-file",
-                "sha256": "sha256:c97652a1a60de7bc87645e31f26ecc123b0140c9fce3487449065f7bffa4d37f",
-                "bytes": 11874
-              },
-              "changeId": "sha256:ab6e01999d8da0d5af0ac8e84ffd33daeec521eb10966165ab0a1f8520fd1f36"
-            },
-            {
               "status": "modified",
               "similarity": null,
               "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
               "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
               "oldMode": "100644",
               "newMode": "100644",
-              "oldObject": "195a93329a82e933ae7d99b9f878ae1be8017462",
+              "oldObject": "9a46c7497e42f27949d4ef1a3993c9c52d6eb2b6",
               "newObject": null,
               "newContent": {
                 "kind": "regular-file",
-                "sha256": "sha256:78a7c3d19d4cf8e3181b02e3a1f781c0dcf98d499dd5d175005e2cd476fd30ef",
-                "bytes": 21671
+                "sha256": "sha256:2cebf4dc96e7269269a8498c8b86033e544a6eeee7f7a957a11f59260e7a58fb",
+                "bytes": 21729
               },
-              "changeId": "sha256:394783120795f718320fdd70955ef6e3815d1255bb8bbe08086e825b6df725b9"
+              "changeId": "sha256:7f356360073aef66b0ceca17c82213d15881df9c8a47b84b578eae432fda1ff8"
             },
             {
               "status": "modified",
@@ -3515,30 +3598,14 @@
               "newPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
               "oldMode": "100644",
               "newMode": "100644",
-              "oldObject": "62ffb9ced0ce68f907ac61de513dd13e8bc67a88",
+              "oldObject": "cfd7a5ca335c00c20f457834cdebf674f8979ba5",
               "newObject": null,
               "newContent": {
                 "kind": "regular-file",
-                "sha256": "sha256:73fb450b5a9bb9e780ac7c220d0c1002b338de49305087c311bc77d173254f78",
-                "bytes": 7296
+                "sha256": "sha256:1488fcebf7f080aab7df90036a862bfaf896da598742ef39a301fd9300d769b6",
+                "bytes": 7571
               },
-              "changeId": "sha256:dbc802f62c808bbd4bc6e623971ef1a149603fa6f7d6bae050f8575c8a0bf7cb"
-            },
-            {
-              "status": "modified",
-              "similarity": null,
-              "oldPath": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-              "newPath": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-              "oldMode": "100644",
-              "newMode": "100644",
-              "oldObject": "45385af3e00f987b65cfc2b3f3324bdee0709f76",
-              "newObject": null,
-              "newContent": {
-                "kind": "regular-file",
-                "sha256": "sha256:6f215de2c11051227fdd60f80c9561fbaaec066e87b5e293405a12ee26509591",
-                "bytes": 4122
-              },
-              "changeId": "sha256:d379a7d5f979c54ea43a5c602e542715ee7d7ac60f7636309f2a5c51c46e7dc9"
+              "changeId": "sha256:f6a35524216663505fc2b88bf6580cc43aa7e771a04ab6d779ef133397a8d203"
             },
             {
               "status": "modified",
@@ -3547,17 +3614,17 @@
               "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
               "oldMode": "100644",
               "newMode": "100644",
-              "oldObject": "645a8bd0430c841e769c0ce403d71ce72b736406",
+              "oldObject": "d24a5438a0fa607acb20c102e7b979b91cbdc9a6",
               "newObject": null,
               "newContent": {
                 "kind": "regular-file",
-                "sha256": "sha256:760c3ceee03de9b01ea14f1091607191b23c65f90dc2d6b0abe12ec5a5591a86",
-                "bytes": 9741
+                "sha256": "sha256:4898e086870dd0a9429d548dee85bcad4f0a91d03d0d17863e09708066f85a8b",
+                "bytes": 10473
               },
-              "changeId": "sha256:d509fc19238aebe9a9f8873d45b0dad2ec1af0492fc3869b56e04ada06700ddf"
+              "changeId": "sha256:094815633d03ffde5561cfb527422f86bf286adc7a789bdbbd92e10e52e66875"
             }
           ],
-          "digest": "sha256:a3245d812a6ad9f3b54b259279c71f4a553b8b168e6ac544b9d3eb29deda3139"
+          "digest": "sha256:bfb689b8feaf351c075eaf74a83ea6f9efaf67eca89e3eed9d125d18e7c85547"
         },
         "changeClassification": {
           "schemaVersion": 1,
@@ -3567,12 +3634,12 @@
           ],
           "generatedRoots": [],
           "counts": {
-            "product-source": 3,
+            "product-source": 2,
             "test-source": 1
           },
           "entries": [
             {
-              "changeId": "sha256:394783120795f718320fdd70955ef6e3815d1255bb8bbe08086e825b6df725b9",
+              "changeId": "sha256:7f356360073aef66b0ceca17c82213d15881df9c8a47b84b578eae432fda1ff8",
               "status": "modified",
               "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
               "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
@@ -3582,7 +3649,7 @@
               "inference": "path-policy"
             },
             {
-              "changeId": "sha256:dbc802f62c808bbd4bc6e623971ef1a149603fa6f7d6bae050f8575c8a0bf7cb",
+              "changeId": "sha256:f6a35524216663505fc2b88bf6580cc43aa7e771a04ab6d779ef133397a8d203",
               "status": "modified",
               "oldPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
               "newPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
@@ -3592,17 +3659,7 @@
               "inference": "path-policy"
             },
             {
-              "changeId": "sha256:d379a7d5f979c54ea43a5c602e542715ee7d7ac60f7636309f2a5c51c46e7dc9",
-              "status": "modified",
-              "oldPath": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-              "newPath": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-              "role": "product-source",
-              "generated": false,
-              "likelyOrigin": "authorship-declared",
-              "inference": "path-policy"
-            },
-            {
-              "changeId": "sha256:d509fc19238aebe9a9f8873d45b0dad2ec1af0492fc3869b56e04ada06700ddf",
+              "changeId": "sha256:094815633d03ffde5561cfb527422f86bf286adc7a789bdbbd92e10e52e66875",
               "status": "modified",
               "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
               "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
@@ -3619,16 +3676,16 @@
             "kind": "source",
             "fileKind": "regular-file",
             "exists": true,
-            "size": 21671,
-            "sha256": "78a7c3d19d4cf8e3181b02e3a1f781c0dcf98d499dd5d175005e2cd476fd30ef"
+            "size": 21729,
+            "sha256": "2cebf4dc96e7269269a8498c8b86033e544a6eeee7f7a957a11f59260e7a58fb"
           },
           {
             "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
             "kind": "source",
             "fileKind": "regular-file",
             "exists": true,
-            "size": 7296,
-            "sha256": "73fb450b5a9bb9e780ac7c220d0c1002b338de49305087c311bc77d173254f78"
+            "size": 7571,
+            "sha256": "1488fcebf7f080aab7df90036a862bfaf896da598742ef39a301fd9300d769b6"
           },
           {
             "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
@@ -3643,8 +3700,8 @@
             "kind": "test",
             "fileKind": "regular-file",
             "exists": true,
-            "size": 9741,
-            "sha256": "760c3ceee03de9b01ea14f1091607191b23c65f90dc2d6b0abe12ec5a5591a86"
+            "size": 10473,
+            "sha256": "4898e086870dd0a9429d548dee85bcad4f0a91d03d0d17863e09708066f85a8b"
           }
         ],
         "sourcePaths": [
@@ -3716,7 +3773,7 @@
                 "signature": "()void"
               },
               "logicalTestId": "sha256:0c343a3d47f73fc7f39a77e023b466ff2f4ca0830a3261c30470de6baa6955a1",
-              "declarationSha256": "sha256:b69ff9c23205efe873bc0b8b6fb326e53b27176c0fb1188cda5c7d327c6442e1",
+              "declarationSha256": "sha256:f4a53c5349a3c979e6f194b5babcd111b8a38f362ae56712666369cf5300f4a7",
               "supportSha256": null,
               "assertions": {
                 "count": 0,
@@ -3754,7 +3811,7 @@
                   "iterations": 64
                 }
               },
-              "line": 139,
+              "line": 153,
               "parameters": null,
               "skipped": false,
               "exact": true,
@@ -3838,22 +3895,10 @@
                   "change": "modified",
                   "hunks": [
                     {
-                      "beforeStart": 273,
-                      "beforeLines": 0,
-                      "afterStart": 274,
+                      "beforeStart": 367,
+                      "beforeLines": 1,
+                      "afterStart": 367,
                       "afterLines": 1
-                    },
-                    {
-                      "beforeStart": 332,
-                      "beforeLines": 0,
-                      "afterStart": 334,
-                      "afterLines": 1
-                    },
-                    {
-                      "beforeStart": 350,
-                      "beforeLines": 0,
-                      "afterStart": 353,
-                      "afterLines": 23
                     }
                   ],
                   "symbols": [
@@ -3870,37 +3915,23 @@
                   "change": "modified",
                   "hunks": [
                     {
-                      "beforeStart": 152,
-                      "beforeLines": 1,
-                      "afterStart": 152,
+                      "beforeStart": 13,
+                      "beforeLines": 0,
+                      "afterStart": 14,
                       "afterLines": 1
+                    },
+                    {
+                      "beforeStart": 154,
+                      "beforeLines": 0,
+                      "afterStart": 156,
+                      "afterLines": 3
                     }
                   ],
                   "symbols": [
                     {
                       "name": "validate",
                       "kind": "method",
-                      "line": 31
-                    }
-                  ],
-                  "symbolAssurance": "heuristic"
-                },
-                {
-                  "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-                  "change": "modified",
-                  "hunks": [
-                    {
-                      "beforeStart": 24,
-                      "beforeLines": 0,
-                      "afterStart": 25,
-                      "afterLines": 1
-                    }
-                  ],
-                  "symbols": [
-                    {
-                      "name": "ComparisonOperator",
-                      "kind": "class",
-                      "line": 8
+                      "line": 32
                     }
                   ],
                   "symbolAssurance": "heuristic"
@@ -3920,22 +3951,10 @@
                   "change": "modified",
                   "hunks": [
                     {
-                      "beforeStart": 273,
-                      "beforeLines": 0,
-                      "afterStart": 274,
+                      "beforeStart": 367,
+                      "beforeLines": 1,
+                      "afterStart": 367,
                       "afterLines": 1
-                    },
-                    {
-                      "beforeStart": 332,
-                      "beforeLines": 0,
-                      "afterStart": 334,
-                      "afterLines": 1
-                    },
-                    {
-                      "beforeStart": 350,
-                      "beforeLines": 0,
-                      "afterStart": 353,
-                      "afterLines": 23
                     }
                   ],
                   "symbols": [
@@ -3943,26 +3962,6 @@
                       "name": "evaluateBatch",
                       "kind": "method",
                       "line": 88
-                    }
-                  ],
-                  "symbolAssurance": "heuristic"
-                },
-                {
-                  "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-                  "change": "modified",
-                  "hunks": [
-                    {
-                      "beforeStart": 24,
-                      "beforeLines": 0,
-                      "afterStart": 25,
-                      "afterLines": 1
-                    }
-                  ],
-                  "symbols": [
-                    {
-                      "name": "ComparisonOperator",
-                      "kind": "class",
-                      "line": 8
                     }
                   ],
                   "symbolAssurance": "heuristic"
@@ -3982,22 +3981,10 @@
                   "change": "modified",
                   "hunks": [
                     {
-                      "beforeStart": 273,
-                      "beforeLines": 0,
-                      "afterStart": 274,
+                      "beforeStart": 367,
+                      "beforeLines": 1,
+                      "afterStart": 367,
                       "afterLines": 1
-                    },
-                    {
-                      "beforeStart": 332,
-                      "beforeLines": 0,
-                      "afterStart": 334,
-                      "afterLines": 1
-                    },
-                    {
-                      "beforeStart": 350,
-                      "beforeLines": 0,
-                      "afterStart": 353,
-                      "afterLines": 23
                     }
                   ],
                   "symbols": [
@@ -4014,17 +4001,23 @@
                   "change": "modified",
                   "hunks": [
                     {
-                      "beforeStart": 152,
-                      "beforeLines": 1,
-                      "afterStart": 152,
+                      "beforeStart": 13,
+                      "beforeLines": 0,
+                      "afterStart": 14,
                       "afterLines": 1
+                    },
+                    {
+                      "beforeStart": 154,
+                      "beforeLines": 0,
+                      "afterStart": 156,
+                      "afterLines": 3
                     }
                   ],
                   "symbols": [
                     {
                       "name": "validate",
                       "kind": "method",
-                      "line": 31
+                      "line": 32
                     }
                   ],
                   "symbolAssurance": "heuristic"
@@ -4032,7 +4025,7 @@
               ]
             }
           ],
-          "bindingsSha256": "sha256:251efc6bc9ad74e00d70df7d997dae7d447ef46683d3bf3efaf7ac9a919cbfd8"
+          "bindingsSha256": "sha256:b441fb22ae0da24d629e8e03acd79ed10ff0f94f84f08330cb71babaa3413c63"
         },
         "assertionCheck": {
           "mode": "warn",
@@ -4041,34 +4034,48 @@
           "summary": {
             "inspectedTests": 1,
             "inadequateTests": 0,
-            "edgeCases": 2,
-            "uncoveredEdgeCases": 2
+            "edgeCases": 4,
+            "uncoveredEdgeCases": 4
           },
           "inadequate": [],
           "uncovered": [
             {
               "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
-              "line": 274,
+              "line": 367,
               "symbol": "evaluateBatch",
-              "category": "branch-divergence",
-              "requiredSignal": "branch"
+              "category": "error-path",
+              "requiredSignal": "negative"
             },
             {
-              "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
-              "line": 152,
-              "symbol": "validate",
-              "category": "branch-divergence",
-              "requiredSignal": "branch"
+              "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
+              "line": 60,
+              "symbol": "fromValue",
+              "category": "nullability-guard",
+              "requiredSignal": "nullability"
+            },
+            {
+              "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
+              "line": 61,
+              "symbol": "fromValue",
+              "category": "nullability-guard",
+              "requiredSignal": "nullability"
+            },
+            {
+              "path": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
+              "line": 69,
+              "symbol": "fromValue",
+              "category": "error-path",
+              "requiredSignal": "negative"
             }
           ],
-          "words": "Assertion check: 2 changed edge cases have no matching test (branch-divergence in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:274; branch-divergence in validate at src/main/java/com/ruleengine/engine/RuleValidator.java:152). It warns and refuses nothing."
+          "words": "Assertion check: 4 changed edge cases have no matching test (error-path in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:367; nullability-guard in fromValue at src/main/java/com/ruleengine/model/ComparisonOperator.java:60; nullability-guard in fromValue at src/main/java/com/ruleengine/model/ComparisonOperator.java:61; and 1 more). It warns and refuses nothing."
         },
         "preflightAttempts": [
           {
             "commandId": ".-maven-tests",
-            "attemptId": "TA-0bd2b982f11e4061f719",
-            "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-0bd2b982f11e4061f719.json",
-            "receiptSha256": "82f762040525d02bbf7b17ce4658bba1412fd6dce20fbd0258df771778c92bf4",
+            "attemptId": "TA-722a7e9776c6fcdb52ac",
+            "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-722a7e9776c6fcdb52ac.json",
+            "receiptSha256": "874f141e029dd708ee09e3f8de443a2491a00f7890eb64e8d58e1afa15f43f53",
             "status": "passed",
             "affectedRoots": [
               "."
@@ -4131,13 +4138,13 @@
           "verdict": "all-caught",
           "proofPolicyVersion": 1,
           "stage": "publish",
-          "inputBinding": "e881229f7673a5705fcabc19dc9b0a73af20882798550a83b33182c21c5854f7",
+          "inputBinding": "a33bfc1731ca6b7dfbbb92f44a4477324859b05f5bbaae0eccc0999d9bfe3d2f",
           "baselineCommands": [
             {
               "commandId": ".-maven-tests",
               "workingDirectory": ".",
               "outcome": "passed",
-              "durationMs": 4686,
+              "durationMs": 4401,
               "executedTests": 8
             }
           ],
@@ -4146,11 +4153,11 @@
           "timedOut": 0,
           "inconclusive": 1,
           "isolated": true,
-          "totalMutants": 8,
-          "validMutants": 7,
+          "totalMutants": 5,
+          "validMutants": 4,
           "compileErrors": 1,
-          "killed": 7,
-          "killedByTests": 7,
+          "killed": 4,
+          "killedByTests": 4,
           "killedByHoldout": 0,
           "survived": 0,
           "dismissed": 0,
@@ -4164,7 +4171,7 @@
             "highestTier": "tier-3-high",
             "tierCounts": {
               "tier-3-high": 1,
-              "tier-2-standard": 2,
+              "tier-2-standard": 1,
               "tier-1-low": 0
             },
             "wouldEnforceBlock": true,
@@ -4220,23 +4227,6 @@
                   "minPropertyIterations": 50,
                   "holdoutRecommended": false
                 }
-              },
-              {
-                "file": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-                "stack": "java",
-                "tier": "tier-2-standard",
-                "label": "Standard logic",
-                "reasons": [
-                  "Application business logic"
-                ],
-                "recommended": {
-                  "label": "Standard logic",
-                  "recommendedMode": "warn",
-                  "maxMutants": 10,
-                  "minimumKillRate": 70,
-                  "minPropertyIterations": 50,
-                  "holdoutRecommended": false
-                }
               }
             ]
           },
@@ -4244,19 +4234,19 @@
           "caughtMutants": [
             {
               "id": "M-002",
-              "file": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-              "line": 25,
-              "method": "<top-level>",
-              "operator": "boolean-literal",
-              "description": "Flip boolean 'true' to 'false'",
+              "file": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+              "line": 156,
+              "method": "validateLiteralValue",
+              "operator": "equality-inversion",
+              "description": "Invert equality '==' to '!='",
               "outcome": "killed-by-tests",
-              "caughtBy": "RuleEngineApiTest.hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs",
+              "caughtBy": "RuleEngineApiTest.hasNoneOfHandlesEmptyAndInvalidExpectedLists",
               "commands": [
                 {
                   "commandId": ".-maven-tests",
                   "workingDirectory": ".",
                   "outcome": "assertion-failed",
-                  "durationMs": 3619,
+                  "durationMs": 4403,
                   "executedTests": 8,
                   "reach": "unknown"
                 }
@@ -4270,13 +4260,13 @@
               "operator": "logical-operator",
               "description": "Flip logical operator '||' to '&&'",
               "outcome": "killed-by-tests",
-              "caughtBy": "RuleEngineApiTest.hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs",
+              "caughtBy": "RuleEngineApiTest.hasNoneOfHandlesEmptyAndInvalidExpectedLists",
               "commands": [
                 {
                   "commandId": ".-maven-tests",
                   "workingDirectory": ".",
                   "outcome": "assertion-failed",
-                  "durationMs": 1452,
+                  "durationMs": 1694,
                   "executedTests": 8,
                   "reach": "unknown"
                 }
@@ -4284,19 +4274,19 @@
             },
             {
               "id": "M-004",
-              "file": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
-              "line": 367,
-              "method": "evaluateBetween",
-              "operator": "boolean-literal",
-              "description": "Flip boolean 'false' to 'true'",
+              "file": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+              "line": 157,
+              "method": "validateLiteralValue",
+              "operator": "logical-operator",
+              "description": "Flip logical operator '&&' to '||'",
               "outcome": "killed-by-tests",
-              "caughtBy": "RuleEngineApiTest.hasNoneOfHandlesEmptyAndInvalidExpectedLists",
+              "caughtBy": "RuleEngineApiTest.hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs",
               "commands": [
                 {
                   "commandId": ".-maven-tests",
                   "workingDirectory": ".",
                   "outcome": "assertion-failed",
-                  "durationMs": 3780,
+                  "durationMs": 4044,
                   "executedTests": 8,
                   "reach": "unknown"
                 }
@@ -4304,11 +4294,11 @@
             },
             {
               "id": "M-005",
-              "file": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
-              "line": 367,
-              "method": "evaluateBetween",
-              "operator": "return-value-mutation",
-              "description": "Return null instead of 'new EvalOutcome(false, \"HAS_NON_OF requires c...'",
+              "file": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+              "line": 158,
+              "method": "validateLiteralValue",
+              "operator": "statement-removal",
+              "description": "Remove Java statement 'errors.add(path + \": operator HAS_NON_OF does not accept nul'",
               "outcome": "killed-by-tests",
               "caughtBy": "RuleEngineApiTest.hasNoneOfHandlesEmptyAndInvalidExpectedLists",
               "commands": [
@@ -4316,67 +4306,7 @@
                   "commandId": ".-maven-tests",
                   "workingDirectory": ".",
                   "outcome": "assertion-failed",
-                  "durationMs": 3484,
-                  "executedTests": 8,
-                  "reach": "unknown"
-                }
-              ]
-            },
-            {
-              "id": "M-006",
-              "file": "src/main/java/com/ruleengine/engine/RuleValidator.java",
-              "line": 153,
-              "method": "validateLiteralValue",
-              "operator": "guard-negation",
-              "description": "[nearby] Negate Java guard 'if (!(value instanceof Collection<?>))'",
-              "outcome": "killed-by-tests",
-              "caughtBy": "RuleEngineApiTest.matchesNestedRuleAndResolvesOutput",
-              "commands": [
-                {
-                  "commandId": ".-maven-tests",
-                  "workingDirectory": ".",
-                  "outcome": "assertion-failed",
-                  "durationMs": 3655,
-                  "executedTests": 8,
-                  "reach": "unknown"
-                }
-              ]
-            },
-            {
-              "id": "M-007",
-              "file": "src/main/java/com/ruleengine/engine/RuleValidator.java",
-              "line": 154,
-              "method": "validateLiteralValue",
-              "operator": "statement-removal",
-              "description": "[nearby] Remove Java statement 'errors.add(path + \": operator \" + op + \" requires a list/arr'",
-              "outcome": "killed-by-tests",
-              "caughtBy": "RuleEngineApiTest.hasNoneOfHandlesEmptyAndInvalidExpectedLists",
-              "commands": [
-                {
-                  "commandId": ".-maven-tests",
-                  "workingDirectory": ".",
-                  "outcome": "assertion-failed",
-                  "durationMs": 3996,
-                  "executedTests": 8,
-                  "reach": "unknown"
-                }
-              ]
-            },
-            {
-              "id": "M-008",
-              "file": "src/main/java/com/ruleengine/engine/RuleValidator.java",
-              "line": 149,
-              "method": "validateLiteralValue",
-              "operator": "statement-removal",
-              "description": "[nearby] Remove Java statement 'errors.add(path + \": BETWEEN bounds must not be null\");'",
-              "outcome": "killed-by-tests",
-              "caughtBy": "RuleEngineApiTest.invalidRuleReturns400",
-              "commands": [
-                {
-                  "commandId": ".-maven-tests",
-                  "workingDirectory": ".",
-                  "outcome": "assertion-failed",
-                  "durationMs": 4477,
+                  "durationMs": 4327,
                   "executedTests": 8,
                   "reach": "unknown"
                 }
@@ -4463,7 +4393,7 @@
               "test": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
               "testName": null,
               "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-              "line": 139,
+              "line": 153,
               "challenge": {
                 "status": "can-fail"
               },
@@ -4479,7 +4409,7 @@
             {
               "test": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
               "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-              "line": 139,
+              "line": 153,
               "clauseIds": [
                 "HAS_NON_OF:AC-001"
               ],
@@ -4489,7 +4419,7 @@
             {
               "test": "hasNoneOfPreservesTheNoOverlapInvariantAcrossGeneratedValues",
               "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-              "line": 140,
+              "line": 154,
               "clauseIds": [
                 "HAS_NON_OF:AC-001",
                 "HAS_NON_OF:REQ-002"
@@ -4502,7 +4432,7 @@
           "counterexamples": [],
           "words": "1/3 planned properties verified. Review No candidate occurrence (uncovered), Empty and invalid contracts (uncovered).",
           "proofPolicyVersion": 2,
-          "inputBinding": "5bccaa3cd86d13db1995887116c55d4e19da5408c300749d08f909e1985c65d3",
+          "inputBinding": "541ba08c35dbb62182d96deb5b62c9ee2454cd5da33f5b689959e7d6b8db8f2d",
           "differentialCheck": {
             "status": "skipped",
             "reason": "language-limit",
@@ -4514,6 +4444,17 @@
               "before and after not compared for Java (SFlow's limit)"
             ]
           },
+          "registryRegressions": [
+            {
+              "kind": "property-weakened",
+              "key": "obs:f2471f27b669d6bc",
+              "test": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "priorIterations": 200,
+              "currentIterations": 64,
+              "message": "Existing property \"src/test/java/com/ruleengine/RuleEngineApiTest.java\" (src/test/java/com/ruleengine/RuleEngineApiTest.java) was weakened from 200 to 64 runs — weakening requires a decision."
+            }
+          ],
           "inputsNotCounted": [
             "inputs not counted for Java (SFlow's limit)"
           ],
@@ -4523,28 +4464,6 @@
             "reason": "asdasdsad adsaadsa adas asdsa"
           }
         },
-        "repairHistory": [
-          {
-            "round": 1,
-            "check": "property",
-            "clauseIds": [
-              "HAS_NON_OF:AC-001"
-            ],
-            "summary": "HAS_NON_OF:AC-001: its planned property was not proven.",
-            "seenAt": "2026-12-09T15:46:24.446Z",
-            "passesNow": true
-          },
-          {
-            "round": 4,
-            "check": "property",
-            "clauseIds": [
-              "HAS_NON_OF:AC-001"
-            ],
-            "summary": "HAS_NON_OF:AC-001: its planned property was not proven.",
-            "seenAt": "2026-12-09T15:49:18.961Z",
-            "passesNow": true
-          }
-        ],
         "advisoryFindings": [
           {
             "code": "draft.test-gap.weak-assertions",
@@ -4576,40 +4495,40 @@
             "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
           }
         ],
-        "generation": 1,
-        "receiptPath": "context/code-delivery/implementation-gen1.json",
-        "changeSetPath": "context/code-delivery/implementation-gen1-changes.json",
-        "sourceTreeSha256": "sha256:8a37f66be0c684a22af573bb4720996883d475c5883b4708a2a7694fe18d7dd0",
+        "generation": 2,
+        "receiptPath": "context/code-delivery/implementation-gen2.json",
+        "changeSetPath": "context/code-delivery/implementation-gen2-changes.json",
+        "sourceTreeSha256": "sha256:4215e29e3421c2e7a6c8047c32375af1cbd2870a4170e7ec6eb83a7b0067f8e9",
         "status": "pending-tests",
-        "capturedAt": "2026-12-09T15:57:05.397Z",
+        "capturedAt": "2026-12-09T16:00:24.447Z",
         "validation": null
       },
-      "sourceCommit": "e64e44bfd05be96387ada0611c7c7e5fdf873d0e",
+      "sourceCommit": "4777d186863ef17dd925c07dff19c7c969173753",
       "sidecars": [
         {
-          "path": "context/sidecars/implementation-gen1-docs-stories-has_non_of-implementation-implementation-summary.md.json",
+          "path": "context/sidecars/implementation-gen2-docs-stories-has_non_of-implementation-implementation-summary.md.json",
           "artifact": "docs/stories/has_non_of/implementation/implementation-summary.md",
-          "integritySha256": "a6844cf6cefe9afef12cef891907de30b848dd56e6aed898a6159ce8464d1304"
+          "integritySha256": "2f64ef77373df673fcaa8468d77a4eaaa9c5f926aa4e6667100470a649c2b44e"
         },
         {
-          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-engine-RuleEvaluator.java.json",
+          "path": "context/sidecars/implementation-gen2-src-main-java-com-ruleengine-engine-RuleEvaluator.java.json",
           "artifact": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
-          "integritySha256": "d04ee97b7fdbde175133d11311bbb38b9932c18a227427fe0f3c34e5846e4ecf"
+          "integritySha256": "c6c46f1239fc7e6c638c901835f17c21e314812f41e5c27b1f08772fe7c6bd4e"
         },
         {
-          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-engine-RuleValidator.java.json",
+          "path": "context/sidecars/implementation-gen2-src-main-java-com-ruleengine-engine-RuleValidator.java.json",
           "artifact": "src/main/java/com/ruleengine/engine/RuleValidator.java",
-          "integritySha256": "f157706d5c2c4246e9711d66ba6c4d96c5594c228c530e67743e7c0b74938687"
+          "integritySha256": "2df88f243f53e4b4dbb7185a5b364027f1928e7e7d009783a6fb53549a74e831"
         },
         {
-          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-model-ComparisonOperator.java.json",
+          "path": "context/sidecars/implementation-gen2-src-main-java-com-ruleengine-model-ComparisonOperator.java.json",
           "artifact": "src/main/java/com/ruleengine/model/ComparisonOperator.java",
-          "integritySha256": "3905b07b53b7f50ed82d96d8f8c9ac48010bae713d48d22f2c99ac0a394cf772"
+          "integritySha256": "e21c2e7b1bcef81c4e7d8335a8201cd4294d99d73b13a6b127c1422ff4ba086b"
         },
         {
-          "path": "context/sidecars/implementation-gen1-src-test-java-com-ruleengine-RuleEngineApiTest.java.json",
+          "path": "context/sidecars/implementation-gen2-src-test-java-com-ruleengine-RuleEngineApiTest.java.json",
           "artifact": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-          "integritySha256": "4bf05383b2697c2a116066cd5c9d87a87203e285bb92f6e44a38f54aa630db0a"
+          "integritySha256": "66ead4f225c9b9fb32017bf105d93af9ddc450772070b746b63c0770dd7af75f"
         }
       ],
       "agentBriefs": [
@@ -4634,6 +4553,28 @@
           "sourceBytes": 10571,
           "renderedSha256": "a51ddff2005e14cad029b2faaf6637eb3fc20d867f34417731ddf8bab71de3e0",
           "integritySha256": "164f5746637dc7431f2d26bcc25c9ea20d25037cf7fb44655858b228fd467bf7"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "convergence",
+          "status": "ready",
+          "path": "context/briefs/implementation-gen2-for-convergence.json",
+          "renderedPath": "context/briefs/implementation-gen2-for-convergence.md",
+          "sourceSha256": "bd8ecf7f51c0ee0a3b0efe500cdc400b23b2827f8d8a55b731ac52c601efe07d",
+          "sourceBytes": 10571,
+          "renderedSha256": "fddd44e158f62d33488951d2368b7075004b88a41a98b627422e20593b08c7de",
+          "integritySha256": "52a6c32faeb4d655d986c8317a251d8ea78bb98ecd336de07788f6f3728b9e79"
+        },
+        {
+          "generation": 2,
+          "consumerPhase": "verification",
+          "status": "ready",
+          "path": "context/briefs/implementation-gen2-for-verification.json",
+          "renderedPath": "context/briefs/implementation-gen2-for-verification.md",
+          "sourceSha256": "bd8ecf7f51c0ee0a3b0efe500cdc400b23b2827f8d8a55b731ac52c601efe07d",
+          "sourceBytes": 10571,
+          "renderedSha256": "c079a8eba08a1a135cee993e5304368bcf347f02b501ed5f79c4883eb084bd77",
+          "integritySha256": "92f0aff06e5ea4bdada66ced5e11eaf84ae4187da6fe3ef75c8319969ed4449a"
         }
       ],
       "dependencyRecords": [
@@ -4641,6 +4582,11 @@
           "generation": 1,
           "path": "context/dependencies/implementation-gen1.json",
           "recordSha256": "sha256:3b8697a81e1e9949b7a3d2db00ba5b4bae94c9eb06e96cb6614478be359bc66c"
+        },
+        {
+          "generation": 2,
+          "path": "context/dependencies/implementation-gen2.json",
+          "recordSha256": "sha256:ada9d751d2942a8bc3d5303f731cb826b7d3a957d0d79d9ff9893ee5927ca09e"
         }
       ]
     },
@@ -5017,9 +4963,9 @@
   "usage": {
     "mode": "exact-or-unavailable",
     "totalTokens": 0,
-    "records": 3,
+    "records": 4,
     "exactRecords": 0,
-    "unavailableRecords": 3,
+    "unavailableRecords": 4,
     "byPhase": {
       "specification": {
         "records": 1,
@@ -5034,9 +4980,9 @@
         "totalTokens": 0
       },
       "implementation": {
-        "records": 1,
+        "records": 2,
         "exactRecords": 0,
-        "unavailableRecords": 1,
+        "unavailableRecords": 2,
         "totalTokens": 0
       }
     },
@@ -5054,25 +5000,25 @@
         "totalTokens": 0
       },
       "developer": {
-        "records": 1,
+        "records": 2,
         "exactRecords": 0,
-        "unavailableRecords": 1,
+        "unavailableRecords": 2,
         "totalTokens": 0
       }
     },
     "byWorkType": {
       "spec-driven-standard": {
-        "records": 3,
+        "records": 4,
         "exactRecords": 0,
-        "unavailableRecords": 3,
+        "unavailableRecords": 4,
         "totalTokens": 0
       }
     },
     "byWorkItem": {
       "has_non_of": {
-        "records": 3,
+        "records": 4,
         "exactRecords": 0,
-        "unavailableRecords": 3,
+        "unavailableRecords": 4,
         "totalTokens": 0
       }
     }
@@ -5235,6 +5181,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 2 opened (review-corrections) settled for the person (STL-001; only the reviewer had seen version 1)"
+    },
+    {
+      "at": "2026-12-09T16:00:24.541Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "phase_generated",
+      "phase": "implementation",
+      "detail": "generation 2"
     }
   ],
   "measurement": {
@@ -6941,6 +6895,159 @@
         },
         "createdAt": "2026-12-09T15:58:52.887Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "da798933-d7c5-43bd-af7c-a871bed5671c",
+        "type": "artifact-generated",
+        "subject": {
+          "kind": "story",
+          "id": "has_non_of",
+          "branch": "has_non_of"
+        },
+        "phaseId": "implementation",
+        "generation": 2,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "generationIntentId": "d9ce0de7-845e-477b-bc25-cb09a32e1114",
+          "generationStartPath": "context/generation-start/implementation-gen2.json",
+          "generationStartSha256": "sha256:6290ecc57982789c8bec99d6dfb56e5f38c3e6ceae551c9d57fe0bc3d5dcf0c5",
+          "baselineCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+          "baselineTree": "7740037c87d9cc9324bbf2b7123cc8ab14a777c2",
+          "initialChangeSetDigest": "sha256:6933666b4d63264e6feb62b057d4a7556a4b276adf1c9f5e5204785ed95aac66",
+          "previousGenerationCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-09T15:59:50.671Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "da798933-d7c5-43bd-af7c-a871bed5671c",
+        "eventType": "artifact-generated",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "has_non_of"
+          ],
+          "branch": "has_non_of",
+          "canonicalBranch": "has_non_of",
+          "createdAt": "2026-12-09T15:28:57.640Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 2,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 6,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 2
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "has non of",
+          "updatedAt": "2026-12-09T16:00:24.541Z",
+          "workId": "has_non_of",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "0a48bf67975c901e8693502be8f2bf293e196e5874636625fab2104a7a9ea95a",
+          "lifecycleEventId": "da798933-d7c5-43bd-af7c-a871bed5671c",
+          "lifecyclePayload": {
+            "baselineCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+            "baselineTree": "7740037c87d9cc9324bbf2b7123cc8ab14a777c2",
+            "decision": null,
+            "generationIntentId": "d9ce0de7-845e-477b-bc25-cb09a32e1114",
+            "generationStartPath": "context/generation-start/implementation-gen2.json",
+            "generationStartSha256": "sha256:6290ecc57982789c8bec99d6dfb56e5f38c3e6ceae551c9d57fe0bc3d5dcf0c5",
+            "initialChangeSetDigest": "sha256:6933666b4d63264e6feb62b057d4a7556a4b276adf1c9f5e5204785ed95aac66",
+            "previousGenerationCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "da798933-d7c5-43bd-af7c-a871bed5671c",
+            "type": "artifact-generated",
+            "subject": {
+              "kind": "story",
+              "id": "has_non_of",
+              "branch": "has_non_of"
+            },
+            "phaseId": "implementation",
+            "generation": 2,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "generationIntentId": "d9ce0de7-845e-477b-bc25-cb09a32e1114",
+              "generationStartPath": "context/generation-start/implementation-gen2.json",
+              "generationStartSha256": "sha256:6290ecc57982789c8bec99d6dfb56e5f38c3e6ceae551c9d57fe0bc3d5dcf0c5",
+              "baselineCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+              "baselineTree": "7740037c87d9cc9324bbf2b7123cc8ab14a777c2",
+              "initialChangeSetDigest": "sha256:6933666b4d63264e6feb62b057d4a7556a4b276adf1c9f5e5204785ed95aac66",
+              "previousGenerationCommit": "4777d186863ef17dd925c07dff19c7c969173753",
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-09T15:59:50.671Z"
+          },
+          "storyState": {
+            "ref": "refs/singularity/state/has_non_of",
+            "parent": "0af7a6697b784575d881c7e947bc878e23d2e41c"
+          }
+        },
+        "createdAt": "2026-12-09T15:59:50.671Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -7154,6 +7261,49 @@
       ],
       "blockedCode": null,
       "recordSha256": "1a0578c42084898adca2454e8be58c0ee68d7aa444dd9b68356ebb10ae3bc71e"
+    },
+    "WT-0eb42f9b868a91cf2bfb6eeb11373ecec6400190bba6bdeb53146586e05902ec": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "has_non_of",
+      "phaseId": "implementation",
+      "generation": 2,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "99296c7b3ee42f855b8b004ed320f5a6f0fec8014cc33365db2d2c7ecf63af03",
+      "id": "WT-0eb42f9b868a91cf2bfb6eeb11373ecec6400190bba6bdeb53146586e05902ec",
+      "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+      "revision": 7,
+      "state": "complete",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "validation",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "3f8a6f99a257ce0616e8db98cf0217762d95678789c3cd254600b3c88a6f5b7c"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1"
+        },
+        {
+          "kind": "prepared",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "96c593747d78b9ee070fa297198441fd9c2f5e8db5b5617be605dd8a750e44d7"
+        },
+        {
+          "kind": "publication",
+          "inputSha256": "25dfbb9793bf39654a2ba29ffbfcdd7d3f5403b6d8b9c6570bcc6771ff8f16b1",
+          "fingerprint": "71b6351a887070cc6085cb41d1460bf39e034755bc4e2ef097703b9d8d7883ee"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "01d023b29102036c8dcadfce71c315edea30d66d22b6f95bc1241fb10eb62259"
     }
   },
   "scopeRevisions": [

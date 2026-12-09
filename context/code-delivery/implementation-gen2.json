@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "has_non_of",
+  "phase": "implementation",
+  "generation": 2,
+  "generationIntentId": "d9ce0de7-845e-477b-bc25-cb09a32e1114",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen2-changes.json",
+    "digest": "sha256:bfb689b8feaf351c075eaf74a83ea6f9efaf67eca89e3eed9d125d18e7c85547",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "src/main/java/com/ruleengine/model/ComparisonOperator.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 2,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:7f356360073aef66b0ceca17c82213d15881df9c8a47b84b578eae432fda1ff8",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:f6a35524216663505fc2b88bf6580cc43aa7e771a04ab6d779ef133397a8d203",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:094815633d03ffde5561cfb527422f86bf286adc7a789bdbbd92e10e52e66875",
+        "status": "modified",
+        "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "HAS_NON_OF:AC-001"
+    ],
+    "bound": [
+      "HAS_NON_OF:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "hasNoneOfMatchesOnlyWhenNoCollectionValueOccurs",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:258f9506a74e91bc551cb6b279f8c14ea6c9e75b98b7e212359c1e5a18fb63b1",
+        "declarationSha256": "sha256:039fe900520040638c5ed91bd611129ec0942ead821d2821c9b2d25e995fa377",
+        "supportSha256": null,
+        "assertions": {
+          "count": 0,
+          "tautological": 0,
+          "adequacy": "missing"
+        },
+        "line": 78,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "hasNoneOfHandlesEmptyAndInvalidExpectedLists",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:0c343a3d47f73fc7f39a77e023b466ff2f4ca0830a3261c30470de6baa6955a1",
+        "declarationSha256": "sha256:f4a53c5349a3c979e6f194b5babcd111b8a38f362ae56712666369cf5300f4a7",
+        "supportSha256": null,
+        "assertions": {
+          "count": 0,
+          "tautological": 0,
+          "adequacy": "missing"
+        },
+        "line": 99,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "hasNoneOfPreservesTheNoOverlapInvariantAcrossGeneratedValues",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:319624359edbd99b07462cad4e6b5fd0ee2bb4f8f6d9d5b3440e0a6bda8f60d7",
+        "declarationSha256": "sha256:24e0d275ad980bab59f92635e11a7770fdd1b6a79b7ac0286cddabfd9d834c40",
+        "supportSha256": null,
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "adequacy": "adequate",
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 64
+          }
+        },
+        "line": 153,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "src/main/java/com/ruleengine/model/ComparisonOperator.java"
+        ]
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/model/ComparisonOperator.java"
+        ]
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/engine/RuleValidator.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 357,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 353,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 355,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "HAS_NON_OF:AC-001",
+        "explanation": {
+          "text": "API-backed tests cover overlap, empty lists, duplicates, ordering, and invalid expected values.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 357
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 367,
+                "beforeLines": 1,
+                "afterStart": 367,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 88
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 154,
+                "beforeLines": 0,
+                "afterStart": 156,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-001",
+        "explanation": {
+          "text": "Checks every actual collection value against the expected list and returns true only when none match.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 353
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 367,
+                "beforeLines": 1,
+                "afterStart": 367,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 88
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "HAS_NON_OF:REQ-002",
+        "explanation": {
+          "text": "Preserves comparator equality and makes empty collections true while rejecting non-collection operands defensively.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 355
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 367,
+                "beforeLines": 1,
+                "afterStart": 367,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 88
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 154,
+                "beforeLines": 0,
+                "afterStart": 156,
+                "afterLines": 3
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:b441fb22ae0da24d629e8e03acd79ed10ff0f94f84f08330cb71babaa3413c63"
+  },
+  "advisoryFindings": [
+    {
+      "code": "draft.test-gap.weak-assertions",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "HAS_NON_OF:AC-001",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 78,
+      "message": "HAS_NON_OF:AC-001: 3 tests prove it; 1 asserts; 1 property-based; 'src/test/java/com/ruleengine/RuleEngineApiTest.java', 'src/test/java/com/ruleengine/RuleEngineApiTest.java' assert nothing. Make it assert the behaviour HAS_NON_OF:AC-001 states.",
+      "why": "A test that asserts nothing, or only a literal, passes whatever the code does; the code author makes it assert the behaviour. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "HAS_NON_OF:REQ-001",
+      "message": "Property No candidate occurrence for HAS_NON_OF:REQ-001 is uncovered: Result is `true` iff no candidate is comparator-equal to any expected value..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "HAS_NON_OF:REQ-002",
+      "message": "Property Empty and invalid contracts for HAS_NON_OF:REQ-002 is uncovered: Empty candidate or expected list returns `true`; invalid expected values are rejected before evaluation..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:4215e29e3421c2e7a6c8047c32375af1cbd2870a4170e7ec6eb83a7b0067f8e9",
+    "codeTreeSha256": "sha256:92235498255bb757513d9c54ce0ef9c4941216d3b4fe3124defc1b6e7fa8e54d",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-09T16:00:24.447Z"
+}
