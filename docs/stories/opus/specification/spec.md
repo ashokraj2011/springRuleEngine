@@ -111,3 +111,12 @@ None: this Story pinned no constitution.
 - Pinned Story source: `opus` (`.sflow-state/source.json`)
 - `- Unit tests` [scope:SRI-302075ced360]
 - Human clarification, specification generation 1: radians-only input, `cos(value)` numeric result, evaluation errors for missing or non-numeric inputs, existing actor permissions, and unit tests for normal, zero, and invalid inputs.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The codebase has no general expression parser; operators are currently leaf comparisons. Please settle how cos(value) should attach to a rule expression. _(version 1)_
+  - **Answer:** A comparison operator named COS that transforms the actual field value and compares it numerically
+<!-- singularity-flow:planning-clarifications:end -->
