@@ -18,6 +18,7 @@
 
 ## Recent history
 
+- 2026-12-09T05:11:27.891Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-09T05:11:17.246Z — **work_interval_started** (implementation) by system: baseline ecfe330a0977 at 042f3ef557b1
 - 2026-12-09T05:11:17.127Z — **planning_clarifications_synced** (specification) by unknown: planning version 1 added 1 answer after the approved text of docs/stories/atfer-opt/specification/spec.md; the approved specification text and its hash (f17cf7d1545e) are unchanged.
 - 2026-12-09T05:11:17.127Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to implementation
