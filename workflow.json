@@ -2849,6 +2849,14 @@
       "event": "upstream_issue_raised",
       "phase": "planning",
       "detail": "UPI-001 against specification (AVEREAGE:REQ-004, REQ-004, AMD-001): **Approved specification summary and out-of-scope text conflict with amended `AVEREAGE:REQ-004`.** The approved generation 2 Agent brief still says “No additional interface or behavior is requested,” and its Out of scope still excludes changing rule-evaluation behavior; amended `REQ-004` now requires a central-tendency condition that resolves a list from evaluation data and compares the result. The human approved AMD-001 as a material change, so this plan follows the amended clause and recorded Planning answers. Conservative boundary: add optional condition behavior to the existing rule JSON contract and endpoint only; do not add another endpoint. Impact: downstream readers of the unchanged summary/out-of-scope text could omit the approved condition behavior. Owner: Specification producer and product approvers. No upstream issue ID has been issued for this discrepancy yet."
+    },
+    {
+      "at": "2026-12-10T04:45:15.230Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "upstream_issue_raised",
+      "phase": "planning",
+      "detail": "UPI-002 against specification (AVEREAGE:REQ-004, REQ-004, AMD-001): **UPI-001 — Approved specification summary and out-of-scope text conflict with amended `AVEREAGE:REQ-004`.** The approved generation 2 Agent brief still says “No additional interface or behavior is requested,” and its Out of scope still excludes changing rule-evaluation behavior; amended `REQ-004` now requires a central-tendency condition that resolves a list from evaluation data and compares the result. The human approved AMD-001 as a material change, so this plan follows the amended clause and recorded Planning answers. Conservative boundary: add optional condition behavior to the existing rule JSON contract and endpoint only; do not add another endpoint. Impact: downstream readers of the unchanged summary/out-of-scope text could omit the approved condition behavior. Owner: Specification producer and product approvers."
     }
   ],
   "measurement": {
@@ -3973,6 +3981,141 @@
         },
         "createdAt": "2026-12-10T04:43:40.419Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "f7e306bd-5df1-4b0f-a7b8-2d5624e50cdb",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "avereage",
+          "branch": "avereage"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-002"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-10T04:45:14.123Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "f7e306bd-5df1-4b0f-a7b8-2d5624e50cdb",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "avereage"
+          ],
+          "branch": "avereage",
+          "canonicalBranch": "avereage",
+          "createdAt": "2026-12-10T04:21:19.337Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "avereage",
+          "updatedAt": "2026-12-10T04:45:15.230Z",
+          "workId": "avereage",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "44a67b4823340f212ca87d1c47b07ede4225fb0f3eb3abb4ba4f00aff2e35cf3",
+          "lifecycleEventId": "f7e306bd-5df1-4b0f-a7b8-2d5624e50cdb",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-002"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "f7e306bd-5df1-4b0f-a7b8-2d5624e50cdb",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "avereage",
+              "branch": "avereage"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-002"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-10T04:45:14.123Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/avereage",
+            "parent": "f78208615600b0f928aedde8c6ceda78b6faf833"
+          }
+        },
+        "createdAt": "2026-12-10T04:45:14.124Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4040,15 +4183,25 @@
       "storyIdentity": "3adbe8da0a8814801e56aeac6b1aba003dadc836b8a82e41c3ba46c245e232dd",
       "id": "WT-735e67067c79c722c3db20851e760117bbf6a96b8ccfe4c473402116f836c49f",
       "inputSha256": "57955e5fcae3b94023ab84c3d0377776e2bd1ee9607f93f8b472c73e43130b09",
-      "revision": 4,
-      "state": "author-draft",
+      "revision": 7,
+      "state": "repair-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
-      "conditions": [],
-      "checkpoints": [],
+      "conditions": [
+        "58cb45226b6657ba0beaa3b4ee2447dbf405ce42c77ae50d7aa06c0b23e3a964",
+        "f1cf5480f74b8ab3fb4d9a6c7cd5be3d7f86c41269b536bbc0d71cbfcd3b2cb2",
+        "df42e571deef0f5516e239087942070283a92e25337796fd59c0575b62f11c48"
+      ],
+      "checkpoints": [
+        {
+          "kind": "validation",
+          "inputSha256": "57955e5fcae3b94023ab84c3d0377776e2bd1ee9607f93f8b472c73e43130b09",
+          "fingerprint": "df42e571deef0f5516e239087942070283a92e25337796fd59c0575b62f11c48"
+        }
+      ],
       "blockedCode": null,
-      "recordSha256": "751b0aa75742dc70eb57043d5e61400a88dbe37990b963ec1aab4b2bf41bcbb2"
+      "recordSha256": "8756a9ee9ffdfb3e8e772b8398135c784879d91d16d289baced0733ec3fab1aa"
     }
   },
   "scopeRevisions": [
@@ -4320,6 +4473,35 @@
       "authored": "human",
       "agent": "architect",
       "at": "2026-12-10T04:43:41.394Z"
+    },
+    {
+      "id": "UPI-002",
+      "phase": "specification",
+      "raisedIn": {
+        "phase": "planning",
+        "status": "in_progress",
+        "generation": 0
+      },
+      "about": "AVEREAGE:REQ-004, REQ-004, AMD-001",
+      "problem": "**UPI-001 — Approved specification summary and out-of-scope text conflict with amended `AVEREAGE:REQ-004`.** The approved generation 2 Agent brief still says “No additional interface or behavior is requested,” and its Out of scope still excludes changing rule-evaluation behavior; amended `REQ-004` now requires a central-tendency condition that resolves a list from evaluation data and compares the result. The human approved AMD-001 as a material change, so this plan follows the amended clause and recorded Planning answers. Conservative boundary: add optional condition behavior to the existing rule JSON contract and endpoint only; do not add another endpoint. Impact: downstream readers of the unchanged summary/out-of-scope text could omit the approved condition behavior. Owner: Specification producer and product approvers.",
+      "assumption": null,
+      "impact": "downstream readers of the unchanged summary/out-of-scope text could omit the approved condition behavior.",
+      "proposed": "unknown",
+      "producerGeneration": 2,
+      "producerArtifacts": [
+        {
+          "path": ".sflow-state/artifacts/specification/spec.md",
+          "sha256": "49a38bf6e30f3929a0b05a88ea60a104cc0eda8c11ec1fd1b4d8b15c46bf7eb2"
+        }
+      ],
+      "source": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "itemSha256": "bf28ae4525db568579c5e603e8738d6a23c1e96ec297fdebf5f19f28fcfae88a"
+      },
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "architect",
+      "at": "2026-12-10T04:45:15.230Z"
     }
   ]
 }
