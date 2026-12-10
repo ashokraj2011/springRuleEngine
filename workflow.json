@@ -2436,7 +2436,7 @@
           "AVEREAGE:REQ-004"
         ],
         "removed": [],
-        "acknowledgedAt": null,
+        "acknowledgedAt": "2026-12-10T04:38:48.360Z",
         "revalidatedAt": null
       },
       "scopePin": {
@@ -2579,7 +2579,7 @@
           "AVEREAGE:REQ-004"
         ],
         "removed": [],
-        "acknowledgedAt": null,
+        "acknowledgedAt": "2026-12-10T04:38:48.360Z",
         "revalidatedAt": null
       }
     },
@@ -2715,7 +2715,7 @@
           "AVEREAGE:REQ-004"
         ],
         "removed": [],
-        "acknowledgedAt": null,
+        "acknowledgedAt": "2026-12-10T04:38:48.360Z",
         "revalidatedAt": null
       }
     }
@@ -2833,6 +2833,14 @@
       "event": "intent_amendment_approved",
       "phase": "specification",
       "detail": "AMD-001 created specification generation 2 and scope revision 2; 1 clause(s) stale, 5 standing; 0 phase(s) affected and 0 evidence item(s) preserved; approved as material"
+    },
+    {
+      "at": "2026-12-10T04:38:48.360Z",
+      "actor": "ashokraj2011",
+      "agent": null,
+      "event": "intent_amendment_acknowledged",
+      "phase": "planning",
+      "detail": "AMD-001 acknowledged on the decisions card before downstream revalidation"
     }
   ],
   "measurement": {
@@ -3687,6 +3695,141 @@
         },
         "createdAt": "2026-12-10T04:38:43.239Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "bec9b5f2-53c8-44fe-bdc8-8dca9df72e20",
+        "type": "intent-amendment-acknowledged",
+        "subject": {
+          "kind": "story",
+          "id": "avereage",
+          "branch": "avereage"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "proposalId": "AMD-001",
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-10T04:38:47.442Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "bec9b5f2-53c8-44fe-bdc8-8dca9df72e20",
+        "eventType": "intent-amendment-acknowledged",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "avereage"
+          ],
+          "branch": "avereage",
+          "canonicalBranch": "avereage",
+          "createdAt": "2026-12-10T04:21:19.337Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "avereage",
+          "updatedAt": "2026-12-10T04:38:48.360Z",
+          "workId": "avereage",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "44a67b4823340f212ca87d1c47b07ede4225fb0f3eb3abb4ba4f00aff2e35cf3",
+          "lifecycleEventId": "bec9b5f2-53c8-44fe-bdc8-8dca9df72e20",
+          "lifecyclePayload": {
+            "decision": null,
+            "proposalId": "AMD-001",
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "bec9b5f2-53c8-44fe-bdc8-8dca9df72e20",
+            "type": "intent-amendment-acknowledged",
+            "subject": {
+              "kind": "story",
+              "id": "avereage",
+              "branch": "avereage"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "proposalId": "AMD-001",
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-10T04:38:47.442Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/avereage",
+            "parent": "dbca73a9eec97f48d9a8a96ece9217dcaf90c26a"
+          }
+        },
+        "createdAt": "2026-12-10T04:38:47.442Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3949,7 +4092,7 @@
       "findingIds": [],
       "affectedClaims": 0,
       "class": "material",
-      "acknowledgementRequired": true,
+      "acknowledgementRequired": false,
       "approvals": {
         "reached": 1,
         "required": 1,
@@ -3994,7 +4137,7 @@
         "AVEREAGE:REQ-005"
       ],
       "preservedEvidence": [],
-      "acknowledgedAt": null,
+      "acknowledgedAt": "2026-12-10T04:38:48.360Z",
       "revalidatedPhases": [],
       "impactCounts": {
         "schema": "impact-counts/v1",
@@ -4002,6 +4145,12 @@
         "setAside": [
           "planning"
         ]
+      },
+      "acknowledgedBy": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
       }
     }
   ]
