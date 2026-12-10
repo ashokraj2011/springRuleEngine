@@ -3,7 +3,7 @@
   "workId": "avereage",
   "workType": "spec-driven-standard",
   "phase": "specification",
-  "generation": 1,
+  "generation": 2,
   "status": "approved",
   "generatedBy": {
     "name": "Ashok Raj",
@@ -11,20 +11,18 @@
     "login": "ashokraj2011",
     "githubLookup": "resolved"
   },
-  "generatedAgent": "product-owner",
+  "generatedAgent": null,
   "authorship": {
     "schemaVersion": 1,
-    "producer": "governed-agent",
-    "channel": "copilot-host",
+    "producer": "legacy-unspecified",
+    "channel": "legacy",
     "actor": {
       "name": "Ashok Raj",
       "email": "88361104+ashokraj2011@users.noreply.github.com",
       "login": "ashokraj2011",
       "githubLookup": "resolved"
     },
-    "governedAgentContext": {
-      "agentId": "product-owner"
-    },
+    "governedAgentContext": null,
     "kernelModel": {
       "invoked": false,
       "status": "exact",
@@ -34,18 +32,16 @@
       "value": "unknown",
       "status": "unavailable"
     },
-    "changeOrigins": [
-      "copilot"
-    ],
+    "changeOrigins": [],
     "source": {
-      "kind": "in-place",
-      "filename": "spec.md",
-      "mediaType": "text/markdown",
-      "sha256": "e5d11f55802d12997e560c4c1632167464d1331b3edb753440d8a7f18c929855",
-      "bytes": 6088
+      "kind": "intent-amendment",
+      "id": "AMD-001",
+      "path": ".sflow-state/context/intent-amendments/AMD-001-proposed.md",
+      "sha256": "49a38bf6e30f3929a0b05a88ea60a104cc0eda8c11ec1fd1b4d8b15c46bf7eb2",
+      "proposalSha256": "e113f119bb8417e7ffdb92b91ba7a02326cc0746d42c442731eaa703d37dad4b"
     },
-    "generation": 1,
-    "publishedAt": "2026-12-10T04:23:32.945Z"
+    "generation": 2,
+    "publishedAt": "2026-12-10T04:38:44.191Z"
   },
   "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
   "generationCommit": "4b49df653238531e107767b07b45ba209ebfcc65",
@@ -64,21 +60,7 @@
     "approved": null
   },
   "remoteAgent": null,
-  "clarification": {
-    "generation": 1,
-    "path": "context/clarifications-specification-gen1.json",
-    "sha256": "07c887416b394e6731786683acfec7c880c982fba6786385a553863d89b7d76e",
-    "promptSha256": "5acf8f7e5592cea55a7c5f5affac1c8f0a0021a53b2215006b5d51cfb4af80b8",
-    "responses": 4,
-    "markers": [],
-    "recordedAt": "2026-12-10T04:22:43.238Z",
-    "recordedBy": {
-      "name": "Ashok Raj",
-      "email": "88361104+ashokraj2011@users.noreply.github.com",
-      "login": null,
-      "githubLookup": "not-checked"
-    }
-  },
+  "clarification": null,
   "telemetry": [
     {
       "generation": 1,
@@ -126,7 +108,43 @@
     }
   ],
   "sequenceOverrides": [],
-  "approvals": [],
-  "selfApproval": false,
+  "approvals": [
+    {
+      "decision": "approved",
+      "at": "2026-12-10T04:38:44.191Z",
+      "actor": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "agent": null,
+      "authorityGroup": "product-approvers",
+      "identityAssurance": "configured-local",
+      "channel": "decisions-card",
+      "reason": null,
+      "selfApproval": true,
+      "class": "material",
+      "raise": {
+        "from": "editorial",
+        "to": "material"
+      },
+      "phase": "specification",
+      "generation": 2,
+      "intentAmendmentId": "AMD-001",
+      "changedClauses": [
+        "AVEREAGE:REQ-004"
+      ],
+      "artifactSha256": [
+        {
+          "path": ".sflow-state/artifacts/specification/spec.md",
+          "sha256": "49a38bf6e30f3929a0b05a88ea60a104cc0eda8c11ec1fd1b4d8b15c46bf7eb2"
+        }
+      ],
+      "architectureIntent": null,
+      "architectureDecision": null
+    }
+  ],
+  "selfApproval": true,
   "conformanceTree": null
 }

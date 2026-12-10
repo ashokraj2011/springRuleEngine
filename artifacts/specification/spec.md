@@ -78,7 +78,7 @@ Not applicable: no access-control or permission behavior is specified for this o
 - For any non-empty list of decimal numbers, MEAN returns their arithmetic mean as one decimal result. *(S1)* [AVEREAGE:REQ-001]
 - For any non-empty list of decimal numbers, MEDIAN returns the middle ordered value for an odd list, or the mean of the two middle ordered values for an even list. *(S1)* [AVEREAGE:REQ-002]
 - For any non-empty list of decimal numbers, MODE returns a most-frequent value and selects the smallest value when the greatest frequency is tied. *(S1)* [AVEREAGE:REQ-003]
-- The computed decimal result is available to the existing rule-evaluation flow without requiring an additional interface or behavior. *(S1)* [AVEREAGE:REQ-004]
+- A rule condition can select MEAN, MEDIAN, or MODE over a list resolved from a field path in evaluation data, then compare the computed decimal result with the condition's existing numeric `value` or `valueField` using its comparison operator. *(S1)* [AVEREAGE:REQ-004]
 - For empty input or an undefined selected statistic, the operation fails clearly and does not return a fabricated numeric result. *(S2)* [AVEREAGE:REQ-005]
 - Unit tests verify the MEAN, MEDIAN, and MODE results (including MODE ties), existing rule-evaluation availability, and clear failure for empty or undefined input. *(S1, S2)* [AVEREAGE:AC-001] [scope:SRI-302075ced360]
 
@@ -120,3 +120,5 @@ None: this Story pinned no constitution.
 
 - Pinned Story source: `.sflow-state/source.json` (central-tendency types MEAN, MODE, MEDIAN; list input; return a value for rule evaluation; unit tests).
 - Recorded human clarification: specification generation 1 (decimal-number list and result; MODE ties return the smallest tied value; empty or undefined cases fail clearly; use the existing rule-evaluation flow only).
+
+

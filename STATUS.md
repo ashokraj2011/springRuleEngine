@@ -9,13 +9,15 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **approved** | 2 | 1 | unavailable |
+|  | ⚠ self-approval | Ashok Raj via product-approvers; agent product-owner | **warning** |  |  |  |
 | 2 | Planning (`planning`) | architect | **in_progress** | 0 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-10T04:38:44.191Z — **intent_amendment_approved** (specification) by ashokraj2011: AMD-001 created specification generation 2 and scope revision 2; 1 clause(s) stale, 5 standing; 0 phase(s) affected and 0 evidence item(s) preserved; approved as material
 - 2026-12-10T04:26:18.642Z — **intent_amendment_proposed** (planning) by ashokraj2011: AMD-001 proposes 1 clause change(s): AVEREAGE:REQ-004
 - 2026-12-10T04:23:44.650Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved automatically: the reviewer said ready; its checks passed; nothing was open for it; advanced to planning
 - 2026-12-10T04:23:40.133Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts

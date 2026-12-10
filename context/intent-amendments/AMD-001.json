@@ -3,7 +3,7 @@
   "resultType": "intent-amendment-proposal",
   "id": "AMD-001",
   "workId": "avereage",
-  "status": "proposed",
+  "status": "approved",
   "proposedAt": "2026-12-10T04:26:18.642Z",
   "proposedBy": {
     "name": "Ashok Raj",
@@ -111,7 +111,100 @@
     ],
     "effective": "editorial"
   },
-  "decisions": [],
+  "decisions": [
+    {
+      "decision": "approved",
+      "at": "2026-12-10T04:38:44.191Z",
+      "actor": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "agent": null,
+      "authorityGroup": "product-approvers",
+      "identityAssurance": "configured-local",
+      "channel": "decisions-card",
+      "reason": null,
+      "selfApproval": true,
+      "class": "material",
+      "raise": {
+        "from": "editorial",
+        "to": "material"
+      }
+    }
+  ],
   "proposalSha256": "e113f119bb8417e7ffdb92b91ba7a02326cc0746d42c442731eaa703d37dad4b",
-  "recordPath": ".sflow-state/context/intent-amendments/AMD-001.json"
+  "recordPath": ".sflow-state/context/intent-amendments/AMD-001.json",
+  "approvals": {
+    "reached": 1,
+    "required": 1,
+    "missingAuthorities": []
+  },
+  "decidedAt": "2026-12-10T04:38:44.191Z",
+  "decision": {
+    "decision": "approved",
+    "at": "2026-12-10T04:38:44.191Z",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "agent": null,
+    "authorityGroup": "product-approvers",
+    "identityAssurance": "configured-local",
+    "channel": "decisions-card",
+    "reason": null,
+    "selfApproval": true,
+    "class": "material",
+    "raise": {
+      "from": "editorial",
+      "to": "material"
+    }
+  },
+  "application": {
+    "fromSpecificationGeneration": 1,
+    "toSpecificationGeneration": 2,
+    "scopeRevision": {
+      "revision": 2,
+      "revisionSha256": "sha256:116dec6b53f0918f9dc6d9120b8c08da97e4df5902b2e943a39d76c3afc063fa"
+    },
+    "staleClauses": [
+      "AVEREAGE:REQ-004"
+    ],
+    "standingClauses": [
+      "AVEREAGE:AC-001",
+      "AVEREAGE:REQ-001",
+      "AVEREAGE:REQ-002",
+      "AVEREAGE:REQ-003",
+      "AVEREAGE:REQ-005"
+    ],
+    "affectedPhases": [],
+    "retainedPhases": [],
+    "preservedEvidence": [],
+    "acknowledgementRequired": true,
+    "class": {
+      "floor": "editorial",
+      "rules": [
+        "wording-only"
+      ],
+      "raises": [
+        {
+          "by": "Ashok Raj",
+          "from": "editorial",
+          "to": "material",
+          "at": "2026-12-10T04:38:44.191Z"
+        }
+      ],
+      "effective": "material"
+    },
+    "impactCounts": {
+      "schema": "impact-counts/v1",
+      "widened": [],
+      "setAside": [
+        "planning"
+      ]
+    }
+  }
 }
