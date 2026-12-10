@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "avereage",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "5acf8f7e5592cea55a7c5f5affac1c8f0a0021a53b2215006b5d51cfb4af80b8",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "113d7dc99fba2321cccede5309e0e3c34b2dba4540e2cd099128d89c1bfb80ab",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What numeric input and result types should the method accept/return? A proposed default is a list of decimal numbers and one decimal result.",
+      "answer": "Use a list of decimal numbers and return one decimal result.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "If multiple values share the highest frequency, what should MODE return?",
+      "answer": "Return the smallest tied value",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "How should empty input, or values for which the selected statistic is undefined, be handled? A proposed default is a clear failure rather than a fabricated number.",
+      "answer": "Return a clear failure for empty or undefined cases.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "What integration behavior is required beyond making the computed value available to rule evaluation?",
+      "answer": "Expose the computed value to the existing rule evaluation flow; no additional interface or behavior.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-10T04:22:43.238Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

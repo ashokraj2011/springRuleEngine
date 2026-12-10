@@ -1,0 +1,134 @@
+{
+  "clauses": [
+    {
+      "anchor": "[AVEREAGE:REQ-001]",
+      "body": "For any non-empty list of decimal numbers, MEAN returns their arithmetic mean as one decimal result. *(S1)*",
+      "bodySha256": "1be414edee130af0b4392f19f411421a3614dbaf58787d6b81b3390d20f7e261",
+      "dependsOn": [],
+      "id": "AVEREAGE:REQ-001",
+      "namespace": "AVEREAGE",
+      "number": 1,
+      "source": {
+        "line": 78,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVEREAGE:REQ-002]",
+      "body": "For any non-empty list of decimal numbers, MEDIAN returns the middle ordered value for an odd list, or the mean of the two middle ordered values for an even list. *(S1)*",
+      "bodySha256": "85be18bc38a3272df30af590a0c9bcf73422f3ef288ee9e82fed317c0c2fbd73",
+      "dependsOn": [],
+      "id": "AVEREAGE:REQ-002",
+      "namespace": "AVEREAGE",
+      "number": 2,
+      "source": {
+        "line": 79,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVEREAGE:REQ-003]",
+      "body": "For any non-empty list of decimal numbers, MODE returns a most-frequent value and selects the smallest value when the greatest frequency is tied. *(S1)*",
+      "bodySha256": "bd6e9ec2fe726a36aeddc73f414cd2f3e718aab952baa1a914a653e5b58f9220",
+      "dependsOn": [],
+      "id": "AVEREAGE:REQ-003",
+      "namespace": "AVEREAGE",
+      "number": 3,
+      "source": {
+        "line": 80,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVEREAGE:REQ-004]",
+      "body": "The computed decimal result is available to the existing rule-evaluation flow without requiring an additional interface or behavior. *(S1)*",
+      "bodySha256": "c19ea8c0710226f647bc2b1317b2a83c99133ffa9dce4992f80e2fe93175e017",
+      "dependsOn": [],
+      "id": "AVEREAGE:REQ-004",
+      "namespace": "AVEREAGE",
+      "number": 4,
+      "source": {
+        "line": 81,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVEREAGE:REQ-005]",
+      "body": "For empty input or an undefined selected statistic, the operation fails clearly and does not return a fabricated numeric result. *(S2)*",
+      "bodySha256": "0f70357fc01894604833712b171bdd48fb52d4ccb6e3184ab4ef849b8bded97e",
+      "dependsOn": [],
+      "id": "AVEREAGE:REQ-005",
+      "namespace": "AVEREAGE",
+      "number": 5,
+      "source": {
+        "line": 82,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AVEREAGE:AC-001]",
+      "body": "Unit tests verify the MEAN, MEDIAN, and MODE results (including MODE ties), existing rule-evaluation availability, and clear failure for empty or undefined input. *(S1, S2)* [scope:SRI-302075ced360]",
+      "bodySha256": "99170ae8208b53c371133bcfb3f04952dcf814f9c435b9ef1797860d96bd2f47",
+      "dependsOn": [],
+      "id": "AVEREAGE:AC-001",
+      "namespace": "AVEREAGE",
+      "number": 1,
+      "source": {
+        "line": 83,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "AVEREAGE:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "45dd430dc68586b63785ec51ef4e37d630eb93115e279d7e13a35ac8bc3c4e7e",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6088,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "e5d11f55802d12997e560c4c1632167464d1331b3edb753440d8a7f18c929855"
+  },
+  "workId": "avereage"
+}
