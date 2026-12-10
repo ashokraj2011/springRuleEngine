@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "kind": "story-test-policy",
+  "workId": "gem-avg",
+  "baseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64"
+  },
+  "executionScope": "full",
+  "baselineChoice": "reuse",
+  "baselineObservation": "pending-not-verified",
+  "testRuntime": {
+    "nodeOptions": []
+  },
+  "baselineFailures": "repair-in-story",
+  "witnessDefault": "automated-test",
+  "riskCategories": [
+    "external-dependency",
+    "known-failure",
+    "assurance-shortfall",
+    "deferred-verification",
+    "accepted-deviation"
+  ],
+  "maximumRiskDays": 90,
+  "nonWaivable": [
+    "tampered-or-forged-evidence",
+    "unknown-candidate-or-test-identity",
+    "unauthorized-decision",
+    "broken-evidence-authenticity",
+    "stale-evidence"
+  ],
+  "capability": {
+    "status": "not-checked",
+    "modules": [],
+    "truncated": false,
+    "guidance": "Inspect the selected module, review the command and run required tests during coding/verification; intake is not passing evidence.\n- Copilot: /sf-test-setup\n- Shell: singularity-flow capability test-setup --json\n- VS Code (model-free): not available for this action"
+  }
+}

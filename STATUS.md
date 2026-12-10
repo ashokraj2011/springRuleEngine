@@ -1,0 +1,19 @@
+# gem-avg — avg
+
+- Branch: `gem-avg`
+- Work type: **spec-driven-standard**
+- Capability: **ruleengine** (`spring-rulengine`)
+- Capability map: `b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0`
+- Overall status: **in_progress**
+- Current phase: **specification**
+
+| # | Phase | Agent | Status | Generation | Approvals | Tokens |
+|---:|---|---|---|---:|---:|---:|
+| 1 | Specification (`specification`) | product-owner | **in_progress** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
+| 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+
+## Recent history
+
+- 2026-12-10T05:15:36.872Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch gem-avg
