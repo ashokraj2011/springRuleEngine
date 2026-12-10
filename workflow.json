@@ -2857,6 +2857,14 @@
       "event": "upstream_issue_raised",
       "phase": "planning",
       "detail": "UPI-002 against specification (AVEREAGE:REQ-004, REQ-004, AMD-001): **UPI-001 — Approved specification summary and out-of-scope text conflict with amended `AVEREAGE:REQ-004`.** The approved generation 2 Agent brief still says “No additional interface or behavior is requested,” and its Out of scope still excludes changing rule-evaluation behavior; amended `REQ-004` now requires a central-tendency condition that resolves a list from evaluation data and compares the result. The human approved AMD-001 as a material change, so this plan follows the amended clause and recorded Planning answers. Conservative boundary: add optional condition behavior to the existing rule JSON contract and endpoint only; do not add another endpoint. Impact: downstream readers of the unchanged summary/out-of-scope text could omit the approved condition behavior. Owner: Specification producer and product approvers."
+    },
+    {
+      "at": "2026-12-10T04:45:19.090Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "upstream_issue_raised",
+      "phase": "planning",
+      "detail": "UPI-003 against specification (recorded discrepancy): **Unresolved independent-check source gap.** The approved Specification lists executable requirement IDs but provides no `Rule:` statement for the deterministic calculation; Planning prepublish therefore refuses the holdout cases. Planning cannot edit the approved Specification, and dropping the holdout would conflict with this step's deterministic-function contract. Assumption: the specification owner must supply an approved executable rule or an authorized alternative holdout binding. Impact: the required independent check cannot be run, so this planning draft is not ready to publish. Owner: Specification producer and product approvers; no issue ID has yet been issued for this separate gap."
     }
   ],
   "measurement": {
@@ -4116,6 +4124,141 @@
         },
         "createdAt": "2026-12-10T04:45:14.124Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "69e31430-5e83-4adb-997b-621d6dcb1257",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "avereage",
+          "branch": "avereage"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-003"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-10T04:45:17.955Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "69e31430-5e83-4adb-997b-621d6dcb1257",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "avereage"
+          ],
+          "branch": "avereage",
+          "canonicalBranch": "avereage",
+          "createdAt": "2026-12-10T04:21:19.337Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "avereage",
+          "updatedAt": "2026-12-10T04:45:19.090Z",
+          "workId": "avereage",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "44a67b4823340f212ca87d1c47b07ede4225fb0f3eb3abb4ba4f00aff2e35cf3",
+          "lifecycleEventId": "69e31430-5e83-4adb-997b-621d6dcb1257",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-003"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "69e31430-5e83-4adb-997b-621d6dcb1257",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "avereage",
+              "branch": "avereage"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-003"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-10T04:45:17.955Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/avereage",
+            "parent": "924b911d04e9e875b3929582c419bf51d20c6b94"
+          }
+        },
+        "createdAt": "2026-12-10T04:45:17.955Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4502,6 +4645,35 @@
       "authored": "human",
       "agent": "architect",
       "at": "2026-12-10T04:45:15.230Z"
+    },
+    {
+      "id": "UPI-003",
+      "phase": "specification",
+      "raisedIn": {
+        "phase": "planning",
+        "status": "in_progress",
+        "generation": 0
+      },
+      "about": "recorded discrepancy",
+      "problem": "**Unresolved independent-check source gap.** The approved Specification lists executable requirement IDs but provides no `Rule:` statement for the deterministic calculation; Planning prepublish therefore refuses the holdout cases. Planning cannot edit the approved Specification, and dropping the holdout would conflict with this step's deterministic-function contract. Assumption: the specification owner must supply an approved executable rule or an authorized alternative holdout binding. Impact: the required independent check cannot be run, so this planning draft is not ready to publish. Owner: Specification producer and product approvers; no issue ID has yet been issued for this separate gap.",
+      "assumption": "the specification owner must supply an approved executable rule or an authorized alternative holdout binding.",
+      "impact": "the required independent check cannot be run, so this planning draft is not ready to publish.",
+      "proposed": "unknown",
+      "producerGeneration": 2,
+      "producerArtifacts": [
+        {
+          "path": ".sflow-state/artifacts/specification/spec.md",
+          "sha256": "49a38bf6e30f3929a0b05a88ea60a104cc0eda8c11ec1fd1b4d8b15c46bf7eb2"
+        }
+      ],
+      "source": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "itemSha256": "d6e1eb3d62f5e8e0403e18fb7d3eed429da1b614477a2d98bd55d07b2d1219bc"
+      },
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "architect",
+      "at": "2026-12-10T04:45:19.090Z"
     }
   ]
 }
