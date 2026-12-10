@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-10T05:22:18.442Z",
+  "claims": {
+    "GEM-AVG:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Unit tests execute all supported behaviors and invalid-input handling."
+    },
+    "GEM-AVG:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEAN returns `5` for `[2, 4, 9]`."
+    },
+    "GEM-AVG:AC-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEDIAN returns `5.5` for `[9, 2, 7, 4]`."
+    },
+    "GEM-AVG:AC-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MODE returns `1` for `[4, 1, 4, 2, 1]`."
+    },
+    "GEM-AVG:AC-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MODE returns the smallest value when frequencies tie."
+    },
+    "GEM-AVG:AC-006": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Invalid lists, types, and numeric elements throw `IllegalArgumentException`."
+    },
+    "GEM-AVG:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "src/main/java/com/ruleengine/model/CentralTendencyType.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "One scalar is returned for each supported type."
+    },
+    "GEM-AVG:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEAN equals sum divided by list size."
+    },
+    "GEM-AVG:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEDIAN equals the middle or midpoint value."
+    },
+    "GEM-AVG:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MODE equals the highest-frequency value."
+    },
+    "GEM-AVG:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MODE returns the smallest tied value."
+    },
+    "GEM-AVG:REQ-006": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Null or empty lists throw `IllegalArgumentException`."
+    },
+    "GEM-AVG:REQ-007": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "src/main/java/com/ruleengine/model/CentralTendencyType.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Null types and invalid numeric elements throw `IllegalArgumentException`."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "GEM-AVG:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "central-tendency-unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEM-AVG:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "mean",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEM-AVG:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "median",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEM-AVG:AC-004",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "mode",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEM-AVG:AC-005",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "mode-tie",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "GEM-AVG:AC-006",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "invalid-input",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "gem-avg",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "a964ac1c22643292b22149fe37a04d5daf2812948e06078af89bb567b6ce9dbf",
+    "bytes": 15475
+  }
+}
