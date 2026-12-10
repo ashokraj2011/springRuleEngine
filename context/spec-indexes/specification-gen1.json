@@ -1,0 +1,289 @@
+{
+  "clauses": [
+    {
+      "anchor": "[GEM-AVG:REQ-001]",
+      "body": "The public operation accepts a central-tendency type and a list of values and returns one scalar value. *(S1)*\nFor any: supported type and non-empty list\nRule: one central-tendency value is returned",
+      "bodySha256": "2e4c0349b9d4c71c1007854bc5cf4c9f1be3dea13bfd1ccbbcc9e084d22a03da",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-001",
+      "namespace": "GEM-AVG",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "supported type and non-empty list",
+        "proofKind": "property",
+        "rule": "one central-tendency value is returned"
+      },
+      "source": {
+        "line": 89,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:REQ-002]",
+      "body": "MEAN returns the arithmetic mean of the supplied values. *(S1)*\nFor any: non-empty numeric list\nRule: MEAN result is the sum divided by the list size",
+      "bodySha256": "3afeea91cc29864c4b931bf0e085bb3e480c27a68aead9b2556c601e552bcbda",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-002",
+      "namespace": "GEM-AVG",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "non-empty numeric list",
+        "proofKind": "property",
+        "rule": "MEAN result is the sum divided by the list size"
+      },
+      "source": {
+        "line": 92,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:REQ-003]",
+      "body": "MEDIAN returns the middle value for an odd-sized list and the average of the two middle values for an even-sized list. *(S1)*\nFor any: non-empty numeric list\nRule: MEDIAN result is computed from the ordered values",
+      "bodySha256": "fe30a54d26143d39dac724cd4ea4d649fdf19118f498d8e2d5740327737aed06",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-003",
+      "namespace": "GEM-AVG",
+      "number": 3,
+      "propertySpec": {
+        "forAny": "non-empty numeric list",
+        "proofKind": "property",
+        "rule": "MEDIAN result is computed from the ordered values"
+      },
+      "source": {
+        "line": 95,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:REQ-004]",
+      "body": "MODE returns the numeric value with the greatest frequency. *(S1)*",
+      "bodySha256": "cc59df0108b2e8af7f420d609ba18c81299b487932d40cf3d8cc849a6d9cb7d8",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-004",
+      "namespace": "GEM-AVG",
+      "number": 4,
+      "source": {
+        "line": 98,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:REQ-005]",
+      "body": "When MODE has multiple values with the greatest frequency, the operation returns the smallest tied value. *(S1)*",
+      "bodySha256": "514bc8c7c0e033ddcce06252310f042b75ef3cbaa6d6ea3b3f1e3c4a155d3e4c",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-005",
+      "namespace": "GEM-AVG",
+      "number": 5,
+      "source": {
+        "line": 99,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-005",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:REQ-006]",
+      "body": "A null or empty list is rejected with `IllegalArgumentException`. *(S2)*",
+      "bodySha256": "2891fd2d9c04e530af44aa1fc712d564d6656f92c42b9fec0c5d1d2e13b54127",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-006",
+      "namespace": "GEM-AVG",
+      "number": 6,
+      "source": {
+        "line": 100,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-006",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:REQ-007]",
+      "body": "A null type or an invalid numeric element is rejected with `IllegalArgumentException`. *(S2)*",
+      "bodySha256": "8426870645678619304e673e75239b762d2ad87d4e4c2107334e82f3e332d035",
+      "dependsOn": [],
+      "id": "GEM-AVG:REQ-007",
+      "namespace": "GEM-AVG",
+      "number": 7,
+      "source": {
+        "line": 101,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-006",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:AC-001]",
+      "body": "Unit tests verify the supported central-tendency behaviors and invalid-input handling. [scope:SRI-302075ced360] *(S1, S2)*",
+      "bodySha256": "c4c45ba0fddf7f6014becbf54bf724947e234de00f775f44afce9221120a8341",
+      "dependsOn": [],
+      "id": "GEM-AVG:AC-001",
+      "namespace": "GEM-AVG",
+      "number": 1,
+      "source": {
+        "line": 103,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:AC-002]",
+      "body": "MEAN returns 5 for values 2, 4, and 9. *(S1)*",
+      "bodySha256": "da6bc516714f3be81ed99bc491994730420cf225f79944440830cdb46942d56a",
+      "dependsOn": [],
+      "id": "GEM-AVG:AC-002",
+      "namespace": "GEM-AVG",
+      "number": 2,
+      "source": {
+        "line": 104,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:AC-003]",
+      "body": "MEDIAN returns 5.5 for values 9, 2, 7, and 4. *(S1)*",
+      "bodySha256": "6ada9e3019e3e96c7024dfb21fa1e87227948f2e43aa3cbcb73530b1f8f9a70f",
+      "dependsOn": [],
+      "id": "GEM-AVG:AC-003",
+      "namespace": "GEM-AVG",
+      "number": 3,
+      "source": {
+        "line": 105,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:AC-004]",
+      "body": "MODE returns 1 for values 4, 1, 4, 2, and 1. *(S1)*",
+      "bodySha256": "79e98c691368cc0e04391e8aebaf10dd12cdfe7ebfc1e5b78e3374d0ae8490d4",
+      "dependsOn": [],
+      "id": "GEM-AVG:AC-004",
+      "namespace": "GEM-AVG",
+      "number": 4,
+      "source": {
+        "line": 106,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:AC-005]",
+      "body": "MODE returns the smallest value when frequencies are tied. *(S1)*",
+      "bodySha256": "82d65aac4b1e78ad5459eedebbfc1c4d09f52da0eec517988abed5372354224c",
+      "dependsOn": [],
+      "id": "GEM-AVG:AC-005",
+      "namespace": "GEM-AVG",
+      "number": 5,
+      "source": {
+        "line": 107,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-005",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GEM-AVG:AC-006]",
+      "body": "Null or empty input and null or invalid numeric elements cause `IllegalArgumentException`. *(S2)*",
+      "bodySha256": "3ededc87182d2e27d58c2a75e1a597c0c7ed586f22770794d8adf59ed33e599a",
+      "dependsOn": [],
+      "id": "GEM-AVG:AC-006",
+      "namespace": "GEM-AVG",
+      "number": 6,
+      "source": {
+        "line": 108,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GEM-AVG:AC-006",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "210b34c62a5b48ea16a4c963d3b2ab468054d023bd89bcf91dd16b8dfb2a62d2",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 7721,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "c40ed9375ea9f60a8a33c7698fb77f7d8592161471ff95bb09cb36be7b002e0c"
+  },
+  "workId": "gem-avg"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "gem-avg",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "35b5da74855a14d7ff1ca046db57856f98ce49fdf9766f0490038656f92919ba",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "4a6841cf9eabcf30787528ffdd033550734bd022ca6e26cd9e140573f9f9a7dd",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which value type should the method accept and return?",
+      "answer": "keep type unspecified for implementation decision",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should MODE behave when multiple values have the same highest frequency?",
+      "answer": "return the smallest tied value",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What should happen for an empty list, null values, or non-numeric text?",
+      "answer": "throw IllegalArgumentException",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Should the method accept the central-tendency type and values as arguments and return one scalar value, as the Story implies?",
+      "answer": "Yes: type plus a list, returning one value",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-10T05:17:44.721Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
