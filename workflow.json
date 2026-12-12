@@ -2269,18 +2269,127 @@
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
-      "generation": 0,
-      "generatedBy": null,
-      "generatedAgent": null,
-      "authorship": [],
-      "usage": [],
-      "telemetry": [],
+      "generation": 1,
+      "generatedBy": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "generatedAgent": "architect",
+      "authorship": [
+        {
+          "schemaVersion": 1,
+          "producer": "governed-agent",
+          "channel": "copilot-host",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "governedAgentContext": {
+            "agentId": "architect"
+          },
+          "kernelModel": {
+            "invoked": false,
+            "status": "exact",
+            "invocationIds": []
+          },
+          "externalAiUse": {
+            "value": "unknown",
+            "status": "unavailable"
+          },
+          "changeOrigins": [
+            "copilot"
+          ],
+          "source": {
+            "kind": "in-place",
+            "filename": "plan.md",
+            "mediaType": "text/markdown",
+            "sha256": "218cbdd28a07b60f0aeb328f245f68e1ed6afaa2f552e8419b17f08e0248a37f",
+            "bytes": 13064
+          },
+          "generation": 1,
+          "publishedAt": "2026-12-12T14:37:48.871Z"
+        }
+      ],
+      "usage": [
+        {
+          "status": "unavailable",
+          "source": "copilot-otel-unavailable",
+          "provider": null,
+          "model": null,
+          "requestedModel": null,
+          "resolvedModel": null,
+          "resolvedModelAssurance": "unavailable",
+          "inputTokens": null,
+          "outputTokens": null,
+          "cachedInputTokens": null,
+          "cacheWriteInputTokens": null,
+          "totalTokens": null,
+          "providerCost": null,
+          "costStatus": "unavailable",
+          "spans": null,
+          "startedAt": "2026-12-12T14:37:48.871Z",
+          "completedAt": "2026-12-12T14:37:48.871Z",
+          "agent": "architect",
+          "generation": 1
+        }
+      ],
+      "telemetry": [
+        {
+          "generation": 1,
+          "path": "telemetry/planning-gen1.json",
+          "sha256": "842bb50fe67c6ae1fcfd0dd6207fa91b7ef04aec21d9c59a4539935fbe45cef1",
+          "status": "pending",
+          "models": [],
+          "providerCost": null,
+          "prompt": {
+            "source": "sflow-composition",
+            "bytes": 27867,
+            "estimatedTokens": 6967,
+            "estimation": "UTF-8 bytes divided by four, rounded up",
+            "maximumBytes": 72000,
+            "maximumEstimatedTokens": 18000,
+            "budgetMode": "observe",
+            "originalBytes": 27867,
+            "omittedSections": 0
+          },
+          "captureGap": "no-metered-session"
+        }
+      ],
       "approvals": [],
-      "generationPublications": [],
+      "generationPublications": [
+        {
+          "generation": 1,
+          "publishedAt": "2026-12-12T14:37:48.871Z",
+          "changeSetDigest": null,
+          "resultDigest": "sha256:7f297e6f877168894fac383c39234debedc4fc070b3ae22401ec2c84c9d4f421",
+          "resultDigestVersion": 3,
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "record": {
+            "path": "context/generation-publications/planning-gen1.json",
+            "sha256": "sha256:79f97292389faaed5ba4081a3309039d95320f4b0c4dfb3e40ca7b7c015d2c72"
+          }
+        }
+      ],
       "submissionArchitectureDecision": null,
       "designSourceSets": [],
       "artifactRegistrationRepairs": [],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": ".sflow-state/artifacts/planning/plan.md",
+          "kind": "document",
+          "status": "pending",
+          "exists": true,
+          "size": 14649,
+          "sha256": "c63c42083f48f9160d970df734ebc45f49a2543ddbfac83eac42061a6ea87641",
+          "registeredAt": "2026-12-12T14:37:47.821Z",
+          "updatedAt": "2026-12-12T14:37:48.909Z"
+        }
+      ],
       "checks": [],
       "remoteOutputs": [],
       "authoringBaseline": {
@@ -2292,10 +2401,121 @@
       "inputContext": {
         "generation": 1,
         "path": "context/inputs-planning-gen1.json",
-        "sha256": "c3ca8da1fd79a08e6ffc745b0b4c390f82f4a9017e78f02e4fa24d5d41bcd63c",
+        "sha256": "93dfeb8d93072b99d15f69bd947ea7941dc6da20c9261034b8a54a71e83d443e",
         "renderedSha256": "85f6b877341cd88763fa8179373d2f25acc6c59bf499cf9e90934090bfcb2373",
         "mode": "enforce"
-      }
+      },
+      "checksNotRun": {
+        "generation": 1,
+        "checks": [
+          {
+            "id": "holdout",
+            "label": "Independent check",
+            "why": "Planning gave it no input it can run after its repairs (The sflow-holdout block cannot run: the approved Specification states no `Rule:` the check could run)",
+            "step": "planning"
+          }
+        ]
+      },
+      "clarifications": [
+        {
+          "generation": 1,
+          "path": "context/clarifications-planning-gen1.json",
+          "sha256": "30bbf0c2c14ea1676c7cfe7e76baf6cea2db817cacfa32296046a916948e24d1",
+          "promptSha256": "449b92f32d5810b8dda75693198899fea4df5f04a95d5f323013f55d2a2d47dd",
+          "responses": 3,
+          "markers": [],
+          "recordedAt": "2026-12-12T14:35:32.438Z",
+          "recordedBy": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          }
+        }
+      ],
+      "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "sidecars": [
+        {
+          "path": "context/sidecars/planning-gen1-.sflow-state-artifacts-planning-plan.md.json",
+          "artifact": ".sflow-state/artifacts/planning/plan.md",
+          "integritySha256": "9e42c2fe0d04408e0e97d31045805033a00ab3e9c9a078020ee6c5cd669a9ba5"
+        }
+      ],
+      "agentBriefs": [
+        {
+          "generation": 1,
+          "consumerPhase": "implementation",
+          "status": "ready",
+          "path": "context/briefs/planning-gen1-for-implementation.json",
+          "renderedPath": "context/briefs/planning-gen1-for-implementation.md",
+          "sourceSha256": "c63c42083f48f9160d970df734ebc45f49a2543ddbfac83eac42061a6ea87641",
+          "sourceBytes": 14649,
+          "renderedSha256": "172d0c5dd71d2e1258870d0b43761717a75aafeaa535122a2717b8b408307e63",
+          "integritySha256": "8b248e82cc07f24fb42958d7b773aa4c69d0b861a746941e93db06e912fb8eea"
+        },
+        {
+          "generation": 1,
+          "consumerPhase": "release",
+          "status": "ready",
+          "path": "context/briefs/planning-gen1-for-release.json",
+          "renderedPath": "context/briefs/planning-gen1-for-release.md",
+          "sourceSha256": "c63c42083f48f9160d970df734ebc45f49a2543ddbfac83eac42061a6ea87641",
+          "sourceBytes": 14649,
+          "renderedSha256": "ba4ca6839fa2c514845e5d9110904488cb40bc38d337eb1b648f1a5211a8edf2",
+          "integritySha256": "20c59a1904a34a6a7c2c79ac665b4addee6318027e6f20e47bf19f03690658de"
+        }
+      ],
+      "artifactSet": {
+        "schemaVersion": 1,
+        "resultType": "artifact-set-catalog",
+        "setId": "spec-driven-planning",
+        "primary": ".sflow-state/artifacts/planning/plan.md",
+        "members": [
+          {
+            "path": ".sflow-state/artifacts/planning/plan.md",
+            "member": "plan.md",
+            "role": "implementation-plan",
+            "required": true,
+            "authority": "governed",
+            "directory": false,
+            "exists": true,
+            "sha256": "c63c42083f48f9160d970df734ebc45f49a2543ddbfac83eac42061a6ea87641",
+            "bytes": 14649,
+            "files": null
+          },
+          {
+            "path": ".sflow-state/artifacts/planning/tasks.md",
+            "member": "tasks.md",
+            "role": "advisory-task-map",
+            "required": false,
+            "authority": "advisory",
+            "directory": false,
+            "exists": false,
+            "sha256": null,
+            "bytes": null,
+            "files": null
+          }
+        ],
+        "bundleSha256": "a22a4abcc3e2f7bd79501f1213b5de14860ba91243ec035b338f0dfb14c46d0e",
+        "missingRequired": [],
+        "generation": 1,
+        "preserved": [],
+        "changed": []
+      },
+      "claimMaps": {
+        "planned": {
+          "generation": 1,
+          "path": "context/claims/planning-gen1-planned.json",
+          "sha256": "d4649f5f7f6a91640c578576194a99a9fc2bb064883defeeacaa9e9a87d18214"
+        }
+      },
+      "dependencyRecords": [
+        {
+          "generation": 1,
+          "path": "context/dependencies/planning-gen1.json",
+          "recordSha256": "sha256:f1c0da75afb979f3010105ace547323a298be1ff937b571174c5c578dfe55c86"
+        }
+      ]
     },
     "implementation": {
       "id": "implementation",
@@ -2537,11 +2757,17 @@
   "usage": {
     "mode": "exact-or-unavailable",
     "totalTokens": 0,
-    "records": 1,
+    "records": 2,
     "exactRecords": 0,
-    "unavailableRecords": 1,
+    "unavailableRecords": 2,
     "byPhase": {
       "specification": {
+        "records": 1,
+        "exactRecords": 0,
+        "unavailableRecords": 1,
+        "totalTokens": 0
+      },
+      "planning": {
         "records": 1,
         "exactRecords": 0,
         "unavailableRecords": 1,
@@ -2554,21 +2780,27 @@
         "exactRecords": 0,
         "unavailableRecords": 1,
         "totalTokens": 0
-      }
-    },
-    "byWorkType": {
-      "spec-driven-standard": {
+      },
+      "architect": {
         "records": 1,
         "exactRecords": 0,
         "unavailableRecords": 1,
         "totalTokens": 0
       }
     },
+    "byWorkType": {
+      "spec-driven-standard": {
+        "records": 2,
+        "exactRecords": 0,
+        "unavailableRecords": 2,
+        "totalTokens": 0
+      }
+    },
     "byWorkItem": {
       "after-fix-2": {
-        "records": 1,
+        "records": 2,
         "exactRecords": 0,
-        "unavailableRecords": 1,
+        "unavailableRecords": 2,
         "totalTokens": 0
       }
     }
@@ -2687,6 +2919,14 @@
       "event": "upstream_issue_raised",
       "phase": "planning",
       "detail": "UPI-007 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. Recorded issues: UPI-001 and UPI-002."
+    },
+    {
+      "at": "2026-12-12T14:37:48.982Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "phase_generated",
+      "phase": "planning",
+      "detail": "generation 1"
     }
   ],
   "measurement": {
@@ -4195,6 +4435,138 @@
         },
         "createdAt": "2026-12-12T14:37:36.113Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "2f5e2889-805b-4f45-afcd-1df65543e67a",
+        "type": "artifact-generated",
+        "subject": {
+          "kind": "story",
+          "id": "after-fix-2",
+          "branch": "after-fix-2"
+        },
+        "phaseId": "planning",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-12T14:37:47.880Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "2f5e2889-805b-4f45-afcd-1df65543e67a",
+        "eventType": "artifact-generated",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "after-fix-2"
+          ],
+          "branch": "after-fix-2",
+          "canonicalBranch": "after-fix-2",
+          "createdAt": "2026-12-12T14:22:37.960Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "average (copy)",
+          "updatedAt": "2026-12-12T14:37:48.982Z",
+          "workId": "after-fix-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "lifecycleEventId": "2f5e2889-805b-4f45-afcd-1df65543e67a",
+          "lifecyclePayload": {
+            "decision": null,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "2f5e2889-805b-4f45-afcd-1df65543e67a",
+            "type": "artifact-generated",
+            "subject": {
+              "kind": "story",
+              "id": "after-fix-2",
+              "branch": "after-fix-2"
+            },
+            "phaseId": "planning",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-12T14:37:47.880Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/after-fix-2",
+            "parent": "165bee4c24a94146a8db282e4964c34d37b2b906"
+          }
+        },
+        "createdAt": "2026-12-12T14:37:47.881Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4264,8 +4636,8 @@
       "storyIdentity": "0df7ac94e087c5cc8ff7526dd9e5b76807ddcef0a2a8fdb09bab9b9835182384",
       "id": "WT-e232cc2d59c3568eb5fa3b6061addc892e7ed922a2338d02b0ebd118544fd888",
       "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
-      "revision": 5,
-      "state": "validate-draft",
+      "revision": 9,
+      "state": "complete",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
@@ -4282,11 +4654,21 @@
         {
           "kind": "validation",
           "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
-          "fingerprint": "9da3759e69d0c27f68c540677945ba2dc962ae077b8936c3702df3d17d65bea4"
+          "fingerprint": "fa4e8f4b25e0858e451185eda0092b0e9ec4ae919544411941c727ccb1405663"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
+          "fingerprint": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed"
+        },
+        {
+          "kind": "publication",
+          "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
+          "fingerprint": "3077200f89f382a1471db158dc0e2eb027f615e388db8c95c1458c1a4f840acb"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "2791147668dd472c193851dbc436984e984472339576d1a0829b7d2a5b80030f"
+      "recordSha256": "bf9e25b9c54f306e1a0f38e755171246b73fcd9af743678179f898fe2b015b48"
     }
   },
   "scopeRevisions": [

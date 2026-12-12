@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "after-fix-2",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "449b92f32d5810b8dda75693198899fea4df5f04a95d5f323013f55d2a2d47dd",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "2f0af46a16fe602b96c170f98e4d80bf01de396789d8963fbc6f7da07e6abdcd",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The method takes one type and one list, but MODE may return multiple tied values. Which Java return contract should it use?",
+      "answer": "List<BigDecimal> for every type; MEAN/MEDIAN return one element, MODE returns all tied values",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Which exception should the standalone evaluator throw for an empty list?",
+      "answer": "IllegalArgumentException",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "The existing numeric utility normalizes numbers to BigDecimal. For a mean such as 1, 2, 2, BigDecimal cannot represent the exact repeating decimal 1.666…; choosing a precision affects the public result. What should the evaluator do?",
+      "answer": "Use MathContext.DECIMAL128 (34 significant digits, HALF_EVEN)",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-12T14:35:32.438Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}

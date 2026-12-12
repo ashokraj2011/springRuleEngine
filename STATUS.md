@@ -10,12 +10,13 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 0 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **in_progress** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T14:37:48.982Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-12T14:37:36.894Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-007 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. Recorded issues: UPI-001 and UPI-002.
 - 2026-12-12T14:37:33.255Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-006 against specification (recorded discrepancy): **Impact:** The independent holdout cannot currently be confirmed runnable; unit tests remain the planned verification, not evidence that the holdout passed. Owner: specification.
 - 2026-12-12T14:37:29.029Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-005 against specification (recorded discrepancy): **Assumption:** The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source. Owner: specification.

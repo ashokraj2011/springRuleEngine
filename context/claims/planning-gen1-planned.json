@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-12T14:37:48.929Z",
+  "claims": {
+    "AFTER-FIX-2:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "JUnit tests cover each supported type, tied modes, even-sized median, and empty-list rejection."
+    },
+    "AFTER-FIX-2:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The public method accepts MEAN, MODE, or MEDIAN plus numeric values and returns a list of BigDecimal results."
+    },
+    "AFTER-FIX-2:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEAN returns one BigDecimal using DECIMAL128 precision, preserving fractional results."
+    },
+    "AFTER-FIX-2:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MODE returns all values with maximum frequency, including ties."
+    },
+    "AFTER-FIX-2:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEDIAN returns one middle value for odd counts and the average of the two middle values for even counts."
+    },
+    "AFTER-FIX-2:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Each supported type rejects an empty list with IllegalArgumentException."
+    }
+  },
+  "workId": "after-fix-2",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "c63c42083f48f9160d970df734ebc45f49a2543ddbfac83eac42061a6ea87641",
+    "bytes": 14649
+  }
+}
