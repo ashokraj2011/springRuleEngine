@@ -1,0 +1,174 @@
+{
+  "clauses": [
+    {
+      "anchor": "[EVAL-GROUPS:REQ-001]",
+      "body": "`ConditionNode` and `RuleValidator` shall support dedicated evaluation-group fields (`group` path string, `matchMode` supporting `ALL`, `ANY`, and `NONE`, and non-empty `conditions` list) and reject nodes that mix `group` with `logic` or leaf (`field`/`operator`) properties or omit required group fields. *(S4)*",
+      "bodySha256": "b6a3f355aebd54f7098f01799ceee50a2c3c4f7d42079a2ef22b91136b0a3566",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:REQ-001",
+      "namespace": "EVAL-GROUPS",
+      "number": 1,
+      "source": {
+        "line": 112,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:REQ-002]",
+      "body": "`RuleEvaluator` shall resolve the collection at `group` from `EvaluationRequest.data` as a list of object/map rows and evaluate each row independently against the group's `conditions` (conjunction of child conditions per row) using row-relative field resolution only. *(S1)*",
+      "bodySha256": "56813a68d16c0d57d0423135a7dc29c1fd8592cd7d9728d7edf751e8c79d82bf",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:REQ-002",
+      "namespace": "EVAL-GROUPS",
+      "number": 2,
+      "source": {
+        "line": 113,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:REQ-003]",
+      "body": "`RuleEvaluator` shall apply quantifier semantics across evaluated rows such that `ANY` matches when at least one row satisfies `conditions`, `ALL` matches when every row satisfies `conditions`, and `NONE` matches when zero rows satisfy `conditions`. *(S2)*",
+      "bodySha256": "9ead32a096cabd93d85bf196d58b172a80f57d312c5bdcad74945a3f37fdfa3f",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:REQ-003",
+      "namespace": "EVAL-GROUPS",
+      "number": 3,
+      "source": {
+        "line": 114,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:REQ-004]",
+      "body": "When the `group` path is missing, `null`, or resolves to an empty list, `RuleEvaluator` shall return `false` for `ANY`, `false` for `ALL` (vacuous guard), and `true` for `NONE`; when the `group` value is not a list/collection or contains a non-map/non-object element, evaluation shall fail with `RuleValidationException`. *(S3, S4)*",
+      "bodySha256": "87961868f841a9f4c667b8e28803dbe417173dfcb0780f84e8b6001e4e25e52c",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:REQ-004",
+      "namespace": "EVAL-GROUPS",
+      "number": 4,
+      "source": {
+        "line": 115,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:REQ-005]",
+      "body": "`RuleEvaluator` shall return standard boolean `matched` results, resolve `onMatch` / `onNoMatch` templates against `EvaluationRequest.data`, and emit a summary `ConditionTrace` for the evaluation-group node when `includeTrace=true` without exposing per-row matched indices in output templates. *(S1)*",
+      "bodySha256": "fbdb4ea732fb19799c9eca5d12a489741ab361c54a75c1e16b4d0da113609fe3",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:REQ-005",
+      "namespace": "EVAL-GROUPS",
+      "number": 5,
+      "source": {
+        "line": 116,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:AC-001]",
+      "body": "Evaluating a rule with `group: \"accounts\"`, `matchMode: \"ANY\"`, and predicates `balance > 100` and `status == \"ACTIVE\"` returns `matched: true` when one account row satisfies both predicates and `matched: false` when the predicates are satisfied only across different rows. *(S1)*",
+      "bodySha256": "d2c44c236a7815f729b00826bc698548ae937af34664dc990775ca810c0e2e69",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:AC-001",
+      "namespace": "EVAL-GROUPS",
+      "number": 1,
+      "source": {
+        "line": 117,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "EVAL-GROUPS:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:AC-002]",
+      "body": "Evaluating `ALL`, `ANY`, and `NONE` evaluation-group rules against matching, non-matching, empty/null (`ANY=false`, `ALL=false`, `NONE=true`), and malformed/non-object group inputs produces the specified boolean outcomes and `RuleValidationException` (HTTP 400) errors. *(S2, S3, S4)*",
+      "bodySha256": "929ae91ccf74d9a2cd626a7d897c27367580cced254129a4d26a9fca440e68c6",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:AC-002",
+      "namespace": "EVAL-GROUPS",
+      "number": 2,
+      "source": {
+        "line": 118,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "EVAL-GROUPS:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-GROUPS:AC-003]",
+      "body": "Maven unit tests and Spring Boot MockMvc functional tests (`mvn test`) verify the evaluation-group rule grammar across `RuleValidator`, `RuleEvaluator`, and `/api/evaluate` endpoints. *(S1)* [scope:SRI-e2761826092c]",
+      "bodySha256": "32e406acda1790b679612846b9d028fe8b5b67942353d20e623cdd078c3a1c0b",
+      "dependsOn": [],
+      "id": "EVAL-GROUPS:AC-003",
+      "namespace": "EVAL-GROUPS",
+      "number": 3,
+      "source": {
+        "line": 119,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "EVAL-GROUPS:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "1d6119336dfe6aefc9a0ab93eef8c7ee75f5d15fbe892450b8d454acf0c434c2",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 11834,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "00f447e039d1f5819a7c16c7fa3fcd3e45e5820c9be95ef3fa698948f3e58db1"
+  },
+  "workId": "eval-groups"
+}
