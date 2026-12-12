@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-12T05:55:32.710Z",
+  "claims": {
+    "CLAUDE-1:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "JUnit tests cover all three types, negative/decimal values, even-sized median, deterministic results, and caller-list preservation."
+    },
+    "CLAUDE-1:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendency.java",
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "A public method accepts a supported type and numeric list and returns the numeric result."
+    },
+    "CLAUDE-1:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Mean and median retain negative/decimal values; even-sized median averages its two middle values."
+    },
+    "CLAUDE-1:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Mode returns one deterministic value under the established repository convention."
+    },
+    "CLAUDE-1:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Repeated calls are deterministic and the original list is unchanged."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "CLAUDE-1:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "central-tendency-unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "claude-1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "b99067d39c4918e35e551863dccbcf62ad7ecba0db225f5642dbc96621e84f5a",
+    "bytes": 14697
+  }
+}
