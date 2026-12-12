@@ -113,3 +113,14 @@ No user interface, rule-engine integration changes beyond providing the evaluato
 ## Sources
 
 No supporting documents. Pinned Story source: `.sflow-state/source.json` (description and `- unit tests` acceptance criterion); specification generation 1 clarification responses recorded for this Story.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** I inspected the current Java rule-evaluation surfaces. `RuleEvaluator` evaluates comparison operators over a resolved field and has no aggregation hook; `ComparisonOperator` defines the current rule operators. The specification says the statistical result is for rule evaluation but does not state whether the new class is only a callable library helper or must be wired into rule definitions. That choice changes scope and affected interfaces. Which intended boundary should the plan use? _(version 1)_
+  - **Answer:** standalone
+- **Q-002:** One implementation-facing detail remains after inspecting the Java code: `ValueComparator` normalizes numeric inputs to `BigDecimal`, while a MEAN such as 1/3 is a recurring decimal. The approved specification requires fractional results without rounding to integers but does not choose a Java return type or recurring-decimal precision policy. Which API should the plan target? _(version 1)_
+  - **Answer:** bigdecimal-decimal128
+<!-- singularity-flow:planning-clarifications:end -->
