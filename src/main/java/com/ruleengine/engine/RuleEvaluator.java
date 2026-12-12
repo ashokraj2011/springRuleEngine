@@ -5,6 +5,7 @@ import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.ConditionNode;
 import com.ruleengine.model.ConditionTrace;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.GroupMatchMode;
 import com.ruleengine.model.LogicalOperator;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.ValidationResult;
@@ -41,6 +42,7 @@ public class RuleEvaluator {
         this.outputTemplateResolver = outputTemplateResolver;
     }
 
+    // @property-none: covered by deterministic example matrix in EvaluationGroupTest and RuleEngineApiTest
     public EvaluationResponse evaluate(RuleDefinition rule, Map<String, Object> data, boolean includeTrace) {
         ValidationResult validation = ruleValidator.validate(rule);
         if (!validation.valid()) {
@@ -85,6 +87,7 @@ public class RuleEvaluator {
         );
     }
 
+    // @property-none: batch wrapper over evaluate; covered by existing and new integration tests
     public BatchEvaluationResponse evaluateBatch(
             List<RuleDefinition> rules,
             Map<String, Object> data,
@@ -137,10 +140,86 @@ public class RuleEvaluator {
     }
 
     private ConditionTrace evaluateNode(ConditionNode node, Map<String, Object> data) {
+        if (node.isGroupNode()) {
+            return evaluateGroupNode(node, data);
+        }
         if (node.isLogicalNode()) {
             return evaluateLogicalNode(node, data);
         }
         return evaluateLeafNode(node, data);
+    }
+
+    // @clause:EVAL-GROUPS:REQ-002 — Evaluates each row map independently using row-relative field resolution.
+    // @clause:EVAL-GROUPS:REQ-003 — Applies ANY, ALL, and NONE quantifier semantics across evaluated rows.
+    // @clause:EVAL-GROUPS:REQ-004 — Returns ANY=false, ALL=false, NONE=true on empty/null/missing and throws on non-map rows.
+    // @clause:EVAL-GROUPS:REQ-005 — Returns standard boolean matched output and summary ConditionTrace.
+    // @clause:EVAL-GROUPS:AC-001 — Evaluates correlated predicates per row so cross-row partial matches return false.
+    // @clause:EVAL-GROUPS:AC-002 — Enforces ALL, ANY, NONE, empty-collection guards, and malformed-row exceptions.
+    private ConditionTrace evaluateGroupNode(ConditionNode node, Map<String, Object> data) {
+        GroupMatchMode mode = node.getMatchModeOrDefault();
+        FieldResolver.ResolvedField resolvedGroup = fieldResolver.resolve(data, node.getGroup());
+
+        if (!resolvedGroup.exists() || resolvedGroup.value() == null) {
+            boolean matched = mode == GroupMatchMode.NONE;
+            String reason = "Evaluation group '" + node.getGroup() + "' is missing or null (" + mode + " -> " + matched + ")";
+            return ConditionTrace.logical(null, matched, reason, List.of());
+        }
+
+        if (!(resolvedGroup.value() instanceof Collection<?> collection)) {
+            throw new RuleValidationException(List.of(
+                    "Evaluation group '" + node.getGroup() + "' must resolve to a list/collection"
+            ));
+        }
+
+        if (collection.isEmpty()) {
+            boolean matched = mode == GroupMatchMode.NONE;
+            String reason = "Evaluation group '" + node.getGroup() + "' is empty (" + mode + " -> " + matched + ")";
+            return ConditionTrace.logical(null, matched, reason, List.of());
+        }
+
+        int rowIndex = 0;
+        int matchedRows = 0;
+        boolean result = mode != GroupMatchMode.ANY;
+
+        for (Object rowObj : collection) {
+            if (!(rowObj instanceof Map<?, ?> rawMap)) {
+                throw new RuleValidationException(List.of(
+                        "Evaluation group '" + node.getGroup() + "' row at index " + rowIndex + " must be an object/map"
+                ));
+            }
+            Map<String, Object> rowMap = new java.util.LinkedHashMap<>(rawMap.size());
+            for (Map.Entry<?, ?> entry : rawMap.entrySet()) {
+                rowMap.put(String.valueOf(entry.getKey()), entry.getValue());
+            }
+
+            boolean rowMatched = true;
+            for (ConditionNode child : node.getConditions()) {
+                if (!evaluateNode(child, rowMap).matched()) {
+                    rowMatched = false;
+                    break;
+                }
+            }
+
+            if (rowMatched) {
+                matchedRows++;
+                if (mode == GroupMatchMode.ANY) {
+                    result = true;
+                    break;
+                }
+                if (mode == GroupMatchMode.NONE) {
+                    result = false;
+                    break;
+                }
+            } else if (mode == GroupMatchMode.ALL) {
+                result = false;
+                break;
+            }
+            rowIndex++;
+        }
+
+        String reason = "Evaluation group '" + node.getGroup() + "' (" + mode + "): "
+                + matchedRows + " of " + collection.size() + " row(s) matched";
+        return ConditionTrace.logical(null, result, reason, List.of());
     }
 
     private ConditionTrace evaluateLogicalNode(ConditionNode node, Map<String, Object> data) {

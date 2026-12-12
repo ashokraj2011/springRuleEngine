@@ -13,6 +13,12 @@ public class ConditionNode {
     private List<ConditionNode> conditions;
     private ConditionNode condition;
 
+    // Evaluation group properties
+    // @clause:EVAL-GROUPS:REQ-001 — Adds group path and matchMode fields for evaluation-group grammar.
+    // @clause:EVAL-GROUPS:AC-003 — Exposes group and matchMode properties for JSON rule-grammar deserialization.
+    private String group;
+    private GroupMatchMode matchMode;
+
     // Leaf predicate properties
     private String field;
     private ComparisonOperator operator;
@@ -44,6 +50,21 @@ public class ConditionNode {
         return node;
     }
 
+    // @clause:EVAL-GROUPS:REQ-001 — Factory helper for creating evaluation-group ConditionNodes.
+    // @property-none: trivial factory for evaluation-group DTO
+    public static ConditionNode group(String group, GroupMatchMode matchMode, List<ConditionNode> conditions) {
+        ConditionNode node = new ConditionNode();
+        node.setGroup(group);
+        node.setMatchMode(matchMode);
+        node.setConditions(conditions);
+        return node;
+    }
+
+    // @property-none: trivial factory for evaluation-group DTO
+    public static ConditionNode group(String group, List<ConditionNode> conditions) {
+        return group(group, GroupMatchMode.ANY, conditions);
+    }
+
     public static ConditionNode leaf(String field, ComparisonOperator operator, Object value) {
         ConditionNode node = new ConditionNode();
         node.setField(field);
@@ -65,9 +86,23 @@ public class ConditionNode {
         return logic != null;
     }
 
+    // @clause:EVAL-GROUPS:REQ-001 — Distinguishes evaluation-group nodes from leaf and logical nodes.
+    // @property-none: trivial predicate on evaluation-group DTO fields
+    @JsonIgnore
+    public boolean isGroupNode() {
+        return group != null || matchMode != null;
+    }
+
+    // @property-none: trivial accessor with default enum value
+    @JsonIgnore
+    public GroupMatchMode getMatchModeOrDefault() {
+        return matchMode != null ? matchMode : GroupMatchMode.ANY;
+    }
+
+    // @property-none: trivial predicate on ConditionNode fields
     @JsonIgnore
     public boolean isLeafNode() {
-        return logic == null && (field != null || operator != null);
+        return logic == null && !isGroupNode() && (field != null || operator != null);
     }
 
     @JsonIgnore
@@ -137,5 +172,25 @@ public class ConditionNode {
 
     public void setCaseSensitive(Boolean caseSensitive) {
         this.caseSensitive = caseSensitive;
+    }
+
+    // @property-none: trivial POJO getter
+    public String getGroup() {
+        return group;
+    }
+
+    // @property-none: trivial POJO setter
+    public void setGroup(String group) {
+        this.group = group;
+    }
+
+    // @property-none: trivial POJO getter
+    public GroupMatchMode getMatchMode() {
+        return matchMode;
+    }
+
+    // @property-none: trivial POJO setter
+    public void setMatchMode(GroupMatchMode matchMode) {
+        this.matchMode = matchMode;
     }
 }

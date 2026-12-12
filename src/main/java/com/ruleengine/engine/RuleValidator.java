@@ -28,6 +28,7 @@ public class RuleValidator {
         this.maxNestingDepth = maxNestingDepth;
     }
 
+    // @property-none: covered by deterministic example matrix in EvaluationGroupTest
     public ValidationResult validate(RuleDefinition rule) {
         List<String> errors = new ArrayList<>();
         if (rule == null) {
@@ -55,21 +56,43 @@ public class RuleValidator {
         }
 
         boolean hasLogic = node.getLogic() != null;
+        boolean hasGroup = node.getGroup() != null || node.getMatchMode() != null;
         boolean hasLeafProps = node.getField() != null || node.getOperator() != null;
 
-        if (!hasLogic && !hasLeafProps) {
-            errors.add(path + ": must specify either logical 'logic' or leaf 'field' and 'operator'");
+        if (!hasLogic && !hasGroup && !hasLeafProps) {
+            errors.add(path + ": must specify logical 'logic', evaluation group 'group', or leaf 'field' and 'operator'");
             return;
         }
-        if (hasLogic && hasLeafProps) {
-            errors.add(path + ": cannot mix logical operator ('logic') with leaf properties ('field'/'operator')");
+        int kindCount = (hasLogic ? 1 : 0) + (hasGroup ? 1 : 0) + (hasLeafProps ? 1 : 0);
+        if (kindCount > 1) {
+            errors.add(path + ": cannot mix logical ('logic'), evaluation group ('group'/'matchMode'), and leaf ('field'/'operator') properties");
             return;
         }
 
-        if (hasLogic) {
+        if (hasGroup) {
+            validateGroupNode(node, path, depth, errors);
+        } else if (hasLogic) {
             validateLogicalNode(node, path, depth, errors);
         } else {
             validateLeafNode(node, path, errors);
+        }
+    }
+
+    // @clause:EVAL-GROUPS:REQ-001 — Validates group path, non-empty conditions, nesting depth, and rejects mixed node types.
+    // @clause:EVAL-GROUPS:AC-002 — Rejects invalid evaluation-group definitions with validation errors.
+    private void validateGroupNode(ConditionNode node, String path, int depth, List<String> errors) {
+        if (node.getGroup() == null || node.getGroup().isBlank()) {
+            errors.add(path + ": evaluation group requires a non-blank 'group' path");
+        }
+        if (node.getCondition() != null) {
+            errors.add(path + ": evaluation group uses 'conditions' array, not singular 'condition'");
+        }
+        if (node.getConditions() == null || node.getConditions().isEmpty()) {
+            errors.add(path + ": evaluation group requires a non-empty 'conditions' array");
+            return;
+        }
+        for (int i = 0; i < node.getConditions().size(); i++) {
+            validateCondition(node.getConditions().get(i), path + ".conditions[" + i + "]", depth + 1, errors);
         }
     }
 

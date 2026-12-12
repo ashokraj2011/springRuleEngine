@@ -85,4 +85,67 @@ class RuleEngineApiTest {
                         .content("{\"data\":{}}"))
                 .andExpect(status().isNotFound());
     }
+
+    // @ac:EVAL-GROUPS:AC-001
+    // @ac:EVAL-GROUPS:AC-003
+    @Test
+    void evaluationGroupMatchesRowWiseViaApi() throws Exception {
+        String matchingBody = """
+            {"rule":{"name":"account-check","condition":{"group":"accounts","matchMode":"ANY","conditions":[
+              {"field":"balance","operator":"GT","value":100},
+              {"field":"status","operator":"EQUALS","value":"ACTIVE"}]},
+              "onMatch":{"approved":true}},
+             "includeTrace":true,
+             "data":{"accounts":[
+               {"id":"A1","balance":50,"status":"ACTIVE"},
+               {"id":"A2","balance":150,"status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(matchingBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true))
+                .andExpect(jsonPath("$.output.approved").value(true))
+                .andExpect(jsonPath("$.trace.matched").value(true));
+
+        String splitAcrossRowsBody = """
+            {"rule":{"name":"account-check","condition":{"group":"accounts","matchMode":"ANY","conditions":[
+              {"field":"balance","operator":"GT","value":100},
+              {"field":"status","operator":"EQUALS","value":"ACTIVE"}]}},
+             "data":{"accounts":[
+               {"id":"A1","balance":200,"status":"CLOSED"},
+               {"id":"A2","balance":50,"status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(splitAcrossRowsBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false));
+    }
+
+    // @ac:EVAL-GROUPS:AC-002
+    // @ac:EVAL-GROUPS:AC-003
+    @Test
+    void evaluationGroupAllNoneEmptyAndInvalidReturnExpectedResponses() throws Exception {
+        String allEmptyBody = """
+            {"rule":{"name":"all-empty","condition":{"group":"accounts","matchMode":"ALL","conditions":[
+              {"field":"status","operator":"EQUALS","value":"ACTIVE"}]}},
+             "data":{"accounts":[]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(allEmptyBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false));
+
+        String noneEmptyBody = """
+            {"rule":{"name":"none-empty","condition":{"group":"accounts","matchMode":"NONE","conditions":[
+              {"field":"status","operator":"EQUALS","value":"SUSPENDED"}]}},
+             "data":{"accounts":[]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(noneEmptyBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true));
+
+        String invalidGroupBody = """
+            {"rule":{"name":"bad-group","condition":{"group":"accounts","matchMode":"ANY","conditions":[]}},
+             "data":{"accounts":[]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(invalidGroupBody))
+                .andExpect(status().isBadRequest());
+    }
 }
