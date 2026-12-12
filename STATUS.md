@@ -16,6 +16,7 @@
 
 ## Recent history
 
+- 2026-12-12T14:37:26.051Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-004 against specification (recorded discrepancy): **Problem:** The approved specification provides example tables for these deterministic calculations, and the Planning contract says the independent check runs approved rules and tables. However, the Planning check rejects the `sflow-holdout` block because it finds no executable `Rule:` in the approved specification. The approved input cannot be edited in this phase. Owner: specification.
 - 2026-12-12T14:37:22.776Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-003 against specification (AFTER-FIX-2:REQ-002, AFTER-FIX-2:REQ-003, AFTER-FIX-2:REQ-004, AFTER-FIX-2:AC-001): **Affected clauses:** `AFTER-FIX-2:REQ-002`, `AFTER-FIX-2:REQ-003`, `AFTER-FIX-2:REQ-004`, and `AFTER-FIX-2:AC-001`. Owner: specification.
 - 2026-12-12T14:37:06.083Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-002 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. No existing UPI-ID was present in the Planning input; this entry cites the affected approved clauses rather than inventing one.
 - 2026-12-12T14:37:02.774Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-001 against specification (recorded discrepancy): **Producer:** Specification generation 1.
