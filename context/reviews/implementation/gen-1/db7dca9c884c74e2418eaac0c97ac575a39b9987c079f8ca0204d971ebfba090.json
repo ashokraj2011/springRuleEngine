@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "db7dca9c884c74e2418eaac0c97ac575a39b9987c079f8ca0204d971ebfba090",
+  "lifecycleEventId": "806b5357-2899-4d30-9f62-b0925c918263",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "eval-groups",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "textSha256": "3816d5a0917c4923b88c6ca4b0b5a71f59c60859b1532febdf5e7e9590ad3a07"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "textSha256": "e4954ca7691d3b1e75b7a41f9a8c70e8d13ac9ced0b603e2c40e02fda6fbedb4"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:ConditionNode.java",
+          "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "textSha256": "55b3046b6148fdcca21b04b2d5b21c7cbc842226866a14ccd57937b4f1fd4ac2"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:GroupMatchMode.java",
+          "path": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+          "textSha256": "bcae1138e029397c0f983a241164787f298e306984cc0003585e91b8a9d12c67"
+        },
+        {
+          "id": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+          "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+          "textSha256": "5e9f1a2450bcd2e0827dcc940b62db03350329309b8d855623db420adb7f7265"
+        },
+        {
+          "id": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+          "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+          "textSha256": "3693599f9809f7c1a26c77ad883b8d51a5437f66b5bb452b7b4f7d3cc893cd4f"
+        }
+      ],
+      "artifact": {
+        "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+        "sha256": "4427f73d8ab6e25d3204919a6219a1c8e1a5d998f1b726acc4538391e3ca0986"
+      },
+      "plan": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "sha256": "755ac4bee2a3af2dde70137104c82b6758e63e92bb551c3b46e315aa3938aad9"
+      },
+      "evidenceSha256": "24b7b9cfa78502044bcd7ed711a8d1e4923d8fb733a247b777c22b890cb3750c"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+      "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+      "code:src:main:java:com:ruleengine:model:ConditionNode.java",
+      "code:src:main:java:com:ruleengine:model:GroupMatchMode.java",
+      "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+      "code:src:test:java:com:ruleengine:RuleEngineApiTest.java"
+    ],
+    "rows": [
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 158,
+            "quote": "private ConditionTrace evaluateGroupNode(ConditionNode node, Map<String, Object> data) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 197,
+            "quote": "if (!evaluateNode(child, rowMap).matched()) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 55,
+            "quote": "void anyMatchesWhenSingleRowSatisfiesAllPredicates() {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 71,
+            "quote": "void anyDoesNotMatchWhenPredicatesOnlyMatchAcrossDifferentRows() {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 92,
+            "quote": "void evaluationGroupMatchesRowWiseViaApi() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 162,
+            "quote": "if (!resolvedGroup.exists() || resolvedGroup.value() == null) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 83,
+            "quote": "private void validateGroupNode(ConditionNode node, String path, int depth, List<String> errors) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 101,
+            "quote": "void allAndNoneQuantifiersAcrossRows() {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 133,
+            "quote": "void emptyNullAndMissingCollectionFollowsQuantifierGuard() {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 125,
+            "quote": "void evaluationGroupAllNoneEmptyAndInvalidReturnExpectedResponses() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:ConditionNode.java",
+            "line": 19,
+            "quote": "private String group;"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:GroupMatchMode.java",
+            "line": 6,
+            "quote": "public enum GroupMatchMode {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 176,
+            "quote": "void defaultMatchModeIsAnyWhenOmitted() {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 92,
+            "quote": "void evaluationGroupMatchesRowWiseViaApi() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:GroupMatchMode.java",
+            "line": 6,
+            "quote": "public enum GroupMatchMode {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:ConditionNode.java",
+            "line": 55,
+            "quote": "public static ConditionNode group(String group, GroupMatchMode matchMode, List<ConditionNode> conditions) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 83,
+            "quote": "private void validateGroupNode(ConditionNode node, String path, int depth, List<String> errors) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 151,
+            "quote": "void invalidGroupGrammarAndMalformedRowDataThrowValidationException() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 197,
+            "quote": "if (!evaluateNode(child, rowMap).matched()) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 85,
+            "quote": "void rowRelativeScopingDoesNotLeakOuterFields() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 182,
+            "quote": "boolean result = mode != GroupMatchMode.ANY;"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 101,
+            "quote": "void allAndNoneQuantifiersAcrossRows() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 162,
+            "quote": "if (!resolvedGroup.exists() || resolvedGroup.value() == null) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 185,
+            "quote": "if (!(rowObj instanceof Map<?, ?> rawMap)) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 133,
+            "quote": "void emptyNullAndMissingCollectionFollowsQuantifierGuard() {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:EvaluationGroupTest.java",
+            "line": 151,
+            "quote": "void invalidGroupGrammarAndMalformedRowDataThrowValidationException() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-005",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 222,
+            "quote": "return ConditionTrace.logical(null, result, reason, List.of());"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 107,
+            "quote": ".andExpect(jsonPath(\"$.trace.matched\").value(true));"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "d327b54fbf436b64590e014edaafb89e2116de4afe374202c57f589771c0d4c9",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-12T23:06:31.432Z",
+  "recordSha256": "eb81fa29ded1b7ec5003ae5da0531f1b01a16e9d756fce67c198227e1ca4cdc1"
+}
