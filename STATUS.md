@@ -9,12 +9,13 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **awaiting_approval** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T05:52:27.535Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-12T05:52:20.923Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-12T05:49:20.807Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch claude-1
