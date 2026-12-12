@@ -2639,6 +2639,14 @@
       "event": "upstream_issue_raised",
       "phase": "planning",
       "detail": "UPI-001 against specification (recorded discrepancy): **Producer:** Specification generation 1."
+    },
+    {
+      "at": "2026-12-12T14:37:06.083Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "upstream_issue_raised",
+      "phase": "planning",
+      "detail": "UPI-002 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. No existing UPI-ID was present in the Planning input; this entry cites the affected approved clauses rather than inventing one."
     }
   ],
   "measurement": {
@@ -3337,6 +3345,141 @@
         },
         "createdAt": "2026-12-12T14:37:01.892Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "d5a6b63f-85fa-4557-a792-4f27fa41319d",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "after-fix-2",
+          "branch": "after-fix-2"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-002"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-12T14:37:05.297Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "d5a6b63f-85fa-4557-a792-4f27fa41319d",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "after-fix-2"
+          ],
+          "branch": "after-fix-2",
+          "canonicalBranch": "after-fix-2",
+          "createdAt": "2026-12-12T14:22:37.960Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "average (copy)",
+          "updatedAt": "2026-12-12T14:37:06.083Z",
+          "workId": "after-fix-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "lifecycleEventId": "d5a6b63f-85fa-4557-a792-4f27fa41319d",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-002"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "d5a6b63f-85fa-4557-a792-4f27fa41319d",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "after-fix-2",
+              "branch": "after-fix-2"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-002"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-12T14:37:05.297Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/after-fix-2",
+            "parent": "a52704c2563430b6a78ed186a8a27425c9eae8ad"
+          }
+        },
+        "createdAt": "2026-12-12T14:37:05.297Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3546,6 +3689,35 @@
       "authored": "human",
       "agent": "architect",
       "at": "2026-12-12T14:37:02.774Z"
+    },
+    {
+      "id": "UPI-002",
+      "phase": "specification",
+      "raisedIn": {
+        "phase": "planning",
+        "status": "in_progress",
+        "generation": 0
+      },
+      "about": "recorded discrepancy",
+      "problem": "**Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. No existing UPI-ID was present in the Planning input; this entry cites the affected approved clauses rather than inventing one.",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 1,
+      "producerArtifacts": [
+        {
+          "path": ".sflow-state/artifacts/specification/spec.md",
+          "sha256": "ce15d151e621ba07a2a163fc02657a6a835e7fbf4c786a4d9198312067d68175"
+        }
+      ],
+      "source": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "itemSha256": "02bba38913ba4cb741c1081675c086b63eb378c677885ce1451f8364a10109ea"
+      },
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "architect",
+      "at": "2026-12-12T14:37:06.083Z"
     }
   ]
 }
