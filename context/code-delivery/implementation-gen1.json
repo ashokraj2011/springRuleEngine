@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "claude-1",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "d75dcf12-7314-403d-8df8-ba69d02007dd",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:d70e999ac41a6d4fae838757f446c6a1feefd93113268070d2d84faa5d8c9880",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/engine/CentralTendency.java",
+      "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 2,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:53d5a70d04775573d74186fe4f10a68a4d18ddf9ea765d32688663b93a09b29f",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/CentralTendency.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:c49ca92cf5e5dce32b7bf77a141428c6f435816ceadfd528cf84d25c4d604cbb",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:0619aac7dc3196ae334ff579c6ad40b53127f4ddabe4c27ea261386be6755f02",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "CLAUDE-1:AC-001"
+    ],
+    "bound": [
+      "CLAUDE-1:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+          "methodName": "calculatesEachSupportedTendency",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:458ec7fe8aec61afef7b3e1a1f7702db31ce4dad1c37f86967eb8071b1fbf10c",
+        "declarationSha256": "sha256:55ff236bac58b049dc463af98d87ec0ce7ab6b8466282193191905e8f523b7c8",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 18,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+          "methodName": "supportsNegativeDecimalAndEvenMedianValues",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:4f66167ed1d0a8b84c1e52dd5095f0a1c5c29a90caf0a797e7515736fb4c3e68",
+        "declarationSha256": "sha256:786e0532e7ceedf6a3122420bbec4d5dad953248cff3a58c96ffaf24b74a1982",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 26,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+          "methodName": "modeUsesFirstHighestFrequencyValue",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:9241faf3f94598266433f1e1f914263636c6da4a59dc10db681df153d52160f4",
+        "declarationSha256": "sha256:3b22fddf3790901d3a9e21c4dce487208d23f2138e6130c7ad27bd4962a62bd7",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 37,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+          "methodName": "rejectsNullAndEmptyInputs",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:e19e13f83c5ecc943657ca234503b2348d67d57dd757617f7e67f860ece5896e",
+        "declarationSha256": "sha256:7b0f3d146cd757b5bd1d8016e751d36ea8c4287c948cb12a968df7e13672f75c",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 46,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+          "methodName": "propertyMeanAndMedianMatchReferenceCalculations",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:cc0ad42bce3cadd465d7d99c68f3c53912f46baf34f4334e9e89e94103f19a30",
+        "declarationSha256": "sha256:3baff4be4fcf8f4d922d0b17d616e07898837620fd2fe38f78d0ad61d81dcade",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "adequacy": "adequate",
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 58,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "CLAUDE-1:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+          "methodName": "propertyIsDeterministicAndDoesNotMutateInput",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:e77b888d6e3e4856bcc0187cfa8638e68b377b5b97231be2083084a58ee01381",
+        "declarationSha256": "sha256:c10a58ad81f5fdb7453c499cbd166a8f0a3daec92ac95e7088b65c9dca8ec65f",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "adequacy": "adequate",
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 86,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "CLAUDE-1:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/CentralTendency.java",
+          "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+        ]
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+        ]
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+        ]
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-004",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "CLAUDE-1:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "line": 12,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "line": 14,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "line": 16,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-004",
+        "sourcePath": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+        "line": 18,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "CLAUDE-1:REQ-001",
+        "explanation": {
+          "text": "Exposes one public calculation boundary for each supported tendency and returns a BigDecimal.",
+          "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+          "line": 12
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/CentralTendency.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 7
+              }
+            ],
+            "symbols": [
+              {
+                "name": "CentralTendency",
+                "kind": "class",
+                "line": 3
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 69
+              }
+            ],
+            "symbols": [
+              {
+                "name": "CentralTendencyCalculator",
+                "kind": "class",
+                "line": 8
+              },
+              {
+                "name": "calculate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-002",
+        "explanation": {
+          "text": "Uses BigDecimal arithmetic and a defensive sorted copy for precise mean and median results.",
+          "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+          "line": 14
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 69
+              }
+            ],
+            "symbols": [
+              {
+                "name": "CentralTendencyCalculator",
+                "kind": "class",
+                "line": 8
+              },
+              {
+                "name": "calculate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-003",
+        "explanation": {
+          "text": "Counts numerically equal values and retains the first value with the highest frequency.",
+          "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+          "line": 16
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 69
+              }
+            ],
+            "symbols": [
+              {
+                "name": "CentralTendencyCalculator",
+                "kind": "class",
+                "line": 8
+              },
+              {
+                "name": "calculate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CLAUDE-1:REQ-004",
+        "explanation": {
+          "text": "Reads caller values without reordering them and produces the same result for repeated calls.",
+          "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+          "line": 18
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 69
+              }
+            ],
+            "symbols": [
+              {
+                "name": "CentralTendencyCalculator",
+                "kind": "class",
+                "line": 8
+              },
+              {
+                "name": "calculate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:4cf95400e45771e18a069e505cc691bb3a7f9eec478465c5ed5ab5798a1e1929"
+  },
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:2ba4db6cd9a4522b95cd11bf857f76d29fc980f72e2b7459806ca5b58850c735",
+    "codeTreeSha256": "sha256:65c0ca9ce2a5857d5a7ea67b098eac320ad05bcec4d8bbda9b7994d4b4870849",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-12T06:00:55.710Z"
+}

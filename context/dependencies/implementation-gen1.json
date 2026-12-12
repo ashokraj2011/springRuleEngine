@@ -1,0 +1,197 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "claude-1",
+  "phase": "implementation",
+  "generation": 1,
+  "publishedAt": "2026-12-12T06:00:55.710Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:ca59c945d6b62a8187ee4ea47ed9c2201ea2c1be4314c8254da0279c816c8125"
+  },
+  "receipt": {
+    "path": "context/implementation-gen1.json",
+    "sha256": "sha256:ee55fb2196875c133b3006c8c07a52b76315c81393c61b7d422ca8b7dcce7499"
+  },
+  "claimMaps": [
+    {
+      "phase": "planning",
+      "kind": "planned",
+      "generation": 1,
+      "path": "context/claims/planning-gen1-planned.json",
+      "sha256": "88f7717dd9c34e1f49d73b438ab111ba4427897340bae1bba87932dff1a1d83a"
+    }
+  ],
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:d70e999ac41a6d4fae838757f446c6a1feefd93113268070d2d84faa5d8c9880"
+  },
+  "edges": [
+    {
+      "kind": "input",
+      "clause": "CLAUDE-1:AC-001",
+      "statementSha256": "47d6f0e2b1cd13c0116c80e235a2bbc0badc89cc20b1c252c67bdf2e50d2d498"
+    },
+    {
+      "kind": "input",
+      "clause": "CLAUDE-1:REQ-001",
+      "statementSha256": "5d27ca1c0983a45d90daa764270db615fe8bd57d00cbc8275f793e617f5c5270"
+    },
+    {
+      "kind": "input",
+      "clause": "CLAUDE-1:REQ-002",
+      "statementSha256": "dde67a2db840e416ac11439a47e7816d2e584c7d56ef250af6f7b03bb6e147f2"
+    },
+    {
+      "kind": "input",
+      "clause": "CLAUDE-1:REQ-003",
+      "statementSha256": "5148cf433da8a14ab016fe4a2d648ba1c06dfe48c7b4a349894774b839b6b33d"
+    },
+    {
+      "kind": "input",
+      "clause": "CLAUDE-1:REQ-004",
+      "statementSha256": "6b41ab645fc482d2ddf1136945b331c741cee5ad87b59ece80513846ac5022e7"
+    },
+    {
+      "kind": "claim",
+      "clause": "CLAUDE-1:AC-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CLAUDE-1:REQ-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CLAUDE-1:REQ-002"
+    },
+    {
+      "kind": "claim",
+      "clause": "CLAUDE-1:REQ-003"
+    },
+    {
+      "kind": "claim",
+      "clause": "CLAUDE-1:REQ-004"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:AC-001",
+      "path": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendency.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-001",
+      "path": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-002",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-002",
+      "path": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-003",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-003",
+      "path": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-004",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "CLAUDE-1:REQ-004",
+      "path": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    },
+    {
+      "kind": "test",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java"
+    },
+    {
+      "kind": "witness",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+      "line": 18
+    },
+    {
+      "kind": "witness",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+      "line": 26
+    },
+    {
+      "kind": "witness",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+      "line": 37
+    },
+    {
+      "kind": "witness",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+      "line": 46
+    },
+    {
+      "kind": "witness",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+      "line": 58
+    },
+    {
+      "kind": "witness",
+      "clause": "CLAUDE-1:AC-001",
+      "test": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
+      "line": 86
+    },
+    {
+      "kind": "binding",
+      "clause": "CLAUDE-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendency.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "CLAUDE-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "CLAUDE-1:REQ-002",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "CLAUDE-1:REQ-003",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "CLAUDE-1:REQ-004",
+      "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java"
+    }
+  ],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:38378f2404889ba74d1a9d6ce516e0bb72e26505c0716f0393676f25811fb9d4"
+}

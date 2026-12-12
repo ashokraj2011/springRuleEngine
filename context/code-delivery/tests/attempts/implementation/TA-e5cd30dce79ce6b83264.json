@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 5,
+  "kind": "test-execution",
+  "attemptId": "TA-e5cd30dce79ce6b83264",
+  "nonce": "2701f9a7d8909c3454657da6f51754fc",
+  "parentAttemptId": null,
+  "purpose": "preflight",
+  "workId": "claude-1",
+  "phase": "implementation",
+  "generation": 1,
+  "actionId": "5a32765a-b660-4fc9-93c8-8895bd395933",
+  "commandId": ".-maven-tests",
+  "commandSha256": "sha256:62a0390bdedcd54c779505ac48c705ddce997353289142b43f5da46001684e2e",
+  "argvSha256": "f0dd930e7bb59b9fef42d9a9c2814789b6df3ebca6edb4bf5aaae66d0ab447ef",
+  "selection": {
+    "selection": "complete",
+    "gaps": [],
+    "selectionSha256": "sha256:2782bfdc2b9f1e16e315331f9f7f9d6471020f44f8b9567594fdc409d8c2cae3"
+  },
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "ci": "1",
+    "removed": [],
+    "declaredSha256": null,
+    "toolchain": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "host": "node 26.12.0"
+  },
+  "environmentSha256": "sha256:52e1ecb86b3dd7833f6a6799dceb1d169619de6cbdd820d83b8179b6955e9532",
+  "platform": "darwin",
+  "workingDirectory": ".",
+  "affectedRoots": [
+    "."
+  ],
+  "adapter": "junit-xml",
+  "profile": "junit5-surefire-v2",
+  "candidate": {
+    "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+    "treeSha256": "sha256:2ba4db6cd9a4522b95cd11bf857f76d29fc980f72e2b7459806ca5b58850c735",
+    "codeTreeSha256": "sha256:65c0ca9ce2a5857d5a7ea67b098eac320ad05bcec4d8bbda9b7994d4b4870849"
+  },
+  "process": {
+    "status": "passed",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "infrastructureUnavailable": false,
+    "startedAt": "2026-12-12T05:59:24.907Z",
+    "completedAt": "2026-12-12T05:59:31.568Z"
+  },
+  "status": "passed",
+  "terminal": true,
+  "exitCode": 0,
+  "timedOut": false,
+  "skipped": false,
+  "suppressed": false,
+  "tests": {
+    "discovered": 11,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0
+  },
+  "result": {
+    "path": "target/surefire-reports",
+    "sha256": "d35f28e2cf2ef65a4d4d668d0f01c770a12ac646624158b1744251aec509df3c",
+    "bytes": 52197,
+    "files": [
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.engine.CentralTendencyCalculatorTest.xml",
+        "sha256": "bca67b2377d35a5a2135a7e9422d900335d9688b3fc0b96ef0548aa8d823f7b0",
+        "bytes": 24707
+      },
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.RuleEngineApiTest.xml",
+        "sha256": "eceb97eb21abf8bd2e15d74bb1abf4c3d9ccf8f1053019f2dff4d917500311a5",
+        "bytes": 27489
+      }
+    ]
+  },
+  "rawReports": [
+    {
+      "path": "context/code-delivery/tests/raw/bca67b2377d35a5a2135a7e9422d900335d9688b3fc0b96ef0548aa8d823f7b0.xml",
+      "sha256": "bca67b2377d35a5a2135a7e9422d900335d9688b3fc0b96ef0548aa8d823f7b0",
+      "bytes": 24707
+    },
+    {
+      "path": "context/code-delivery/tests/raw/eceb97eb21abf8bd2e15d74bb1abf4c3d9ccf8f1053019f2dff4d917500311a5.xml",
+      "sha256": "eceb97eb21abf8bd2e15d74bb1abf4c3d9ccf8f1053019f2dff4d917500311a5",
+      "bytes": 27489
+    }
+  ],
+  "occurrences": [
+    {
+      "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+      "name": "rejectsNullAndEmptyInputs",
+      "outcome": "passed",
+      "durationMs": 3
+    },
+    {
+      "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+      "name": "propertyIsDeterministicAndDoesNotMutateInput",
+      "outcome": "passed",
+      "durationMs": 24
+    },
+    {
+      "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+      "name": "supportsNegativeDecimalAndEvenMedianValues",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+      "name": "modeUsesFirstHighestFrequencyValue",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+      "name": "calculatesEachSupportedTendency",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "className": "com.ruleengine.engine.CentralTendencyCalculatorTest",
+      "name": "propertyMeanAndMedianMatchReferenceCalculations",
+      "outcome": "passed",
+      "durationMs": 8
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "matchesNestedRuleAndResolvesOutput",
+      "outcome": "passed",
+      "durationMs": 917
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "invalidRuleReturns400",
+      "outcome": "passed",
+      "durationMs": 15
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "doesNotMatchWhenConditionFails",
+      "outcome": "passed",
+      "durationMs": 8
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "storedRuleLifecycle",
+      "outcome": "passed",
+      "durationMs": 22
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "wildcardPathAndAliasOperators",
+      "outcome": "passed",
+      "durationMs": 10
+    }
+  ],
+  "reportError": null,
+  "assurance": "module-executed",
+  "dependencies": {
+    "lockfiles": [],
+    "runtime": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "sha256": "sha256:e67a4ffdb370fa74ba9f3fb4244a9304eeecd3d5a9803b1bb8ede41c1bfec737"
+  },
+  "testPolicySha256": "sha256:1e5bbe3144d35505cd8a84ddac4900d2546f7c09e37de7ce8981ec45c8d2821a",
+  "coverage": {
+    "status": "measured",
+    "format": "lcov",
+    "sourcePath": "java:jacoco-artifactory",
+    "capturedBy": "zero-edit-java-jacoco",
+    "lines": {
+      "executable": 837,
+      "covered": 454
+    },
+    "changed": {
+      "base": "b5510979b346186da936990613781eb71f1ac0dc",
+      "files": [
+        {
+          "path": "src/main/java/com/ruleengine/engine/CentralTendency.java",
+          "inReport": true,
+          "executable": 4,
+          "covered": 4,
+          "coveredLines": "3-6",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/engine/CentralTendencyCalculator.java",
+          "inReport": true,
+          "executable": 31,
+          "covered": 31,
+          "coveredLines": "8,10,21-22,24-25,28-31,36-37,41-47,50-52,55,59-63,65-67",
+          "uncoveredLines": ""
+        }
+      ]
+    },
+    "report": {
+      "path": "context/code-delivery/tests/raw/e79c1d1d32f25af3b6d8582eb3c8b71d99e5a1f207baef19c9f22cc7dd40a015.info",
+      "sha256": "e79c1d1d32f25af3b6d8582eb3c8b71d99e5a1f207baef19c9f22cc7dd40a015",
+      "bytes": 8991
+    }
+  },
+  "pin": {
+    "commandId": ".-maven-tests",
+    "source": {
+      "kind": "inferred"
+    },
+    "argv": [
+      "mvn",
+      "test"
+    ],
+    "workingDirectory": ".",
+    "affectedRoots": [
+      "."
+    ],
+    "adapter": "junit-xml",
+    "definition": [],
+    "definitionVersion": 3,
+    "sha256": "sha256:0d7956a6d96f05c925e996a693a5f49ec2911637ec3d54a0e413d627c0b290c0"
+  },
+  "narrowing": {
+    "reasons": [],
+    "filters": [],
+    "focused": [],
+    "skipped": 0,
+    "discovered": 11,
+    "baseline": null,
+    "shortfall": 0
+  }
+}
