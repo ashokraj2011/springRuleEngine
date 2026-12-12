@@ -113,32 +113,68 @@
       {
         "clauseId": "EVAL-GROUPS:AC-001",
         "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "EVAL-GROUPS:AC-001",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "EVAL-GROUPS:AC-002",
         "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "EVAL-GROUPS:AC-002",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "EVAL-GROUPS:AC-003",
         "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "EVAL-GROUPS:AC-003",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -1288,12 +1324,20 @@
       "why": "A changed test that asserts nothing, or only a literal, proves nothing; the code author adds real assertions. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-59f62279051da9879538",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-59f62279051da9879538.json",
+      "receiptSha256": "b6ba04e3ceb9511a85ee2ec0f952d89fd95d09f03108a01e21a2c81783298194",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:988b50ae72eddd9bc296339c792a39684d28f35c33620de8b32e89c0fe0f83a0",
     "codeTreeSha256": "sha256:8896efc30f99d8efabf4417210c5306d0749d138f3e185327881ddfd90a55f73",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "f010b58fbb687e5c953bfe806fa0f69a99510117",
+    "generationTree": "637a82c9ddba223ee41f3d60c8e609902d8171df"
   },
   "model": {
     "task": "code",
@@ -1312,6 +1356,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-12T23:04:40.617Z"
+  "status": "ready",
+  "capturedAt": "2026-12-12T23:04:40.617Z",
+  "validatedAt": "2026-12-12T23:06:46.311Z"
 }

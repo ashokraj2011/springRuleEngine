@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "eval-groups",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "1765cfc2dec60840bc0d12cc343fdeeca0bcce96eeb7a4c07eaef92d70165ce9",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "1765cfc2dec60840bc0d12cc343fdeeca0bcce96eeb7a4c07eaef92d70165ce9",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "eval-groups",
+    "head": "c83e2a889161c105d4e1ac3ad5bbc61dc5661e43",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "status": "present",
+      "sha256": "3816d5a0917c4923b88c6ca4b0b5a71f59c60859b1532febdf5e7e9590ad3a07",
+      "bytes": 24180,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-GROUPS:AC-001",
+        "EVAL-GROUPS:AC-002",
+        "EVAL-GROUPS:REQ-002",
+        "EVAL-GROUPS:REQ-003",
+        "EVAL-GROUPS:REQ-004",
+        "EVAL-GROUPS:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "status": "present",
+      "sha256": "e4954ca7691d3b1e75b7a41f9a8c70e8d13ac9ced0b603e2c40e02fda6fbedb4",
+      "bytes": 8737,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-GROUPS:AC-002",
+        "EVAL-GROUPS:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+      "status": "present",
+      "sha256": "55b3046b6148fdcca21b04b2d5b21c7cbc842226866a14ccd57937b4f1fd4ac2",
+      "bytes": 5592,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-GROUPS:AC-003",
+        "EVAL-GROUPS:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+      "status": "present",
+      "sha256": "bcae1138e029397c0f983a241164787f298e306984cc0003585e91b8a9d12c67",
+      "bytes": 397,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-GROUPS:AC-003",
+        "EVAL-GROUPS:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+      "status": "present",
+      "sha256": "5e9f1a2450bcd2e0827dcc940b62db03350329309b8d855623db420adb7f7265",
+      "bytes": 8285,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-GROUPS:AC-001",
+        "EVAL-GROUPS:AC-002",
+        "EVAL-GROUPS:AC-003",
+        "EVAL-GROUPS:REQ-001",
+        "EVAL-GROUPS:REQ-002",
+        "EVAL-GROUPS:REQ-003",
+        "EVAL-GROUPS:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "3693599f9809f7c1a26c77ad883b8d51a5437f66b5bb452b7b4f7d3cc893cd4f",
+      "bytes": 7317,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-GROUPS:AC-001",
+        "EVAL-GROUPS:AC-002",
+        "EVAL-GROUPS:AC-003",
+        "EVAL-GROUPS:REQ-005"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 6,
+    "planned": 6,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "13623e080377c3505ef55373acf66ae10b39bcf75cc97356604dea76a4ff2340",
+  "reconciledAt": "2026-12-12T23:06:46.393Z",
+  "final": true,
+  "recordedAt": "2026-12-12T23:06:46.393Z",
+  "path": "context/work-intervals/reconciliations/13623e080377c3505ef55373acf66ae10b39bcf75cc97356604dea76a4ff2340.json"
+}

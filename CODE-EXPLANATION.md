@@ -5,7 +5,7 @@
 - **Story:** eval-groups
 - **Phase:** implementation
 - **Baseline:** `b5510979b346186da936990613781eb71f1ac0dc`
-- **Explanation digest:** `sha256:6fb423d7997f78fb240bc3de4917a72d529f87efb6fdb9c2ebf322409547fd2a`
+- **Explanation digest:** `sha256:66484e616103350de195ed1c18fd23714228deaf69cfea419e5696d924b49bd5`
 - **Change units:** 13 total (0 explained, 13 unexplained)
 
 ## Evidence Availability
@@ -50,11 +50,11 @@
 ### `H-010` — `src/main/java/com/ruleengine/model/ConditionNode.java` (modified, L173–196)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-001` — `src/main/java/com/ruleengine/model/GroupMatchMode.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
+### `H-011` — `src/main/java/com/ruleengine/model/GroupMatchMode.java` (added, L1–10)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-002` — `src/test/java/com/ruleengine/EvaluationGroupTest.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
+### `H-012` — `src/test/java/com/ruleengine/EvaluationGroupTest.java` (added, L1–193)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-011` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L85–151)
+### `H-013` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L85–151)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
