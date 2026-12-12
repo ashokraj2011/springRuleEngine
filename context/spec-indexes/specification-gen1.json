@@ -1,0 +1,134 @@
+{
+  "clauses": [
+    {
+      "anchor": "[AFTER-FIX1:REQ-001]",
+      "body": "A new statistical-evaluator class accepts a central-tendency type and a list of numeric values for use in rule evaluation. *(S1)*",
+      "bodySha256": "c3ae9d71739617732874425e877277d8b76c17ada115f3d132032f16ca6bb217",
+      "dependsOn": [],
+      "id": "AFTER-FIX1:REQ-001",
+      "namespace": "AFTER-FIX1",
+      "number": 1,
+      "source": {
+        "line": 74,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-FIX1:REQ-002]",
+      "body": "For MEAN, the evaluator returns the arithmetic mean of the supplied values and retains fractional results precisely. *(S1)*",
+      "bodySha256": "abec81307c3cdd8a73fe78b4217ce629a6c636b2c2479d78ffa901c9e39eb0d0",
+      "dependsOn": [],
+      "id": "AFTER-FIX1:REQ-002",
+      "namespace": "AFTER-FIX1",
+      "number": 2,
+      "source": {
+        "line": 75,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-FIX1:REQ-003]",
+      "body": "For MEDIAN, the evaluator returns the middle value when the sorted list has odd length, or the precise arithmetic mean of the two middle values when it has even length. *(S1)*",
+      "bodySha256": "b9083e3235dad441c315a59cfeaeb75ad578a572887b794010e61697e36159bc",
+      "dependsOn": [],
+      "id": "AFTER-FIX1:REQ-003",
+      "namespace": "AFTER-FIX1",
+      "number": 3,
+      "source": {
+        "line": 76,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-FIX1:REQ-004]",
+      "body": "For MODE, the evaluator returns a value with the highest frequency; if multiple values tie, any tied value is acceptable. *(S1)*",
+      "bodySha256": "1b38b84969d9a4ed42f15c15f2ab7ffb911aa79e13d1454195fede147dc18e4b",
+      "dependsOn": [],
+      "id": "AFTER-FIX1:REQ-004",
+      "namespace": "AFTER-FIX1",
+      "number": 4,
+      "source": {
+        "line": 77,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-FIX1:REQ-005]",
+      "body": "The evaluator rejects an empty list or a list containing a nonnumeric value with a documented error and returns no statistical result. *(S2)*",
+      "bodySha256": "66881c86c93e34f84637d491c2348503c2a8ca5a4d2138b9ccefd5e22f720db0",
+      "dependsOn": [],
+      "id": "AFTER-FIX1:REQ-005",
+      "namespace": "AFTER-FIX1",
+      "number": 5,
+      "source": {
+        "line": 78,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[AFTER-FIX1:AC-001]",
+      "body": "Unit tests verify MEAN, MODE, and MEDIAN outcomes, including a fractional result and tied MODE, and verify rejection of empty and nonnumeric inputs. The pinned acceptance criterion is `- unit tests` [scope:SRI-302075ced360]. *(S1, S2)*",
+      "bodySha256": "a5eaeb328bb1c282445fc1beea8938209bc378cf59c971d9dbafa215b6173db5",
+      "dependsOn": [],
+      "id": "AFTER-FIX1:AC-001",
+      "namespace": "AFTER-FIX1",
+      "number": 1,
+      "source": {
+        "line": 80,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "AFTER-FIX1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "66ba76666d20b1940ffdbc8da0d9c55f41949fa50df41d9e13b2d6097be3a702",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5245,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "6957cb4dad319b547d266d1de499ba06e927790542f3d6ce9921ab19e88a34a5"
+  },
+  "workId": "after-fix1"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "after-fix1",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "8271aacc9692240813da5d8886e25be9ea8f45f6c6a59b57c4e3b46d5b401956",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "a152acf1eff02012453992ff10f60aa3a5d2484120fc0984bf8789d5a1a81f31",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What values should this evaluator support? Choose a type and whether mixed values are allowed (e.g. numeric values only).",
+      "answer": "Numeric values only",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What should happen for an empty list or values outside the supported domain?",
+      "answer": "Reject with a documented exception/error",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "When multiple values share the highest frequency, what should MODE return?",
+      "answer": "Return any tied mode",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "How should fractional results be handled (e.g. mean of [1,2], median of [1,2])?",
+      "answer": "Return precise fractional numeric result",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-12T12:44:30.587Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
