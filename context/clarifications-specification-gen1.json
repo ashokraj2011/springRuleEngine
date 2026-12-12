@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "after-fix-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "e0abcede4ca2bb21d58d7042ee93a1fb6e3f82bd915e5cc6f61e87f36a72c2c0",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "aac22f3cfbbc4445b4748e2f56890ae013f9d4e7c4e4a7fee554c607c38ed577",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What values should the method accept, and how should a non-integral mean be represented?",
+      "answer": "Numeric values; return a numeric result without forcing integer rounding",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should the evaluator handle an empty value list?",
+      "answer": "Reject with an error",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "How should MODE behave when multiple values share the highest frequency?",
+      "answer": "Return all tied modes",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "How should MEDIAN behave for an even number of values?",
+      "answer": "Average the two middle values",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Should this Story specify only a new evaluator class/method and its unit-tested behavior, or also concrete rule-engine integration behavior?",
+      "answer": "Specify the evaluator class/method; rule-engine integration is out of scope unless already implied",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-12T14:23:56.275Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
