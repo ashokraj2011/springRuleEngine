@@ -1,0 +1,114 @@
+{
+  "clauses": [
+    {
+      "anchor": "[CLAUDE-1:REQ-001]",
+      "body": "A public library method accepts one of `MEAN`, `MODE`, or `MEDIAN` plus a numeric list and returns the corresponding numeric result for the rule evaluator. *(S1)*",
+      "bodySha256": "5d27ca1c0983a45d90daa764270db615fe8bd57d00cbc8275f793e617f5c5270",
+      "dependsOn": [],
+      "id": "CLAUDE-1:REQ-001",
+      "namespace": "CLAUDE-1",
+      "number": 1,
+      "source": {
+        "line": 65,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLAUDE-1:REQ-002]",
+      "body": "`MEAN` and `MEDIAN` include negative and decimal values; `MEDIAN` averages the two middle values for an even-sized list. *(S1, S2)*",
+      "bodySha256": "dde67a2db840e416ac11439a47e7816d2e584c7d56ef250af6f7b03bb6e147f2",
+      "dependsOn": [],
+      "id": "CLAUDE-1:REQ-002",
+      "namespace": "CLAUDE-1",
+      "number": 2,
+      "source": {
+        "line": 66,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLAUDE-1:REQ-003]",
+      "body": "`MODE` returns one deterministic result according to existing repository conventions, including tie or no-repeat cases where those conventions define behavior. *(S1)*",
+      "bodySha256": "5148cf433da8a14ab016fe4a2d648ba1c06dfe48c7b4a349894774b839b6b33d",
+      "dependsOn": [],
+      "id": "CLAUDE-1:REQ-003",
+      "namespace": "CLAUDE-1",
+      "number": 3,
+      "source": {
+        "line": 67,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLAUDE-1:REQ-004]",
+      "body": "The method does not mutate the caller's list and produces a deterministic result for repeated calls with the same input. *(S2)* [scope:SRI-0740874d4f1e]",
+      "bodySha256": "6b41ab645fc482d2ddf1136945b331c741cee5ad87b59ece80513846ac5022e7",
+      "dependsOn": [],
+      "id": "CLAUDE-1:REQ-004",
+      "namespace": "CLAUDE-1",
+      "number": 4,
+      "source": {
+        "line": 68,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLAUDE-1:AC-001]",
+      "body": "Unit tests cover `MEAN`, `MODE`, and `MEDIAN`, including negative and decimal values, even-sized median input, determinism, and preservation of the caller's list. *(S1, S2)* [scope:SRI-302075ced360] [scope:SRI-0740874d4f1e]",
+      "bodySha256": "47d6f0e2b1cd13c0116c80e235a2bbc0badc89cc20b1c252c67bdf2e50d2d498",
+      "dependsOn": [],
+      "id": "CLAUDE-1:AC-001",
+      "namespace": "CLAUDE-1",
+      "number": 1,
+      "source": {
+        "line": 70,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CLAUDE-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "db4e1b657846dc8de24a3a935f28a1071003dda8c5d12dd6195a69d88398c808",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5921,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "515456b71fb42af1c9a76845327a374b626bc8408de69e4159ef746af18877d8"
+  },
+  "workId": "claude-1"
+}

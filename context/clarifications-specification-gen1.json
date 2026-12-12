@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "claude-1",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "eefee88b8875d4affafe92c3fd9635b423242e3ea15b1c883535f278cefbc27d",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "e233f6971d1e2f083b05a5273657248ce0211013f2acd0decdcb1c1f662b12d1",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Who calls this method, and should it be a public library/service method? Include the expected method/class/package shape if known. You may answer unknown.",
+      "answer": "A public library method used by the rule evaluator; exact class/package shape is to be determined from the repository.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What value type should the list contain, and should the result be an integer, decimal, or the same numeric type? Describe any expected handling of null/empty input. You may defer.",
+      "answer": "Numeric values; return a numeric result using the repository's existing numeric conventions; empty/null behavior deferred unless existing code establishes it.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "For multiple equally frequent values, should MODE return one deterministic value, return all modes, or report an error? For no repeated value, should it return a value or report that no mode exists?",
+      "answer": "Use a deterministic single result according to existing repository conventions; otherwise defer these cases.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "For an even-sized list, should MEDIAN be the average of the two middle values? Should MEAN/MEDIAN accept negative values and decimals?",
+      "answer": "Yes: average the two middle sorted values for even-sized input; accept negative and decimal numeric values.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Besides unit tests covering the supported methods and boundaries, are there performance, determinism, mutation, or compatibility requirements? You may answer none/unknown.",
+      "answer": "Unit tests are the acceptance evidence; the method should be deterministic and must not mutate the caller's list.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-12T05:51:17.071Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
