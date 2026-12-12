@@ -128,3 +128,16 @@ Concrete integration with the rule engine, user interfaces, persistence, and acc
 ## Sources
 
 No supporting documents were provided.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The method takes one type and one list, but MODE may return multiple tied values. Which Java return contract should it use? _(version 1)_
+  - **Answer:** List<BigDecimal> for every type; MEAN/MEDIAN return one element, MODE returns all tied values
+- **Q-002:** Which exception should the standalone evaluator throw for an empty list? _(version 1)_
+  - **Answer:** IllegalArgumentException
+- **Q-003:** The existing numeric utility normalizes numbers to BigDecimal. For a mean such as 1, 2, 2, BigDecimal cannot represent the exact repeating decimal 1.666…; choosing a precision affects the public result. What should the evaluator do? _(version 1)_
+  - **Answer:** Use MathContext.DECIMAL128 (34 significant digits, HALF_EVEN)
+<!-- singularity-flow:planning-clarifications:end -->
