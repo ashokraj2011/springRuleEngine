@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "c592a5be92637030555b0b1affb92716fbefbff0affe3269382d649552c71e76",
+  "lifecycleEventId": "8520cb6f-079d-4923-8afd-ee3e68210556",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "after-fix-2",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+          "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+          "textSha256": "8018e3c342f9433799ec300ebb859337c7c30f2b302159c9aab75d5ca27bf934"
+        },
+        {
+          "id": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+          "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+          "textSha256": "de3701e51e880f1397e47b31bf22b53eb00d74726007f4b9abe7907cf66a1d67"
+        }
+      ],
+      "artifact": {
+        "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+        "sha256": "8a91208b63c950166d98c78cf36d0db8ebb71c78e6ad2f2edfb9f3a75da58d2d"
+      },
+      "plan": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "sha256": "4983af2600cb5a2d4f1f867a96134a902baf5640891036efc5d198bc7c155297"
+      },
+      "evidenceSha256": "25f0950994c203f642c20a0a9e72081d1c60b5dd6aa88e95f3dca7c1c3ec3042"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+      "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java"
+    ],
+    "rows": [
+      {
+        "clauseId": "AFTER-FIX-2:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 35,
+            "quote": "// @ac:AFTER-FIX-2:AC-001"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 37,
+            "quote": "void coversApprovedAcceptanceExamplesAndEmptyInput()"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+            "line": 20,
+            "quote": "public List<BigDecimal> evaluate(CentralTendencyType type, List<BigDecimal> values) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 24,
+            "quote": "void acceptsEachTypeAndReturnsListResults()"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+            "line": 38,
+            "quote": "return List.of(sum.divide(BigDecimal.valueOf(values.size()), MathContext.DECIMAL128));"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 62,
+            "quote": "void meanMatchesDecimal128ReferenceForSeededInputs()"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+            "line": 44,
+            "quote": "Map<BigDecimal, Integer> frequencies = new TreeMap<>(BigDecimal::compareTo);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 78,
+            "quote": "void modeReturnsExactlyEveryMaximumFrequencyValueForSeededInputs()"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-004",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+            "line": 58,
+            "quote": "private List<BigDecimal> median(List<BigDecimal> values) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 113,
+            "quote": "void medianMatchesSortedReferenceForSeededInputs()"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-005",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:StatisticalEvaluator.java",
+            "line": 21,
+            "quote": "if (values.isEmpty()) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:engine:StatisticalEvaluatorTest.java",
+            "line": 133,
+            "quote": "void everySupportedTypeRejectsEmptyListsForSeededCalls()"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "d327b54fbf436b64590e014edaafb89e2116de4afe374202c57f589771c0d4c9",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-12T15:00:34.012Z",
+  "recordSha256": "768fdc891fbe8a8e93b041ba66f77ff37d7177b176bf7f305400602c4e6e5046"
+}
