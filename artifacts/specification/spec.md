@@ -104,3 +104,12 @@ This change does not define a UI, endpoint, persistence model, rule syntax, auth
 ## Sources
 
 The pinned Story source and the recorded clarification responses are the only supporting sources; no external supporting documents were provided.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Repository inspection found no existing central-tendency class, method, enum, or rule-evaluator hook. To make the implementation plan concrete, which new library boundary should be used? This affects the public API and test location. _(version 1)_
+  - **Answer:** Use existing numeric conventions after further repository design review
+<!-- singularity-flow:planning-clarifications:end -->
