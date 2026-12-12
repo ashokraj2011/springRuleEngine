@@ -2466,7 +2466,7 @@
     "policySha256": "sha256:a42e1c5495005a3f05d57b6b3702fe92dbab3cca1a6263e351f29285500e1ac6"
   },
   "status": "in_progress",
-  "currentPhase": "implementation",
+  "currentPhase": "release",
   "phaseOrder": [
     "specification",
     "planning",
@@ -3171,7 +3171,7 @@
       "label": "Build & review",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -3260,7 +3260,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-12T22:59:41.156Z",
       "submittedAt": "2026-12-12T23:06:46.394Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-12T23:06:50.803Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -3378,12 +3378,14 @@
         {
           "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 20442,
           "sha256": "edfe541436aa2ed7dc47b6d5098fc9aa025e1f44d9626320ec1db295af57d56a",
           "registeredAt": "2026-12-12T23:04:05.817Z",
-          "updatedAt": "2026-12-12T23:06:46.394Z"
+          "updatedAt": "2026-12-12T23:06:46.394Z",
+          "approvedAt": "2026-12-12T23:06:50.803Z",
+          "approvedBy": null
         },
         {
           "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
@@ -5794,6 +5796,42 @@
           "verified": true,
           "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
         }
+      },
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "notRun": [
+          "Property checks not run: no correctness properties declared in the approved plan",
+          "Independent check not run: the approved inputs state no executable rule with a public function to check it on",
+          "Edge cases and assertions ran in part: 1 test asserts nothing it tests ('RuleEngineApiTest.java' at src/test/java/com/ruleengine/RuleEngineApiTest.java:1); 9 changed edge cases have no matching test (nullability-guard in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:162; nullability-guard in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:165; error-path in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:169; and 6 more)"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": "db7dca9c884c74e2418eaac0c97ac575a39b9987c079f8ca0204d971ebfba090",
+          "reportPath": ".sflow-state/context/reviews/implementation/gen-1/db7dca9c884c74e2418eaac0c97ac575a39b9987c079f8ca0204d971ebfba090.json"
+        },
+        "checksSha256": "sha256:616fcc599b5a81bb2a93a239571b475114539cd022519ab14542035e61165ccf",
+        "decisionListSha256": "sha256:20e9de3817f7a32cd42dd4ac2126be8dcc92f1a0b1c75a7fd9c10614b9c883c3",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-12T23:06:50.803Z",
+        "reviewPacketSha256": "0f322ee09606e43eab16f910981d123f188a66970d265f03e9ebebe7cdbc4f72",
+        "evidenceCommit": "5b68a65e505c0f844f9d0c769b0bf8938670e56e"
       }
     },
     "release": {
@@ -5801,7 +5839,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -5896,7 +5934,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-12T23:06:50.803Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -6124,6 +6162,34 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "7 artifacts"
+    },
+    {
+      "at": "2026-12-12T23:06:50.803Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "work_interval_closed",
+      "phase": "implementation",
+      "detail": "interval INT-implementation-G1-001 closed after phase approval"
+    },
+    {
+      "at": "2026-12-12T23:06:50.803Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "implementation",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "0f322ee09606e43eab16f910981d123f188a66970d265f03e9ebebe7cdbc4f72",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Property checks not run: no correctness properties declared in the approved plan; Independent check not run: the approved inputs state no executable rule with a public function to check it on; Edge cases and assertions ran in part: 1 test asserts nothing it tests ('RuleEngineApiTest.java' at src/test/java/com/ruleengine/RuleEngineApiTest.java:1); 9 changed edge cases have no matching test (nullability-guard in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:162; nullability-guard in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:165; error-path in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:169; and 6 more); advanced to release"
     }
   ],
   "measurement": {
@@ -7665,6 +7731,144 @@
         },
         "createdAt": "2026-12-12T23:06:44.917Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "73962efa-6280-459c-b7e0-07bb56fd228f",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "eval-groups",
+          "branch": "eval-groups"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "0f322ee09606e43eab16f910981d123f188a66970d265f03e9ebebe7cdbc4f72",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-12T23:06:49.709Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "73962efa-6280-459c-b7e0-07bb56fd228f",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "eval-groups"
+          ],
+          "branch": "eval-groups",
+          "canonicalBranch": "eval-groups",
+          "createdAt": "2026-12-12T22:50:53.593Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups",
+          "updatedAt": "2026-12-12T23:06:50.803Z",
+          "workId": "eval-groups",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "lifecycleEventId": "73962efa-6280-459c-b7e0-07bb56fd228f",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "0f322ee09606e43eab16f910981d123f188a66970d265f03e9ebebe7cdbc4f72",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "73962efa-6280-459c-b7e0-07bb56fd228f",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "eval-groups",
+              "branch": "eval-groups"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "0f322ee09606e43eab16f910981d123f188a66970d265f03e9ebebe7cdbc4f72",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-12T23:06:49.709Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/eval-groups",
+            "parent": "5b68a65e505c0f844f9d0c769b0bf8938670e56e"
+          }
+        },
+        "createdAt": "2026-12-12T23:06:49.709Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -7678,13 +7882,14 @@
       "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
       "escalationTarget": null,
       "path": "context/work-intervals/implementation-gen1-baseline.json",
-      "status": "reconciled",
+      "status": "closed",
       "finalReconciliation": {
         "reconciliationSha256": "13623e080377c3505ef55373acf66ae10b39bcf75cc97356604dea76a4ff2340",
         "path": "context/work-intervals/reconciliations/13623e080377c3505ef55373acf66ae10b39bcf75cc97356604dea76a4ff2340.json",
         "targetHead": "c83e2a889161c105d4e1ac3ad5bbc61dc5661e43",
         "recordedAt": "2026-12-12T23:06:46.393Z"
-      }
+      },
+      "closedAt": "2026-12-12T23:06:50.803Z"
     },
     "history": [
       {
