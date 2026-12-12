@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "after-fix-2",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "471bd896825a1b00ce0a4386e2397ea53f5acdfaf69815649db1663e637b385f",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "471bd896825a1b00ce0a4386e2397ea53f5acdfaf69815649db1663e637b385f",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "after-fix-2",
+    "head": "0a849d37f2c8df52d64f9c411596d63bb1e812eb",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+      "status": "present",
+      "sha256": "8018e3c342f9433799ec300ebb859337c7c30f2b302159c9aab75d5ca27bf934",
+      "bytes": 2604,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIX-2:REQ-001",
+        "AFTER-FIX-2:REQ-002",
+        "AFTER-FIX-2:REQ-003",
+        "AFTER-FIX-2:REQ-004",
+        "AFTER-FIX-2:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+      "status": "present",
+      "sha256": "de3701e51e880f1397e47b31bf22b53eb00d74726007f4b9abe7907cf66a1d67",
+      "bytes": 7336,
+      "verdict": "planned",
+      "clauseIds": [
+        "AFTER-FIX-2:AC-001",
+        "AFTER-FIX-2:REQ-001",
+        "AFTER-FIX-2:REQ-002",
+        "AFTER-FIX-2:REQ-003",
+        "AFTER-FIX-2:REQ-004",
+        "AFTER-FIX-2:REQ-005"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 2,
+    "planned": 2,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "864c56dd8fde5b00ae70d89c81e44933abe3db657f946d809de08d5fdc6155df",
+  "reconciledAt": "2026-12-12T15:00:52.728Z",
+  "final": true,
+  "recordedAt": "2026-12-12T15:00:52.731Z",
+  "path": "context/work-intervals/reconciliations/864c56dd8fde5b00ae70d89c81e44933abe3db657f946d809de08d5fdc6155df.json"
+}

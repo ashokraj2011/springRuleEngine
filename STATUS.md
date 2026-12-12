@@ -11,11 +11,13 @@
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Build & review (`implementation`) | developer | **in_progress** | 1 | 0 | unavailable |
+| 3 | Build & review (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T15:00:52.733Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 3 artifacts
+- 2026-12-12T15:00:52.731Z — **work_interval_reconciled** (implementation) by system: aligned; 2 changed path(s)
 - 2026-12-12T15:00:34.012Z — **source_review_submitted** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent sflow-source-reviewer: c592a5be92637030555b0b1affb92716fbefbff0affe3269382d649552c71e76
 - 2026-12-12T14:59:48.714Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-12T14:38:07.051Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
@@ -29,5 +31,3 @@
 - 2026-12-12T14:37:29.029Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-005 against specification (recorded discrepancy): **Assumption:** The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source. Owner: specification.
 - 2026-12-12T14:37:26.051Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-004 against specification (recorded discrepancy): **Problem:** The approved specification provides example tables for these deterministic calculations, and the Planning contract says the independent check runs approved rules and tables. However, the Planning check rejects the `sflow-holdout` block because it finds no executable `Rule:` in the approved specification. The approved input cannot be edited in this phase. Owner: specification.
 - 2026-12-12T14:37:22.776Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-003 against specification (AFTER-FIX-2:REQ-002, AFTER-FIX-2:REQ-003, AFTER-FIX-2:REQ-004, AFTER-FIX-2:AC-001): **Affected clauses:** `AFTER-FIX-2:REQ-002`, `AFTER-FIX-2:REQ-003`, `AFTER-FIX-2:REQ-004`, and `AFTER-FIX-2:AC-001`. Owner: specification.
-- 2026-12-12T14:37:06.083Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-002 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. No existing UPI-ID was present in the Planning input; this entry cites the affected approved clauses rather than inventing one.
-- 2026-12-12T14:37:02.774Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-001 against specification (recorded discrepancy): **Producer:** Specification generation 1.

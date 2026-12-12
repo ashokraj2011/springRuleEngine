@@ -65,7 +65,13 @@
       {
         "clauseId": "AFTER-FIX-2:AC-001",
         "testSource": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -421,12 +427,20 @@
       "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-981000d7546ba33606d8",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-981000d7546ba33606d8.json",
+      "receiptSha256": "1005067320fb80347773c0c887358d25ed89026f3f808315daf2e3445c2d5232",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:4f530045094f985b4e35a6a57b176b85aafdbf72999035eec26d974482a1e7c0",
     "codeTreeSha256": "sha256:517f76f6b0135c17f4774680a61bf1abebde420ed60596cd720b5aea30ac1f07",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "e1d28cad7a92c75ac0cd14bb369fd5fbf2b26814",
+    "generationTree": "5ad629b71fdde1867aab0b0afabaecc74647ffb8"
   },
   "model": {
     "task": "code",
@@ -445,6 +459,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-12T14:59:48.450Z"
+  "status": "ready",
+  "capturedAt": "2026-12-12T14:59:48.450Z",
+  "validatedAt": "2026-12-12T15:00:52.493Z"
 }
