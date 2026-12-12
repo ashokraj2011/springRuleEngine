@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T23:06:58.124Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-12T23:06:50.803Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Property checks not run: no correctness properties declared in the approved plan; Independent check not run: the approved inputs state no executable rule with a public function to check it on; Edge cases and assertions ran in part: 1 test asserts nothing it tests ('RuleEngineApiTest.java' at src/test/java/com/ruleengine/RuleEngineApiTest.java:1); 9 changed edge cases have no matching test (nullability-guard in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:162; nullability-guard in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:165; error-path in evaluateBatch at src/main/java/com/ruleengine/engine/RuleEvaluator.java:169; and 6 more); advanced to release
 - 2026-12-12T23:06:50.803Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-12T23:06:46.394Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 7 artifacts
@@ -30,4 +31,3 @@
 - 2026-12-12T22:58:15.807Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to planning
 - 2026-12-12T22:58:12.627Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-12T22:58:08.400Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-12T22:50:53.593Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch eval-groups
