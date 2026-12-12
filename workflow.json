@@ -1,0 +1,2235 @@
+{
+  "schemaVersion": 13,
+  "mcpAuthorizations": {},
+  "workItem": {
+    "id": "claude-1",
+    "title": "claude",
+    "workType": "spec-driven-standard",
+    "workTypeLabel": "Spec-Driven Standard",
+    "branch": "claude-1",
+    "baseBranch": "main",
+    "baseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+    "baseRemote": "origin",
+    "repositoryId": "springruleengine",
+    "repositoryBases": [
+      {
+        "repositoryId": "springruleengine",
+        "baseBranch": "main",
+        "baseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+        "baseRemote": "origin",
+        "storyBranch": "claude-1",
+        "source": "requested"
+      }
+    ],
+    "createdAt": "2026-12-12T05:49:20.807Z",
+    "createdBy": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "source": {
+      "type": "manual",
+      "stableId": null,
+      "key": null,
+      "rawRef": null,
+      "url": null,
+      "fetchedAt": null,
+      "contentSha256": "c02fb9d139d7f905925ed313e45cde590fe4cb5070631ff811e9df48d8fcabab",
+      "risk": null,
+      "repositoryCount": 1,
+      "publicInterfaceChange": null,
+      "dataMigration": null,
+      "securityBoundaryChange": null,
+      "regulatedDataChange": null,
+      "targetOrigin": null,
+      "deploymentPolicyChange": null,
+      "crossRepositoryChange": null
+    }
+  },
+  "lineage": {
+    "schemaVersion": 1,
+    "canonicalBranch": "claude-1",
+    "parentStoryId": "claude-1",
+    "epicId": null,
+    "planId": null,
+    "jiraIssueId": "claude-1",
+    "sourceStableId": null,
+    "initialJiraKey": null,
+    "currentJiraKey": null,
+    "branchCompletionPolicy": "pr",
+    "requiredChecks": [],
+    "childBranches": []
+  },
+  "resolution": {
+    "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+    "workItemRoot": "singularity/work-items",
+    "story": {
+      "storage": "state-ref",
+      "documents": "state-ref"
+    },
+    "initiativeRoot": "singularity/initiatives",
+    "templatesRoot": "singularity/templates",
+    "agentPromptsRoot": "singularity/agents",
+    "worldModelOutputDir": "singularity/world-model",
+    "governedRoots": [
+      "singularity",
+      "singularity/agents",
+      "singularity/initiatives",
+      "singularity/templates",
+      "singularity/work-items",
+      "singularity/world-model"
+    ],
+    "inputsMode": "enforce",
+    "worldModelGrounding": "off",
+    "worldModelMaterialization": null,
+    "worldModelPolicy": {
+      "knowledge": {
+        "prompt": "slice"
+      }
+    },
+    "planning": {
+      "enabled": true,
+      "promptSource": "singularity/prompts/copilot-planning.md",
+      "maxContextBytes": 1048576
+    },
+    "architectureIntent": {
+      "enabled": false,
+      "allowedPhases": [],
+      "blockRequiredUnfulfilledAt": []
+    },
+    "worldModelSourceScope": null,
+    "approvalSecurity": {
+      "profile": "team",
+      "allowAnyGitIdentity": false,
+      "allowSelfApproval": true,
+      "autoEnrollNewIdentities": true,
+      "requireNamedMembers": false
+    },
+    "approvalAuthorities": {
+      "product-approvers": {
+        "label": "Product approvers",
+        "allowAnyGitIdentity": false,
+        "githubTeams": [],
+        "members": [
+          {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "githubLogin": "ashokraj2011"
+          }
+        ]
+      },
+      "architecture-reviewers": {
+        "label": "Architecture reviewers",
+        "allowAnyGitIdentity": false,
+        "githubTeams": [],
+        "members": [
+          {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "githubLogin": "ashokraj2011"
+          }
+        ]
+      },
+      "engineering-reviewers": {
+        "label": "Engineering reviewers",
+        "allowAnyGitIdentity": false,
+        "githubTeams": [],
+        "members": [
+          {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "githubLogin": "ashokraj2011"
+          }
+        ]
+      },
+      "quality-reviewers": {
+        "label": "Quality reviewers",
+        "allowAnyGitIdentity": false,
+        "githubTeams": [],
+        "members": [
+          {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "githubLogin": "ashokraj2011"
+          }
+        ]
+      },
+      "design-reviewers": {
+        "label": "Design reviewers",
+        "allowAnyGitIdentity": false,
+        "githubTeams": [],
+        "members": [
+          {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "githubLogin": "ashokraj2011"
+          }
+        ]
+      }
+    },
+    "sequenceGates": {
+      "default": "soft",
+      "completion": "hard",
+      "currentPhase": "hard",
+      "phaseStatus": "soft",
+      "freshGeneration": "hard",
+      "generationCommit": "hard",
+      "remoteGeneration": "hard",
+      "publicationPending": "hard",
+      "documentPhase": "soft",
+      "binding": "soft"
+    },
+    "contextPolicy": {
+      "onApproval": "new",
+      "onRejection": "keep",
+      "phaseOverrides": {}
+    },
+    "tokenEconomy": {
+      "enabled": true,
+      "mode": "observe",
+      "composer": "legacy-v1",
+      "profile": "standard",
+      "profiles": {
+        "standard": {
+          "maximumEstimatedPromptTokens": 18000,
+          "reservedOutputTokens": 6000,
+          "maxExpansionTokens": 8000,
+          "observationCapsuleTokens": 3000,
+          "policyOnBudgetBreach": "refuse"
+        }
+      },
+      "observationFirewall": true,
+      "progressiveRetrieval": true,
+      "historicalMemory": false,
+      "cacheStableComposition": true,
+      "providerTelemetry": "optional",
+      "ast": "optional"
+    },
+    "ledger": {
+      "enabled": true,
+      "branch": "state",
+      "remote": "origin",
+      "behind": "warn",
+      "enforcement": "shadow",
+      "signing": "off",
+      "trustTier": "T0",
+      "maxRetries": 4,
+      "pinTransport": "branches",
+      "publication": "warn",
+      "retentionDays": 2555
+    },
+    "spec": {
+      "mode": "enforce",
+      "namespace": null,
+      "coverage": "enforce",
+      "acceptance": "presence",
+      "conformanceRows": "qualified",
+      "conformanceDifferences": "decide",
+      "testCommands": {},
+      "excludes": [
+        "singularity",
+        ".github/agents",
+        ".sflow-state",
+        ".git",
+        "node_modules"
+      ],
+      "limits": {
+        "maxClausesPerArtifact": 2000,
+        "maxDependenciesPerClause": 100,
+        "maxPathsPerClaim": 1000,
+        "maxClaimBytes": 2097152
+      },
+      "compositionCache": "local",
+      "preAmendmentDrafts": "refuse",
+      "observedDependencies": "on",
+      "changeImpact": "on"
+    },
+    "sourceReview": {
+      "mode": "enforce",
+      "level": 2,
+      "phases": [
+        "specification",
+        "planning",
+        "implementation",
+        "release"
+      ],
+      "kinds": {
+        "specification": "specification",
+        "planning": "planning",
+        "implementation": "code",
+        "release": "document"
+      },
+      "reviewerAgent": "sflow-source-reviewer",
+      "supersededPhases": [
+        "specification",
+        "planning"
+      ]
+    },
+    "plannedClaims": {
+      "mode": "required",
+      "clausePhases": [
+        "specification"
+      ],
+      "owners": {
+        "implementation": "planning"
+      },
+      "reason": null
+    },
+    "obligationGraph": {
+      "compilerVersion": 1,
+      "digest": "sha256:1b416ea8a22724b678cb640db1e2c7da5b6754476149ced0b2170b7a775a7b6f",
+      "shapeDigest": "sha256:56207195d3a16cf82278a1c2dc08a20e86926959c30ac05978da2687ddcb7119",
+      "nodes": [
+        {
+          "id": "specification",
+          "responsibilities": [
+            "scope",
+            "review"
+          ],
+          "reviewKind": "automatic"
+        },
+        {
+          "id": "planning",
+          "responsibilities": [
+            "plan",
+            "review"
+          ],
+          "reviewKind": "human"
+        },
+        {
+          "id": "implementation",
+          "responsibilities": [
+            "implement",
+            "verify",
+            "review"
+          ],
+          "reviewKind": "human"
+        },
+        {
+          "id": "release",
+          "responsibilities": [
+            "verify",
+            "review"
+          ],
+          "reviewKind": "automatic"
+        }
+      ],
+      "edges": [
+        {
+          "from": "specification",
+          "to": "planning",
+          "kind": "next",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "planning",
+          "to": "implementation",
+          "kind": "next",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "planning",
+          "to": "specification",
+          "kind": "rework",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "implementation",
+          "to": "release",
+          "kind": "next",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "implementation",
+          "to": "specification",
+          "kind": "rework",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "implementation",
+          "to": "planning",
+          "kind": "rework",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "release",
+          "to": "$end",
+          "kind": "next",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "release",
+          "to": "specification",
+          "kind": "rework",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "release",
+          "to": "planning",
+          "kind": "rework",
+          "decision": null,
+          "route": null,
+          "omits": []
+        },
+        {
+          "from": "release",
+          "to": "implementation",
+          "kind": "rework",
+          "decision": null,
+          "route": null,
+          "omits": []
+        }
+      ],
+      "endpoints": [
+        {
+          "from": "release",
+          "decision": null,
+          "route": null,
+          "guaranteed": [
+            "scope",
+            "plan",
+            "implement",
+            "verify",
+            "review"
+          ],
+          "missing": [],
+          "omits": []
+        }
+      ]
+    },
+    "phaseSemantics": {
+      "profile": "sflow-phase-semantics/v1"
+    },
+    "codeDelivery": {
+      "schemaVersion": 2,
+      "mode": "enforce",
+      "generationBoundary": {
+        "requireBegin": true,
+        "dirtyStart": "block"
+      },
+      "changeSet": {
+        "renameDetection": "required",
+        "includeCommitted": true,
+        "includeIndex": true,
+        "includeWorktree": true,
+        "includeUntracked": true,
+        "symlinks": "reject"
+      },
+      "tests": {
+        "requireExecutableSource": true,
+        "minimumDiscovered": 1,
+        "minimumPassed": 1,
+        "executionAssurance": "module",
+        "stringCommands": "reject",
+        "unknownModelPolicy": "block",
+        "requireResultAdapter": true,
+        "requireAffectedModuleCoverage": true
+      },
+      "traceability": {
+        "source": "pinned-spec-index",
+        "requireNamespaceQualifiedIds": true,
+        "bareIdCompatibility": "unique-only",
+        "sourceBindings": "enforce"
+      },
+      "publication": {
+        "idempotency": "generation-intent"
+      },
+      "display": {
+        "source": "reference-preview",
+        "previewBytes": 4096,
+        "fullDocumentMaximumBytes": 65536
+      },
+      "model": {
+        "minimumAssurance": "unavailable"
+      },
+      "mutationStressTest": {
+        "mode": "enforce",
+        "maxMutants": 8,
+        "minimumKillRate": 70
+      },
+      "propertyTesting": {
+        "mode": "enforce",
+        "minIterations": 20
+      }
+    },
+    "faultRepair": {
+      "enabled": true,
+      "maxAttempts": 3,
+      "maxMinutes": 20,
+      "maxTokens": 30000,
+      "maximumInlineEvidenceBytes": 16384,
+      "maximumEvidenceBytes": 67108864,
+      "leaseMinutes": 60,
+      "boundedAuto": false,
+      "environmentCeilings": {
+        "local": "guided",
+        "ide": "guided",
+        "copilot": "guided",
+        "ci": "propose",
+        "integration": "propose",
+        "staging": "propose",
+        "production": "diagnose"
+      },
+      "protectedPaths": [
+        ".git",
+        "singularity",
+        "infra/production"
+      ]
+    },
+    "constitution": {
+      "mode": "warn",
+      "path": "singularity/constitution.md"
+    },
+    "analysisLimits": {
+      "maxArtifactBytes": 2097152,
+      "maxChangedPaths": 2000,
+      "maxClauses": 2000,
+      "maxEvidenceRecords": 500,
+      "maxFacts": 500,
+      "maxOutputBytes": 4194304
+    },
+    "artifactSets": {
+      "spec-driven-specification": {
+        "id": "spec-driven-specification",
+        "primary": "spec.md",
+        "members": [
+          {
+            "path": "spec.md",
+            "role": "specification",
+            "required": true,
+            "authority": "governed"
+          },
+          {
+            "path": "checklists/requirements.md",
+            "role": "specification-quality",
+            "required": false,
+            "authority": "advisory"
+          }
+        ]
+      },
+      "spec-driven-planning": {
+        "id": "spec-driven-planning",
+        "primary": "plan.md",
+        "members": [
+          {
+            "path": "plan.md",
+            "role": "implementation-plan",
+            "required": true,
+            "authority": "governed"
+          },
+          {
+            "path": "tasks.md",
+            "role": "advisory-task-map",
+            "required": false,
+            "authority": "advisory"
+          }
+        ]
+      },
+      "spec-driven-verification": {
+        "id": "spec-driven-verification",
+        "primary": "conformance.md",
+        "members": [
+          {
+            "path": "conformance.md",
+            "role": "conformance",
+            "required": true,
+            "authority": "governed"
+          },
+          {
+            "path": "verification/",
+            "role": "evidence-collection",
+            "required": true,
+            "authority": "governed"
+          }
+        ]
+      }
+    },
+    "harnessImports": {
+      "mode": "record",
+      "previewTextBytes": 16384,
+      "totalEnvelopeBytes": 32768,
+      "knowledge": {
+        "enabled": true,
+        "maximumBytes": 8192
+      },
+      "conformance": {
+        "verbatimRelay": "off",
+        "questionPrecedesMutation": "warn",
+        "maximumActions": "observe",
+        "previewRespected": "off"
+      }
+    },
+    "intelligence": {
+      "worldModel": "inherit",
+      "ast": "inherit",
+      "agentBriefs": "inherit"
+    },
+    "referenceRepositoryPolicy": {
+      "mode": "optional"
+    },
+    "impact": {
+      "version": 2,
+      "automaticEnrollment": true,
+      "metricAuthorities": {
+        "flow-time-excluding-approval-wait-ms": {
+          "authority": "kernel-only"
+        },
+        "elapsed-ms": {
+          "authority": "kernel-only"
+        },
+        "approval-wait-ms": {
+          "authority": "kernel-only"
+        },
+        "rework-cycles": {
+          "authority": "kernel-only"
+        },
+        "rejections": {
+          "authority": "kernel-only"
+        },
+        "self-approvals": {
+          "authority": "kernel-only"
+        },
+        "sequence-overrides": {
+          "authority": "kernel-only"
+        },
+        "input-tokens": {
+          "authority": "kernel-only"
+        },
+        "output-tokens": {
+          "authority": "kernel-only"
+        },
+        "cached-input-tokens": {
+          "authority": "kernel-only"
+        },
+        "total-tokens": {
+          "authority": "kernel-only"
+        },
+        "cost-usd": {
+          "authority": "kernel-only"
+        },
+        "first-pass-approval-rate": {
+          "authority": "kernel-only"
+        },
+        "required-check-pass-rate": {
+          "authority": "kernel-only"
+        },
+        "conformance-gap-count": {
+          "authority": "kernel-only"
+        },
+        "escaped-defects": {
+          "authority": "external-provider",
+          "providers": [
+            "quality-system"
+          ]
+        }
+      },
+      "studies": [
+        {
+          "id": "governed-ai-delivery",
+          "label": "Governed AI delivery",
+          "enabled": false,
+          "kind": "delivery-comparison",
+          "unit": "story",
+          "method": "matched-observational",
+          "eligibility": {
+            "workTypes": [
+              "spec-driven-standard",
+              "bugfix",
+              "quick-fix"
+            ],
+            "capabilities": []
+          },
+          "groups": [
+            {
+              "id": "baseline",
+              "label": "Baseline",
+              "assistanceMode": "baseline",
+              "weight": 1
+            },
+            {
+              "id": "governed-agent",
+              "label": "Governed agent",
+              "assistanceMode": "governed-agent",
+              "weight": 1
+            }
+          ],
+          "matching": {
+            "dimensions": [
+              "capability",
+              "repository-class",
+              "work-type",
+              "complexity",
+              "risk",
+              "time-period"
+            ],
+            "timePeriod": "quarter",
+            "seed": "governed-ai-delivery-v1",
+            "weighting": "minimum-cohort-count"
+          },
+          "primaryMetric": {
+            "id": "flow-time-excluding-approval-wait-ms",
+            "direction": "lower",
+            "unit": "milliseconds"
+          },
+          "guardrails": [
+            {
+              "id": "rework-cycles",
+              "maximumRegressionPercent": 10,
+              "direction": "lower",
+              "unit": "count"
+            },
+            {
+              "id": "rejections",
+              "maximumRegressionPercent": 10,
+              "direction": "lower",
+              "unit": "count"
+            }
+          ],
+          "rollout": null,
+          "reporting": {
+            "bootstrapSamples": 1000,
+            "confidenceLevel": 0.95
+          },
+          "privacy": {
+            "individualReporting": false,
+            "minimumCohortSize": 5,
+            "pseudonymizeContributors": true,
+            "allowedDimensions": [
+              "capability",
+              "repository-class",
+              "work-type",
+              "complexity",
+              "risk",
+              "time-period"
+            ]
+          }
+        }
+      ],
+      "path": "singularity/impact.yml",
+      "sha256": "eb666db2e94ec9b1935504d736ce2a9eb9c519c837e9564800938faa024171db"
+    },
+    "agents": {
+      "architect": {
+        "source": "singularity/agents/architect.agent.md",
+        "sha256": "c2431e3134ce91ce5b06925337396f37756bcb450d49400bf88e643e89172efd",
+        "phases": [
+          "planning"
+        ],
+        "defaultFor": [
+          "planning"
+        ]
+      },
+      "developer": {
+        "source": "singularity/agents/developer.agent.md",
+        "sha256": "e47d149490ea1b535a251cbceed30cb28b3b034c040ca398bb4c67ddbe838705",
+        "phases": [
+          "implementation"
+        ],
+        "defaultFor": [
+          "implementation"
+        ]
+      },
+      "product-designer": {
+        "source": "singularity/agents/product-designer.agent.md",
+        "sha256": "4a8916851292363f5867f354e7b4ebfd6212b89771383f794703973a6ce0afd8",
+        "phases": [],
+        "defaultFor": []
+      },
+      "product-owner": {
+        "source": "singularity/agents/product-owner.agent.md",
+        "sha256": "5ca17fc875ffd5a4827332be5265057d13ab39bf9937a0583631b95d36aa2980",
+        "phases": [
+          "specification"
+        ],
+        "defaultFor": [
+          "specification"
+        ]
+      },
+      "qa": {
+        "source": "singularity/agents/qa.agent.md",
+        "sha256": "157f09f9791a0ef8f060e91c43b1f76631f9b7a49d1b90599d433d9ab1b4e0b8",
+        "phases": [
+          "release"
+        ],
+        "defaultFor": [
+          "release"
+        ]
+      },
+      "sflow-source-reviewer": {
+        "source": "../../../../../../../../.vscode/extensions/singularityflow.singularity-flow-vscode-0.9.0/cli/plugin/agents/sflow-source-reviewer.agent.md",
+        "sha256": "d327b54fbf436b64590e014edaafb89e2116de4afe374202c57f589771c0d4c9",
+        "phases": [],
+        "defaultFor": []
+      },
+      "sflow-utility": {
+        "source": "../../../../../../../../.vscode/extensions/singularityflow.singularity-flow-vscode-0.9.0/cli/plugin/agents/sflow-utility.agent.md",
+        "sha256": "a6938beec838b5435fbf7539d5dceee48dff0095bcd4421cc5c322d7cb4c2a14",
+        "phases": [],
+        "defaultFor": []
+      },
+      "sflow-workflow": {
+        "source": "../../../../../../../../.vscode/extensions/singularityflow.singularity-flow-vscode-0.9.0/cli/plugin/agents/sflow-workflow.agent.md",
+        "sha256": "c91b0089fc23b5144903a3d9562a15ae26144a37a203ba0a774eb5b6df8ea235",
+        "phases": [
+          "specification",
+          "intake",
+          "planning",
+          "implementation",
+          "convergence",
+          "verification",
+          "release",
+          "careful-change",
+          "test-run"
+        ],
+        "defaultFor": []
+      }
+    },
+    "mcpServers": {
+      "playwright": {
+        "id": "playwright",
+        "label": "Playwright browser automation",
+        "hostReference": "playwright",
+        "agents": [
+          "qa"
+        ],
+        "phases": [
+          "release"
+        ],
+        "tools": [
+          "browser_navigate",
+          "browser_snapshot",
+          "browser_click",
+          "browser_fill_form",
+          "browser_hover",
+          "browser_press_key",
+          "browser_resize",
+          "browser_take_screenshot",
+          "browser_console_messages",
+          "browser_network_requests"
+        ],
+        "required": false,
+        "approval": "confirm",
+        "evidence": {
+          "captureToolCalls": true,
+          "captureResults": true
+        }
+      }
+    },
+    "designSources": null,
+    "verification": {
+      "coverage": "warn",
+      "profiles": [],
+      "comparison": {
+        "mode": "off",
+        "channelTolerance": 0,
+        "maxDifferingPixelRatio": null,
+        "maxDifferingPixels": null,
+        "maxPixels": 40000000
+      }
+    },
+    "templates": {
+      "specification": {
+        "path": "config/wfa/blobs/sha256/c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+        "sha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+        "source": "workflow-snapshot",
+        "sourcePath": "singularity/templates/spec-driven/spec.md"
+      },
+      "planning": {
+        "path": "config/wfa/blobs/sha256/16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+        "sha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+        "source": "workflow-snapshot",
+        "sourcePath": "singularity/templates/spec-driven/plan.md"
+      },
+      "implementation": {
+        "path": "config/wfa/blobs/sha256/1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+        "sha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+        "source": "workflow-snapshot",
+        "sourcePath": "singularity/templates/common/implementation.md"
+      },
+      "release": {
+        "path": "config/wfa/blobs/sha256/8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+        "sha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+        "source": "workflow-snapshot",
+        "sourcePath": "singularity/templates/spec-driven/release.md"
+      }
+    },
+    "qualityGateMode": "hard",
+    "autonomyMode": "hands-free",
+    "startChecks": {
+      "proofTests": "enforce"
+    },
+    "configurationSource": {
+      "schemaVersion": 2,
+      "repository": "https://github.com/ashokraj2011/springRuleEngine",
+      "branch": "sflow/config",
+      "commit": "d694093e3b089dcf15d92e7db30c43f4834ace19",
+      "materializedAt": "2026-12-12T05:49:20.491Z",
+      "baseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "files": {
+        "singularity/agent-mappings.yml": "1b39a4f4caa3242749889a291e2259a361c815712bd762abde3db3cbe9f8a688",
+        "singularity/agents/architect.agent.md": "c2431e3134ce91ce5b06925337396f37756bcb450d49400bf88e643e89172efd",
+        "singularity/agents/developer.agent.md": "e47d149490ea1b535a251cbceed30cb28b3b034c040ca398bb4c67ddbe838705",
+        "singularity/agents/product-designer.agent.md": "4a8916851292363f5867f354e7b4ebfd6212b89771383f794703973a6ce0afd8",
+        "singularity/agents/product-owner.agent.md": "5ca17fc875ffd5a4827332be5265057d13ab39bf9937a0583631b95d36aa2980",
+        "singularity/agents/qa.agent.md": "157f09f9791a0ef8f060e91c43b1f76631f9b7a49d1b90599d433d9ab1b4e0b8",
+        "singularity/capabilities.yml": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+        "singularity/impact.yml": "eb666db2e94ec9b1935504d736ce2a9eb9c519c837e9564800938faa024171db",
+        "singularity/modelTiers.yml": "da16ef4023221a14aba0b5a87fd80b395d3ea7d48b0ecf65481c291180aec23a",
+        "singularity/portfolio.yml": "5532f676b4f372f18968cc969cab10affc6ee5d703d600fbbaccf88456888e39",
+        "singularity/prompts/copilot-planning.md": "4128acc6930949e4ba1e50e8b8c7c4f7beb23f4361c2e8428475b081712b77db",
+        "singularity/templates/common/implementation.md": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+        "singularity/templates/spec-driven/plan.md": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+        "singularity/templates/spec-driven/release.md": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+        "singularity/templates/spec-driven/spec.md": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+        "singularity/workflow.yml": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8"
+      },
+      "assets": {
+        "singularity/agent-mappings.yml": {
+          "sha256": "1b39a4f4caa3242749889a291e2259a361c815712bd762abde3db3cbe9f8a688",
+          "object": "701949f4a8a4ab0da2175415071aaf5298202da4",
+          "mode": "100644"
+        },
+        "singularity/agents/architect.agent.md": {
+          "sha256": "c2431e3134ce91ce5b06925337396f37756bcb450d49400bf88e643e89172efd",
+          "object": "1fc3c2b90161b7148b3505c7638464623f9d837b",
+          "mode": "100644"
+        },
+        "singularity/agents/developer.agent.md": {
+          "sha256": "e47d149490ea1b535a251cbceed30cb28b3b034c040ca398bb4c67ddbe838705",
+          "object": "f13fb9725f32d2e237f6e8eb24d47da232f94603",
+          "mode": "100644"
+        },
+        "singularity/agents/product-designer.agent.md": {
+          "sha256": "4a8916851292363f5867f354e7b4ebfd6212b89771383f794703973a6ce0afd8",
+          "object": "168f9f47ad085b965594aa42fb09a9202c4d53b0",
+          "mode": "100644"
+        },
+        "singularity/agents/product-owner.agent.md": {
+          "sha256": "5ca17fc875ffd5a4827332be5265057d13ab39bf9937a0583631b95d36aa2980",
+          "object": "c4f9bf3aad71afa8f7afd5738381169050ae37e6",
+          "mode": "100644"
+        },
+        "singularity/agents/qa.agent.md": {
+          "sha256": "157f09f9791a0ef8f060e91c43b1f76631f9b7a49d1b90599d433d9ab1b4e0b8",
+          "object": "6e0c0fa0352ae476590610beaa276c37bbb6a549",
+          "mode": "100644"
+        },
+        "singularity/capabilities.yml": {
+          "sha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "object": "1d81518c79a0702e43ad6a0e09d43346e3d9ad47",
+          "mode": "100644"
+        },
+        "singularity/impact.yml": {
+          "sha256": "eb666db2e94ec9b1935504d736ce2a9eb9c519c837e9564800938faa024171db",
+          "object": "73a033dffe10f8cac4a1d2a5d687a78d8a0994d8",
+          "mode": "100644"
+        },
+        "singularity/modelTiers.yml": {
+          "sha256": "da16ef4023221a14aba0b5a87fd80b395d3ea7d48b0ecf65481c291180aec23a",
+          "object": "0c6aebce180bb71580331028dd5e7e58c2932096",
+          "mode": "100644"
+        },
+        "singularity/portfolio.yml": {
+          "sha256": "5532f676b4f372f18968cc969cab10affc6ee5d703d600fbbaccf88456888e39",
+          "object": "e83c17c1478b7b89a87c78ae00d8a635f905cde5",
+          "mode": "100644"
+        },
+        "singularity/prompts/copilot-planning.md": {
+          "sha256": "4128acc6930949e4ba1e50e8b8c7c4f7beb23f4361c2e8428475b081712b77db",
+          "object": "6dffb3072c8b121cd4b879cd457dd8219255ad42",
+          "mode": "100644"
+        },
+        "singularity/templates/common/implementation.md": {
+          "sha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "object": "f32edf128230704f1666bf0b2656d62d8903e8b8",
+          "mode": "100644"
+        },
+        "singularity/templates/spec-driven/plan.md": {
+          "sha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "object": "22c68b6ebe68a37a5dd91ad2cff190d140aa6c61",
+          "mode": "100644"
+        },
+        "singularity/templates/spec-driven/release.md": {
+          "sha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "object": "63ed524ced5ef146cc496475187e0f8afee1e0fd",
+          "mode": "100644"
+        },
+        "singularity/templates/spec-driven/spec.md": {
+          "sha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "object": "be459c8a9cd384af057f977bf000c3441f3382e8",
+          "mode": "100644"
+        },
+        "singularity/workflow.yml": {
+          "sha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "object": "0266265e3e3b5f951b3abe6aec063781d42ec4e5",
+          "mode": "100644"
+        }
+      },
+      "removed": {},
+      "projectionSha256": "876c6ccf21d2e1f5996fc0adfc0f07fe4ed86a0168859be4ca6f14e50e897a8e",
+      "closure": {
+        "kind": "work-type",
+        "workTypes": [
+          "spec-driven-standard"
+        ],
+        "approvedAssetCount": 93,
+        "derived": {
+          "singularity/agents/architect.agent.md": {
+            "object": "6d8878cea3b0a7a812e931fd6ee35015085e3031",
+            "sha256": "fafcbe5654bcde9034a9688ce46700d265574dd89f8effd9cbc9b37c5bd1aded",
+            "transform": "agent-steps"
+          },
+          "singularity/agents/product-owner.agent.md": {
+            "object": "7793f352aea7fd2f048868971f6b398c38af0f82",
+            "sha256": "f533b8bfee649cfb843e6e479a9cfc82d17306ab0440ecf047eeb8c0ba700749",
+            "transform": "agent-steps"
+          },
+          "singularity/agents/qa.agent.md": {
+            "object": "c7f3e2fe33771ce4765aeb67f5a9934679c36101",
+            "sha256": "478e10b93632939f5d21b9a66aa18fb02c0231625be66f785ba5d62a2a8bb2f5",
+            "transform": "agent-steps"
+          },
+          "singularity/workflow.yml": {
+            "object": "eed9a250adadd299b7ffbf14752b822b82966b0e",
+            "sha256": "2cf310b88dc9c34f4195fffb38da56be72ce6c22fa4ceca73142640f1ce2d479",
+            "transform": "work-type-projection"
+          }
+        }
+      },
+      "filesSha256": "3e4557413e03906f9041db3fffd56e58656b855a00d6a506c26737de49ac6538"
+    },
+    "worldModelStaleness": "warn",
+    "storage": null,
+    "capability": {
+      "schemaVersion": 1,
+      "mode": "explicit-legacy",
+      "id": "spring-rulengine",
+      "name": "ruleengine",
+      "kind": "delivery",
+      "path": [
+        "spring-rulengine"
+      ],
+      "repositoryId": "springruleengine",
+      "deliveries": [
+        {
+          "id": "spring-rulengine",
+          "name": "ruleengine",
+          "repository": "springruleengine",
+          "repositories": [
+            "springruleengine"
+          ]
+        }
+      ],
+      "map": {
+        "path": "singularity/capabilities.yml",
+        "sha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+        "repository": "https://github.com/ashokraj2011/springRuleEngine",
+        "branch": "sflow/config",
+        "commit": "d694093e3b089dcf15d92e7db30c43f4834ace19",
+        "authority": "pinned-story-configuration"
+      },
+      "basePolicy": {
+        "requiredChecks": [],
+        "requiredAuthorityGroups": [],
+        "protectedPaths": [],
+        "requiredWorldModelViews": [],
+        "qualityCommands": []
+      },
+      "policy": {
+        "requiredChecks": [],
+        "requiredAuthorityGroups": [],
+        "protectedPaths": [],
+        "requiredWorldModelViews": [],
+        "qualityCommands": []
+      },
+      "preferredAgents": [],
+      "sourceScope": null,
+      "effectiveResolution": {
+        "schemaVersion": 1,
+        "kind": "effective-capability-resolution",
+        "mode": "explicit-legacy",
+        "repository": {
+          "id": "springruleengine",
+          "identitySha256": "sha256:b277bd70d8ef37e2b581b8713ab15bffbc45ea662be75034eaf3839951c1f96c"
+        },
+        "capability": {
+          "id": "spring-rulengine",
+          "label": "ruleengine",
+          "kind": "delivery",
+          "sourceRoots": [],
+          "sharedRoots": [],
+          "teams": [],
+          "dependencies": []
+        },
+        "capabilityStateSha256": "sha256:b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+        "approvedConfigurationSha256": "sha256:b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+        "approvalProfileSha256": "sha256:957532c98d98882b301df4f214188248d09c710b9d2e08ff2f9c34662c173747",
+        "policySha256": "sha256:9188269dd6529b93b977b4c5f0001e84dd7ecdf0740f7d793427f20ea815399f",
+        "sourceScopeSha256": "sha256:3cfad3de2ed4ead14186f0fc80c04c385a5bf80df7b7c4ee526ff10ffff6148d",
+        "approvalRequirementSha256": "sha256:f96a6dcb7346dc0b91cb0cefacd58b6a126983b2021857bc9161bf129c73e974",
+        "dependencyContractSha256": "sha256:37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "resolver": {
+          "id": "sflow-effective-capability",
+          "version": 1,
+          "implementationSha256": "sha256:d8ccc472522ac7620caef72206882ee237ce59337fd4ff638515764d10ad6e19"
+        },
+        "resolutionSha256": "sha256:a3bb58090a771d76f1b019efdd7016e59a9835577dbe750165eb40d1f95a080b",
+        "policy": {
+          "requiredChecks": [],
+          "requiredAuthorityGroups": [],
+          "protectedPaths": [],
+          "requiredWorldModelViews": [],
+          "qualityCommands": []
+        }
+      },
+      "resolutionSha256": "sha256:a3bb58090a771d76f1b019efdd7016e59a9835577dbe750165eb40d1f95a080b",
+      "leases": [],
+      "warnings": []
+    },
+    "referenceRepositories": [],
+    "workType": "spec-driven-standard",
+    "workTypeLabel": "Spec-Driven Standard",
+    "documents": {
+      "storage": {
+        "allowed": [
+          "local"
+        ],
+        "default": "local"
+      },
+      "allowedPhases": [
+        "specification",
+        "planning"
+      ],
+      "maxFileBytes": 26214400,
+      "maxPreviewBytes": 1048576,
+      "allowedMimeTypes": []
+    },
+    "collaboration": {
+      "assignmentMode": "suggested",
+      "approvalReminderAfterHours": 24,
+      "notifications": [
+        "terminal"
+      ]
+    },
+    "session": {
+      "workItemSelection": "prompt",
+      "requireBeforeTools": false
+    },
+    "sourceSha256": "02a6769062236760b57a965064764cddd04fb471613e357668f84eb32536dc14",
+    "testExecutionMode": "changed-and-affected",
+    "phaseResponsibility": {
+      "ownerStepChecks": 4
+    },
+    "settling": {
+      "outOfPlan": 1
+    },
+    "phases": [
+      {
+        "id": "specification",
+        "order": 0,
+        "writeScope": "artifact-only",
+        "artifact": {
+          "kind": "requirements",
+          "path": "artifacts/specification/spec.md",
+          "minimumBytes": 400
+        },
+        "clarification": {
+          "mode": "required",
+          "maxQuestions": 5,
+          "topics": [
+            "scope",
+            "acceptance criteria",
+            "actors",
+            "boundary conditions",
+            "non-functional requirements"
+          ],
+          "markers": {
+            "mode": "block"
+          }
+        },
+        "approval": {
+          "mode": "required",
+          "policy": null,
+          "maximumChangedPaths": null,
+          "authorities": [
+            "product-approvers"
+          ],
+          "requiredAuthorities": [],
+          "minimum": 1,
+          "rejectTo": [
+            "specification"
+          ],
+          "allowSelfApproval": true,
+          "changeRequests": {
+            "commentRequired": true,
+            "reopenCompleted": true
+          },
+          "automatic": "when-ready"
+        },
+        "label": "Specification",
+        "defaultTemplate": "spec-driven/spec.md",
+        "artifactSet": "spec-driven-specification",
+        "specificationQuality": {
+          "mode": "enforce",
+          "checklist": "requirements-quality-v1",
+          "approvalChecklist": "off",
+          "exceptionAuthority": null,
+          "assisted": false,
+          "scenarioCoverage": "required"
+        },
+        "mcp": {
+          "requiredServers": [],
+          "requireSmoke": false,
+          "evidence": []
+        },
+        "repairBudget": null,
+        "worldModel": {
+          "views": []
+        },
+        "comparison": {},
+        "inputs": [],
+        "generation": {
+          "requirement": "required",
+          "defaultProducer": "governed-agent",
+          "allowedProducers": [
+            "governed-agent",
+            "human"
+          ],
+          "task": null,
+          "producer": "agent"
+        },
+        "sourceBoundary": "unrestricted",
+        "template": "spec-driven/spec.md",
+        "intent": "requirements",
+        "intentProfile": 1,
+        "defaultAgent": "product-owner",
+        "qualityCommands": [],
+        "templateSnapshot": {
+          "path": "config/wfa/blobs/sha256/c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "sha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "source": "workflow-snapshot",
+          "sourcePath": "singularity/templates/spec-driven/spec.md"
+        }
+      },
+      {
+        "id": "planning",
+        "order": 1,
+        "writeScope": "artifact-only",
+        "artifact": {
+          "kind": "design",
+          "path": "artifacts/planning/plan.md",
+          "minimumBytes": 300
+        },
+        "clarification": {
+          "mode": "when-needed",
+          "maxQuestions": 5,
+          "topics": [
+            "interfaces",
+            "failure behavior",
+            "migration",
+            "tradeoffs"
+          ],
+          "markers": {
+            "mode": "off"
+          }
+        },
+        "approval": {
+          "mode": "required",
+          "policy": null,
+          "maximumChangedPaths": null,
+          "authorities": [
+            "architecture-reviewers"
+          ],
+          "requiredAuthorities": [],
+          "minimum": 1,
+          "rejectTo": [
+            "specification",
+            "planning"
+          ],
+          "allowSelfApproval": true,
+          "changeRequests": {
+            "commentRequired": true,
+            "reopenCompleted": true
+          }
+        },
+        "label": "Planning",
+        "defaultTemplate": "spec-driven/plan.md",
+        "artifactSet": "spec-driven-planning",
+        "mcp": {
+          "requiredServers": [],
+          "requireSmoke": false,
+          "evidence": []
+        },
+        "repairBudget": null,
+        "inputs": [
+          {
+            "phase": "specification",
+            "optional": false,
+            "maxBytes": null,
+            "projection": "approved-summary",
+            "preserve": [
+              "Actors",
+              "User scenarios",
+              "Failure and empty states",
+              "Permissions",
+              "Boundary conditions",
+              "Requirements",
+              "Non-functional requirements",
+              "Assumptions",
+              "Out of scope"
+            ],
+            "maximumSummaryBytes": 32768,
+            "expansion": "hash-bound-reference",
+            "fallback": "block",
+            "path": "artifacts/specification/spec.md"
+          }
+        ],
+        "worldModel": {
+          "views": []
+        },
+        "comparison": {},
+        "generation": {
+          "requirement": "required",
+          "defaultProducer": "governed-agent",
+          "allowedProducers": [
+            "governed-agent",
+            "human"
+          ],
+          "task": null,
+          "producer": "agent"
+        },
+        "specificationQuality": {
+          "mode": "off",
+          "checklist": "requirements-quality-v1",
+          "exceptionAuthority": null,
+          "assisted": false
+        },
+        "sourceBoundary": "unrestricted",
+        "template": "spec-driven/plan.md",
+        "intent": "plan",
+        "intentProfile": 1,
+        "defaultAgent": "architect",
+        "qualityCommands": [],
+        "templateSnapshot": {
+          "path": "config/wfa/blobs/sha256/16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "sha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "source": "workflow-snapshot",
+          "sourcePath": "singularity/templates/spec-driven/plan.md"
+        }
+      },
+      {
+        "id": "implementation",
+        "order": 2,
+        "writeScope": "source-and-artifact",
+        "artifact": {
+          "kind": "implementation-summary",
+          "path": "artifacts/implementation/implementation-summary.md",
+          "minimumBytes": 250
+        },
+        "generation": {
+          "requirement": "required",
+          "defaultProducer": "governed-agent",
+          "allowedProducers": [
+            "governed-agent",
+            "human"
+          ],
+          "task": "code",
+          "producer": "agent"
+        },
+        "clarification": {
+          "mode": "when-needed",
+          "maxQuestions": 3,
+          "topics": [
+            "approved deviations",
+            "implementation blockers"
+          ],
+          "markers": {
+            "mode": "off"
+          }
+        },
+        "approval": {
+          "mode": "required",
+          "policy": null,
+          "maximumChangedPaths": null,
+          "authorities": [
+            "engineering-reviewers"
+          ],
+          "requiredAuthorities": [],
+          "minimum": 1,
+          "rejectTo": [
+            "specification",
+            "planning",
+            "implementation"
+          ],
+          "allowSelfApproval": true,
+          "changeRequests": {
+            "commentRequired": true,
+            "reopenCompleted": true
+          }
+        },
+        "label": "Build & review",
+        "defaultTemplate": "common/implementation.md",
+        "qualityCommands": [],
+        "mcp": {
+          "requiredServers": [],
+          "requireSmoke": false,
+          "evidence": []
+        },
+        "repairBudget": null,
+        "inputs": [
+          {
+            "phase": "specification",
+            "optional": false,
+            "maxBytes": null,
+            "projection": "approved-summary",
+            "preserve": [
+              "Actors",
+              "User scenarios",
+              "Failure and empty states",
+              "Permissions",
+              "Boundary conditions",
+              "Requirements",
+              "Non-functional requirements",
+              "Assumptions",
+              "Out of scope"
+            ],
+            "maximumSummaryBytes": 32768,
+            "expansion": "hash-bound-reference",
+            "fallback": "block",
+            "path": "artifacts/specification/spec.md"
+          },
+          {
+            "phase": "planning",
+            "optional": false,
+            "maxBytes": null,
+            "projection": "approved-summary",
+            "preserve": [
+              "Test strategy",
+              "Risks and rollback"
+            ],
+            "maximumSummaryBytes": 24576,
+            "expansion": "hash-bound-reference",
+            "fallback": "block",
+            "path": "artifacts/planning/plan.md"
+          }
+        ],
+        "worldModel": {
+          "views": []
+        },
+        "comparison": {},
+        "specificationQuality": {
+          "mode": "off",
+          "checklist": "requirements-quality-v1",
+          "exceptionAuthority": null,
+          "assisted": false
+        },
+        "sourceBoundary": "unrestricted",
+        "template": "common/implementation.md",
+        "intent": "code",
+        "intentProfile": 1,
+        "defaultAgent": "developer",
+        "templateSnapshot": {
+          "path": "config/wfa/blobs/sha256/1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "sha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "source": "workflow-snapshot",
+          "sourcePath": "singularity/templates/common/implementation.md"
+        }
+      },
+      {
+        "id": "release",
+        "order": 3,
+        "writeScope": "artifact-only",
+        "artifact": {
+          "kind": "conformance-report",
+          "path": "artifacts/release/conformance.md",
+          "minimumBytes": 300
+        },
+        "clarification": {
+          "mode": "off",
+          "maxQuestions": 5,
+          "topics": [],
+          "markers": {
+            "mode": "off"
+          }
+        },
+        "approval": {
+          "mode": "required",
+          "policy": null,
+          "maximumChangedPaths": null,
+          "authorities": [
+            "quality-reviewers"
+          ],
+          "requiredAuthorities": [],
+          "minimum": 1,
+          "rejectTo": [
+            "specification",
+            "planning",
+            "implementation",
+            "release"
+          ],
+          "allowSelfApproval": true,
+          "changeRequests": {
+            "commentRequired": true,
+            "reopenCompleted": true
+          },
+          "automatic": "when-ready"
+        },
+        "label": "Release",
+        "defaultTemplate": "spec-driven/release.md",
+        "artifactSet": "spec-driven-verification",
+        "mcp": {
+          "requiredServers": [],
+          "requireSmoke": false,
+          "evidence": []
+        },
+        "repairBudget": null,
+        "inputs": [
+          {
+            "phase": "specification",
+            "optional": false,
+            "maxBytes": null,
+            "projection": "approved-summary",
+            "preserve": [
+              "Actors",
+              "User scenarios",
+              "Failure and empty states",
+              "Permissions",
+              "Boundary conditions",
+              "Requirements",
+              "Non-functional requirements",
+              "Assumptions",
+              "Out of scope"
+            ],
+            "maximumSummaryBytes": 32768,
+            "expansion": "hash-bound-reference",
+            "fallback": "block",
+            "path": "artifacts/specification/spec.md"
+          },
+          {
+            "phase": "planning",
+            "optional": false,
+            "maxBytes": null,
+            "projection": "approved-summary",
+            "preserve": [
+              "Test strategy",
+              "Risks and rollback"
+            ],
+            "maximumSummaryBytes": 24576,
+            "expansion": "hash-bound-reference",
+            "fallback": "block",
+            "path": "artifacts/planning/plan.md"
+          },
+          {
+            "phase": "implementation",
+            "optional": false,
+            "maxBytes": null,
+            "path": "artifacts/implementation/implementation-summary.md"
+          }
+        ],
+        "testEvidenceFrom": "implementation",
+        "worldModel": {
+          "views": []
+        },
+        "comparison": {},
+        "generation": {
+          "requirement": "required",
+          "defaultProducer": "governed-agent",
+          "allowedProducers": [
+            "governed-agent",
+            "human"
+          ],
+          "task": null,
+          "producer": "agent"
+        },
+        "specificationQuality": {
+          "mode": "off",
+          "checklist": "requirements-quality-v1",
+          "exceptionAuthority": null,
+          "assisted": false
+        },
+        "sourceBoundary": "unrestricted",
+        "template": "spec-driven/release.md",
+        "intent": "review",
+        "intentProfile": 1,
+        "because": {
+          "clarification.mode": "Release compiles final evidence and conformance verdicts without asking new questions.",
+          "approval.automatic": "Release changes no code, so SFlow approves it when its reviewer says ready, every check passed and nothing is open; anything else goes to a person, and a team keeps a person with automatic off."
+        },
+        "defaultAgent": "qa",
+        "qualityCommands": [],
+        "templateSnapshot": {
+          "path": "config/wfa/blobs/sha256/8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "sha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "source": "workflow-snapshot",
+          "sourcePath": "singularity/templates/spec-driven/release.md"
+        }
+      }
+    ],
+    "wel": {
+      "schemaVersion": 1,
+      "mode": "disabled",
+      "witnessedClauses": {
+        "enabled": false,
+        "profiles": []
+      },
+      "testcaseExact": {
+        "mode": "disabled",
+        "profile": null,
+        "requiredAssurance": "unavailable",
+        "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+      },
+      "claimMapContractVersion": 2,
+      "cab": null,
+      "sgos": null,
+      "rollout": {
+        "id": "wel-v0.2-observe",
+        "version": 1,
+        "enrollment": "new-story-only"
+      },
+      "configurationAuthority": {
+        "repository": "https://github.com/ashokraj2011/springRuleEngine",
+        "branch": "sflow/config",
+        "commit": "d694093e3b089dcf15d92e7db30c43f4834ace19",
+        "projectionSha256": "876c6ccf21d2e1f5996fc0adfc0f07fe4ed86a0168859be4ca6f14e50e897a8e"
+      }
+    },
+    "planningPromptSnapshot": {
+      "source": "workflow-snapshot",
+      "sourcePath": "singularity/prompts/copilot-planning.md",
+      "path": "config/wfa/blobs/sha256/4128acc6930949e4ba1e50e8b8c7c4f7beb23f4361c2e8428475b081712b77db",
+      "sha256": "4128acc6930949e4ba1e50e8b8c7c4f7beb23f4361c2e8428475b081712b77db"
+    },
+    "policySha256": "sha256:3fd0c3ff211492cf51b41479b2a42016ecc8d0e3480c2bf93704a96ee0979b73"
+  },
+  "status": "in_progress",
+  "currentPhase": "specification",
+  "phaseOrder": [
+    "specification",
+    "planning",
+    "implementation",
+    "release"
+  ],
+  "phases": {
+    "specification": {
+      "id": "specification",
+      "label": "Specification",
+      "order": 0,
+      "defaultAgent": "product-owner",
+      "status": "in_progress",
+      "requiredArtifact": {
+        "kind": "requirements",
+        "path": "artifacts/specification/spec.md",
+        "minimumBytes": 400
+      },
+      "template": "spec-driven/spec.md",
+      "worldModel": {
+        "views": []
+      },
+      "writeScope": "artifact-only",
+      "sourceBoundary": "unrestricted",
+      "comparison": {},
+      "mcp": {
+        "requiredServers": [],
+        "requireSmoke": false,
+        "evidence": []
+      },
+      "repairBudget": null,
+      "inputs": [],
+      "generationPolicy": {
+        "requirement": "required",
+        "defaultProducer": "governed-agent",
+        "allowedProducers": [
+          "governed-agent",
+          "human"
+        ],
+        "task": null,
+        "producer": "agent"
+      },
+      "approvalPolicy": {
+        "mode": "required",
+        "policy": null,
+        "maximumChangedPaths": null,
+        "authorities": [
+          "product-approvers"
+        ],
+        "requiredAuthorities": [],
+        "minimum": 1,
+        "rejectTo": [
+          "specification"
+        ],
+        "allowSelfApproval": true,
+        "changeRequests": {
+          "commentRequired": true,
+          "reopenCompleted": true
+        },
+        "automatic": "when-ready"
+      },
+      "qualityCommands": [],
+      "startedAt": "2026-12-12T05:49:20.807Z",
+      "submittedAt": null,
+      "approvedAt": null,
+      "approvedBy": null,
+      "rejectedAt": null,
+      "rejectedBy": null,
+      "rejectionReason": null,
+      "generation": 0,
+      "generatedBy": null,
+      "generatedAgent": null,
+      "authorship": [],
+      "usage": [],
+      "telemetry": [],
+      "approvals": [],
+      "generationPublications": [],
+      "submissionArchitectureDecision": null,
+      "designSourceSets": [],
+      "artifactRegistrationRepairs": [],
+      "artifacts": [],
+      "checks": []
+    },
+    "planning": {
+      "id": "planning",
+      "label": "Planning",
+      "order": 1,
+      "defaultAgent": "architect",
+      "status": "not_started",
+      "requiredArtifact": {
+        "kind": "design",
+        "path": "artifacts/planning/plan.md",
+        "minimumBytes": 300
+      },
+      "template": "spec-driven/plan.md",
+      "worldModel": {
+        "views": []
+      },
+      "writeScope": "artifact-only",
+      "sourceBoundary": "unrestricted",
+      "comparison": {},
+      "mcp": {
+        "requiredServers": [],
+        "requireSmoke": false,
+        "evidence": []
+      },
+      "repairBudget": null,
+      "inputs": [
+        {
+          "phase": "specification",
+          "optional": false,
+          "maxBytes": null,
+          "projection": "approved-summary",
+          "preserve": [
+            "Actors",
+            "User scenarios",
+            "Failure and empty states",
+            "Permissions",
+            "Boundary conditions",
+            "Requirements",
+            "Non-functional requirements",
+            "Assumptions",
+            "Out of scope"
+          ],
+          "maximumSummaryBytes": 32768,
+          "expansion": "hash-bound-reference",
+          "fallback": "block",
+          "path": "artifacts/specification/spec.md"
+        }
+      ],
+      "generationPolicy": {
+        "requirement": "required",
+        "defaultProducer": "governed-agent",
+        "allowedProducers": [
+          "governed-agent",
+          "human"
+        ],
+        "task": null,
+        "producer": "agent"
+      },
+      "approvalPolicy": {
+        "mode": "required",
+        "policy": null,
+        "maximumChangedPaths": null,
+        "authorities": [
+          "architecture-reviewers"
+        ],
+        "requiredAuthorities": [],
+        "minimum": 1,
+        "rejectTo": [
+          "specification",
+          "planning"
+        ],
+        "allowSelfApproval": true,
+        "changeRequests": {
+          "commentRequired": true,
+          "reopenCompleted": true
+        }
+      },
+      "qualityCommands": [],
+      "startedAt": null,
+      "submittedAt": null,
+      "approvedAt": null,
+      "approvedBy": null,
+      "rejectedAt": null,
+      "rejectedBy": null,
+      "rejectionReason": null,
+      "generation": 0,
+      "generatedBy": null,
+      "generatedAgent": null,
+      "authorship": [],
+      "usage": [],
+      "telemetry": [],
+      "approvals": [],
+      "generationPublications": [],
+      "submissionArchitectureDecision": null,
+      "designSourceSets": [],
+      "artifactRegistrationRepairs": [],
+      "artifacts": [],
+      "checks": []
+    },
+    "implementation": {
+      "id": "implementation",
+      "label": "Build & review",
+      "order": 2,
+      "defaultAgent": "developer",
+      "status": "not_started",
+      "requiredArtifact": {
+        "kind": "implementation-summary",
+        "path": "artifacts/implementation/implementation-summary.md",
+        "minimumBytes": 250
+      },
+      "template": "common/implementation.md",
+      "worldModel": {
+        "views": []
+      },
+      "writeScope": "source-and-artifact",
+      "sourceBoundary": "unrestricted",
+      "comparison": {},
+      "mcp": {
+        "requiredServers": [],
+        "requireSmoke": false,
+        "evidence": []
+      },
+      "repairBudget": null,
+      "inputs": [
+        {
+          "phase": "specification",
+          "optional": false,
+          "maxBytes": null,
+          "projection": "approved-summary",
+          "preserve": [
+            "Actors",
+            "User scenarios",
+            "Failure and empty states",
+            "Permissions",
+            "Boundary conditions",
+            "Requirements",
+            "Non-functional requirements",
+            "Assumptions",
+            "Out of scope"
+          ],
+          "maximumSummaryBytes": 32768,
+          "expansion": "hash-bound-reference",
+          "fallback": "block",
+          "path": "artifacts/specification/spec.md"
+        },
+        {
+          "phase": "planning",
+          "optional": false,
+          "maxBytes": null,
+          "projection": "approved-summary",
+          "preserve": [
+            "Test strategy",
+            "Risks and rollback"
+          ],
+          "maximumSummaryBytes": 24576,
+          "expansion": "hash-bound-reference",
+          "fallback": "block",
+          "path": "artifacts/planning/plan.md"
+        }
+      ],
+      "generationPolicy": {
+        "requirement": "required",
+        "defaultProducer": "governed-agent",
+        "allowedProducers": [
+          "governed-agent",
+          "human"
+        ],
+        "task": "code",
+        "producer": "agent"
+      },
+      "approvalPolicy": {
+        "mode": "required",
+        "policy": null,
+        "maximumChangedPaths": null,
+        "authorities": [
+          "engineering-reviewers"
+        ],
+        "requiredAuthorities": [],
+        "minimum": 1,
+        "rejectTo": [
+          "specification",
+          "planning",
+          "implementation"
+        ],
+        "allowSelfApproval": true,
+        "changeRequests": {
+          "commentRequired": true,
+          "reopenCompleted": true
+        }
+      },
+      "qualityCommands": [],
+      "startedAt": null,
+      "submittedAt": null,
+      "approvedAt": null,
+      "approvedBy": null,
+      "rejectedAt": null,
+      "rejectedBy": null,
+      "rejectionReason": null,
+      "generation": 0,
+      "generatedBy": null,
+      "generatedAgent": null,
+      "authorship": [],
+      "usage": [],
+      "telemetry": [],
+      "approvals": [],
+      "generationPublications": [],
+      "submissionArchitectureDecision": null,
+      "designSourceSets": [],
+      "artifactRegistrationRepairs": [],
+      "artifacts": [],
+      "checks": []
+    },
+    "release": {
+      "id": "release",
+      "label": "Release",
+      "order": 3,
+      "defaultAgent": "qa",
+      "status": "not_started",
+      "requiredArtifact": {
+        "kind": "conformance-report",
+        "path": "artifacts/release/conformance.md",
+        "minimumBytes": 300
+      },
+      "template": "spec-driven/release.md",
+      "worldModel": {
+        "views": []
+      },
+      "writeScope": "artifact-only",
+      "sourceBoundary": "unrestricted",
+      "comparison": {},
+      "mcp": {
+        "requiredServers": [],
+        "requireSmoke": false,
+        "evidence": []
+      },
+      "repairBudget": null,
+      "inputs": [
+        {
+          "phase": "specification",
+          "optional": false,
+          "maxBytes": null,
+          "projection": "approved-summary",
+          "preserve": [
+            "Actors",
+            "User scenarios",
+            "Failure and empty states",
+            "Permissions",
+            "Boundary conditions",
+            "Requirements",
+            "Non-functional requirements",
+            "Assumptions",
+            "Out of scope"
+          ],
+          "maximumSummaryBytes": 32768,
+          "expansion": "hash-bound-reference",
+          "fallback": "block",
+          "path": "artifacts/specification/spec.md"
+        },
+        {
+          "phase": "planning",
+          "optional": false,
+          "maxBytes": null,
+          "projection": "approved-summary",
+          "preserve": [
+            "Test strategy",
+            "Risks and rollback"
+          ],
+          "maximumSummaryBytes": 24576,
+          "expansion": "hash-bound-reference",
+          "fallback": "block",
+          "path": "artifacts/planning/plan.md"
+        },
+        {
+          "phase": "implementation",
+          "optional": false,
+          "maxBytes": null,
+          "path": "artifacts/implementation/implementation-summary.md"
+        }
+      ],
+      "generationPolicy": {
+        "requirement": "required",
+        "defaultProducer": "governed-agent",
+        "allowedProducers": [
+          "governed-agent",
+          "human"
+        ],
+        "task": null,
+        "producer": "agent"
+      },
+      "approvalPolicy": {
+        "mode": "required",
+        "policy": null,
+        "maximumChangedPaths": null,
+        "authorities": [
+          "quality-reviewers"
+        ],
+        "requiredAuthorities": [],
+        "minimum": 1,
+        "rejectTo": [
+          "specification",
+          "planning",
+          "implementation",
+          "release"
+        ],
+        "allowSelfApproval": true,
+        "changeRequests": {
+          "commentRequired": true,
+          "reopenCompleted": true
+        },
+        "automatic": "when-ready"
+      },
+      "qualityCommands": [],
+      "startedAt": null,
+      "submittedAt": null,
+      "approvedAt": null,
+      "approvedBy": null,
+      "rejectedAt": null,
+      "rejectedBy": null,
+      "rejectionReason": null,
+      "generation": 0,
+      "generatedBy": null,
+      "generatedAgent": null,
+      "authorship": [],
+      "usage": [],
+      "telemetry": [],
+      "approvals": [],
+      "generationPublications": [],
+      "submissionArchitectureDecision": null,
+      "designSourceSets": [],
+      "artifactRegistrationRepairs": [],
+      "artifacts": [],
+      "checks": []
+    }
+  },
+  "usage": {
+    "mode": "exact-or-unavailable",
+    "totalTokens": 0,
+    "records": 0,
+    "exactRecords": 0,
+    "unavailableRecords": 0,
+    "byPhase": {},
+    "byAgent": {},
+    "byWorkType": {},
+    "byWorkItem": {}
+  },
+  "telemetry": {
+    "schemaVersion": 1,
+    "mode": "work-item-sanitized"
+  },
+  "documents": {
+    "count": 0,
+    "updatedAt": null
+  },
+  "collaboration": {
+    "assignments": {},
+    "notifications": []
+  },
+  "sequenceOverrides": [],
+  "changeRequests": [],
+  "history": [
+    {
+      "at": "2026-12-12T05:49:20.807Z",
+      "actor": "ashokraj2011",
+      "agent": "product-owner",
+      "event": "work_started",
+      "phase": "specification",
+      "detail": "Created spec-driven-standard branch claude-1"
+    }
+  ],
+  "measurement": {
+    "schemaVersion": 1,
+    "status": "not-enrolled",
+    "plan": null,
+    "exposures": [],
+    "evidence": [],
+    "receipt": null,
+    "invalidations": []
+  },
+  "workflowSnapshot": {
+    "enrollment": "wfa",
+    "schemaVersion": 1,
+    "revision": 1,
+    "snapshotHash": "sha256:639c5e38dc86be4b3912afc3719c108df2b924c2d4d123364a0cebadebc3e159",
+    "manifestPath": "config/wfa/snapshots/000001/manifest.json",
+    "genesisSnapshotHash": "sha256:639c5e38dc86be4b3912afc3719c108df2b924c2d4d123364a0cebadebc3e159"
+  },
+  "testPolicy": {
+    "path": "context/test-policy.json",
+    "sha256": "sha256:c0950f43091da3c3ba20476c0b95fea226bfa605e6f179d4ca18a1351954695d"
+  },
+  "publicationProjections": [
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "134b3ada-ba19-437b-98d6-2bb536d2ae74",
+        "type": "binding",
+        "subject": {
+          "kind": "story",
+          "id": "claude-1",
+          "branch": "claude-1"
+        },
+        "phaseId": "specification",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "configurationBranch": "sflow/config",
+          "configurationCommit": "d694093e3b089dcf15d92e7db30c43f4834ace19",
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-12T05:49:21.031Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "134b3ada-ba19-437b-98d6-2bb536d2ae74",
+        "eventType": "binding",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "claude-1"
+          ],
+          "branch": "claude-1",
+          "canonicalBranch": "claude-1",
+          "createdAt": "2026-12-12T05:49:20.807Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "specification",
+          "generation": 0,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 0,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 3,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 0,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "specification",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "claude",
+          "updatedAt": "2026-12-12T05:49:20.807Z",
+          "workId": "claude-1",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "lifecycleEventId": "134b3ada-ba19-437b-98d6-2bb536d2ae74",
+          "lifecyclePayload": {
+            "configurationBranch": "sflow/config",
+            "configurationCommit": "d694093e3b089dcf15d92e7db30c43f4834ace19",
+            "decision": null,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "134b3ada-ba19-437b-98d6-2bb536d2ae74",
+            "type": "binding",
+            "subject": {
+              "kind": "story",
+              "id": "claude-1",
+              "branch": "claude-1"
+            },
+            "phaseId": "specification",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "configurationBranch": "sflow/config",
+              "configurationCommit": "d694093e3b089dcf15d92e7db30c43f4834ace19",
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-12T05:49:21.031Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/claude-1",
+            "parent": "4d9bf954dadab966dd03ecccc6d8330c79f19f45"
+          }
+        },
+        "createdAt": "2026-12-12T05:49:21.032Z"
+      }
+    }
+  ]
+}
