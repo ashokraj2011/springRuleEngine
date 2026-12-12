@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T15:01:13.509Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-12T15:00:59.638Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Independent check not run: The approved plan and specification need a supported holdout interface and executable rules; Property checks ran in part: Build & review gave it no input it can run after its repairs (4 planned correctness properties have no passing non-hollow property test yet: P2 (AFTER-FIX-2:REQ-002: example-only — The single result equals the exact sum divided by the count using DECIMAL128.); P3 (AFTER-FIX-2:REQ-003: example-only — The result contains every value with maximum numeric frequency and no other values.); P4 (AFTER-FIX-2:REQ-004: example-only — The result is the middle value for odd counts and the DECIMAL128 average of the middle pair for even counts.)); advanced to release
 - 2026-12-12T15:00:59.638Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-12T15:00:52.733Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 3 artifacts
@@ -30,4 +31,3 @@
 - 2026-12-12T14:37:48.982Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-12T14:37:36.894Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-007 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. Recorded issues: UPI-001 and UPI-002.
 - 2026-12-12T14:37:33.255Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-006 against specification (recorded discrepancy): **Impact:** The independent holdout cannot currently be confirmed runnable; unit tests remain the planned verification, not evidence that the holdout passed. Owner: specification.
-- 2026-12-12T14:37:29.029Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-005 against specification (recorded discrepancy): **Assumption:** The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source. Owner: specification.
