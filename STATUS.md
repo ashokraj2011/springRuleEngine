@@ -16,6 +16,7 @@
 
 ## Recent history
 
+- 2026-12-12T14:37:36.894Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-007 against specification (recorded discrepancy): **Owner:** Specification author / workflow owner to reconcile example-table support with the holdout check. Recorded issues: UPI-001 and UPI-002.
 - 2026-12-12T14:37:33.255Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-006 against specification (recorded discrepancy): **Impact:** The independent holdout cannot currently be confirmed runnable; unit tests remain the planned verification, not evidence that the holdout passed. Owner: specification.
 - 2026-12-12T14:37:29.029Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-005 against specification (recorded discrepancy): **Assumption:** The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source. Owner: specification.
 - 2026-12-12T14:37:26.051Z — **upstream_issue_raised** (planning) by ashokraj2011 · agent architect: UPI-004 against specification (recorded discrepancy): **Problem:** The approved specification provides example tables for these deterministic calculations, and the Planning contract says the independent check runs approved rules and tables. However, the Planning check rejects the `sflow-holdout` block because it finds no executable `Rule:` in the approved specification. The approved input cannot be edited in this phase. Owner: specification.
