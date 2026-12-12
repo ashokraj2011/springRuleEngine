@@ -1,0 +1,1317 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "eval-groups",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "a7bd3ea0-5eb5-4e9e-88d9-5be3ee1c5dc4",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:eb8b4a4f28f9414678e8ad77ae590aaf1e430d56ea2513685dde4e24c6eed4c2",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "src/main/java/com/ruleengine/model/ConditionNode.java",
+      "src/main/java/com/ruleengine/model/GroupMatchMode.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+      "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 4,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:ca7143fc9db3a405083ab0a86fe984131c6ef1677dd5c43ac57efa179a004ad6",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:dec6fe22184500e5aca9cd60e70ae776c42d0fe235c57e10a59b9be79f758759",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:71cd5d2fe5dfc3a435c38065c6ef4907d3dd82154cfc86dde80e18c56dc01a31",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:43002c473353751efa18515244950d9ff9a9042e2e5202d3c1ce27ba76d9e09d",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:6c5723367684f34e5d29eb908828eaf196e5f20aa1c1da9770dbe64d5fe2536e",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "newPath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:f0bf33353212fdf746f11f057740f62dd204cb2a7d1a3deec6aaf71bbe44a9a7",
+        "status": "modified",
+        "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "EVAL-GROUPS:AC-001",
+      "EVAL-GROUPS:AC-002",
+      "EVAL-GROUPS:AC-003"
+    ],
+    "bound": [
+      "EVAL-GROUPS:AC-001",
+      "EVAL-GROUPS:AC-002",
+      "EVAL-GROUPS:AC-003"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "anyMatchesWhenSingleRowSatisfiesAllPredicates",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:313752c2828ba7a8ecf88d8a7868c64d10a08768075c0c43098f8614536dfe77",
+        "declarationSha256": "sha256:34c8307381c937e316fe6ebbfc56ed4efb17a614b5230fd64f74dd85a0aa9880",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 54,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "anyDoesNotMatchWhenPredicatesOnlyMatchAcrossDifferentRows",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:3060b8fe2a564340a42855df74de59f5b6b3778d0f028210162578110be69277",
+        "declarationSha256": "sha256:d5481555577dd6b880dff5b8346cd38791e8b1d1cc426130e61d59dbd4466a2d",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 70,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "rowRelativeScopingDoesNotLeakOuterFields",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:4617f8ce1d0e2c4900ff26fb6a0bd953af78b962714e42e91823b10154c9b906",
+        "declarationSha256": "sha256:6113892f6be42041014ef0a022e2e798ec1a7910a20f6e2aba15774a7776b5c7",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 84,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupMatchesRowWiseViaApi",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:85b27b5bba1d67d8d40bf87c62fad68e7c27e5ede6784ebfd19c01393df7e45e",
+        "declarationSha256": "sha256:96f153f1a127a5b32ee749b9b71383e2a6f49a83bd5100b376f59f8156806a12",
+        "supportSha256": null,
+        "assertions": {
+          "count": 0,
+          "tautological": 0,
+          "adequacy": "missing"
+        },
+        "line": 91,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "allAndNoneQuantifiersAcrossRows",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:a11aa0c1e383c9d9ef542419b7511190a1fd9e1ac1c558a912cc24501a4a33f4",
+        "declarationSha256": "sha256:a99c1ca8bdd5e20c3af98d49135d8348da63e1afc99f701f6b83fdfedc571830",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 100,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "emptyNullAndMissingCollectionFollowsQuantifierGuard",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:39abd1c2d527606e988410959fc90ca20f1852b799f27ded9c78e7e580250471",
+        "declarationSha256": "sha256:aebb417875d3aeef78da1ac5c0f8d5e2a11abd30a6e54ec7c732bcb491057fd2",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 132,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "invalidGroupGrammarAndMalformedRowDataThrowValidationException",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:f75081b10679f073fe7eaeffccdd2c0995879de78e57edf7a7f1245fc8415beb",
+        "declarationSha256": "sha256:ff0901fc945aca6bd6cc2f75e47508a66507fa68395db9c90f3bb59d04357031",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 150,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupAllNoneEmptyAndInvalidReturnExpectedResponses",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:b5dcee87be0e15e3ba0794b8cefce84e8fd1c238bc13e864bb5a7e5655f7b5a4",
+        "declarationSha256": "sha256:bdca1ffc04043a038c2d830b221a0390d2e7051524d163eeff9a2e632b53b528",
+        "supportSha256": null,
+        "assertions": {
+          "count": 0,
+          "tautological": 0,
+          "adequacy": "missing"
+        },
+        "line": 124,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.EvaluationGroupTest",
+          "methodName": "defaultMatchModeIsAnyWhenOmitted",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:1b2af6e35d2418429c51c02a34acdb38bc35d14f62da111b55510691a4c39fe6",
+        "declarationSha256": "sha256:c6275a8c454b9242b159af754e5ef9389bdf9e12c3ced2c6423f8b1556b175c9",
+        "supportSha256": "sha256:39a4f4661eb266fbccc437b9323f70ab262bef7d579d627cb86945e7308157cb",
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 175,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupMatchesRowWiseViaApi",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:85b27b5bba1d67d8d40bf87c62fad68e7c27e5ede6784ebfd19c01393df7e45e",
+        "declarationSha256": "sha256:96f153f1a127a5b32ee749b9b71383e2a6f49a83bd5100b376f59f8156806a12",
+        "supportSha256": null,
+        "assertions": {
+          "count": 0,
+          "tautological": 0,
+          "adequacy": "missing"
+        },
+        "line": 91,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupAllNoneEmptyAndInvalidReturnExpectedResponses",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:b5dcee87be0e15e3ba0794b8cefce84e8fd1c238bc13e864bb5a7e5655f7b5a4",
+        "declarationSha256": "sha256:bdca1ffc04043a038c2d830b221a0390d2e7051524d163eeff9a2e632b53b528",
+        "supportSha256": null,
+        "assertions": {
+          "count": 0,
+          "tautological": 0,
+          "adequacy": "missing"
+        },
+        "line": 124,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/engine/RuleValidator.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "src/main/java/com/ruleengine/model/GroupMatchMode.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "src/main/java/com/ruleengine/model/GroupMatchMode.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-004",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-005",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 156,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 157,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "line": 82,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "line": 18,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+        "line": 5,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "line": 81,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "line": 17,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "line": 53,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "line": 89,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+        "line": 3,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 152,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 153,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-004",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 154,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-005",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 155,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "EVAL-GROUPS:AC-001",
+        "explanation": {
+          "text": "Evaluates correlated predicates per row so cross-row partial matches return false.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 156
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 90,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 139,
+                "beforeLines": 0,
+                "afterStart": 143,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 145,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 73
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 91
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-002",
+        "explanation": {
+          "text": "Enforces ALL, ANY, NONE, empty-collection guards, and malformed-row exceptions.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 157
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 90,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 139,
+                "beforeLines": 0,
+                "afterStart": 143,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 145,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 73
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 91
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 30,
+                "beforeLines": 0,
+                "afterStart": 31,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 59,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 2,
+                "afterStart": 62,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 64,
+                "beforeLines": 2,
+                "afterStart": 66,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 69,
+                "beforeLines": 1,
+                "afterStart": 72,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 81,
+                "afterLines": 18
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:AC-003",
+        "explanation": {
+          "text": "Exposes group and matchMode properties for JSON rule-grammar deserialization.",
+          "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "line": 18
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 0,
+                "afterStart": 16,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 67,
+                "beforeLines": 0,
+                "afterStart": 89,
+                "afterLines": 14
+              },
+              {
+                "beforeStart": 70,
+                "beforeLines": 1,
+                "afterStart": 105,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 140,
+                "beforeLines": 0,
+                "afterStart": 176,
+                "afterLines": 20
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ConditionNode",
+                "kind": "class",
+                "line": 9
+              },
+              {
+                "name": "group",
+                "kind": "method",
+                "line": 55
+              },
+              {
+                "name": "group",
+                "kind": "method",
+                "line": 64
+              },
+              {
+                "name": "isGroupNode",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "getMatchModeOrDefault",
+                "kind": "method",
+                "line": 98
+              },
+              {
+                "name": "isLeafNode",
+                "kind": "method",
+                "line": 104
+              },
+              {
+                "name": "getGroup",
+                "kind": "method",
+                "line": 178
+              },
+              {
+                "name": "setGroup",
+                "kind": "method",
+                "line": 183
+              },
+              {
+                "name": "getMatchMode",
+                "kind": "method",
+                "line": 188
+              },
+              {
+                "name": "setMatchMode",
+                "kind": "method",
+                "line": 193
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 10
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupMatchMode",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-001",
+        "explanation": {
+          "text": "Validates group path, non-empty conditions, nesting depth, and rejects mixed node types.",
+          "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "line": 81
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 30,
+                "beforeLines": 0,
+                "afterStart": 31,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 57,
+                "beforeLines": 0,
+                "afterStart": 59,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 60,
+                "beforeLines": 2,
+                "afterStart": 62,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 64,
+                "beforeLines": 2,
+                "afterStart": 66,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 69,
+                "beforeLines": 1,
+                "afterStart": 72,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 75,
+                "beforeLines": 0,
+                "afterStart": 81,
+                "afterLines": 18
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 15,
+                "beforeLines": 0,
+                "afterStart": 16,
+                "afterLines": 6
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 15
+              },
+              {
+                "beforeStart": 67,
+                "beforeLines": 0,
+                "afterStart": 89,
+                "afterLines": 14
+              },
+              {
+                "beforeStart": 70,
+                "beforeLines": 1,
+                "afterStart": 105,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 140,
+                "beforeLines": 0,
+                "afterStart": 176,
+                "afterLines": 20
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ConditionNode",
+                "kind": "class",
+                "line": 9
+              },
+              {
+                "name": "group",
+                "kind": "method",
+                "line": 55
+              },
+              {
+                "name": "group",
+                "kind": "method",
+                "line": 64
+              },
+              {
+                "name": "isGroupNode",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "getMatchModeOrDefault",
+                "kind": "method",
+                "line": 98
+              },
+              {
+                "name": "isLeafNode",
+                "kind": "method",
+                "line": 104
+              },
+              {
+                "name": "getGroup",
+                "kind": "method",
+                "line": 178
+              },
+              {
+                "name": "setGroup",
+                "kind": "method",
+                "line": 183
+              },
+              {
+                "name": "getMatchMode",
+                "kind": "method",
+                "line": 188
+              },
+              {
+                "name": "setMatchMode",
+                "kind": "method",
+                "line": 193
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupMatchMode.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 10
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupMatchMode",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-002",
+        "explanation": {
+          "text": "Evaluates each row map independently using row-relative field resolution.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 152
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 90,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 139,
+                "beforeLines": 0,
+                "afterStart": 143,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 145,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 73
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 91
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-003",
+        "explanation": {
+          "text": "Applies ANY, ALL, and NONE quantifier semantics across evaluated rows.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 153
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 90,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 139,
+                "beforeLines": 0,
+                "afterStart": 143,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 145,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 73
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 91
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-004",
+        "explanation": {
+          "text": "Returns ANY=false, ALL=false, NONE=true on empty/null/missing and throws on non-map rows.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 154
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 90,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 139,
+                "beforeLines": 0,
+                "afterStart": 143,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 145,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 73
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 91
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-GROUPS:REQ-005",
+        "explanation": {
+          "text": "Returns standard boolean matched output and summary ConditionTrace.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 155
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 90,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 139,
+                "beforeLines": 0,
+                "afterStart": 143,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 145,
+                "beforeLines": 0,
+                "afterStart": 152,
+                "afterLines": 73
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 91
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:d8f597e176f3462f0da9ec856941d214c6f6d228be651446bf647597bea042a1"
+  },
+  "advisoryFindings": [
+    {
+      "code": "draft.test-gap.weak-assertions",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "EVAL-GROUPS:AC-001",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 91,
+      "message": "EVAL-GROUPS:AC-001: 4 tests prove it; 3 assert; 'src/test/java/com/ruleengine/RuleEngineApiTest.java' asserts nothing. Make it assert the behaviour EVAL-GROUPS:AC-001 states.",
+      "why": "A test that asserts nothing, or only a literal, passes whatever the code does; the code author makes it assert the behaviour. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.weak-assertions",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "EVAL-GROUPS:AC-002",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 124,
+      "message": "EVAL-GROUPS:AC-002: 4 tests prove it; 3 assert; 'src/test/java/com/ruleengine/RuleEngineApiTest.java' asserts nothing. Make it assert the behaviour EVAL-GROUPS:AC-002 states.",
+      "why": "A test that asserts nothing, or only a literal, passes whatever the code does; the code author makes it assert the behaviour. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.weak-assertions",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "EVAL-GROUPS:AC-003",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 91,
+      "message": "EVAL-GROUPS:AC-003: 3 tests prove it; 1 asserts; 'src/test/java/com/ruleengine/RuleEngineApiTest.java', 'src/test/java/com/ruleengine/RuleEngineApiTest.java' assert nothing. Make it assert the behaviour EVAL-GROUPS:AC-003 states.",
+      "why": "A test that asserts nothing, or only a literal, passes whatever the code does; the code author makes it assert the behaviour. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.inadequate-assertions",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 1,
+      "message": "1 changed test asserts nothing or only a literal (first: src/test/java/com/ruleengine/RuleEngineApiTest.java:1). Add assertions on the behaviour.",
+      "why": "A changed test that asserts nothing, or only a literal, proves nothing; the code author adds real assertions. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:988b50ae72eddd9bc296339c792a39684d28f35c33620de8b32e89c0fe0f83a0",
+    "codeTreeSha256": "sha256:8896efc30f99d8efabf4417210c5306d0749d138f3e185327881ddfd90a55f73",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-12T23:04:40.617Z"
+}
