@@ -2282,7 +2282,20 @@
       "artifactRegistrationRepairs": [],
       "artifacts": [],
       "checks": [],
-      "remoteOutputs": []
+      "remoteOutputs": [],
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/planning/plan.md",
+        "fingerprint": "sha256:fcea2603e3978ed2868d8487df7880f095bf09ad700f57c5b6bd5e5d54c31ffd",
+        "bytes": 9562
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-planning-gen1.json",
+        "sha256": "c3ca8da1fd79a08e6ffc745b0b4c390f82f4a9017e78f02e4fa24d5d41bcd63c",
+        "renderedSha256": "85f6b877341cd88763fa8179373d2f25acc6c59bf499cf9e90934090bfcb2373",
+        "mode": "enforce"
+      }
     },
     "implementation": {
       "id": "implementation",
@@ -2618,6 +2631,14 @@
         "noSignatureRequired": true
       },
       "detail": "approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification gave it no input it can run after its repairs (No rule a check can compute was found, so the independent check will not run); advanced to planning"
+    },
+    {
+      "at": "2026-12-12T14:37:02.774Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "upstream_issue_raised",
+      "phase": "planning",
+      "detail": "UPI-001 against specification (recorded discrepancy): **Producer:** Specification generation 1."
     }
   ],
   "measurement": {
@@ -3181,6 +3202,141 @@
         },
         "createdAt": "2026-12-12T14:25:22.191Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "d5738209-e74e-4d4e-8f5e-fbb557d33ada",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "after-fix-2",
+          "branch": "after-fix-2"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-001"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-12T14:37:01.892Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "d5738209-e74e-4d4e-8f5e-fbb557d33ada",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "after-fix-2"
+          ],
+          "branch": "after-fix-2",
+          "canonicalBranch": "after-fix-2",
+          "createdAt": "2026-12-12T14:22:37.960Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "average (copy)",
+          "updatedAt": "2026-12-12T14:37:02.774Z",
+          "workId": "after-fix-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "lifecycleEventId": "d5738209-e74e-4d4e-8f5e-fbb557d33ada",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-001"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "d5738209-e74e-4d4e-8f5e-fbb557d33ada",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "after-fix-2",
+              "branch": "after-fix-2"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-001"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-12T14:37:01.892Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/after-fix-2",
+            "parent": "985466b18aee7d9ff3e89219b1131eeee8576138"
+          }
+        },
+        "createdAt": "2026-12-12T14:37:01.892Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3237,6 +3393,42 @@
       ],
       "blockedCode": null,
       "recordSha256": "b8dcec12e5aabe7aa0bc848815899b104a9547bc858f685e2b54c2b0b2a6c509"
+    },
+    "WT-e232cc2d59c3568eb5fa3b6061addc892e7ed922a2338d02b0ebd118544fd888": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "after-fix-2",
+      "phaseId": "planning",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "0df7ac94e087c5cc8ff7526dd9e5b76807ddcef0a2a8fdb09bab9b9835182384",
+      "id": "WT-e232cc2d59c3568eb5fa3b6061addc892e7ed922a2338d02b0ebd118544fd888",
+      "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
+      "revision": 5,
+      "state": "validate-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [
+        "5326886c77e77a039b7559f62eb5000ee02c79c5e3d0b156bbec54eea7a69300",
+        "9da3759e69d0c27f68c540677945ba2dc962ae077b8936c3702df3d17d65bea4"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
+          "fingerprint": "85f6b877341cd88763fa8179373d2f25acc6c59bf499cf9e90934090bfcb2373"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "443f853be23b81280033d50cc659db2c6721e26460d02255abb9316222cc3fed",
+          "fingerprint": "9da3759e69d0c27f68c540677945ba2dc962ae077b8936c3702df3d17d65bea4"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "2791147668dd472c193851dbc436984e984472339576d1a0829b7d2a5b80030f"
     }
   },
   "scopeRevisions": [
@@ -3323,6 +3515,37 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:ac70e7d59af91f64e8a5fe18e8cbb883d2556bf0de99c1bd3e291933a240726e"
+    }
+  ],
+  "upstreamIssues": [
+    {
+      "id": "UPI-001",
+      "phase": "specification",
+      "raisedIn": {
+        "phase": "planning",
+        "status": "in_progress",
+        "generation": 0
+      },
+      "about": "recorded discrepancy",
+      "problem": "**Producer:** Specification generation 1.",
+      "assumption": null,
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 1,
+      "producerArtifacts": [
+        {
+          "path": ".sflow-state/artifacts/specification/spec.md",
+          "sha256": "ce15d151e621ba07a2a163fc02657a6a835e7fbf4c786a4d9198312067d68175"
+        }
+      ],
+      "source": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "itemSha256": "6d9a6224dec774b8733a352d40bebcc664a8cd086727b02a4ae4dd337fd5b478"
+      },
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "architect",
+      "at": "2026-12-12T14:37:02.774Z"
     }
   ]
 }
