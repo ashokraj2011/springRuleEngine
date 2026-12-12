@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-12T13:02:12.844Z",
+  "claims": {
+    "AFTER-FIX1:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Unit tests exercise MEAN, MODE, MEDIAN, fractional results, MODE ties, empty input, and nonnumeric input."
+    },
+    "AFTER-FIX1:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "A caller selects a central-tendency enum and supplies a numeric list to the standalone helper."
+    },
+    "AFTER-FIX1:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEAN returns the arithmetic mean as `BigDecimal`, retaining fractional values; non-terminating division uses DECIMAL128."
+    },
+    "AFTER-FIX1:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MEDIAN returns the center value, or the DECIMAL128 mean of the two center values for an even-sized list."
+    },
+    "AFTER-FIX1:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "MODE returns a most-frequent value; any value tied for highest frequency is valid."
+    },
+    "AFTER-FIX1:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Empty lists and lists containing nonnumeric members throw a documented `IllegalArgumentException` and return no result."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "AFTER-FIX1:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit-tests",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "after-fix1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "6085e78523a1e6bd66f10d104fd2f0e3e7b57c2db9a779de1d50ace8f90149db",
+    "bytes": 13712
+  }
+}
