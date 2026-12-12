@@ -2663,6 +2663,14 @@
       "event": "upstream_issue_raised",
       "phase": "planning",
       "detail": "UPI-004 against specification (recorded discrepancy): **Problem:** The approved specification provides example tables for these deterministic calculations, and the Planning contract says the independent check runs approved rules and tables. However, the Planning check rejects the `sflow-holdout` block because it finds no executable `Rule:` in the approved specification. The approved input cannot be edited in this phase. Owner: specification."
+    },
+    {
+      "at": "2026-12-12T14:37:29.029Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "upstream_issue_raised",
+      "phase": "planning",
+      "detail": "UPI-005 against specification (recorded discrepancy): **Assumption:** The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source. Owner: specification."
     }
   ],
   "measurement": {
@@ -3766,6 +3774,141 @@
         },
         "createdAt": "2026-12-12T14:37:25.265Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "0f479596-9cb0-41b2-be0a-71ba8a95c850",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "after-fix-2",
+          "branch": "after-fix-2"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "upstream-issue",
+          "reviewPacketSha256": null,
+          "issue": "UPI-005"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-12T14:37:28.263Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "0f479596-9cb0-41b2-be0a-71ba8a95c850",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "after-fix-2"
+          ],
+          "branch": "after-fix-2",
+          "canonicalBranch": "after-fix-2",
+          "createdAt": "2026-12-12T14:22:37.960Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "average (copy)",
+          "updatedAt": "2026-12-12T14:37:29.029Z",
+          "workId": "after-fix-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "6bf9f41e8a8c2b1a2f7df781187dfb6cb0dad3388276278f5a852186e1c57ed8",
+          "lifecycleEventId": "0f479596-9cb0-41b2-be0a-71ba8a95c850",
+          "lifecyclePayload": {
+            "decision": "upstream-issue",
+            "reviewPacketSha256": null,
+            "issue": "UPI-005"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "0f479596-9cb0-41b2-be0a-71ba8a95c850",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "after-fix-2",
+              "branch": "after-fix-2"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "upstream-issue",
+              "reviewPacketSha256": null,
+              "issue": "UPI-005"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-12T14:37:28.263Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/after-fix-2",
+            "parent": "b63d95c07e53d34897c9b96a130440690de36705"
+          }
+        },
+        "createdAt": "2026-12-12T14:37:28.263Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4062,6 +4205,35 @@
       "authored": "human",
       "agent": "architect",
       "at": "2026-12-12T14:37:26.051Z"
+    },
+    {
+      "id": "UPI-005",
+      "phase": "specification",
+      "raisedIn": {
+        "phase": "planning",
+        "status": "in_progress",
+        "generation": 0
+      },
+      "about": "recorded discrepancy",
+      "problem": "**Assumption:** The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source. Owner: specification.",
+      "assumption": "The examples are sufficient to define the requested results, but the checker may require a machine-executable rule representation in the approved source.",
+      "impact": null,
+      "proposed": "unknown",
+      "producerGeneration": 1,
+      "producerArtifacts": [
+        {
+          "path": ".sflow-state/artifacts/specification/spec.md",
+          "sha256": "ce15d151e621ba07a2a163fc02657a6a835e7fbf4c786a4d9198312067d68175"
+        }
+      ],
+      "source": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "itemSha256": "73f663b763afa3ff9c698e7b4b74a70e0e320e93b3b716e18e6beef33f4429c8"
+      },
+      "raisedBy": "ashokraj2011",
+      "authored": "human",
+      "agent": "architect",
+      "at": "2026-12-12T14:37:29.029Z"
     }
   ]
 }
