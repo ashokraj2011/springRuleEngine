@@ -1,0 +1,119 @@
+{
+  "clauses": [
+    {
+      "anchor": "[CLUADE-2:REQ-001]",
+      "body": "A reusable library/domain method accepts a central-tendency selector (MEAN, MODE, or MEDIAN) and a non-empty list of finite numeric values, and returns one value for rule evaluation. *(S1)*",
+      "bodySha256": "e63e44f4fc9e097102f006556d7151ce1583c5158cb17a76cef1efcb945bc20a",
+      "dependsOn": [],
+      "id": "CLUADE-2:REQ-001",
+      "namespace": "CLUADE-2",
+      "number": 1,
+      "source": {
+        "line": 81,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLUADE-2:REQ-002]",
+      "body": "The method computes MEAN as the arithmetic mean, MODE as a most-frequent value (choosing the smallest value when the highest frequency is tied), and MEDIAN as the middle sorted value for odd-sized lists or the average of the two middle sorted values for even-sized lists. *(S1, S2)*\nFor any: finite numeric value x\nRule: centralTendency(MEAN, [x]) == x",
+      "bodySha256": "68399e5cb85cbf86a5268a0424fcc8df4dd7b0790ad04e1900314530de6b81f8",
+      "dependsOn": [],
+      "id": "CLUADE-2:REQ-002",
+      "namespace": "CLUADE-2",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "finite numeric value x",
+        "proofKind": "property",
+        "rule": "centralTendency(MEAN, [x]) == x"
+      },
+      "source": {
+        "line": 82,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLUADE-2:REQ-003]",
+      "body": "The method rejects an empty list as invalid input, following existing project conventions for the error form. *(S3)*",
+      "bodySha256": "3233a5e7d4f2a355fc78a3f236f71e54200e373c41decaba54b1473763b4f13b",
+      "dependsOn": [],
+      "id": "CLUADE-2:REQ-003",
+      "namespace": "CLUADE-2",
+      "number": 3,
+      "source": {
+        "line": 85,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLUADE-2:REQ-004]",
+      "body": "Focused unit tests verify all three calculations, tied-MODE selection, even-sized MEDIAN, and empty-list rejection. *(S4)* [scope:SRI-302075ced360]",
+      "bodySha256": "1fce3f84aa6c429dd88457508f55f210bb2185c7af6db274180c89587bc2167b",
+      "dependsOn": [],
+      "id": "CLUADE-2:REQ-004",
+      "namespace": "CLUADE-2",
+      "number": 4,
+      "source": {
+        "line": 86,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CLUADE-2:AC-001]",
+      "body": "Focused unit tests pass for MEAN, MODE (including a tie), MEDIAN (including an even-sized list), and rejection of an empty list. *(S4)*",
+      "bodySha256": "ad40388f9dc990fa5302eed7e25bdf18d04f2ce3f129a54b9d0bfef2fcb3e395",
+      "dependsOn": [],
+      "id": "CLUADE-2:AC-001",
+      "namespace": "CLUADE-2",
+      "number": 1,
+      "source": {
+        "line": 88,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CLUADE-2:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "f3b50c0ef0a7939fc4b2cad6675916e8e751c196f5d35cfedaed00f641719243",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5637,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "08cc41ed5114c3c0219b14a513724874f7b765f9803c2ac69f665deec34aa1af"
+  },
+  "workId": "cluade-2"
+}

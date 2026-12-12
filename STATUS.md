@@ -9,12 +9,13 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 0 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T07:22:36.301Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-12T07:21:52.851Z — **asked_for_recorded** (specification) by ashokraj2011 · agent product-owner: What the person asked for in specification generation 1: instruction 1.
 - 2026-12-12T07:16:05.964Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch cluade-2

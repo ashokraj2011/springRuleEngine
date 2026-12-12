@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "cluade-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "5c3b33697c33b80533823586988a2737478c2f91510ea36eb06ca56577b194ac",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "433fbb55dededf39c16be1d98cc94809da53fabefefdc9b4e7cdd757132df222",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "How should the method be exposed?",
+      "answer": "Yes to the proposal: expose a reusable library/domain method invoked by rule evaluation, with no new UI or external endpoint.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Input value domain",
+      "answer": "Yes to the proposal: accept a non-empty list of finite numeric values.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "MODE when values tie",
+      "answer": "Yes to the proposal: return the smallest tied value, deterministically.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Behavior for an empty list",
+      "answer": "Yes to the proposal: reject the empty list as invalid input, using existing project conventions for the exact error form.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "MEDIAN for an even-sized list",
+      "answer": "Yes to the proposal: return the average of the two middle values after sorting.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-12T07:20:30.538Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
