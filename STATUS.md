@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-12T06:02:54.625Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-12T06:02:44.203Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-12T06:02:28.837Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; advanced to release
 - 2026-12-12T06:02:28.837Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
@@ -30,4 +31,3 @@
 - 2026-12-12T05:55:42.558Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-12T05:55:32.806Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-12T05:52:31.818Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to planning
-- 2026-12-12T05:52:27.535Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
