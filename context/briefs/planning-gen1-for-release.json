@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workId": "eval-groups",
+  "producer": {
+    "phase": "planning",
+    "generation": 1
+  },
+  "consumer": {
+    "phase": "release"
+  },
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "fd542a6cd0d15a01ddca331843ee1eb00baf4569539787acada84543cd215f99",
+    "bytes": 22382
+  },
+  "policy": {
+    "projection": "approved-summary",
+    "preserve": [
+      "Test strategy",
+      "Risks and rollback"
+    ],
+    "maximumSummaryBytes": 24576,
+    "expansion": "hash-bound-reference",
+    "fallback": "block"
+  },
+  "policySha256": "8c5a791d726ae572bf97fd0139dc9cde5eb51e4c2299c73932aa6860d56e7407",
+  "status": "ready",
+  "summary": {
+    "heading": "Agent brief"
+  },
+  "preserved": [
+    "Test strategy",
+    "Risks and rollback"
+  ],
+  "rendered": {
+    "path": "context/briefs/planning-gen1-for-release.md",
+    "sha256": "800282ab1a4051a2634220ae2fac319a60f9656b754870139ea042dac14ec345",
+    "bytes": 5139
+  },
+  "generatedAt": "2026-12-12T22:59:33.499Z",
+  "integritySha256": "62d6d429798b1ad58be0bc9f3905a8bb022066b0ffe2201a5c7b8d04214adb05"
+}

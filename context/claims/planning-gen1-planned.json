@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-12T22:59:33.515Z",
+  "claims": {
+    "EVAL-GROUPS:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Returns `matched=true` when one account row satisfies `balance > 100` and `status == \"ACTIVE\"`, and `matched=false` when predicates only match across separate rows."
+    },
+    "EVAL-GROUPS:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/RuleValidator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Returns expected booleans for `ALL`/`ANY`/`NONE`, `ANY=false`/`ALL=false`/`NONE=true` on empty/null, and HTTP 400 / `RuleValidationException` on malformed group data."
+    },
+    "EVAL-GROUPS:AC-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "src/main/java/com/ruleengine/model/GroupMatchMode.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "`mvn test` passes unit and MockMvc functional tests covering the evaluation-group rule grammar."
+    },
+    "EVAL-GROUPS:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "src/main/java/com/ruleengine/model/GroupMatchMode.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "`RuleValidator` accepts valid evaluation-group nodes and rejects mixed `group`/`logic`/`field` nodes or empty `conditions`."
+    },
+    "EVAL-GROUPS:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`RuleEvaluator` evaluates each row map independently using row-relative field resolution only."
+    },
+    "EVAL-GROUPS:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`ANY`, `ALL`, and `NONE` quantifiers evaluate according to row match counts across non-empty row lists."
+    },
+    "EVAL-GROUPS:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Missing/null/empty collections return `ANY=false`, `ALL=false`, `NONE=true`; non-list or non-map row elements throw `RuleValidationException`."
+    },
+    "EVAL-GROUPS:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "`EvaluationResponse` returns standard boolean `matched`, resolves `onMatch`/`onNoMatch` templates, and emits a summary `ConditionTrace` when `includeTrace=true`."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "EVAL-GROUPS:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "api",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        },
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "EVAL-GROUPS:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "EVAL-GROUPS:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "api",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "eval-groups",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "fd542a6cd0d15a01ddca331843ee1eb00baf4569539787acada84543cd215f99",
+    "bytes": 22382
+  }
+}
