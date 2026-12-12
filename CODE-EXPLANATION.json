@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "kind": "sflow-code-explanation-artifact",
+  "workId": "after-fix-2",
+  "phase": "implementation",
+  "baseline": "b5510979b346186da936990613781eb71f1ac0dc",
+  "explanationSetSha256": "sha256:8c171ff074d722363c85ce5a91f4981a1ade3e6f0362dbf251fdfd1006475253",
+  "explanation": {
+    "schemaVersion": 1,
+    "kind": "comprehension-code-explanation",
+    "mode": "observe-only",
+    "authoritative": false,
+    "authority": "none",
+    "lifecycleGate": false,
+    "status": "available",
+    "reason": null,
+    "candidate": {
+      "binding": "repository-change-set-compatibility",
+      "sha256": "sha256:01fbb387dc8d83e6ed4cd778c82f4f0d2c3f5a9f9869dbd3f98eb997d843a93b",
+      "truth": "working-tree",
+      "context": {
+        "workId": "after-fix-2",
+        "phase": "implementation",
+        "base": "b5510979b346186da936990613781eb71f1ac0dc",
+        "source": "generation-intent"
+      }
+    },
+    "scope": {
+      "policy": "application-code",
+      "hiddenEntries": 0,
+      "hiddenGroups": []
+    },
+    "query": {
+      "type": "all",
+      "value": null,
+      "status": "available",
+      "reason": null
+    },
+    "sources": {
+      "manifestSha256": "sha256:f2587e0e45d4ac2e9cc3ede7a1eed6d0989d262c547fbf8e7bb84ba6decb5c07",
+      "diffPreviewSha256": null,
+      "cachedStructureSha256": "sha256:e206f3d53782953d71b15424bed39e68b6b04a1ca558e87352edf79b9414e343",
+      "evidenceProjectionSha256": "sha256:b39efad7eb037a13ef6f0695d99ade64c4590ee4e326a18b48423bb98b5f7350",
+      "graphSha256": "sha256:7291658f0eb9e826ca7105396dbcaccb59d40e0e097191e1f8f38dbe3dcdc6fd"
+    },
+    "whyEachChange": [
+      {
+        "unitId": "O-001",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-E329967D0E7FBDEB0B68",
+        "regionSha256": "sha256:e329967d0e7fbdeb0b6823449b5f8cfa3015b0741a56a23be2eb16c79460266d",
+        "sourceChangeId": "sha256:b248725d1712190373206253bd9f68453b7102e7a7522dfdd6d36723a6dce175",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:4ab6b520d55b2411e76994c5c78fe289d2324bed6a1801c6f62d7cba825d1de7"
+      },
+      {
+        "unitId": "O-002",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-6D2DAEEC40AE36B87EE4",
+        "regionSha256": "sha256:6d2daeec40ae36b87ee473cff527e83944795c9d710a106b9e0f02dcc3cadf2f",
+        "sourceChangeId": "sha256:ba30961e14043b5f7ffe1bb2c1f28bfb9b1f3eee0fb69a033f262798abe1ce06",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:a53074e2c938bdbad42c595b05ed9b22cc38367abca5615d22d271dcd91317ad"
+      }
+    ],
+    "impact": {
+      "status": "unavailable",
+      "reason": "repository-impact-not-projected",
+      "truth": null,
+      "callers": [],
+      "importers": [],
+      "tests": [],
+      "contracts": []
+    },
+    "proof": {
+      "status": "unavailable",
+      "reason": "candidate-bound-hunk-proof-not-projected",
+      "vocabulary": [
+        "passed-current",
+        "ready",
+        "owed",
+        "stale"
+      ],
+      "clauses": [],
+      "records": []
+    },
+    "counts": {
+      "regions": 2,
+      "trackedFiles": 0,
+      "untrackedRegions": 2,
+      "unclassifiedRegions": 0,
+      "diffHunks": 0,
+      "opaqueUnits": 2,
+      "explanationUnits": 2,
+      "declarationLinks": 0,
+      "causeBoundHunks": 0,
+      "unexplainedHunks": 0,
+      "returnedUnits": 2,
+      "returnedHunks": 0,
+      "returnedOpaqueUnits": 2
+    },
+    "availability": {
+      "diff": {
+        "status": "unavailable",
+        "reason": "no-tracked-regions"
+      },
+      "structure": {
+        "status": "not-applicable",
+        "reason": "no-text-hunks",
+        "sourceStatus": "unavailable"
+      },
+      "cause": {
+        "status": "unavailable",
+        "reason": "hunk-cause-authority-unavailable"
+      },
+      "impact": {
+        "status": "unavailable",
+        "reason": "repository-impact-not-projected",
+        "truth": null
+      },
+      "proof": {
+        "status": "unavailable",
+        "reason": "candidate-bound-hunk-proof-not-projected"
+      }
+    },
+    "unexplained": {
+      "reason": "durable-hunk-cause-authority-unavailable",
+      "hunkIds": [],
+      "opaqueUnitIds": [
+        "O-001",
+        "O-002"
+      ]
+    },
+    "explanationSetSha256": "sha256:8c171ff074d722363c85ce5a91f4981a1ade3e6f0362dbf251fdfd1006475253",
+    "explanationSha256": "sha256:0d95c257bcb8cf6a762680ba919adf23760d0c0a7c73292aae06e3caea905e6b"
+  }
+}

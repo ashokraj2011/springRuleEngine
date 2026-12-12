@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "after-fix-2",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "3e615dc5-b068-414f-aa14-44f8ecfb6912",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:8e93574dde643eec4e529de99cdc4ba2521df5811e9d44fc5541824d5fd343e4",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 1,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:b248725d1712190373206253bd9f68453b7102e7a7522dfdd6d36723a6dce175",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:ba30961e14043b5f7ffe1bb2c1f28bfb9b1f3eee0fb69a033f262798abe1ce06",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "AFTER-FIX-2:AC-001"
+    ],
+    "bound": [
+      "AFTER-FIX-2:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "AFTER-FIX-2:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "AFTER-FIX-2:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.StatisticalEvaluatorTest",
+          "methodName": "coversApprovedAcceptanceExamplesAndEmptyInput",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:f757dda46932ccbbbeeecf858e0b1ba7d76c1d1b258119454024ecab9914b010",
+        "declarationSha256": "sha256:1557f1869fbc9c519eca2594ceb8ecddc73b69ca316dfa460f02c1bce33a7693",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 36,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "AFTER-FIX-2:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-004",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-005",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "AFTER-FIX-2:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+        "line": 18,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+        "line": 34,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+        "line": 41,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-004",
+        "sourcePath": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+        "line": 56,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-005",
+        "sourcePath": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+        "line": 22,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "AFTER-FIX-2:REQ-001",
+        "explanation": {
+          "text": "Dispatches the requested statistic and returns its result as a BigDecimal list.",
+          "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+          "line": 18
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 72
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StatisticalEvaluator",
+                "kind": "class",
+                "line": 10
+              },
+              {
+                "name": "CentralTendencyType",
+                "kind": "class",
+                "line": 12
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-002",
+        "explanation": {
+          "text": "Divides the sum by the count using DECIMAL128 to preserve fractional means.",
+          "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+          "line": 34
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 72
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StatisticalEvaluator",
+                "kind": "class",
+                "line": 10
+              },
+              {
+                "name": "CentralTendencyType",
+                "kind": "class",
+                "line": 12
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-003",
+        "explanation": {
+          "text": "Collects every value tied for the highest frequency using numeric equality.",
+          "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+          "line": 41
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 72
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StatisticalEvaluator",
+                "kind": "class",
+                "line": 10
+              },
+              {
+                "name": "CentralTendencyType",
+                "kind": "class",
+                "line": 12
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-004",
+        "explanation": {
+          "text": "Sorts values and returns the middle item or DECIMAL128 average of the pair.",
+          "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+          "line": 56
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 72
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StatisticalEvaluator",
+                "kind": "class",
+                "line": 10
+              },
+              {
+                "name": "CentralTendencyType",
+                "kind": "class",
+                "line": 12
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "AFTER-FIX-2:REQ-005",
+        "explanation": {
+          "text": "Rejects empty inputs consistently for every supported statistic.",
+          "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+          "line": 22
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/StatisticalEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 72
+              }
+            ],
+            "symbols": [
+              {
+                "name": "StatisticalEvaluator",
+                "kind": "class",
+                "line": 10
+              },
+              {
+                "name": "CentralTendencyType",
+                "kind": "class",
+                "line": 12
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 20
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:703fb45db300479f8c38c1dc26c3d69197cc3e9c7d66dc89ef7691be360328d8"
+  },
+  "advisoryFindings": [
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "AFTER-FIX-2:REQ-002",
+      "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+      "line": 62,
+      "message": "Property P2 for AFTER-FIX-2:REQ-002 is example-only: The single result equals the exact sum divided by the count using DECIMAL128..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "AFTER-FIX-2:REQ-003",
+      "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+      "line": 78,
+      "message": "Property P3 for AFTER-FIX-2:REQ-003 is example-only: The result contains every value with maximum numeric frequency and no other values..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "AFTER-FIX-2:REQ-004",
+      "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+      "line": 113,
+      "message": "Property P4 for AFTER-FIX-2:REQ-004 is example-only: The result is the middle value for odd counts and the DECIMAL128 average of the middle pair for even counts..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "AFTER-FIX-2:REQ-005",
+      "path": "src/test/java/com/ruleengine/engine/StatisticalEvaluatorTest.java",
+      "line": 133,
+      "message": "Property P5 for AFTER-FIX-2:REQ-005 is example-only: Every supported type throws IllegalArgumentException for an empty list..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    }
+  ],
+  "testExecutions": [],
+  "tree": {
+    "workingStateDigest": "sha256:4f530045094f985b4e35a6a57b176b85aafdbf72999035eec26d974482a1e7c0",
+    "codeTreeSha256": "sha256:517f76f6b0135c17f4774680a61bf1abebde420ed60596cd720b5aea30ac1f07",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-12T14:59:48.450Z"
+}
