@@ -76,7 +76,13 @@
       {
         "clauseId": "CLAUDE-1:AC-001",
         "testSource": "src/test/java/com/ruleengine/engine/CentralTendencyCalculatorTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -472,12 +478,20 @@
     ],
     "bindingsSha256": "sha256:4cf95400e45771e18a069e505cc691bb3a7f9eec478465c5ed5ab5798a1e1929"
   },
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-e5cd30dce79ce6b83264",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-e5cd30dce79ce6b83264.json",
+      "receiptSha256": "49e8eb125775c0cdbca03b0af2a29e90476c93e3c9cf5719677ab8561dea5025",
+      "status": "passed"
+    }
+  ],
   "tree": {
     "workingStateDigest": "sha256:2ba4db6cd9a4522b95cd11bf857f76d29fc980f72e2b7459806ca5b58850c735",
     "codeTreeSha256": "sha256:65c0ca9ce2a5857d5a7ea67b098eac320ad05bcec4d8bbda9b7994d4b4870849",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "fdfcf89d1fb894af07541fe04bdacae48454657e",
+    "generationTree": "1d5783a1275583a88f370e5f1944b85404c99e49"
   },
   "model": {
     "task": "code",
@@ -496,6 +510,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-12T06:00:55.710Z"
+  "status": "ready",
+  "capturedAt": "2026-12-12T06:00:55.710Z",
+  "validatedAt": "2026-12-12T06:02:21.956Z"
 }
