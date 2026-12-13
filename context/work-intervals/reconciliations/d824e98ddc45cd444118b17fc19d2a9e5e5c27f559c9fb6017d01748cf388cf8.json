@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "eval-ccre",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "b325f945ad5bf465f35dde3f3c1605309bca94b50a60d45191058c0abc639421",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "b325f945ad5bf465f35dde3f3c1605309bca94b50a60d45191058c0abc639421",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "eval-ccre",
+    "head": "fa10bc2eebcc3d06491517dc258541e23a91ce29",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/api/RuleController.java",
+      "status": "present",
+      "sha256": "1c45ea81e0965dcea0591d4e30c9b31758a68cd41192df2c2baad7eeec47bd35",
+      "bytes": 2658,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-CCRE:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "status": "present",
+      "sha256": "e119defcb8cd537919f37cb1a23beeba21c0a8deaf9a2eaad7aeb381f612ba42",
+      "bytes": 20901,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-CCRE:REQ-001",
+        "EVAL-CCRE:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+      "status": "present",
+      "sha256": "d851826cfb19d04700ebc085db4c55a49ac9315ca79a7f92cd79c76791b4f566",
+      "bytes": 1006,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-CCRE:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+      "status": "present",
+      "sha256": "90501e9e6113b19218f696adab0a63ffd6419d0e00e951e75a9e1941329d9104",
+      "bytes": 158,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-CCRE:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "1839796cede6e97ff885385105400063e3d147433adae0ba7666a52481b24126",
+      "bytes": 4321,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-CCRE:REQ-001",
+        "EVAL-CCRE:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "1028fe22b1e17c51b9b72b66208c6e9b16b545eb944c5a5af1fff699ad243b9c",
+      "bytes": 10349,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVAL-CCRE:AC-001",
+        "EVAL-CCRE:REQ-001",
+        "EVAL-CCRE:REQ-002",
+        "EVAL-CCRE:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 6,
+    "planned": 6,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "d824e98ddc45cd444118b17fc19d2a9e5e5c27f559c9fb6017d01748cf388cf8",
+  "reconciledAt": "2026-12-13T15:58:52.389Z",
+  "final": true,
+  "recordedAt": "2026-12-13T15:58:52.393Z",
+  "path": "context/work-intervals/reconciliations/d824e98ddc45cd444118b17fc19d2a9e5e5c27f559c9fb6017d01748cf388cf8.json"
+}

@@ -109,7 +109,13 @@
       {
         "clauseId": "EVAL-CCRE:AC-001",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -402,7 +408,15 @@
     ],
     "bindingsSha256": "sha256:4c8b6250422f0bde25782d98284ed8457be849bcdeffe6cd8300b398f289fca2"
   },
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-cd406ec1a94c6ab98b8f",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-cd406ec1a94c6ab98b8f.json",
+      "receiptSha256": "6fc6ced8c25272f64398adbeb6d7abc4fa58d61e646ec11a40c884c2a0814103",
+      "status": "passed"
+    }
+  ],
   "security": {
     "status": "passed",
     "message": "Security · 4 of 4 required checks passed.",
@@ -592,8 +606,8 @@
   "tree": {
     "workingStateDigest": "sha256:3ac11b414d64f5b89706db890de4c0e2f6e78d3eeaec0cf53f0711b5d93e3003",
     "codeTreeSha256": "sha256:14dd2843e5169e7cf7e6aeb8817c578ac36c7315a475df3f269edde0408d0611",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "9fcc7cab6ad2712c7e3084867675012d2b984f63",
+    "generationTree": "247893e578a1fc3f6ba9abb0795ccdae9cbe5ec3"
   },
   "model": {
     "task": "code",
@@ -612,6 +626,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-13T15:58:44.300Z"
+  "status": "ready",
+  "capturedAt": "2026-12-13T15:58:44.300Z",
+  "validatedAt": "2026-12-13T15:58:52.278Z"
 }
