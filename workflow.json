@@ -2321,7 +2321,20 @@
       "artifactRegistrationRepairs": [],
       "artifacts": [],
       "checks": [],
-      "remoteOutputs": []
+      "remoteOutputs": [],
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/planning/plan.md",
+        "fingerprint": "sha256:1b42c93f2c74f00d7ecab2c37252707138d1e880c7c0ca560bf43d22cd870481",
+        "bytes": 9062
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-planning-gen1.json",
+        "sha256": "0e1c073ab2d945d8bca40eebd70164618229faafd1171c7741c1ff247b82945e",
+        "renderedSha256": "a0491969d83c6a1947080a50e4891f7f655a60c1d8689904c421de4ec060651f",
+        "mode": "enforce"
+      }
     },
     "implementation": {
       "id": "implementation",
@@ -2657,6 +2670,14 @@
         "noSignatureRequired": true
       },
       "detail": "approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (The rule for EVAL-CCRE:REQ-001 is not one expression SFlow can read: `rowMatches == (b > 100 AND s == \"active\")`, so the independent check cannot run it in Java; nor EVAL-CCRE:REQ-002); advanced to planning"
+    },
+    {
+      "at": "2026-12-13T14:37:40.043Z",
+      "actor": "ashokraj2011",
+      "agent": "architect",
+      "event": "asked_for_recorded",
+      "phase": "planning",
+      "detail": "What the person asked for in planning generation 1: instruction 1."
     }
   ],
   "measurement": {
@@ -3220,6 +3241,150 @@
         },
         "createdAt": "2026-12-13T14:31:08.362Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "b43847d8-e776-4326-b385-24f224d6143b",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "eval-ccre",
+          "branch": "eval-ccre"
+        },
+        "phaseId": "planning",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "action": "asked-for",
+          "instructions": [
+            1
+          ],
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-13T14:37:40.067Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "b43847d8-e776-4326-b385-24f224d6143b",
+        "eventType": "evidence-recorded",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "eval-ccre"
+          ],
+          "branch": "eval-ccre",
+          "canonicalBranch": "eval-ccre",
+          "createdAt": "2026-12-13T14:27:09.215Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 0,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups (copy)",
+          "updatedAt": "2026-12-13T14:37:40.043Z",
+          "workId": "eval-ccre",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "architect",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "b43847d8-e776-4326-b385-24f224d6143b",
+          "lifecyclePayload": {
+            "action": "asked-for",
+            "decision": null,
+            "instructions": [
+              1
+            ],
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "b43847d8-e776-4326-b385-24f224d6143b",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "eval-ccre",
+              "branch": "eval-ccre"
+            },
+            "phaseId": "planning",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "architect",
+            "authorityGroup": null,
+            "payload": {
+              "action": "asked-for",
+              "instructions": [
+                1
+              ],
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-13T14:37:40.067Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/eval-ccre",
+            "parent": "83eedb885101d7498efa82d8606283458af88ac6"
+          }
+        },
+        "createdAt": "2026-12-13T14:37:40.068Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3274,6 +3439,34 @@
       ],
       "blockedCode": null,
       "recordSha256": "33bb25622c3c54428e80fc86d6d31cd3083e8333716add96b32d4b39c2a2188c"
+    },
+    "WT-8c795f9e487665e80576f5f5234674ce7b1715e0e0ccddb6f1dc3f8c8a6fd1db": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "eval-ccre",
+      "phaseId": "planning",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "26ad627dbc0d956593aeb055891fe2032975cb550389e27a5a4c3be4480afa93",
+      "id": "WT-8c795f9e487665e80576f5f5234674ce7b1715e0e0ccddb6f1dc3f8c8a6fd1db",
+      "inputSha256": "cf5d2820c6eecb1b1a8ad6c2ea7285ec08870773b2f25adb8fe0dce8bd719d3c",
+      "revision": 1,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "cf5d2820c6eecb1b1a8ad6c2ea7285ec08870773b2f25adb8fe0dce8bd719d3c",
+          "fingerprint": "a0491969d83c6a1947080a50e4891f7f655a60c1d8689904c421de4ec060651f"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "ff3ead4c6d160c0def65d04a756ac0fd7c7a80e3c05fe274f0d48c160a91a657"
     }
   },
   "scopeRevisions": [
@@ -3340,6 +3533,19 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:c6bce01c0196e94c0678a7c8307e42b8be6b91b1cb2bcf0b245eb727b525bcc6"
+    }
+  ],
+  "askedFor": [
+    {
+      "phase": "planning",
+      "generation": 1,
+      "instruction": 1,
+      "text": "go next",
+      "plainChat": true,
+      "skill": null,
+      "turn": "ea4d5b3b-5f32-47ae-9b5e-2ef5b7e25387",
+      "typedAt": "2026-12-13T14:32:57.548Z",
+      "recordedAt": "2026-12-13T14:37:40.043Z"
     }
   ]
 }
