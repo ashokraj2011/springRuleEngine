@@ -101,3 +101,12 @@ None: this Story pinned no constitution.
 - Recorded clarification: `.sflow-state/context/clarifications-specification-gen1.json` (one tuple per account row, independent row evaluation, Boolean result, existing grammar and example coverage).
 - Repository evidence: `src/main/java/com/ruleengine/model/RuleDefinition.java`, `src/main/java/com/ruleengine/model/ConditionNode.java`, `src/main/java/com/ruleengine/engine/RuleEvaluator.java`, `src/main/java/com/ruleengine/api/RuleController.java`, and `pom.xml`.
 - No supporting documents were offered.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The approved specification requires one Boolean result per row but does not choose an API contract. The repository currently has `POST /api/evaluate` for one rule and one data map, and `/api/evaluate/batch` for several rules against one data map. Which interface should the plan target? I recommend an additive endpoint so existing contracts remain unchanged. _(version 1)_
+  - **Answer:** Add POST /api/evaluate/group; accept one rule and rows; return ordered Boolean results
+<!-- singularity-flow:planning-clarifications:end -->
