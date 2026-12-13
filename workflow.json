@@ -2301,7 +2301,7 @@
     "policySha256": "sha256:08b59090c70ac12c83d515983a461d134c35485bffd45977c80f01f9f25373b8"
   },
   "status": "in_progress",
-  "currentPhase": "implementation",
+  "currentPhase": "release",
   "phaseOrder": [
     "specification",
     "planning",
@@ -3108,7 +3108,7 @@
       "label": "Build & review",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -3197,7 +3197,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-13T14:38:42.278Z",
       "submittedAt": "2026-12-13T15:58:52.394Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-13T15:58:56.704Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -3315,12 +3315,14 @@
         {
           "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 13538,
           "sha256": "3d73cb627e7f890d1705cbece43cb08e33550ea88cd713d2da0c3e384284bd9a",
           "registeredAt": "2026-12-13T15:57:13.174Z",
-          "updatedAt": "2026-12-13T15:58:52.396Z"
+          "updatedAt": "2026-12-13T15:58:52.396Z",
+          "approvedAt": "2026-12-13T15:58:56.704Z",
+          "approvedBy": null
         },
         {
           "path": "src/main/java/com/ruleengine/api/RuleController.java",
@@ -6725,6 +6727,117 @@
           "verified": true,
           "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
         }
+      },
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "eval-ccre",
+          "phase": "implementation",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+          "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+          "evidence": [
+            "ac6247387d7089efef78c39d7abe0b1cb43bcb5ffc7a6d061f217529f1653aec",
+            "2fe193c16477ec6737d5bf8b32ce882bdc4b573e66aa0e6b8734f625f1d0a4c4",
+            "24a66ceba2012bd277e6f8b3d865487bf59684fbd25d90f6379827eff3187f9f",
+            "85d72e91034efbb9a5d0bc4bc3893fcdd50f935ce99ba207e1d803922716f12f",
+            "d6358e25e60afac36f1c7ced9405d9a7545c2de5e8001b0464c4c61aefb68452",
+            "73daa778cdaf9deaed0c99ba0fc15b22fa77c0dc017cf1963d0e24d4ff7eb066",
+            "ca69fb3852cee3d500600d31715a0f17d6061aa4308733171fba61917fb3e1af",
+            "d51ef7568dafe95a723a44d74427e67248288cad5c324e58aba770b81830e144",
+            "a3c7132100ffe549e8e3e6c976216270a1507cfe7840278a6806c1910ddeb17a",
+            "84e3bfabe220ef6ac3e82414a9bd9f41152e7c49ab55f26f974bad6f0d550faf",
+            "85b5c38ff6cd72bf12594778e1203822ee909bb9d17a26ccb3e0f05d5c9bfc1f",
+            "aabd87ca238ba1782d12e9073a24544bd2b2ebcf5222ef9ff535f4718ac823cd",
+            "ff3acf93b418cae157a273f0786838f7cb50952a38a829b8a795df3a995e4dc3",
+            "b59269375775b046cd776b3a75bec44cad6b0666a4a7ba7daeaf4ec18538b920",
+            "ea967e7bd48b7fa066b0b90e9e8f69ed6441b78edc1c662108381aadb9ee84cc",
+            "4de601fd5147412c1db2ead6178f7f9262006d69dde88ea59835cc06688fa9e3",
+            "edb51ffbe7b6c9aee3d759471d4a80c4c768e59f08ac9e986a6ed91031306bb6",
+            "1d87c81ff3ca579e5f12895bfb5e4f6dfcef959d485f9e0c92e6fb46c571929f",
+            "49253d388eb4f0d0178250d644e572d504504e4d97930d0f2fbe6e50a6be9b67",
+            "0b058c472761d9521538765192dd816a9e2c6f1dfa052362549d9740d7565c01",
+            "1e6e28ff7e0a3bc1160db957dc609c5e4cd9e45222f97e63e43b1aef81749d97",
+            "9ff4b51fa539bba3ddf9595b781d6cb075b2de7a0d981158b880b6534a8201bd",
+            "cab31aac6a6a4ce272a3a864ba571d2fdb827bb237da9c8fe7ca6ab27133c36a",
+            "129a88a0340228b5ddfb6b13d2fdc1e71c9d1ef732e488311113bb269fc47cdd"
+          ],
+          "review": {
+            "required": true,
+            "observed": "unverified",
+            "disposition": "unverified",
+            "complete": false,
+            "reusable": false,
+            "packetsRequired": 1,
+            "packetsCompleted": 1,
+            "missingPacketIds": [],
+            "reason": "REVIEWER_IDENTITY_UNVERIFIED",
+            "candidateSha256": "sha256:9db22673e6f8102156a144804fba88b355c287bddec1cbc91800f1b901064190",
+            "blocked": false,
+            "binding": "12bca23546256cae872a71bf0e0f5940e1fdf394cb7545e0e64bfd15b00a6b8d",
+            "reviewer": null,
+            "reviewStatus": "unverified",
+            "findings": []
+          },
+          "withheld": [],
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [
+            {
+              "id": "reviewer-identity",
+              "code": "REVIEWER_IDENTITY_UNVERIFIED",
+              "words": "Received 1 of 1 review packets. Reviewer identity is unverified. No independent review credit."
+            }
+          ],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "eval-ccre",
+              "phase": "implementation"
+            },
+            "prerequisites": []
+          },
+          "id": "1419530273eccd4f6893eea4955bd5df9458e627bb942521995d53d8d055b008"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "no reviewer reviews this step (hands-free)",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "notRun": [
+          "Bug stress test ran in part: it did not finish every planted bug",
+          "Property checks ran in part: the property checks verified 0 of 3 planned properties; SFlow did not run the check that the test can fail for 3: P1 (The test ran but its completed checks were not measured.); P2 (The test ran but its completed checks were not measured.); P3 (The test ran but its completed checks were not measured.). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs them on the code approval, or run the checks again once what stopped them is fixed; no property test or reason for getRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:24), setRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:28), setRows (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:36) and 2 more",
+          "Independent check not run: the approved inputs state no executable rule with a public function to check it on"
+        ],
+        "flaggedFailures": [
+          "Received 1 of 1 review packets. Reviewer identity is unverified. No independent review credit"
+        ],
+        "review": {
+          "status": "not-required",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:cd38342c43f6333aa49760604485b3c248d0200a39964b5c58dbec071ca31adb",
+        "decisionListSha256": "sha256:aaf451d8bd055851ebd93545472c6b21387eb9580c64d0aedd17e65532e33b9a",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-13T15:58:56.704Z",
+        "reviewPacketSha256": "028cd9f17c0691bd1a01f9d81619fe5972b3e11ae3ff0b5d064084c407cd84dc",
+        "evidenceCommit": "aa30e631f03d1082d21fc2b32da6d1726cf981ee"
       }
     },
     "release": {
@@ -6732,7 +6845,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -6827,7 +6940,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-13T15:58:56.704Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -7066,6 +7179,34 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "7 artifacts"
+    },
+    {
+      "at": "2026-12-13T15:58:56.704Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "work_interval_closed",
+      "phase": "implementation",
+      "detail": "interval INT-implementation-G1-001 closed after phase approval"
+    },
+    {
+      "at": "2026-12-13T15:58:56.704Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "implementation",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "028cd9f17c0691bd1a01f9d81619fe5972b3e11ae3ff0b5d064084c407cd84dc",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): Received 1 of 1 review packets. Reviewer identity is unverified. No independent review credit; no reviewer reviews this step (hands-free); its other checks passed; nothing was open for it; Bug stress test ran in part: it did not finish every planted bug; Property checks ran in part: the property checks verified 0 of 3 planned properties; SFlow did not run the check that the test can fail for 3: P1 (The test ran but its completed checks were not measured.); P2 (The test ran but its completed checks were not measured.); P3 (The test ran but its completed checks were not measured.). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs them on the code approval, or run the checks again once what stopped them is fixed; no property test or reason for getRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:24), setRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:28), setRows (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:36) and 2 more; Independent check not run: the approved inputs state no executable rule with a public function to check it on; advanced to release"
     }
   ],
   "measurement": {
@@ -8613,6 +8754,144 @@
         },
         "createdAt": "2026-12-13T15:58:50.916Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "5523ad01-a78d-4955-8363-20ad469143a3",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "eval-ccre",
+          "branch": "eval-ccre"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "028cd9f17c0691bd1a01f9d81619fe5972b3e11ae3ff0b5d064084c407cd84dc",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-13T15:58:55.596Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "5523ad01-a78d-4955-8363-20ad469143a3",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "eval-ccre"
+          ],
+          "branch": "eval-ccre",
+          "canonicalBranch": "eval-ccre",
+          "createdAt": "2026-12-13T14:27:09.215Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups (copy)",
+          "updatedAt": "2026-12-13T15:58:56.704Z",
+          "workId": "eval-ccre",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "5523ad01-a78d-4955-8363-20ad469143a3",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "028cd9f17c0691bd1a01f9d81619fe5972b3e11ae3ff0b5d064084c407cd84dc",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "5523ad01-a78d-4955-8363-20ad469143a3",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "eval-ccre",
+              "branch": "eval-ccre"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "028cd9f17c0691bd1a01f9d81619fe5972b3e11ae3ff0b5d064084c407cd84dc",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-13T15:58:55.596Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/eval-ccre",
+            "parent": "aa30e631f03d1082d21fc2b32da6d1726cf981ee"
+          }
+        },
+        "createdAt": "2026-12-13T15:58:55.596Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -8626,13 +8905,14 @@
       "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
       "escalationTarget": null,
       "path": "context/work-intervals/implementation-gen1-baseline.json",
-      "status": "reconciled",
+      "status": "closed",
       "finalReconciliation": {
         "reconciliationSha256": "d824e98ddc45cd444118b17fc19d2a9e5e5c27f559c9fb6017d01748cf388cf8",
         "path": "context/work-intervals/reconciliations/d824e98ddc45cd444118b17fc19d2a9e5e5c27f559c9fb6017d01748cf388cf8.json",
         "targetHead": "fa10bc2eebcc3d06491517dc258541e23a91ce29",
         "recordedAt": "2026-12-13T15:58:52.393Z"
-      }
+      },
+      "closedAt": "2026-12-13T15:58:56.704Z"
     },
     "history": [
       {
