@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "eval-ccre",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "3f90e7a5a558d41ef187e0773d3d4f895f542ffc68614d8a71f2c9a2560a60a8",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "9adc72ee6daf4a3cfc20f22ceb59054751d33efa6cd2cc430a8bc4482cef7462",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "How should the new row-wise evaluation fit the existing endpoints?",
+      "answer": "Add a dedicated endpoint accepting one existing rule and multiple rows (recommended proposal); preserve current endpoints unchanged.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "The current API models data as JSON objects. What should each row look like?",
+      "answer": "A JSON object per row with named attributes; identify each row by its position (recommended proposal).",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-13T14:35:07.457Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
