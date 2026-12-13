@@ -202,6 +202,12 @@ codeDelivery:
     # Copilot-hosted authoring has no kernel model audit. Raise this only when the selected host
     # emits a generation-bound observation receipt that satisfies the configured assurance floor.
     minimumAssurance: unavailable
+  diffHygiene:
+    mode: enforce
+  codeReview:
+    mode: enforce
+    provider: auto
+    maxAutoFixRounds: 2
 
 planning:
   enabled: true

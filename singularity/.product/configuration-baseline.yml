@@ -1,10 +1,10 @@
 format: singularity-flow-configuration-baseline/v2
 product:
   version: 0.9.0
-  revision: 0717b35b1ad02c8f3098e3d7062c90578c3b0ffe
+  revision: 5d80d5a1dd032ce6c4bfaff349402f2fcda24bda
 build:
-  commit: 0717b35b1ad02c8f3098e3d7062c90578c3b0ffe
-  builtAt: 2026-12-12T05:24:02.000Z
+  commit: 5d80d5a1dd032ce6c4bfaff349402f2fcda24bda
+  builtAt: 2026-12-13T02:02:46.000Z
   version: 0.9.0
 workflow:
   version: 4
@@ -171,6 +171,12 @@ workflow:
       fullDocumentMaximumBytes: 65536
     model:
       minimumAssurance: unavailable
+    diffHygiene:
+      mode: enforce
+    codeReview:
+      mode: enforce
+      provider: auto
+      maxAutoFixRounds: 2
   planning:
     enabled: true
     promptSource: singularity/prompts/copilot-planning.md
