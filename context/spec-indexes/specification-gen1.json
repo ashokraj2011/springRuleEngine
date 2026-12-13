@@ -1,0 +1,104 @@
+{
+  "clauses": [
+    {
+      "anchor": "[EVAL-CCRE:REQ-001]",
+      "body": "An evaluation group MUST evaluate each input row independently. A row matches only when every condition in the group is true for that same row; conditions from different rows MUST NOT be combined. *(S1)*\nFor any: a row with balance `b` and status `s`\nRule: rowMatches == (b > 100 AND s == \"active\")",
+      "bodySha256": "283b07d91652b8135657dc5a719c3230b2c8930d54af99f135b00b5f9e13609c",
+      "dependsOn": [],
+      "id": "EVAL-CCRE:REQ-001",
+      "namespace": "EVAL-CCRE",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "a row with balance `b` and status `s`",
+        "proofKind": "property",
+        "rule": "rowMatches == (b > 100 AND s == \"active\")"
+      },
+      "source": {
+        "line": 55,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-CCRE:REQ-002]",
+      "body": "The evaluation input MUST support account-attribute tuples containing balance and status, and evaluation MUST produce a corresponding match result for every input row. *(S1)*\nFor any: an input collection with `n` rows\nRule: numberOfResults == n",
+      "bodySha256": "09e6e74b3c977576a3d437425a394c7554aedaa2a3850a5e60e24c8233877eac",
+      "dependsOn": [],
+      "id": "EVAL-CCRE:REQ-002",
+      "namespace": "EVAL-CCRE",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "an input collection with `n` rows",
+        "proofKind": "property",
+        "rule": "numberOfResults == n"
+      },
+      "source": {
+        "line": 58,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-CCRE:REQ-003]",
+      "body": "The rule grammar MUST support the confirmed example `balance > 100 AND status = active`, with the comparison and conjunction applied to each row as specified above. The rule grammar MUST be covered by Maven tests and functional tests. [scope:SRI-e2761826092c] *(S1)*",
+      "bodySha256": "35f2d01479ea9370d8638e98b2d4cfd310f177bcdaf2cc240651e2484b4a6b2e",
+      "dependsOn": [],
+      "id": "EVAL-CCRE:REQ-003",
+      "namespace": "EVAL-CCRE",
+      "number": 3,
+      "source": {
+        "line": 61,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVAL-CCRE:AC-001]",
+      "body": "Maven tests and functional tests MUST exercise the example rule grammar and verify row-wise results, including a row that satisfies both conditions and a row that does not. *(S1)*",
+      "bodySha256": "8ddc1583dcd79deec554f51ea7970ceea3790f329eb4422af20afd4d8aa46d78",
+      "dependsOn": [],
+      "id": "EVAL-CCRE:AC-001",
+      "namespace": "EVAL-CCRE",
+      "number": 1,
+      "source": {
+        "line": 63,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "EVAL-CCRE:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "3e735814d2df013db15f3543ca093a17e12a7bf2c66060552a1188ba1ab9ead7",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 4983,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "211c0e43c5852e5876ea4e82f2cba4d12ddb1ed450a82edf8cde6a682b911638"
+  },
+  "workId": "eval-ccre"
+}

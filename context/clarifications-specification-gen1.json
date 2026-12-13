@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "eval-ccre",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "b4c964de91948e20225b7a8468afbad41939aa4b98984c17e22a30001a37ff67",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "f092a681e21bbfd0e24612b774d9aa9f4751442313842d3c828369123bee480f",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "When should an evaluation group match a row?",
+      "answer": "Require every condition in the group to match the same row (recommended proposal)",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What input format and row-wise output should the feature use?",
+      "answer": "Evaluate records supplied as tuples of account attributes; return a result for each row (recommended proposal)",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What rule grammar should functional tests cover?",
+      "answer": "Support the example comparisons and conjunction: balance > 100 AND status = active (recommended proposal)",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-13T14:29:40.765Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
