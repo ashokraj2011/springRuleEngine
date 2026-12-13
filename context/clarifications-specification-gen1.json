@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "evaluation-groups-5",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "4c5343d6e2334fd75e10bb392162cd38bc8c8ef662892930476ab72507ad45fd",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "71168a7aa08d84b66ff65772de44128242dff37784d85d234f5318c54fbca9d8",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "How should tuples be grouped for evaluation, and what identifies each group?",
+      "answer": "Assume one tuple represents one account row; evaluate each row independently.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Should a row be selected only when both balance > 100 and status is active, and what should evaluation return per row?",
+      "answer": "Assume AND semantics and a Boolean match result per row.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What rule grammar/input form and expected functional-test coverage should be required?",
+      "answer": "Use the existing project rule grammar if one exists; require functional coverage of the example rule.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-13T23:07:25.316Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "anchor": "[EVALUATION-GROUPS-5:REQ-001]",
+      "body": "Each account tuple is evaluated independently. A row matches only when its balance is greater than 100 and its status is active. *(S1)*\nFor any: number balance, string status\nRule: balance > 100 && status == \"active\"",
+      "bodySha256": "e95ec1b3a1866db395f40d3e339a64e213e845629bdff7929164e82336b04133",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-5:REQ-001",
+      "namespace": "EVALUATION-GROUPS-5",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "number balance, string status",
+        "proofKind": "property",
+        "rule": "balance > 100 && status == \"active\""
+      },
+      "source": {
+        "line": 60,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVALUATION-GROUPS-5:REQ-002]",
+      "body": "Evaluation returns exactly one Boolean result per input tuple in input order; an empty input collection returns no results. *(S2)*",
+      "bodySha256": "05e3b2c8971c97ccb4f35e5936a130bf00e9441d1db4b92f242cce21ab01826a",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-5:REQ-002",
+      "namespace": "EVALUATION-GROUPS-5",
+      "number": 2,
+      "source": {
+        "line": 63,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVALUATION-GROUPS-5:REQ-003]",
+      "body": "The Maven functional tests exercise the account evaluation using the existing JSON RuleDefinition/ConditionNode rule structure and verify the row-wise results. [scope:SRI-e2761826092c] *(S1)*",
+      "bodySha256": "40d0ae7f03960c68e4ae543e5b81e1f8586daca18b48dd12a43c0befc05fc3db",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-5:REQ-003",
+      "namespace": "EVALUATION-GROUPS-5",
+      "number": 3,
+      "source": {
+        "line": 64,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "EVALUATION-GROUPS-5:AC-001",
+        "methods": [
+          "inspection"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVALUATION-GROUPS-5:AC-001]",
+      "body": "The Maven test suite passes and includes a functional test using the rule structure to verify true for a row with balance greater than 100 and active status, and false when either condition is not met. *(S1)*",
+      "bodySha256": "70983cd92bb9c9697f308a3159c23f18693b2c3bfebb96e55497ffae4899bb15",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-5:AC-001",
+      "namespace": "EVALUATION-GROUPS-5",
+      "number": 1,
+      "source": {
+        "line": 66,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "EVALUATION-GROUPS-5:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "1290496a694aa28fd976e9e7660b4495e442ecd4cbe5003cc811dae06561a19f",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5257,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "dfacd38bea405af397d0bef419f7272147e48812e9bc6180593ce7671d319efa"
+  },
+  "workId": "evaluation-groups-5"
+}
