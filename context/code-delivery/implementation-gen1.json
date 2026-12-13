@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "eval-ccre",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:239672878405e1e1f72a0e37fc9faeb4aba99d12eb806422c4550d071292eab1",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/api/RuleController.java",
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+      "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+      "src/main/java/com/ruleengine/service/RuleService.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 5,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:2ae76f2d2ffade5abdccba99620207e2a24f097c81f978a04287f435752d7ad9",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:a65a7530d5495d1040631dfe6e561ef18a93fb0c30cf54fcc54b7a06d0620310",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:745f760a58183f38c2d0092b41e04f42364279a19aa5a63c35b52adf06cc2028",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "newPath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:d4205276b88d59ab6c30ef4e97baedc20de133e0d6ffc7124dddd29ee1abefcb",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:09bfa3cc3ff25a1cfbd2c38d57c0b1a5833b7f0d2c853c0a0ab39c0690d79c5c",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "newPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:313bc9fcad02d674b4cb98ec5498637433cc55a39767c5ceed8b4dcfb0050715",
+        "status": "modified",
+        "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "EVAL-CCRE:AC-001"
+    ],
+    "bound": [
+      "EVAL-CCRE:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "EVAL-CCRE:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "EVAL-CCRE:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluatesEachRowIndependentlyAndPreservesInputOrder",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:d9df6e141fe537c1fdc50583ef5bfab27391099743b748802df2505a3f5fc6fd",
+        "declarationSha256": "sha256:07c18857a76072dd28ff65a6e050d914195dd89bbc298d19df1d60cd32aaaf23",
+        "supportSha256": null,
+        "assertions": {
+          "count": 11,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 108,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "EVAL-CCRE:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "EVAL-CCRE:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "EVAL-CCRE:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 88,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-CCRE:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 90,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-CCRE:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+        "line": 9,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "EVAL-CCRE:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+        "line": 5,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "EVAL-CCRE:REQ-001",
+        "explanation": {
+          "text": "Evaluates the complete condition group against each row independently, so values from separate rows are never combined.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 88
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 88,
+                "afterLines": 14
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateRows",
+                "kind": "method",
+                "line": 92
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 51,
+                "beforeLines": 0,
+                "afterStart": 54,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateRows",
+                "kind": "method",
+                "line": 54
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "EVAL-CCRE:REQ-002",
+        "explanation": {
+          "text": "Returns one evaluation result per input row in the same order as the request.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 90
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 32,
+                "afterLines": 5
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateRows",
+                "kind": "method",
+                "line": 33
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 88,
+                "afterLines": 14
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateRows",
+                "kind": "method",
+                "line": 92
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 47
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RowEvaluationRequest",
+                "kind": "class",
+                "line": 10
+              },
+              {
+                "name": "RowEvaluationRequest",
+                "kind": "constructor",
+                "line": 21
+              },
+              {
+                "name": "getRule",
+                "kind": "method",
+                "line": 24
+              },
+              {
+                "name": "setRule",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "setRows",
+                "kind": "method",
+                "line": 36
+              },
+              {
+                "name": "isIncludeTrace",
+                "kind": "method",
+                "line": 40
+              },
+              {
+                "name": "setIncludeTrace",
+                "kind": "method",
+                "line": 44
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 7
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RowEvaluationResponse",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 13,
+                "beforeLines": 0,
+                "afterStart": 14,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 51,
+                "beforeLines": 0,
+                "afterStart": 54,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateRows",
+                "kind": "method",
+                "line": 54
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:4c8b6250422f0bde25782d98284ed8457be849bcdeffe6cd8300b398f289fca2"
+  },
+  "testExecutions": [],
+  "security": {
+    "status": "passed",
+    "message": "Security · 4 of 4 required checks passed.",
+    "action": "publish",
+    "owner": null,
+    "passed": 4,
+    "required": 4,
+    "findings": 0,
+    "issues": [],
+    "withheld": [],
+    "digest": "23856c4e22170360c3dcd3163e88ad5585ecfa921372592589e8b3ba628104c4",
+    "check": {
+      "id": "security",
+      "label": "Security",
+      "stage": "draft",
+      "outcome": "passed",
+      "why": "Security · 4 of 4 required checks passed.",
+      "receipt": "23856c4e22170360c3dcd3163e88ad5585ecfa921372592589e8b3ba628104c4",
+      "coverage": [
+        "SEC-SECRET-001 · passed",
+        "SEC-SQLI-001 · unavailable · review-only",
+        "SEC-CMD-001 · unavailable · review-only",
+        "SEC-EVAL-001 · unavailable · review-only",
+        "SEC-XSS-001 · unavailable · review-only",
+        "SEC-DESER-001 · unavailable · review-only",
+        "SEC-TLS-001 · passed",
+        "SEC-AUTH-001 · passed",
+        "SEC-CRYPTO-001 · unavailable · review-only",
+        "SEC-COOKIE-001 · unavailable · review-only",
+        "SEC-PATH-001 · unavailable · review-only",
+        "SEC-BIND-001 · unavailable · review-only",
+        "SEC-SUPPRESS-001 · passed",
+        "SEC-PACKAGE-001 · not-applicable",
+        "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+        "SEC-TOOL-BANDIT · not-applicable · outside-scope",
+        "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+        "SEC-TOOL-OSV · not-applicable · outside-scope"
+      ]
+    },
+    "checks": [
+      {
+        "rule": "SEC-SECRET-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SQLI-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CMD-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-EVAL-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-XSS-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-DESER-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-TLS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-AUTH-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CRYPTO-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-COOKIE-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PATH-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-BIND-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SUPPRESS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PACKAGE-001",
+        "status": "not-applicable",
+        "required": false,
+        "reason": null,
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-SEMGREP",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 6,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-BANDIT",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-GOSEC",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-OSV",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      }
+    ]
+  },
+  "tree": {
+    "workingStateDigest": "sha256:3ac11b414d64f5b89706db890de4c0e2f6e78d3eeaec0cf53f0711b5d93e3003",
+    "codeTreeSha256": "sha256:14dd2843e5169e7cf7e6aeb8817c578ac36c7315a475df3f269edde0408d0611",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-13T15:58:44.300Z"
+}

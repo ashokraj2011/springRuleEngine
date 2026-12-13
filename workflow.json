@@ -2914,24 +2914,193 @@
       "rejectedAt": null,
       "rejectedBy": null,
       "rejectionReason": null,
-      "generation": 0,
-      "generatedBy": null,
-      "generatedAgent": null,
-      "authorship": [],
-      "usage": [],
-      "telemetry": [],
+      "generation": 1,
+      "generatedBy": {
+        "name": "Ashok Raj",
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "login": "ashokraj2011",
+        "githubLookup": "resolved"
+      },
+      "generatedAgent": "developer",
+      "authorship": [
+        {
+          "schemaVersion": 1,
+          "producer": "governed-agent",
+          "channel": "copilot-host",
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "governedAgentContext": {
+            "agentId": "developer"
+          },
+          "kernelModel": {
+            "invoked": false,
+            "status": "exact",
+            "invocationIds": []
+          },
+          "externalAiUse": {
+            "value": "unknown",
+            "status": "unavailable"
+          },
+          "changeOrigins": [
+            "copilot"
+          ],
+          "source": {
+            "kind": "in-place",
+            "filename": "implementation-summary.md",
+            "mediaType": "text/markdown",
+            "sha256": "d000fbfcf6fe513f57ca0afe41a206384dd9cdf770c0f2ec9e106473e2a30486",
+            "bytes": 3723
+          },
+          "generation": 1,
+          "publishedAt": "2026-12-13T15:58:44.300Z"
+        }
+      ],
+      "usage": [
+        {
+          "status": "unavailable",
+          "source": "copilot-otel-unavailable",
+          "provider": null,
+          "model": null,
+          "requestedModel": null,
+          "resolvedModel": null,
+          "resolvedModelAssurance": "unavailable",
+          "inputTokens": null,
+          "outputTokens": null,
+          "cachedInputTokens": null,
+          "cacheWriteInputTokens": null,
+          "totalTokens": null,
+          "providerCost": null,
+          "costStatus": "unavailable",
+          "spans": null,
+          "startedAt": "2026-12-13T15:58:44.300Z",
+          "completedAt": "2026-12-13T15:58:44.300Z",
+          "agent": "developer",
+          "generation": 1
+        }
+      ],
+      "telemetry": [
+        {
+          "generation": 1,
+          "path": "telemetry/implementation-gen1.json",
+          "sha256": "4ed4e745308a60edebb5bb6f9bde75eb1ef8a586f8679f2a54bd4a71f412dd65",
+          "status": "pending",
+          "models": [],
+          "providerCost": null,
+          "prompt": {
+            "source": "sflow-composition",
+            "bytes": 35409,
+            "estimatedTokens": 8853,
+            "estimation": "UTF-8 bytes divided by four, rounded up",
+            "maximumBytes": 72000,
+            "maximumEstimatedTokens": 18000,
+            "budgetMode": "observe",
+            "originalBytes": 35409,
+            "omittedSections": 0
+          },
+          "captureGap": "no-metered-session"
+        }
+      ],
       "approvals": [],
-      "generationPublications": [],
+      "generationPublications": [
+        {
+          "generation": 1,
+          "publishedAt": "2026-12-13T15:58:44.300Z",
+          "changeSetDigest": "sha256:239672878405e1e1f72a0e37fc9faeb4aba99d12eb806422c4550d071292eab1",
+          "resultDigest": "sha256:4202ea2ff3aa060cb0108424c129edcbd6adf9ce3402397b9a8f1e7c2eadd884",
+          "resultDigestVersion": 3,
+          "architectureIntent": null,
+          "architectureDecision": null,
+          "record": {
+            "path": "context/generation-publications/implementation-gen1.json",
+            "sha256": "sha256:7f140b32732905365b3218f91bee1c088566fdd3d8e5d445d3133d0e1b8ae5d6"
+          }
+        }
+      ],
       "submissionArchitectureDecision": null,
       "designSourceSets": [],
       "artifactRegistrationRepairs": [],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+          "kind": "document",
+          "status": "pending",
+          "exists": true,
+          "size": 13538,
+          "sha256": "3d73cb627e7f890d1705cbece43cb08e33550ea88cd713d2da0c3e384284bd9a",
+          "registeredAt": "2026-12-13T15:57:13.174Z",
+          "updatedAt": "2026-12-13T15:58:44.376Z"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/api/RuleController.java",
+          "kind": "code",
+          "status": "pending",
+          "exists": true,
+          "size": 2658,
+          "sha256": "1c45ea81e0965dcea0591d4e30c9b31758a68cd41192df2c2baad7eeec47bd35",
+          "registeredAt": "2026-12-13T15:57:13.188Z",
+          "updatedAt": "2026-12-13T15:58:44.384Z"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "kind": "code",
+          "status": "pending",
+          "exists": true,
+          "size": 20901,
+          "sha256": "e119defcb8cd537919f37cb1a23beeba21c0a8deaf9a2eaad7aeb381f612ba42",
+          "registeredAt": "2026-12-13T15:57:13.200Z",
+          "updatedAt": "2026-12-13T15:58:44.392Z"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+          "kind": "code",
+          "status": "pending",
+          "exists": true,
+          "size": 1006,
+          "sha256": "d851826cfb19d04700ebc085db4c55a49ac9315ca79a7f92cd79c76791b4f566",
+          "registeredAt": "2026-12-13T15:57:13.209Z",
+          "updatedAt": "2026-12-13T15:58:44.400Z"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+          "kind": "code",
+          "status": "pending",
+          "exists": true,
+          "size": 158,
+          "sha256": "90501e9e6113b19218f696adab0a63ffd6419d0e00e951e75a9e1941329d9104",
+          "registeredAt": "2026-12-13T15:57:13.218Z",
+          "updatedAt": "2026-12-13T15:58:44.408Z"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/service/RuleService.java",
+          "kind": "code",
+          "status": "pending",
+          "exists": true,
+          "size": 4321,
+          "sha256": "1839796cede6e97ff885385105400063e3d147433adae0ba7666a52481b24126",
+          "registeredAt": "2026-12-13T15:57:13.227Z",
+          "updatedAt": "2026-12-13T15:58:44.417Z"
+        },
+        {
+          "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+          "kind": "test",
+          "status": "pending",
+          "exists": true,
+          "size": 10349,
+          "sha256": "1028fe22b1e17c51b9b72b66208c6e9b16b545eb944c5a5af1fff699ad243b9c",
+          "registeredAt": "2026-12-13T15:57:13.235Z",
+          "updatedAt": "2026-12-13T15:58:44.425Z"
+        }
+      ],
       "checks": [],
       "remoteOutputs": [],
       "generationIntent": {
         "id": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c",
         "generation": 1,
-        "status": "open",
+        "status": "consumed",
         "path": "context/generation-start/implementation-gen1.json",
         "receiptSha256": "sha256:b276b83b22a6a2b7857ba60e0889a9e636755200769343c97e9fe8f10d1eb64d",
         "baseline": {
@@ -2956,7 +3125,18 @@
           "revisionSha256": "sha256:c6bce01c0196e94c0678a7c8307e42b8be6b91b1cb2bcf0b245eb727b525bcc6",
           "amendment": null
         },
-        "publication": null
+        "publication": {
+          "generation": 1,
+          "changeSetDigest": "sha256:239672878405e1e1f72a0e37fc9faeb4aba99d12eb806422c4550d071292eab1",
+          "resultDigest": "sha256:4202ea2ff3aa060cb0108424c129edcbd6adf9ce3402397b9a8f1e7c2eadd884",
+          "resultDigestVersion": 3,
+          "generationStartSha256": "sha256:b276b83b22a6a2b7857ba60e0889a9e636755200769343c97e9fe8f10d1eb64d",
+          "record": {
+            "path": "context/generation-publications/implementation-gen1.json",
+            "sha256": "sha256:7f140b32732905365b3218f91bee1c088566fdd3d8e5d445d3133d0e1b8ae5d6"
+          }
+        },
+        "consumedAt": "2026-12-13T15:58:44.300Z"
       },
       "versionOpening": {
         "operationId": "vo-9520f69ffd6dd13be18dd4cf2496c1e6",
@@ -2972,7 +3152,3149 @@
           "operationId": "vo-9520f69ffd6dd13be18dd4cf2496c1e6"
         },
         "openedAt": "2026-12-13T14:38:46.093Z"
-      }
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:1b1ad75373af916154aaf2908b36bec500cf1bddcd373d175877d2001def9438",
+        "bytes": 1681
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "5a5af47d9bcb6ceb460748b3772464ff8de02eabdc5fef5f9ff0fc082dcdc509",
+        "renderedSha256": "d064089dc4ad6d78ba95f7a20b0072eab6509ed37fc6961ec4a7c177e581a227",
+        "mode": "enforce"
+      },
+      "generationCommit": null,
+      "publicationCommit": null,
+      "deliveryEvidence": {
+        "requirement": "source-and-tests",
+        "baselineCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+        "generationIntentId": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c",
+        "changeSet": {
+          "schemaVersion": 1,
+          "kind": "repository-change-set",
+          "subject": {
+            "workId": "eval-ccre",
+            "phase": "implementation",
+            "generation": 1,
+            "generationIntentId": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c"
+          },
+          "base": {
+            "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+            "tree": "b698968cc548c9a9d368d952757042839b295768"
+          },
+          "target": {
+            "head": "b5510979b346186da936990613781eb71f1ac0dc",
+            "includesIndex": true,
+            "includesWorktree": true,
+            "includesUntracked": true,
+            "caseInsensitivePaths": true
+          },
+          "entries": [
+            {
+              "status": "added",
+              "similarity": null,
+              "oldPath": null,
+              "newPath": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "oldMode": "000000",
+              "newMode": "100644",
+              "oldObject": null,
+              "newObject": null,
+              "untracked": true,
+              "newContent": {
+                "kind": "regular-file",
+                "sha256": "sha256:d851826cfb19d04700ebc085db4c55a49ac9315ca79a7f92cd79c76791b4f566",
+                "bytes": 1006
+              },
+              "changeId": "sha256:2ae76f2d2ffade5abdccba99620207e2a24f097c81f978a04287f435752d7ad9"
+            },
+            {
+              "status": "added",
+              "similarity": null,
+              "oldPath": null,
+              "newPath": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+              "oldMode": "000000",
+              "newMode": "100644",
+              "oldObject": null,
+              "newObject": null,
+              "untracked": true,
+              "newContent": {
+                "kind": "regular-file",
+                "sha256": "sha256:90501e9e6113b19218f696adab0a63ffd6419d0e00e951e75a9e1941329d9104",
+                "bytes": 158
+              },
+              "changeId": "sha256:a65a7530d5495d1040631dfe6e561ef18a93fb0c30cf54fcc54b7a06d0620310"
+            },
+            {
+              "status": "modified",
+              "similarity": null,
+              "oldPath": "src/main/java/com/ruleengine/api/RuleController.java",
+              "newPath": "src/main/java/com/ruleengine/api/RuleController.java",
+              "oldMode": "100644",
+              "newMode": "100644",
+              "oldObject": "8c7d5cf3ef5ae4811c3d4963dcfecc62026f9236",
+              "newObject": null,
+              "newContent": {
+                "kind": "regular-file",
+                "sha256": "sha256:1c45ea81e0965dcea0591d4e30c9b31758a68cd41192df2c2baad7eeec47bd35",
+                "bytes": 2658
+              },
+              "changeId": "sha256:745f760a58183f38c2d0092b41e04f42364279a19aa5a63c35b52adf06cc2028"
+            },
+            {
+              "status": "modified",
+              "similarity": null,
+              "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "oldMode": "100644",
+              "newMode": "100644",
+              "oldObject": "195a93329a82e933ae7d99b9f878ae1be8017462",
+              "newObject": null,
+              "newContent": {
+                "kind": "regular-file",
+                "sha256": "sha256:e119defcb8cd537919f37cb1a23beeba21c0a8deaf9a2eaad7aeb381f612ba42",
+                "bytes": 20901
+              },
+              "changeId": "sha256:d4205276b88d59ab6c30ef4e97baedc20de133e0d6ffc7124dddd29ee1abefcb"
+            },
+            {
+              "status": "modified",
+              "similarity": null,
+              "oldPath": "src/main/java/com/ruleengine/service/RuleService.java",
+              "newPath": "src/main/java/com/ruleengine/service/RuleService.java",
+              "oldMode": "100644",
+              "newMode": "100644",
+              "oldObject": "fb062a1673690f267e86a4156d6b74d7ab5c536f",
+              "newObject": null,
+              "newContent": {
+                "kind": "regular-file",
+                "sha256": "sha256:1839796cede6e97ff885385105400063e3d147433adae0ba7666a52481b24126",
+                "bytes": 4321
+              },
+              "changeId": "sha256:09bfa3cc3ff25a1cfbd2c38d57c0b1a5833b7f0d2c853c0a0ab39c0690d79c5c"
+            },
+            {
+              "status": "modified",
+              "similarity": null,
+              "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "oldMode": "100644",
+              "newMode": "100644",
+              "oldObject": "645a8bd0430c841e769c0ce403d71ce72b736406",
+              "newObject": null,
+              "newContent": {
+                "kind": "regular-file",
+                "sha256": "sha256:1028fe22b1e17c51b9b72b66208c6e9b16b545eb944c5a5af1fff699ad243b9c",
+                "bytes": 10349
+              },
+              "changeId": "sha256:313bc9fcad02d674b4cb98ec5498637433cc55a39767c5ceed8b4dcfb0050715"
+            }
+          ],
+          "digest": "sha256:239672878405e1e1f72a0e37fc9faeb4aba99d12eb806422c4550d071292eab1"
+        },
+        "changeClassification": {
+          "schemaVersion": 1,
+          "inference": "path-policy",
+          "declaredOrigins": [
+            "copilot"
+          ],
+          "generatedRoots": [],
+          "counts": {
+            "product-source": 5,
+            "test-source": 1
+          },
+          "entries": [
+            {
+              "changeId": "sha256:2ae76f2d2ffade5abdccba99620207e2a24f097c81f978a04287f435752d7ad9",
+              "status": "added",
+              "oldPath": null,
+              "newPath": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "role": "product-source",
+              "generated": false,
+              "likelyOrigin": "authorship-declared",
+              "inference": "path-policy"
+            },
+            {
+              "changeId": "sha256:a65a7530d5495d1040631dfe6e561ef18a93fb0c30cf54fcc54b7a06d0620310",
+              "status": "added",
+              "oldPath": null,
+              "newPath": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+              "role": "product-source",
+              "generated": false,
+              "likelyOrigin": "authorship-declared",
+              "inference": "path-policy"
+            },
+            {
+              "changeId": "sha256:745f760a58183f38c2d0092b41e04f42364279a19aa5a63c35b52adf06cc2028",
+              "status": "modified",
+              "oldPath": "src/main/java/com/ruleengine/api/RuleController.java",
+              "newPath": "src/main/java/com/ruleengine/api/RuleController.java",
+              "role": "product-source",
+              "generated": false,
+              "likelyOrigin": "authorship-declared",
+              "inference": "path-policy"
+            },
+            {
+              "changeId": "sha256:d4205276b88d59ab6c30ef4e97baedc20de133e0d6ffc7124dddd29ee1abefcb",
+              "status": "modified",
+              "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "role": "product-source",
+              "generated": false,
+              "likelyOrigin": "authorship-declared",
+              "inference": "path-policy"
+            },
+            {
+              "changeId": "sha256:09bfa3cc3ff25a1cfbd2c38d57c0b1a5833b7f0d2c853c0a0ab39c0690d79c5c",
+              "status": "modified",
+              "oldPath": "src/main/java/com/ruleengine/service/RuleService.java",
+              "newPath": "src/main/java/com/ruleengine/service/RuleService.java",
+              "role": "product-source",
+              "generated": false,
+              "likelyOrigin": "authorship-declared",
+              "inference": "path-policy"
+            },
+            {
+              "changeId": "sha256:313bc9fcad02d674b4cb98ec5498637433cc55a39767c5ceed8b4dcfb0050715",
+              "status": "modified",
+              "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "role": "test-source",
+              "generated": false,
+              "likelyOrigin": "authorship-declared",
+              "inference": "path-policy"
+            }
+          ]
+        },
+        "paths": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "kind": "source",
+            "fileKind": "regular-file",
+            "exists": true,
+            "size": 2658,
+            "sha256": "1c45ea81e0965dcea0591d4e30c9b31758a68cd41192df2c2baad7eeec47bd35"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "kind": "source",
+            "fileKind": "regular-file",
+            "exists": true,
+            "size": 20901,
+            "sha256": "e119defcb8cd537919f37cb1a23beeba21c0a8deaf9a2eaad7aeb381f612ba42"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+            "kind": "source",
+            "fileKind": "regular-file",
+            "exists": true,
+            "size": 1006,
+            "sha256": "d851826cfb19d04700ebc085db4c55a49ac9315ca79a7f92cd79c76791b4f566"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+            "kind": "source",
+            "fileKind": "regular-file",
+            "exists": true,
+            "size": 158,
+            "sha256": "90501e9e6113b19218f696adab0a63ffd6419d0e00e951e75a9e1941329d9104"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "kind": "source",
+            "fileKind": "regular-file",
+            "exists": true,
+            "size": 4321,
+            "sha256": "1839796cede6e97ff885385105400063e3d147433adae0ba7666a52481b24126"
+          },
+          {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+            "kind": "test",
+            "fileKind": "regular-file",
+            "exists": true,
+            "size": 10349,
+            "sha256": "1028fe22b1e17c51b9b72b66208c6e9b16b545eb944c5a5af1fff699ad243b9c"
+          }
+        ],
+        "sourcePaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ],
+        "configurationPaths": [],
+        "deletedSourcePaths": [],
+        "testPaths": [
+          "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+        ],
+        "supportingTestPaths": [],
+        "documentationCorrection": null,
+        "intentRevalidation": null,
+        "testingRepair": null,
+        "acceptanceCriteria": {
+          "required": [
+            "EVAL-CCRE:AC-001"
+          ],
+          "tagged": [
+            "EVAL-CCRE:AC-001"
+          ],
+          "missing": [],
+          "ambiguous": [],
+          "inferred": [],
+          "bindings": [
+            {
+              "clauseId": "EVAL-CCRE:AC-001",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "bindingAssurance": "namespace-qualified"
+            }
+          ],
+          "witnesses": [
+            {
+              "clauseId": "EVAL-CCRE:AC-001",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "profile": "junit5-surefire-v2",
+              "commandId": ".-maven-tests",
+              "resultAdapter": "junit-xml",
+              "identity": {
+                "className": "com.ruleengine.RuleEngineApiTest",
+                "methodName": "evaluatesEachRowIndependentlyAndPreservesInputOrder",
+                "signature": "()void"
+              },
+              "logicalTestId": "sha256:d9df6e141fe537c1fdc50583ef5bfab27391099743b748802df2505a3f5fc6fd",
+              "declarationSha256": "sha256:07c18857a76072dd28ff65a6e050d914195dd89bbc298d19df1d60cd32aaaf23",
+              "supportSha256": null,
+              "assertions": {
+                "count": 11,
+                "tautological": 0,
+                "adequacy": "adequate"
+              },
+              "line": 108,
+              "parameters": null,
+              "skipped": false,
+              "exact": true,
+              "gaps": []
+            }
+          ],
+          "unattachedTags": [],
+          "profiles": [
+            {
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "profile": "junit5-surefire-v2",
+              "commandId": ".-maven-tests",
+              "resultAdapter": "junit-xml",
+              "ceiling": "exact-local-observed"
+            }
+          ]
+        },
+        "sourceBindings": {
+          "mode": "enforce",
+          "required": [
+            {
+              "clauseId": "EVAL-CCRE:REQ-001",
+              "expectedPaths": [
+                "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                "src/main/java/com/ruleengine/service/RuleService.java"
+              ]
+            },
+            {
+              "clauseId": "EVAL-CCRE:REQ-002",
+              "expectedPaths": [
+                "src/main/java/com/ruleengine/api/RuleController.java",
+                "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+                "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+                "src/main/java/com/ruleengine/service/RuleService.java"
+              ]
+            }
+          ],
+          "bindings": [
+            {
+              "clauseId": "EVAL-CCRE:REQ-001",
+              "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "line": 88,
+              "tag": "clause"
+            },
+            {
+              "clauseId": "EVAL-CCRE:REQ-002",
+              "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "line": 90,
+              "tag": "clause"
+            },
+            {
+              "clauseId": "EVAL-CCRE:REQ-002",
+              "sourcePath": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 9,
+              "tag": "clause"
+            },
+            {
+              "clauseId": "EVAL-CCRE:REQ-002",
+              "sourcePath": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+              "line": 5,
+              "tag": "clause"
+            }
+          ],
+          "missing": [],
+          "unapproved": []
+        },
+        "excludedChanges": [],
+        "fulfillment": [],
+        "implementationBindings": {
+          "bindings": [
+            {
+              "clauseId": "EVAL-CCRE:REQ-001",
+              "explanation": {
+                "text": "Evaluates the complete condition group against each row independently, so values from separate rows are never combined.",
+                "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                "line": 88
+              },
+              "regions": [
+                {
+                  "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                  "change": "modified",
+                  "hunks": [
+                    {
+                      "beforeStart": 87,
+                      "beforeLines": 0,
+                      "afterStart": 88,
+                      "afterLines": 14
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "evaluateRows",
+                      "kind": "method",
+                      "line": 92
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                },
+                {
+                  "path": "src/main/java/com/ruleengine/service/RuleService.java",
+                  "change": "modified",
+                  "hunks": [
+                    {
+                      "beforeStart": 13,
+                      "beforeLines": 0,
+                      "afterStart": 14,
+                      "afterLines": 2
+                    },
+                    {
+                      "beforeStart": 51,
+                      "beforeLines": 0,
+                      "afterStart": 54,
+                      "afterLines": 6
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "evaluateRows",
+                      "kind": "method",
+                      "line": 54
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                }
+              ]
+            },
+            {
+              "clauseId": "EVAL-CCRE:REQ-002",
+              "explanation": {
+                "text": "Returns one evaluation result per input row in the same order as the request.",
+                "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                "line": 90
+              },
+              "regions": [
+                {
+                  "path": "src/main/java/com/ruleengine/api/RuleController.java",
+                  "change": "modified",
+                  "hunks": [
+                    {
+                      "beforeStart": 31,
+                      "beforeLines": 0,
+                      "afterStart": 32,
+                      "afterLines": 5
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "evaluateRows",
+                      "kind": "method",
+                      "line": 33
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                },
+                {
+                  "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                  "change": "modified",
+                  "hunks": [
+                    {
+                      "beforeStart": 87,
+                      "beforeLines": 0,
+                      "afterStart": 88,
+                      "afterLines": 14
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "evaluateRows",
+                      "kind": "method",
+                      "line": 92
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                },
+                {
+                  "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+                  "change": "added",
+                  "hunks": [
+                    {
+                      "beforeStart": 0,
+                      "beforeLines": 0,
+                      "afterStart": 1,
+                      "afterLines": 47
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "RowEvaluationRequest",
+                      "kind": "class",
+                      "line": 10
+                    },
+                    {
+                      "name": "RowEvaluationRequest",
+                      "kind": "constructor",
+                      "line": 21
+                    },
+                    {
+                      "name": "getRule",
+                      "kind": "method",
+                      "line": 24
+                    },
+                    {
+                      "name": "setRule",
+                      "kind": "method",
+                      "line": 28
+                    },
+                    {
+                      "name": "setRows",
+                      "kind": "method",
+                      "line": 36
+                    },
+                    {
+                      "name": "isIncludeTrace",
+                      "kind": "method",
+                      "line": 40
+                    },
+                    {
+                      "name": "setIncludeTrace",
+                      "kind": "method",
+                      "line": 44
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                },
+                {
+                  "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+                  "change": "added",
+                  "hunks": [
+                    {
+                      "beforeStart": 0,
+                      "beforeLines": 0,
+                      "afterStart": 1,
+                      "afterLines": 7
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "RowEvaluationResponse",
+                      "kind": "class",
+                      "line": 6
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                },
+                {
+                  "path": "src/main/java/com/ruleengine/service/RuleService.java",
+                  "change": "modified",
+                  "hunks": [
+                    {
+                      "beforeStart": 13,
+                      "beforeLines": 0,
+                      "afterStart": 14,
+                      "afterLines": 2
+                    },
+                    {
+                      "beforeStart": 51,
+                      "beforeLines": 0,
+                      "afterStart": 54,
+                      "afterLines": 6
+                    }
+                  ],
+                  "symbols": [
+                    {
+                      "name": "evaluateRows",
+                      "kind": "method",
+                      "line": 54
+                    }
+                  ],
+                  "symbolAssurance": "heuristic"
+                }
+              ]
+            }
+          ],
+          "bindingsSha256": "sha256:4c8b6250422f0bde25782d98284ed8457be849bcdeffe6cd8300b398f289fca2"
+        },
+        "assertionCheck": {
+          "mode": "warn",
+          "assurance": "static-signal-only",
+          "status": "satisfied",
+          "summary": {
+            "inspectedTests": 1,
+            "inadequateTests": 0,
+            "edgeCases": 0,
+            "uncoveredEdgeCases": 0
+          },
+          "inadequate": [],
+          "uncovered": [],
+          "words": "Assertion check: every changed test asserts what it tests, and each changed edge case has a matching test signal."
+        },
+        "stageA": {
+          "status": "passed",
+          "mode": "enforce",
+          "security": {
+            "revision": "sec-1.1.2",
+            "policy": "0605b8c0851d34c201c1c961472112113573502bd2639a1955f9cdcb11e91f6a",
+            "checks": [
+              {
+                "scope": ".",
+                "rule": "SEC-SECRET-001",
+                "status": "passed",
+                "required": true,
+                "expected": 1,
+                "executed": 1,
+                "effects": [
+                  "publish",
+                  "push",
+                  "pull-request",
+                  "deliver",
+                  "release"
+                ],
+                "started": true,
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-SQLI-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-CMD-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-EVAL-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-XSS-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-DESER-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-TLS-001",
+                "required": true,
+                "status": "passed",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": null,
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-AUTH-001",
+                "required": true,
+                "status": "passed",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": null,
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-CRYPTO-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-COOKIE-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-PATH-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-BIND-001",
+                "required": false,
+                "status": "unavailable",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": "review-only",
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-SUPPRESS-001",
+                "required": true,
+                "status": "passed",
+                "started": true,
+                "expected": 1,
+                "executed": 1,
+                "reason": null,
+                "effects": [],
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-PACKAGE-001",
+                "required": false,
+                "started": false,
+                "expected": 0,
+                "executed": 0,
+                "status": "not-applicable",
+                "effects": [],
+                "reason": null,
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-TOOL-SEMGREP",
+                "required": false,
+                "expected": 6,
+                "effects": [],
+                "status": "unavailable",
+                "reason": "not-authorized",
+                "started": false,
+                "executed": 0,
+                "runnerVersion": null,
+                "rules": null,
+                "executable": null,
+                "snapshot": null,
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-TOOL-BANDIT",
+                "required": false,
+                "expected": 0,
+                "effects": [],
+                "status": "not-applicable",
+                "reason": "outside-scope",
+                "started": false,
+                "executed": 0,
+                "runnerVersion": null,
+                "rules": null,
+                "executable": null,
+                "snapshot": null,
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-TOOL-GOSEC",
+                "required": false,
+                "expected": 0,
+                "effects": [],
+                "status": "not-applicable",
+                "reason": "outside-scope",
+                "started": false,
+                "executed": 0,
+                "runnerVersion": null,
+                "rules": null,
+                "executable": null,
+                "snapshot": null,
+                "findings": []
+              },
+              {
+                "scope": ".",
+                "rule": "SEC-TOOL-OSV",
+                "required": false,
+                "expected": 0,
+                "effects": [],
+                "status": "not-applicable",
+                "reason": "outside-scope",
+                "started": false,
+                "executed": 0,
+                "runnerVersion": null,
+                "rules": null,
+                "executable": null,
+                "snapshot": null,
+                "findings": []
+              }
+            ],
+            "findings": [],
+            "withheld": [],
+            "boundaries": [
+              "data",
+              "sensitive",
+              "transport"
+            ],
+            "languages": {
+              "java": 5
+            },
+            "packages": [],
+            "base": "b5510979b346186da936990613781eb71f1ac0dc",
+            "digest": "23856c4e22170360c3dcd3163e88ad5585ecfa921372592589e8b3ba628104c4"
+          },
+          "summary": {
+            "status": "passed",
+            "message": "Security · 4 of 4 required checks passed.",
+            "action": "publish",
+            "owner": null,
+            "passed": 4,
+            "required": 4,
+            "findings": 0,
+            "issues": [],
+            "withheld": [],
+            "digest": "23856c4e22170360c3dcd3163e88ad5585ecfa921372592589e8b3ba628104c4",
+            "check": {
+              "id": "security",
+              "label": "Security",
+              "stage": "draft",
+              "outcome": "passed",
+              "why": "Security · 4 of 4 required checks passed.",
+              "receipt": "23856c4e22170360c3dcd3163e88ad5585ecfa921372592589e8b3ba628104c4",
+              "coverage": [
+                "SEC-SECRET-001 · passed",
+                "SEC-SQLI-001 · unavailable · review-only",
+                "SEC-CMD-001 · unavailable · review-only",
+                "SEC-EVAL-001 · unavailable · review-only",
+                "SEC-XSS-001 · unavailable · review-only",
+                "SEC-DESER-001 · unavailable · review-only",
+                "SEC-TLS-001 · passed",
+                "SEC-AUTH-001 · passed",
+                "SEC-CRYPTO-001 · unavailable · review-only",
+                "SEC-COOKIE-001 · unavailable · review-only",
+                "SEC-PATH-001 · unavailable · review-only",
+                "SEC-BIND-001 · unavailable · review-only",
+                "SEC-SUPPRESS-001 · passed",
+                "SEC-PACKAGE-001 · not-applicable",
+                "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+                "SEC-TOOL-BANDIT · not-applicable · outside-scope",
+                "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+                "SEC-TOOL-OSV · not-applicable · outside-scope"
+              ]
+            },
+            "checks": [
+              {
+                "rule": "SEC-SECRET-001",
+                "status": "passed",
+                "required": true,
+                "reason": null,
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-SQLI-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-CMD-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-EVAL-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-XSS-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-DESER-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-TLS-001",
+                "status": "passed",
+                "required": true,
+                "reason": null,
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-AUTH-001",
+                "status": "passed",
+                "required": true,
+                "reason": null,
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-CRYPTO-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-COOKIE-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-PATH-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-BIND-001",
+                "status": "unavailable",
+                "required": false,
+                "reason": "review-only",
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-SUPPRESS-001",
+                "status": "passed",
+                "required": true,
+                "reason": null,
+                "expected": 1,
+                "executed": 1
+              },
+              {
+                "rule": "SEC-PACKAGE-001",
+                "status": "not-applicable",
+                "required": false,
+                "reason": null,
+                "expected": 0,
+                "executed": 0
+              },
+              {
+                "rule": "SEC-TOOL-SEMGREP",
+                "status": "unavailable",
+                "required": false,
+                "reason": "not-authorized",
+                "expected": 6,
+                "executed": 0
+              },
+              {
+                "rule": "SEC-TOOL-BANDIT",
+                "status": "not-applicable",
+                "required": false,
+                "reason": "outside-scope",
+                "expected": 0,
+                "executed": 0
+              },
+              {
+                "rule": "SEC-TOOL-GOSEC",
+                "status": "not-applicable",
+                "required": false,
+                "reason": "outside-scope",
+                "expected": 0,
+                "executed": 0
+              },
+              {
+                "rule": "SEC-TOOL-OSV",
+                "status": "not-applicable",
+                "required": false,
+                "reason": "outside-scope",
+                "expected": 0,
+                "executed": 0
+              }
+            ]
+          },
+          "checks": [],
+          "durationMs": 44,
+          "findings": []
+        },
+        "preflightAttempts": [
+          {
+            "commandId": ".-maven-tests",
+            "attemptId": "TA-cd406ec1a94c6ab98b8f",
+            "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-cd406ec1a94c6ab98b8f.json",
+            "receiptSha256": "6fc6ced8c25272f64398adbeb6d7abc4fa58d61e646ec11a40c884c2a0814103",
+            "status": "passed",
+            "affectedRoots": [
+              "."
+            ]
+          }
+        ],
+        "mutationProof": {
+          "schemaVersion": 2,
+          "status": "completed",
+          "mode": "enforce",
+          "rule": "no-undismissed-survivors",
+          "verdict": "partial",
+          "proofPolicyVersion": 1,
+          "stage": "publish",
+          "inputBinding": "4bc0d1f5ed7292bb7bdc4b829705c594239f1b9976ef30b84f2dd7825ebb0c92",
+          "baselineCommands": [
+            {
+              "commandId": ".-maven-tests",
+              "workingDirectory": ".",
+              "outcome": "passed",
+              "durationMs": 6635,
+              "executedTests": 9
+            }
+          ],
+          "uncovered": 1,
+          "coverageUnknown": 0,
+          "timedOut": 0,
+          "inconclusive": 0,
+          "incompleteMutants": [
+            {
+              "id": "M-008",
+              "file": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "line": 63,
+              "scope": "nearby",
+              "description": "[nearby] Flip boolean 'false' to 'true'",
+              "operator": "boolean-literal",
+              "originalLine": "false,",
+              "mutatedLine": "true,",
+              "outcome": "uncovered",
+              "commands": [
+                {
+                  "commandId": ".-maven-tests",
+                  "workingDirectory": ".",
+                  "outcome": "not-run",
+                  "reach": "uncovered",
+                  "durationMs": 0
+                }
+              ]
+            }
+          ],
+          "isolated": true,
+          "totalMutants": 8,
+          "validMutants": 8,
+          "compileErrors": 0,
+          "killed": 5,
+          "killedByTests": 5,
+          "killedByHoldout": 0,
+          "survived": 2,
+          "meaningfulSurvived": 0,
+          "dismissed": 0,
+          "killRate": 62.5,
+          "minimumKillRate": 70,
+          "holdoutConfigured": false,
+          "riskTiers": {
+            "schemaVersion": 1,
+            "mode": "advisory",
+            "enforced": false,
+            "highestTier": "tier-3-high",
+            "tierCounts": {
+              "tier-3-high": 2,
+              "tier-2-standard": 3,
+              "tier-1-low": 0
+            },
+            "wouldEnforceBlock": true,
+            "advisories": [
+              {
+                "tier": "tier-3-high",
+                "code": "TIER3_MUTATION_NOT_RUN",
+                "message": "No complete mutation result is bound to this high-risk file.",
+                "files": [
+                  "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+                ]
+              },
+              {
+                "tier": "tier-3-high",
+                "code": "TIER3_HOLDOUT_MISSING",
+                "message": "No completed independent holdout is bound to these high-risk files.",
+                "files": [
+                  "src/main/java/com/ruleengine/api/RuleController.java",
+                  "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+                ]
+              }
+            ],
+            "files": [
+              {
+                "file": "src/main/java/com/ruleengine/api/RuleController.java",
+                "stack": "java",
+                "tier": "tier-3-high",
+                "label": "High risk",
+                "reasons": [
+                  "Public API controller or route boundary",
+                  "Spring/Micronaut HTTP endpoint annotation"
+                ],
+                "recommended": {
+                  "label": "High risk",
+                  "recommendedMode": "enforce",
+                  "maxMutants": 25,
+                  "minimumKillRate": 90,
+                  "minPropertyIterations": 100,
+                  "holdoutRecommended": true
+                }
+              },
+              {
+                "file": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+                "stack": "java",
+                "tier": "tier-3-high",
+                "label": "High risk",
+                "reasons": [
+                  "JPA persistence entity or exact financial BigDecimal logic"
+                ],
+                "recommended": {
+                  "label": "High risk",
+                  "recommendedMode": "enforce",
+                  "maxMutants": 25,
+                  "minimumKillRate": 90,
+                  "minPropertyIterations": 100,
+                  "holdoutRecommended": true
+                }
+              },
+              {
+                "file": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+                "stack": "java",
+                "tier": "tier-2-standard",
+                "label": "Standard logic",
+                "reasons": [
+                  "Application business logic"
+                ],
+                "recommended": {
+                  "label": "Standard logic",
+                  "recommendedMode": "warn",
+                  "maxMutants": 10,
+                  "minimumKillRate": 70,
+                  "minPropertyIterations": 50,
+                  "holdoutRecommended": false
+                }
+              },
+              {
+                "file": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+                "stack": "java",
+                "tier": "tier-2-standard",
+                "label": "Standard logic",
+                "reasons": [
+                  "Application business logic"
+                ],
+                "recommended": {
+                  "label": "Standard logic",
+                  "recommendedMode": "warn",
+                  "maxMutants": 10,
+                  "minimumKillRate": 70,
+                  "minPropertyIterations": 50,
+                  "holdoutRecommended": false
+                }
+              },
+              {
+                "file": "src/main/java/com/ruleengine/service/RuleService.java",
+                "stack": "java",
+                "tier": "tier-2-standard",
+                "label": "Standard logic",
+                "reasons": [
+                  "Application business logic"
+                ],
+                "recommended": {
+                  "label": "Standard logic",
+                  "recommendedMode": "warn",
+                  "maxMutants": 10,
+                  "minimumKillRate": 70,
+                  "minPropertyIterations": 50,
+                  "holdoutRecommended": false
+                }
+              }
+            ]
+          },
+          "warnRepairAttempted": false,
+          "caughtMutants": [
+            {
+              "id": "M-001",
+              "file": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 19,
+              "originalLine": "private boolean includeTrace = true;",
+              "mutatedLine": "private boolean includeTrace = false;",
+              "failingTests": [
+                "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder"
+              ],
+              "method": "<top-level>",
+              "operator": "boolean-literal",
+              "description": "Flip boolean 'true' to 'false'",
+              "outcome": "killed-by-tests",
+              "caughtBy": "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder",
+              "commands": [
+                {
+                  "commandId": ".-maven-tests",
+                  "workingDirectory": ".",
+                  "outcome": "assertion-failed",
+                  "durationMs": 5771,
+                  "executedTests": 9,
+                  "reach": "unknown"
+                }
+              ]
+            },
+            {
+              "id": "M-002",
+              "file": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 25,
+              "originalLine": "return rule;",
+              "mutatedLine": "return null;",
+              "failingTests": [
+                "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder"
+              ],
+              "method": "getRule",
+              "operator": "return-value-mutation",
+              "description": "Return null instead of 'rule'",
+              "outcome": "killed-by-tests",
+              "caughtBy": "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder",
+              "commands": [
+                {
+                  "commandId": ".-maven-tests",
+                  "workingDirectory": ".",
+                  "outcome": "assertion-failed",
+                  "durationMs": 5209,
+                  "executedTests": 9,
+                  "reach": "unknown"
+                }
+              ]
+            },
+            {
+              "id": "M-003",
+              "file": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 33,
+              "originalLine": "return rows;",
+              "mutatedLine": "return null;",
+              "failingTests": [
+                "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder"
+              ],
+              "method": "getRows",
+              "operator": "return-value-mutation",
+              "description": "Return null instead of 'rows'",
+              "outcome": "killed-by-tests",
+              "caughtBy": "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder",
+              "commands": [
+                {
+                  "commandId": ".-maven-tests",
+                  "workingDirectory": ".",
+                  "outcome": "assertion-failed",
+                  "durationMs": 5208,
+                  "executedTests": 9,
+                  "reach": "unknown"
+                }
+              ]
+            },
+            {
+              "id": "M-004",
+              "file": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 41,
+              "originalLine": "return includeTrace;",
+              "mutatedLine": "return !(includeTrace);",
+              "failingTests": [
+                "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder"
+              ],
+              "method": "isIncludeTrace",
+              "operator": "return-value-mutation",
+              "description": "Return the opposite boolean instead of 'includeTrace'",
+              "outcome": "killed-by-tests",
+              "caughtBy": "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder",
+              "commands": [
+                {
+                  "commandId": ".-maven-tests",
+                  "workingDirectory": ".",
+                  "outcome": "assertion-failed",
+                  "durationMs": 5335,
+                  "executedTests": 9,
+                  "reach": "unknown"
+                }
+              ]
+            },
+            {
+              "id": "M-005",
+              "file": "src/main/java/com/ruleengine/api/RuleController.java",
+              "line": 34,
+              "originalLine": "return service.evaluateRows(request);",
+              "mutatedLine": "return null;",
+              "failingTests": [
+                "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder"
+              ],
+              "method": "evaluateRows",
+              "operator": "return-value-mutation",
+              "description": "Return null instead of 'service.evaluateRows(request)'",
+              "outcome": "killed-by-tests",
+              "caughtBy": "RuleEngineApiTest.evaluatesEachRowIndependentlyAndPreservesInputOrder",
+              "commands": [
+                {
+                  "commandId": ".-maven-tests",
+                  "workingDirectory": ".",
+                  "outcome": "assertion-failed",
+                  "durationMs": 5134,
+                  "executedTests": 9,
+                  "reach": "unknown"
+                }
+              ]
+            }
+          ],
+          "survivingMutants": [
+            {
+              "id": "M-006",
+              "sha256": "sha256:8f5461acb72dcaa3cc5ab968436b58a1918858e5a8bc705e3397569001b006cd",
+              "file": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "line": 80,
+              "method": "evaluate",
+              "scope": "nearby",
+              "operator": "boolean-literal",
+              "description": "[nearby] Flip boolean 'true' to 'false'",
+              "originalLine": "true,",
+              "mutatedLine": "false,",
+              "suggestedTest": "Add a test asserting the exact true/false outcome controlled by src/main/java/com/ruleengine/engine/RuleEvaluator.java:80."
+            },
+            {
+              "id": "M-007",
+              "sha256": "sha256:6809dc2f6b469e8d4a3365fbac2744ee6844f0d726af4f8e923b45210bebe25b",
+              "file": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+              "line": 74,
+              "method": "evaluate",
+              "scope": "nearby",
+              "operator": "arithmetic-operator",
+              "description": "[nearby] Flip arithmetic operator '-' to '+'",
+              "originalLine": "double elapsedMs = nanosToMs(System.nanoTime() - startNanos);",
+              "mutatedLine": "double elapsedMs = nanosToMs(System.nanoTime() + startNanos);",
+              "suggestedTest": "Add a test checking the exact calculated numeric output at src/main/java/com/ruleengine/engine/RuleEvaluator.java:74 with non-zero inputs."
+            }
+          ],
+          "dismissedMutants": []
+        },
+        "propertyProof": {
+          "schemaVersion": 1,
+          "status": "completed",
+          "mode": "enforce",
+          "verdict": "partial",
+          "minIterations": 20,
+          "plannedCount": 3,
+          "verifiedCount": 0,
+          "exampleOnlyCount": 0,
+          "uncoveredCount": 0,
+          "hollowCount": 0,
+          "detectedLibrary": {
+            "library": null,
+            "language": "java",
+            "installed": false,
+            "guidance": "Write a seeded loop in plain JUnit 5 (no new dependency), which SFlow counts: a fixed `new Random(<seed>)`, 20+ inputs, each passed to the function; tag it `// @ac:<CLAUSE-ID>`."
+          },
+          "warnRepairAttempted": false,
+          "properties": [
+            {
+              "id": "P1",
+              "clauses": [
+                "EVAL-CCRE:REQ-001"
+              ],
+              "shape": null,
+              "domain": "A valid `RuleDefinition` and any ordered list of JSON-object rows with balance and status fields",
+              "targetFunction": "evaluateRows",
+              "targetQualifiedName": "RuleEvaluator.evaluateRows",
+              "targetOwner": "RuleEvaluator",
+              "invariant": "Each result matches evaluating that same rule against only the row at the corresponding input position; reordering input rows reorders results without changing per-row match values.",
+              "status": "not-run",
+              "proofKind": "property",
+              "framework": "deterministic-loop",
+              "iterations": null,
+              "test": "rowResultsMatchIndependentEvaluationsForSeededInputs",
+              "testName": "rowResultsMatchIndependentEvaluationsForSeededInputs",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "line": 149,
+              "challenge": {
+                "status": "can-fail",
+                "why": "The test ran but its completed checks were not measured."
+              },
+              "caughtChallenge": {
+                "kind": "planted-bug",
+                "id": "M-002",
+                "line": 53,
+                "description": "Negate Java guard 'if (!rule.isEnabled())'"
+              },
+              "declaredIterations": 200,
+              "countIssue": "measurement-unavailable"
+            },
+            {
+              "id": "P2",
+              "clauses": [
+                "EVAL-CCRE:REQ-002"
+              ],
+              "shape": null,
+              "domain": "Any ordered list of JSON-object rows",
+              "targetFunction": "evaluateRows",
+              "targetQualifiedName": "RuleEvaluator.evaluateRows",
+              "targetOwner": "RuleEvaluator",
+              "invariant": "The number of results equals the number of input rows, including zero rows, and result positions correspond to input positions.",
+              "status": "not-run",
+              "proofKind": "property",
+              "framework": "deterministic-loop",
+              "iterations": null,
+              "test": "rowResultsPreserveCardinalityAndPositionForSeededInputs",
+              "testName": "rowResultsPreserveCardinalityAndPositionForSeededInputs",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "line": 175,
+              "challenge": {
+                "status": "can-fail",
+                "why": "The test ran but its completed checks were not measured."
+              },
+              "caughtChallenge": {
+                "kind": "planted-bug",
+                "id": "M-002",
+                "line": 53,
+                "description": "Negate Java guard 'if (!rule.isEnabled())'"
+              },
+              "declaredIterations": 200,
+              "countIssue": "measurement-unavailable"
+            },
+            {
+              "id": "P3",
+              "clauses": [
+                "EVAL-CCRE:REQ-003"
+              ],
+              "shape": null,
+              "domain": "A valid `RuleDefinition` with an `ALL` group containing balance greater than 100 and status equal to active, and any ordered list of such rows",
+              "targetFunction": "evaluateRows",
+              "targetQualifiedName": "RuleEvaluator.evaluateRows",
+              "targetOwner": "RuleEvaluator",
+              "invariant": "Each output match is true exactly when both approved example predicates evaluate true on its corresponding row.",
+              "status": "not-run",
+              "proofKind": "property",
+              "framework": "deterministic-loop",
+              "iterations": null,
+              "test": "exampleGrammarMatchesOnlyRowsSatisfyingBothPredicatesForSeededInputs",
+              "testName": "exampleGrammarMatchesOnlyRowsSatisfyingBothPredicatesForSeededInputs",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "line": 196,
+              "challenge": {
+                "status": "can-fail",
+                "why": "The test ran but its completed checks were not measured."
+              },
+              "caughtChallenge": {
+                "kind": "planted-bug",
+                "id": "M-002",
+                "line": 53,
+                "description": "Negate Java guard 'if (!rule.isEnabled())'"
+              },
+              "declaredIterations": 200,
+              "countIssue": "measurement-unavailable"
+            }
+          ],
+          "observedPropertyTests": [
+            {
+              "test": "rowResultsMatchIndependentEvaluationsForSeededInputs",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "line": 149,
+              "clauseIds": [
+                "EVAL-CCRE:REQ-001"
+              ],
+              "framework": "deterministic-loop",
+              "iterations": null,
+              "declaredIterations": 200
+            },
+            {
+              "test": "rowResultsPreserveCardinalityAndPositionForSeededInputs",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "line": 175,
+              "clauseIds": [
+                "EVAL-CCRE:REQ-002"
+              ],
+              "framework": "deterministic-loop",
+              "iterations": null,
+              "declaredIterations": 200
+            },
+            {
+              "test": "exampleGrammarMatchesOnlyRowsSatisfyingBothPredicatesForSeededInputs",
+              "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+              "line": 196,
+              "clauseIds": [
+                "EVAL-CCRE:REQ-003"
+              ],
+              "framework": "deterministic-loop",
+              "iterations": null,
+              "declaredIterations": 200
+            }
+          ],
+          "unmappedUniversalClauses": [],
+          "counterexamples": [],
+          "words": "The property checks verified 0 of 3 planned properties; SFlow did not run the check that the test can fail for 3: P1 (The test ran but its completed checks were not measured.); P2 (The test ran but its completed checks were not measured.); P3 (The test ran but its completed checks were not measured.). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs them on the code approval, or run the checks again once what stopped them is fixed. No approved plan row or property test covers getRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:24), setRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:28), setRows (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:36), isIncludeTrace (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:40) and 1 more. Add a property test for each (for getRule, for example: for any valid input the result meets the rule the specification states; the same input always gives the same result) or write why not as `@property-none: <reason>` in a comment above it.",
+          "proofPolicyVersion": 2,
+          "inputBinding": "92425da70862296aabf389c1ea5bc28039d6f41683b21d966ad82eee4c0ba7e7",
+          "differentialCheck": {
+            "status": "skipped",
+            "reason": "language-limit",
+            "totalInputs": 0,
+            "totalDiffs": 0,
+            "groups": [],
+            "byFunction": [],
+            "notCompared": [
+              "before and after not compared for Java (SFlow's limit)"
+            ]
+          },
+          "inputsNotCounted": [
+            "inputs not counted for Java (SFlow's limit)"
+          ],
+          "uncoveredFunctions": [
+            {
+              "name": "getRule",
+              "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 24,
+              "examples": [
+                "for any valid input the result meets the rule the specification states",
+                "the same input always gives the same result"
+              ]
+            },
+            {
+              "name": "setRule",
+              "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 28,
+              "examples": [
+                "for any valid input the result meets the rule the specification states",
+                "the same input always gives the same result"
+              ]
+            },
+            {
+              "name": "setRows",
+              "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 36,
+              "examples": [
+                "an empty string gives the stated result",
+                "for any string the result keeps what the rule says it keeps, such as its length or characters"
+              ]
+            },
+            {
+              "name": "isIncludeTrace",
+              "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 40,
+              "examples": [
+                "the result for an input and for one just past its edge differ exactly where the rule says",
+                "the same input always gives the same result"
+              ]
+            },
+            {
+              "name": "setIncludeTrace",
+              "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+              "line": 44,
+              "examples": [
+                "the result for an input and for one just past its edge differ exactly where the rule says",
+                "the same input always gives the same result"
+              ]
+            }
+          ]
+        },
+        "optionalChecksNotRun": [
+          {
+            "id": "property",
+            "label": "Property checks",
+            "why": "Build & review still gave it no input it can run after 1 repair (No property test or reason for getRule (src/main/java/com/ruleengine/model/RowEvaluationRequest.java:24) and 4 more: add one, or @property-none: <reason> above it)",
+            "step": "implementation"
+          }
+        ],
+        "repairBudget": {
+          "kind": "RepairHistoryV1",
+          "story": "eval-ccre",
+          "phase": "implementation",
+          "generation": 1,
+          "operationId": "vo-9520f69ffd6dd13be18dd4cf2496c1e6",
+          "scope": "code",
+          "revision": 1,
+          "observedAttempts": 1,
+          "remainingAttempts": 1,
+          "reservations": [
+            {
+              "candidate": "450140e8ae1a58dd117930a968487c278f4e71bae652d34c823c12c8be553ef5",
+              "findingSet": "7c0df9bbf3c4b92f2d2536103f5d446b70949ef206b45623f31532b093667eed",
+              "families": [
+                "mutant",
+                "property"
+              ],
+              "operationId": "6e2c0eae-0393-41d0-9fab-d8f34b048418",
+              "resultId": null
+            }
+          ],
+          "flags": [],
+          "accountingBasis": "observed",
+          "digest": "a17439d86ef1dca612617fac257669ae3a7ea0eb6a617009b31f11074806f53c"
+        },
+        "verification": {
+          "schemaVersion": 1,
+          "requirements": {
+            "kind": "ProofRequirementsV1",
+            "story": "eval-ccre",
+            "phase": "implementation",
+            "generation": 1,
+            "upstream": [
+              {
+                "phase": "specification",
+                "generation": 1,
+                "packet": null
+              },
+              {
+                "phase": "planning",
+                "generation": 1,
+                "packet": null
+              }
+            ],
+            "policy": "f274f313bb16a223b70a316ff79fd4445e84136d037f43c31970d524796bda41",
+            "security": "368a9128a0dd53876e17217f1a7940b5338760224efa27359bd43607c4d9e642",
+            "securityPolicy": "0605b8c0851d34c201c1c961472112113573502bd2639a1955f9cdcb11e91f6a",
+            "profile": null,
+            "obligations": [
+              {
+                "proof": "mutation",
+                "scope": ".",
+                "clause": null,
+                "required": false,
+                "issue": null,
+                "status": "due",
+                "mode": "enforce",
+                "minimum": 70,
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "workflow",
+                "id": "3cbe2fd6c7517ce243f22bed6a50cebc0d1642df77a79b9762c27d6e55044bc6"
+              },
+              {
+                "proof": "property",
+                "scope": ".",
+                "clause": null,
+                "required": false,
+                "issue": null,
+                "status": "due",
+                "mode": "enforce",
+                "minimum": 20,
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "workflow",
+                "id": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-SECRET-001",
+                "required": true,
+                "status": "due",
+                "issue": null,
+                "mode": "enforce",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [
+                  "publish",
+                  "push",
+                  "pull-request",
+                  "deliver",
+                  "release"
+                ],
+                "minimum": 1,
+                "reason": null,
+                "id": "d01f7ada8da3b4f8a4adf535871c27abba0ee323dd06b58b51a3aedac3b563c7"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-SQLI-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "b22864a1a782919c50056273e06e915fbd3bcac86fa1cbaf648a0db4ff534823"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-CMD-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "66b23992b0ba886297b5bef28fb3add207ff72db8c0e34d3df66b48dd7572a5a"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-EVAL-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "526eaeb015204d7f9dce6b2c5308426071932a5d4f1f618298f2493918334939"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-XSS-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "1d8ebec2a04cc6e02ec02283d76cc545323928e41236903ec28fca7f5d5267c8"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-DESER-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "39c167459490a59eeb7fbef803023bdb9e1d9fee42ebca6f34fc26ea87f234d0"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-TLS-001",
+                "required": true,
+                "status": "due",
+                "issue": null,
+                "mode": "enforce",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": null,
+                "id": "784772e5a69b689eb6298c13c3def7670ebaf50c565a8892bcb6d3a1870c3d0e"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-AUTH-001",
+                "required": true,
+                "status": "due",
+                "issue": null,
+                "mode": "enforce",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": null,
+                "id": "9a0fac2a402a2b5a97db05aa23ffa6c4edf48f034904bb966d826be532eb523d"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-CRYPTO-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "eeb4ad1df52c19778254e5bf94432c1768b3ccf0ae88fd90246d3c445dfb677b"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-COOKIE-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "bb40c1281d2ab2ef033168de0d07aa3bd8223d43946648c553716a44b597c057"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-PATH-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "c6de1e86c9a6d0b5e10575af91ba7ab85210d798d9c07f4530f5b6ae136e82af"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-BIND-001",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": "review-only",
+                "id": "aba4526075ceed4d54af984a1365d7045cb0cd330cab4618a9c626bca59a38a4"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-SUPPRESS-001",
+                "required": true,
+                "status": "due",
+                "issue": null,
+                "mode": "enforce",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 1,
+                "reason": null,
+                "id": "1f0f3eea4361f918103cb347cc8c35d68d6ee806410507c5b5a0f6e3b973d731"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-PACKAGE-001",
+                "required": false,
+                "status": "excluded",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 0,
+                "reason": null,
+                "id": "356c73df97f9414d81d7337129ba9dc9f8aeca783143ab4dac03ebce9f3257ad"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-TOOL-SEMGREP",
+                "required": false,
+                "status": "due",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 6,
+                "reason": "not-authorized",
+                "id": "6a66efd4b6ce3abf4041e7bd004a160eba66cfaf275f7a842aa393f98f7f0dcb"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-TOOL-BANDIT",
+                "required": false,
+                "status": "excluded",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 0,
+                "reason": "outside-scope",
+                "id": "d02753b676df5e653043b6a457f7c8425feb4de9fa033a6c325a4153bd4255f1"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-TOOL-GOSEC",
+                "required": false,
+                "status": "excluded",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 0,
+                "reason": "outside-scope",
+                "id": "1dad5c7b09723fbf86ee19d6730475a84c088125df16abe03028290614bd4e09"
+              },
+              {
+                "proof": "security",
+                "scope": ".",
+                "clause": null,
+                "command": "SEC-TOOL-OSV",
+                "required": false,
+                "status": "excluded",
+                "issue": null,
+                "mode": "advisory",
+                "propertyRefs": [],
+                "due": "publish",
+                "origin": "repository",
+                "revision": "sec-1.1.2",
+                "effects": [],
+                "minimum": 0,
+                "reason": "outside-scope",
+                "id": "c276b95361d632f19899ac46cac9cc1a7d38618c970561045d7ac8a43ccb9cf1"
+              }
+            ],
+            "id": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d"
+          },
+          "candidate": {
+            "kind": "CandidateV1",
+            "story": "eval-ccre",
+            "phase": "implementation",
+            "generation": 1,
+            "checkout": "b61e72e85c025e7aa822833c96ccdf87b01d2c6fcd79acf8e2d0cc3dc870b357",
+            "repository": "springruleengine",
+            "base": "b5510979b346186da936990613781eb71f1ac0dc",
+            "source": "sha256:3ac11b414d64f5b89706db890de4c0e2f6e78d3eeaec0cf53f0711b5d93e3003",
+            "tests": "sha256:3ac11b414d64f5b89706db890de4c0e2f6e78d3eeaec0cf53f0711b5d93e3003",
+            "inventory": "sha256:239672878405e1e1f72a0e37fc9faeb4aba99d12eb806422c4550d071292eab1",
+            "complete": true,
+            "configuration": "f274f313bb16a223b70a316ff79fd4445e84136d037f43c31970d524796bda41",
+            "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+            "id": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f"
+          },
+          "receipts": [
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": 1,
+              "executed": 1,
+              "reason": null,
+              "output": "eb0d74a74616fb8d07f412bf762668ac7b3a4117519f700b8c9075024e533fa4",
+              "id": "a30af4c021a332157c0191f10e35c3def7026cebaf2f76c413b65ee2dc8df0d9"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "124f16ae759b5b4e7ae8920e4582361b312faea13fc501251839ced17d51ebd3",
+              "id": "62e712c89c1eff14b22a1b92c35b2c1e6dd7dafe3b98ed4eba656a68245b5365"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "29544b58dc58b12052f2aa5c61a04c526d02a1ab913aafd5829e55ee561b88a5",
+              "id": "f7bb5d0caa1b7a9371a8780d6bd3be0345c23d3a4c9780bd4b9fe295dfee43fb"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "f88a184fd5762b5820357b851ef4957f3eb855ce3189402d8031d6dbc3c0e917",
+              "id": "063106f1c993e318aa5ee8cace0e0ba07455a5d46d7d15c9378b8f417257605a"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "a250d96ba90bcdf170ea3f853275a77b6254cc81c3ea77d07dbf6f8170d8db89",
+              "id": "9e4a182acec77a670f2af142e87e19ba58011e5dcc9eb6edf00bf025e1f8f770"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "b5462be657bbab88f8a92be9c6d0f14a8d3d21b1fce83c9681e22079ba517329",
+              "id": "c11d2765c2d78d89462ab207e239dc26b05de8341f892867fed2ac65c7ad17a4"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": 1,
+              "executed": 1,
+              "reason": null,
+              "output": "eb15ae5df1a97d95a623cfb9d93de1039f1d74cc23cffdde16dfb9b269644d70",
+              "id": "804030efb3f95f16b24583b8069b51b43b4f2a65c4f59959d0385b52ad6ade84"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": 1,
+              "executed": 1,
+              "reason": null,
+              "output": "c4ac8df1d3483e00479e3d907fd823ec413d7bc2fa69e8637563a92542dfc4bd",
+              "id": "6758660a6921d2def140bef3f37777a92c3f8e732f67e39c0d2f557e3c027787"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "78a7eb0037843bf083b6c3de352df1d9cc8a62b5eea5e7aa536b803307f1f8a2",
+              "id": "06216a29f0fc30579e636e87db23ab63d6fe1866b7a6c408edb2ebefdc7bc427"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "d9ccf86c95fda3a5d620bffc3060ad4e6a2f4b88df6693953bd24470132af3b7",
+              "id": "e22db7acc52334d331aaa39c7c8faf3bb45c28d99d01617c12f8b0180bd8df71"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "58dca15ed66a7e5e5a7d2751fbfc83f154dc90f2463e8aca8fcdeb679b11ead3",
+              "id": "73507019f2ffee347057ec9b4a5fe08edb8b709b47dc8e3ed3e1ed123b9bdad7"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 1,
+              "executed": 1,
+              "reason": "review-only",
+              "output": "0a669cd31b88c4de3d91ab7f3668ab3bf01d4f0c97f73c0c93f2739c5b463ffb",
+              "id": "0c448d8ebbca5f400d500c9c3683854629651f8bc04ca5a941f207304cc4eaa3"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "security",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": 1,
+              "executed": 1,
+              "reason": null,
+              "output": "b7f32cf1228f34b571efa4a7a68be41e38eeb55b332998b0d43a11eb014f5a24",
+              "id": "cb189de2ebdc0e8f73f0eaf31e649a25a6758d711aa2ab2de5794cfac00b04f1"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "tests",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T14:47:09.113Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": null,
+              "executed": null,
+              "reason": null,
+              "output": "3689d420e9bf384a963315ad320838ab96cf4987f5a739805b8a6afff00abfef",
+              "id": "165220c9ee8994d9bc86c7f242a0f5cc0ad06f4abf39f9bd62156bdf0d6358e2"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "mutation",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": 5,
+              "executed": 5,
+              "reason": null,
+              "obligation": "3cbe2fd6c7517ce243f22bed6a50cebc0d1642df77a79b9762c27d6e55044bc6",
+              "mutation": {
+                "caught": 5,
+                "survived": 0,
+                "dismissed": 0,
+                "uncovered": 0,
+                "killRate": 100
+              },
+              "output": "999158baddddbce1d5787d42733ab38c4f4df5dfb211babf29b6d4e1962eb07f",
+              "id": "07b958e8a58253caa3d38d33154268a2709c90c7a03c4a884f987b0e2aea816b"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "property",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 20,
+              "executed": null,
+              "reason": "measurement-unavailable",
+              "output": "3ed096605dd6aa594531314a24f2cf4700de1a20ac0dc38fb1065a4992e19350",
+              "id": "f47c35dc7cdaaa1ccb69ee7b203d45474694eac550e27c2d46f7ec29172a35a0"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "property",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 20,
+              "executed": null,
+              "reason": "measurement-unavailable",
+              "output": "0353a1a42eb1c147130ec05cc641938c73f9e14c6218860466b505dd73d7d851",
+              "id": "13340e3e4b28963b747fb94eebf5f7352aafe4a771de8b88f0599fd0567a10a9"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "property",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "unavailable",
+              "expected": 20,
+              "executed": null,
+              "reason": "measurement-unavailable",
+              "output": "b7d101ae34afbc0c07ee0e759e7ccfdded22a37c89cb36ff4ae62686e9fcc256",
+              "id": "470b4eebfbc64a79ca70ecbc1c5a62e08529614061673d875adb6fa3dc909cfc"
+            },
+            {
+              "kind": "ExecutionReceiptV1",
+              "check": "hygiene",
+              "attempt": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "inputs": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+              "adapter": 1,
+              "runner": null,
+              "environment": "17a726c28379f29c794bc7e1b5aa7d0fc8251579f02d3ee71cb209f68df061a3",
+              "start": "2026-12-13T15:57:14.441Z",
+              "end": "2026-12-13T15:58:44.177Z",
+              "status": "passed",
+              "expected": null,
+              "executed": null,
+              "reason": null,
+              "output": "bc6489ba9577055ae724c477ea8dbbabd89139fbe43202dd0020c44dc4a63b84",
+              "id": "4157e367155483fa8bbdff53dbc5e5d4bbfac53691bb5244b985bc0c9c169a1c"
+            }
+          ],
+          "evidence": [
+            {
+              "kind": "EvidenceV1",
+              "obligation": "d01f7ada8da3b4f8a4adf535871c27abba0ee323dd06b58b51a3aedac3b563c7",
+              "check": "security",
+              "rule": "SEC-SECRET-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "a30af4c021a332157c0191f10e35c3def7026cebaf2f76c413b65ee2dc8df0d9",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "ac6247387d7089efef78c39d7abe0b1cb43bcb5ffc7a6d061f217529f1653aec"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "b22864a1a782919c50056273e06e915fbd3bcac86fa1cbaf648a0db4ff534823",
+              "check": "security",
+              "rule": "SEC-SQLI-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "62e712c89c1eff14b22a1b92c35b2c1e6dd7dafe3b98ed4eba656a68245b5365",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "2fe193c16477ec6737d5bf8b32ce882bdc4b573e66aa0e6b8734f625f1d0a4c4"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "66b23992b0ba886297b5bef28fb3add207ff72db8c0e34d3df66b48dd7572a5a",
+              "check": "security",
+              "rule": "SEC-CMD-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "f7bb5d0caa1b7a9371a8780d6bd3be0345c23d3a4c9780bd4b9fe295dfee43fb",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "24a66ceba2012bd277e6f8b3d865487bf59684fbd25d90f6379827eff3187f9f"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "526eaeb015204d7f9dce6b2c5308426071932a5d4f1f618298f2493918334939",
+              "check": "security",
+              "rule": "SEC-EVAL-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "063106f1c993e318aa5ee8cace0e0ba07455a5d46d7d15c9378b8f417257605a",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "85d72e91034efbb9a5d0bc4bc3893fcdd50f935ce99ba207e1d803922716f12f"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "1d8ebec2a04cc6e02ec02283d76cc545323928e41236903ec28fca7f5d5267c8",
+              "check": "security",
+              "rule": "SEC-XSS-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "9e4a182acec77a670f2af142e87e19ba58011e5dcc9eb6edf00bf025e1f8f770",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "d6358e25e60afac36f1c7ced9405d9a7545c2de5e8001b0464c4c61aefb68452"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "39c167459490a59eeb7fbef803023bdb9e1d9fee42ebca6f34fc26ea87f234d0",
+              "check": "security",
+              "rule": "SEC-DESER-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "c11d2765c2d78d89462ab207e239dc26b05de8341f892867fed2ac65c7ad17a4",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "73daa778cdaf9deaed0c99ba0fc15b22fa77c0dc017cf1963d0e24d4ff7eb066"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "784772e5a69b689eb6298c13c3def7670ebaf50c565a8892bcb6d3a1870c3d0e",
+              "check": "security",
+              "rule": "SEC-TLS-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "804030efb3f95f16b24583b8069b51b43b4f2a65c4f59959d0385b52ad6ade84",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "ca69fb3852cee3d500600d31715a0f17d6061aa4308733171fba61917fb3e1af"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "9a0fac2a402a2b5a97db05aa23ffa6c4edf48f034904bb966d826be532eb523d",
+              "check": "security",
+              "rule": "SEC-AUTH-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "6758660a6921d2def140bef3f37777a92c3f8e732f67e39c0d2f557e3c027787",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "d51ef7568dafe95a723a44d74427e67248288cad5c324e58aba770b81830e144"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "eeb4ad1df52c19778254e5bf94432c1768b3ccf0ae88fd90246d3c445dfb677b",
+              "check": "security",
+              "rule": "SEC-CRYPTO-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "06216a29f0fc30579e636e87db23ab63d6fe1866b7a6c408edb2ebefdc7bc427",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "a3c7132100ffe549e8e3e6c976216270a1507cfe7840278a6806c1910ddeb17a"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "bb40c1281d2ab2ef033168de0d07aa3bd8223d43946648c553716a44b597c057",
+              "check": "security",
+              "rule": "SEC-COOKIE-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "e22db7acc52334d331aaa39c7c8faf3bb45c28d99d01617c12f8b0180bd8df71",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "84e3bfabe220ef6ac3e82414a9bd9f41152e7c49ab55f26f974bad6f0d550faf"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "c6de1e86c9a6d0b5e10575af91ba7ab85210d798d9c07f4530f5b6ae136e82af",
+              "check": "security",
+              "rule": "SEC-PATH-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "73507019f2ffee347057ec9b4a5fe08edb8b709b47dc8e3ed3e1ed123b9bdad7",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "85b5c38ff6cd72bf12594778e1203822ee909bb9d17a26ccb3e0f05d5c9bfc1f"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "aba4526075ceed4d54af984a1365d7045cb0cd330cab4618a9c626bca59a38a4",
+              "check": "security",
+              "rule": "SEC-BIND-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "0c448d8ebbca5f400d500c9c3683854629651f8bc04ca5a941f207304cc4eaa3",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "review-only",
+              "id": "aabd87ca238ba1782d12e9073a24544bd2b2ebcf5222ef9ff535f4718ac823cd"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "1f0f3eea4361f918103cb347cc8c35d68d6ee806410507c5b5a0f6e3b973d731",
+              "check": "security",
+              "rule": "SEC-SUPPRESS-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "cb189de2ebdc0e8f73f0eaf31e649a25a6758d711aa2ab2de5794cfac00b04f1",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "ff3acf93b418cae157a273f0786838f7cb50952a38a829b8a795df3a995e4dc3"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "356c73df97f9414d81d7337129ba9dc9f8aeca783143ab4dac03ebce9f3257ad",
+              "check": "security",
+              "rule": "SEC-PACKAGE-001",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": null,
+              "observed": "not-applicable",
+              "credited": false,
+              "reason": null,
+              "id": "b59269375775b046cd776b3a75bec44cad6b0666a4a7ba7daeaf4ec18538b920"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "6a66efd4b6ce3abf4041e7bd004a160eba66cfaf275f7a842aa393f98f7f0dcb",
+              "check": "security",
+              "rule": "SEC-TOOL-SEMGREP",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": null,
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "not-authorized",
+              "id": "ea967e7bd48b7fa066b0b90e9e8f69ed6441b78edc1c662108381aadb9ee84cc"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "d02753b676df5e653043b6a457f7c8425feb4de9fa033a6c325a4153bd4255f1",
+              "check": "security",
+              "rule": "SEC-TOOL-BANDIT",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": null,
+              "observed": "not-applicable",
+              "credited": false,
+              "reason": "outside-scope",
+              "id": "4de601fd5147412c1db2ead6178f7f9262006d69dde88ea59835cc06688fa9e3"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "1dad5c7b09723fbf86ee19d6730475a84c088125df16abe03028290614bd4e09",
+              "check": "security",
+              "rule": "SEC-TOOL-GOSEC",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": null,
+              "observed": "not-applicable",
+              "credited": false,
+              "reason": "outside-scope",
+              "id": "edb51ffbe7b6c9aee3d759471d4a80c4c768e59f08ac9e986a6ed91031306bb6"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "c276b95361d632f19899ac46cac9cc1a7d38618c970561045d7ac8a43ccb9cf1",
+              "check": "security",
+              "rule": "SEC-TOOL-OSV",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": null,
+              "observed": "not-applicable",
+              "credited": false,
+              "reason": "outside-scope",
+              "id": "1d87c81ff3ca579e5f12895bfb5e4f6dfcef959d485f9e0c92e6fb46c571929f"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": null,
+              "check": "tests",
+              "rule": ".-maven-tests",
+              "clause": null,
+              "scope": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "165220c9ee8994d9bc86c7f242a0f5cc0ad06f4abf39f9bd62156bdf0d6358e2",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "49253d388eb4f0d0178250d644e572d504504e4d97930d0f2fbe6e50a6be9b67"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "3cbe2fd6c7517ce243f22bed6a50cebc0d1642df77a79b9762c27d6e55044bc6",
+              "check": "mutation",
+              "rule": null,
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "07b958e8a58253caa3d38d33154268a2709c90c7a03c4a884f987b0e2aea816b",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "0b058c472761d9521538765192dd816a9e2c6f1dfa052362549d9740d7565c01"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9",
+              "check": "property",
+              "rule": "P1",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "f47c35dc7cdaaa1ccb69ee7b203d45474694eac550e27c2d46f7ec29172a35a0",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "measurement-unavailable",
+              "id": "1e6e28ff7e0a3bc1160db957dc609c5e4cd9e45222f97e63e43b1aef81749d97"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9",
+              "check": "property",
+              "rule": "P2",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "13340e3e4b28963b747fb94eebf5f7352aafe4a771de8b88f0599fd0567a10a9",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "measurement-unavailable",
+              "id": "9ff4b51fa539bba3ddf9595b781d6cb075b2de7a0d981158b880b6534a8201bd"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9",
+              "check": "property",
+              "rule": "P3",
+              "clause": null,
+              "scope": ".",
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "470b4eebfbc64a79ca70ecbc1c5a62e08529614061673d875adb6fa3dc909cfc",
+              "observed": "unavailable",
+              "credited": false,
+              "reason": "measurement-unavailable",
+              "id": "cab31aac6a6a4ce272a3a864ba571d2fdb827bb237da9c8fe7ca6ab27133c36a"
+            },
+            {
+              "kind": "EvidenceV1",
+              "obligation": null,
+              "check": "hygiene",
+              "rule": null,
+              "clause": null,
+              "scope": null,
+              "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+              "receipt": "4157e367155483fa8bbdff53dbc5e5d4bbfac53691bb5244b985bc0c9c169a1c",
+              "observed": "passed",
+              "credited": true,
+              "reason": null,
+              "id": "129a88a0340228b5ddfb6b13d2fdc1e71c9d1ef732e488311113bb269fc47cdd"
+            }
+          ],
+          "decision": {
+            "kind": "DecisionV1",
+            "story": "eval-ccre",
+            "phase": "implementation",
+            "generation": 1,
+            "action": "publish",
+            "requirements": "83bf6a50951ab383ead5926756fbf8f0f5da74f91335799f642c2fe51c0e533d",
+            "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+            "evidence": [
+              "ac6247387d7089efef78c39d7abe0b1cb43bcb5ffc7a6d061f217529f1653aec",
+              "2fe193c16477ec6737d5bf8b32ce882bdc4b573e66aa0e6b8734f625f1d0a4c4",
+              "24a66ceba2012bd277e6f8b3d865487bf59684fbd25d90f6379827eff3187f9f",
+              "85d72e91034efbb9a5d0bc4bc3893fcdd50f935ce99ba207e1d803922716f12f",
+              "d6358e25e60afac36f1c7ced9405d9a7545c2de5e8001b0464c4c61aefb68452",
+              "73daa778cdaf9deaed0c99ba0fc15b22fa77c0dc017cf1963d0e24d4ff7eb066",
+              "ca69fb3852cee3d500600d31715a0f17d6061aa4308733171fba61917fb3e1af",
+              "d51ef7568dafe95a723a44d74427e67248288cad5c324e58aba770b81830e144",
+              "a3c7132100ffe549e8e3e6c976216270a1507cfe7840278a6806c1910ddeb17a",
+              "84e3bfabe220ef6ac3e82414a9bd9f41152e7c49ab55f26f974bad6f0d550faf",
+              "85b5c38ff6cd72bf12594778e1203822ee909bb9d17a26ccb3e0f05d5c9bfc1f",
+              "aabd87ca238ba1782d12e9073a24544bd2b2ebcf5222ef9ff535f4718ac823cd",
+              "ff3acf93b418cae157a273f0786838f7cb50952a38a829b8a795df3a995e4dc3",
+              "b59269375775b046cd776b3a75bec44cad6b0666a4a7ba7daeaf4ec18538b920",
+              "ea967e7bd48b7fa066b0b90e9e8f69ed6441b78edc1c662108381aadb9ee84cc",
+              "4de601fd5147412c1db2ead6178f7f9262006d69dde88ea59835cc06688fa9e3",
+              "edb51ffbe7b6c9aee3d759471d4a80c4c768e59f08ac9e986a6ed91031306bb6",
+              "1d87c81ff3ca579e5f12895bfb5e4f6dfcef959d485f9e0c92e6fb46c571929f",
+              "49253d388eb4f0d0178250d644e572d504504e4d97930d0f2fbe6e50a6be9b67",
+              "0b058c472761d9521538765192dd816a9e2c6f1dfa052362549d9740d7565c01",
+              "1e6e28ff7e0a3bc1160db957dc609c5e4cd9e45222f97e63e43b1aef81749d97",
+              "9ff4b51fa539bba3ddf9595b781d6cb075b2de7a0d981158b880b6534a8201bd",
+              "cab31aac6a6a4ce272a3a864ba571d2fdb827bb237da9c8fe7ca6ab27133c36a",
+              "129a88a0340228b5ddfb6b13d2fdc1e71c9d1ef732e488311113bb269fc47cdd"
+            ],
+            "review": {
+              "required": true,
+              "observed": "unverified",
+              "disposition": "unverified",
+              "complete": false,
+              "reusable": false,
+              "packetsRequired": 1,
+              "packetsCompleted": 1,
+              "missingPacketIds": [],
+              "reason": "REVIEWER_IDENTITY_UNVERIFIED",
+              "candidateSha256": "sha256:9db22673e6f8102156a144804fba88b355c287bddec1cbc91800f1b901064190",
+              "blocked": false,
+              "binding": "12bca23546256cae872a71bf0e0f5940e1fdf394cb7545e0e64bfd15b00a6b8d",
+              "reviewer": null,
+              "reviewStatus": "unverified",
+              "findings": []
+            },
+            "withheld": [],
+            "autonomy": "hands-free",
+            "permitted": true,
+            "approvalActor": null,
+            "flags": [
+              {
+                "id": "reviewer-identity",
+                "code": "REVIEWER_IDENTITY_UNVERIFIED",
+                "words": "Received 1 of 1 review packets. Reviewer identity is unverified. No independent review credit."
+              }
+            ],
+            "route": {
+              "actionId": "publish",
+              "args": {
+                "workId": "eval-ccre",
+                "phase": "implementation"
+              },
+              "prerequisites": []
+            },
+            "id": "272a113a6cc456e2cbb5610e3406d1f8e3114f710d738be2bd54c7e89ba5af34"
+          },
+          "diagnostics": {
+            "stageMs": {
+              "hygiene": 45,
+              "tests": 481,
+              "mutation": 45003,
+              "holdout": 34,
+              "property": 43629,
+              "reviewBinding": 51
+            },
+            "actionId": "04447de6-375a-41d2-abef-9a1d419f7614",
+            "candidate": "f3fa018bae49fe5e4b5e86bbf8a25d03cf894d42f2f21c0432bfea2b96926c9f",
+            "stage": "publish",
+            "stop": "continued-with-flags",
+            "checks": [
+              {
+                "check": "security",
+                "obligation": "d01f7ada8da3b4f8a4adf535871c27abba0ee323dd06b58b51a3aedac3b563c7",
+                "receipt": "a30af4c021a332157c0191f10e35c3def7026cebaf2f76c413b65ee2dc8df0d9",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "b22864a1a782919c50056273e06e915fbd3bcac86fa1cbaf648a0db4ff534823",
+                "receipt": "62e712c89c1eff14b22a1b92c35b2c1e6dd7dafe3b98ed4eba656a68245b5365",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "66b23992b0ba886297b5bef28fb3add207ff72db8c0e34d3df66b48dd7572a5a",
+                "receipt": "f7bb5d0caa1b7a9371a8780d6bd3be0345c23d3a4c9780bd4b9fe295dfee43fb",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "526eaeb015204d7f9dce6b2c5308426071932a5d4f1f618298f2493918334939",
+                "receipt": "063106f1c993e318aa5ee8cace0e0ba07455a5d46d7d15c9378b8f417257605a",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "1d8ebec2a04cc6e02ec02283d76cc545323928e41236903ec28fca7f5d5267c8",
+                "receipt": "9e4a182acec77a670f2af142e87e19ba58011e5dcc9eb6edf00bf025e1f8f770",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "39c167459490a59eeb7fbef803023bdb9e1d9fee42ebca6f34fc26ea87f234d0",
+                "receipt": "c11d2765c2d78d89462ab207e239dc26b05de8341f892867fed2ac65c7ad17a4",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "784772e5a69b689eb6298c13c3def7670ebaf50c565a8892bcb6d3a1870c3d0e",
+                "receipt": "804030efb3f95f16b24583b8069b51b43b4f2a65c4f59959d0385b52ad6ade84",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "9a0fac2a402a2b5a97db05aa23ffa6c4edf48f034904bb966d826be532eb523d",
+                "receipt": "6758660a6921d2def140bef3f37777a92c3f8e732f67e39c0d2f557e3c027787",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "eeb4ad1df52c19778254e5bf94432c1768b3ccf0ae88fd90246d3c445dfb677b",
+                "receipt": "06216a29f0fc30579e636e87db23ab63d6fe1866b7a6c408edb2ebefdc7bc427",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "bb40c1281d2ab2ef033168de0d07aa3bd8223d43946648c553716a44b597c057",
+                "receipt": "e22db7acc52334d331aaa39c7c8faf3bb45c28d99d01617c12f8b0180bd8df71",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "c6de1e86c9a6d0b5e10575af91ba7ab85210d798d9c07f4530f5b6ae136e82af",
+                "receipt": "73507019f2ffee347057ec9b4a5fe08edb8b709b47dc8e3ed3e1ed123b9bdad7",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "aba4526075ceed4d54af984a1365d7045cb0cd330cab4618a9c626bca59a38a4",
+                "receipt": "0c448d8ebbca5f400d500c9c3683854629651f8bc04ca5a941f207304cc4eaa3",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "review-only",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "1f0f3eea4361f918103cb347cc8c35d68d6ee806410507c5b5a0f6e3b973d731",
+                "receipt": "cb189de2ebdc0e8f73f0eaf31e649a25a6758d711aa2ab2de5794cfac00b04f1",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "security",
+                "obligation": "356c73df97f9414d81d7337129ba9dc9f8aeca783143ab4dac03ebce9f3257ad",
+                "receipt": null,
+                "attempt": null,
+                "outcome": "not-applicable",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "no-receipt"
+              },
+              {
+                "check": "security",
+                "obligation": "6a66efd4b6ce3abf4041e7bd004a160eba66cfaf275f7a842aa393f98f7f0dcb",
+                "receipt": null,
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "not-authorized",
+                "durationMs": null,
+                "reuse": "no-receipt"
+              },
+              {
+                "check": "security",
+                "obligation": "d02753b676df5e653043b6a457f7c8425feb4de9fa033a6c325a4153bd4255f1",
+                "receipt": null,
+                "attempt": null,
+                "outcome": "not-applicable",
+                "reason": "outside-scope",
+                "durationMs": null,
+                "reuse": "no-receipt"
+              },
+              {
+                "check": "security",
+                "obligation": "1dad5c7b09723fbf86ee19d6730475a84c088125df16abe03028290614bd4e09",
+                "receipt": null,
+                "attempt": null,
+                "outcome": "not-applicable",
+                "reason": "outside-scope",
+                "durationMs": null,
+                "reuse": "no-receipt"
+              },
+              {
+                "check": "security",
+                "obligation": "c276b95361d632f19899ac46cac9cc1a7d38618c970561045d7ac8a43ccb9cf1",
+                "receipt": null,
+                "attempt": null,
+                "outcome": "not-applicable",
+                "reason": "outside-scope",
+                "durationMs": null,
+                "reuse": "no-receipt"
+              },
+              {
+                "check": "tests",
+                "obligation": null,
+                "receipt": "165220c9ee8994d9bc86c7f242a0f5cc0ad06f4abf39f9bd62156bdf0d6358e2",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": 4295064,
+                "reuse": "executed"
+              },
+              {
+                "check": "mutation",
+                "obligation": "3cbe2fd6c7517ce243f22bed6a50cebc0d1642df77a79b9762c27d6e55044bc6",
+                "receipt": "07b958e8a58253caa3d38d33154268a2709c90c7a03c4a884f987b0e2aea816b",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "property",
+                "obligation": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9",
+                "receipt": "f47c35dc7cdaaa1ccb69ee7b203d45474694eac550e27c2d46f7ec29172a35a0",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "measurement-unavailable",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "property",
+                "obligation": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9",
+                "receipt": "13340e3e4b28963b747fb94eebf5f7352aafe4a771de8b88f0599fd0567a10a9",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "measurement-unavailable",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "property",
+                "obligation": "cac6e43e1bd2fb7704e86f768fdf9f6849fb0abc6d2d6e8cbd9392fd86de0ac9",
+                "receipt": "470b4eebfbc64a79ca70ecbc1c5a62e08529614061673d875adb6fa3dc909cfc",
+                "attempt": null,
+                "outcome": "unavailable",
+                "reason": "measurement-unavailable",
+                "durationMs": null,
+                "reuse": "executed"
+              },
+              {
+                "check": "hygiene",
+                "obligation": null,
+                "receipt": "4157e367155483fa8bbdff53dbc5e5d4bbfac53691bb5244b985bc0c9c169a1c",
+                "attempt": null,
+                "outcome": "passed",
+                "reason": null,
+                "durationMs": null,
+                "reuse": "executed"
+              }
+            ],
+            "elapsedMs": 89740,
+            "staticMs": 44,
+            "reused": [],
+            "review": "unverified",
+            "repairs": 1,
+            "repairAccounting": "observed"
+          }
+        },
+        "handsFreeFlags": [
+          {
+            "id": "reviewer-identity",
+            "code": "REVIEWER_IDENTITY_UNVERIFIED",
+            "words": "Received 1 of 1 review packets. Reviewer identity is unverified. No independent review credit."
+          }
+        ],
+        "generation": 1,
+        "receiptPath": "context/code-delivery/implementation-gen1.json",
+        "changeSetPath": "context/code-delivery/implementation-gen1-changes.json",
+        "sourceTreeSha256": "sha256:3ac11b414d64f5b89706db890de4c0e2f6e78d3eeaec0cf53f0711b5d93e3003",
+        "status": "pending-tests",
+        "capturedAt": "2026-12-13T15:58:44.300Z",
+        "validation": null
+      },
+      "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "sidecars": [
+        {
+          "path": "context/sidecars/implementation-gen1-.sflow-state-artifacts-implementation-implementation-summary.md.json",
+          "artifact": ".sflow-state/artifacts/implementation/implementation-summary.md",
+          "integritySha256": "a319702bb9feff94a814ac302dd192b4b9ea5b5c93ac17567da9570b88c65b2c"
+        },
+        {
+          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-api-RuleController.java.json",
+          "artifact": "src/main/java/com/ruleengine/api/RuleController.java",
+          "integritySha256": "f99a33fc151adc40c17527a4684b51c0efd616171084e4db13c476e814fabb08"
+        },
+        {
+          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-engine-RuleEvaluator.java.json",
+          "artifact": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "integritySha256": "9f32549401a3896ea9986571c9dfee1c32e22b147e28cd53de9ab103be7da571"
+        },
+        {
+          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-model-RowEvaluationRequest.java.json",
+          "artifact": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+          "integritySha256": "c6f7872488070d9268c1d7c8592445d88c95ba0eb89ecf872ae5830463844c28"
+        },
+        {
+          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-model-RowEvaluationResponse.java.json",
+          "artifact": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+          "integritySha256": "3c4a3f6dc7b4f2ed668f48a108f5b268eed17277aa7e31b53c9202462d17bbd0"
+        },
+        {
+          "path": "context/sidecars/implementation-gen1-src-main-java-com-ruleengine-service-RuleService.java.json",
+          "artifact": "src/main/java/com/ruleengine/service/RuleService.java",
+          "integritySha256": "528c2b403082567afbc6272d965d623c5b83c8ee14f1338a9086804626557a07"
+        },
+        {
+          "path": "context/sidecars/implementation-gen1-src-test-java-com-ruleengine-RuleEngineApiTest.java.json",
+          "artifact": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+          "integritySha256": "ea4522033417abd368a1b1b56f64ebcd0bccfc671815ac4ff290cae930e2a207"
+        }
+      ],
+      "dependencyRecords": [
+        {
+          "generation": 1,
+          "path": "context/dependencies/implementation-gen1.json",
+          "recordSha256": "sha256:2dae018fafdae29a9aff8e7fa8aae0a58710a7a2f369108c4fe940665a6dc580"
+        }
+      ]
     },
     "release": {
       "id": "release",
@@ -3100,9 +6422,9 @@
   "usage": {
     "mode": "exact-or-unavailable",
     "totalTokens": 0,
-    "records": 2,
+    "records": 3,
     "exactRecords": 0,
-    "unavailableRecords": 2,
+    "unavailableRecords": 3,
     "byPhase": {
       "specification": {
         "records": 1,
@@ -3111,6 +6433,12 @@
         "totalTokens": 0
       },
       "planning": {
+        "records": 1,
+        "exactRecords": 0,
+        "unavailableRecords": 1,
+        "totalTokens": 0
+      },
+      "implementation": {
         "records": 1,
         "exactRecords": 0,
         "unavailableRecords": 1,
@@ -3129,21 +6457,27 @@
         "exactRecords": 0,
         "unavailableRecords": 1,
         "totalTokens": 0
+      },
+      "developer": {
+        "records": 1,
+        "exactRecords": 0,
+        "unavailableRecords": 1,
+        "totalTokens": 0
       }
     },
     "byWorkType": {
       "spec-driven-standard": {
-        "records": 2,
+        "records": 3,
         "exactRecords": 0,
-        "unavailableRecords": 2,
+        "unavailableRecords": 3,
         "totalTokens": 0
       }
     },
     "byWorkItem": {
       "eval-ccre": {
-        "records": 2,
+        "records": 3,
         "exactRecords": 0,
-        "unavailableRecords": 2,
+        "unavailableRecords": 3,
         "totalTokens": 0
       }
     }
@@ -3277,6 +6611,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-12-13T15:58:44.466Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "phase_generated",
+      "phase": "implementation",
+      "detail": "generation 1"
     }
   ],
   "measurement": {
@@ -4539,6 +7881,159 @@
         },
         "createdAt": "2026-12-13T14:38:46.129Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "75ee8cbf-cb5a-457c-901c-317ad2e1d09f",
+        "type": "artifact-generated",
+        "subject": {
+          "kind": "story",
+          "id": "eval-ccre",
+          "branch": "eval-ccre"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "generationIntentId": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c",
+          "generationStartPath": "context/generation-start/implementation-gen1.json",
+          "generationStartSha256": "sha256:b276b83b22a6a2b7857ba60e0889a9e636755200769343c97e9fe8f10d1eb64d",
+          "baselineCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+          "baselineTree": "b698968cc548c9a9d368d952757042839b295768",
+          "initialChangeSetDigest": "sha256:874efa086097f0ca013eff1744161d61b942129a03f128ed052badeb68e6aa8c",
+          "previousGenerationCommit": null,
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-13T15:57:13.322Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "75ee8cbf-cb5a-457c-901c-317ad2e1d09f",
+        "eventType": "artifact-generated",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "eval-ccre"
+          ],
+          "branch": "eval-ccre",
+          "canonicalBranch": "eval-ccre",
+          "createdAt": "2026-12-13T14:27:09.215Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups (copy)",
+          "updatedAt": "2026-12-13T15:58:44.466Z",
+          "workId": "eval-ccre",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "75ee8cbf-cb5a-457c-901c-317ad2e1d09f",
+          "lifecyclePayload": {
+            "baselineCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+            "baselineTree": "b698968cc548c9a9d368d952757042839b295768",
+            "decision": null,
+            "generationIntentId": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c",
+            "generationStartPath": "context/generation-start/implementation-gen1.json",
+            "generationStartSha256": "sha256:b276b83b22a6a2b7857ba60e0889a9e636755200769343c97e9fe8f10d1eb64d",
+            "initialChangeSetDigest": "sha256:874efa086097f0ca013eff1744161d61b942129a03f128ed052badeb68e6aa8c",
+            "previousGenerationCommit": null,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "75ee8cbf-cb5a-457c-901c-317ad2e1d09f",
+            "type": "artifact-generated",
+            "subject": {
+              "kind": "story",
+              "id": "eval-ccre",
+              "branch": "eval-ccre"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "generationIntentId": "b8c717f2-9e7e-412d-a9e6-eb30391c3a8c",
+              "generationStartPath": "context/generation-start/implementation-gen1.json",
+              "generationStartSha256": "sha256:b276b83b22a6a2b7857ba60e0889a9e636755200769343c97e9fe8f10d1eb64d",
+              "baselineCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+              "baselineTree": "b698968cc548c9a9d368d952757042839b295768",
+              "initialChangeSetDigest": "sha256:874efa086097f0ca013eff1744161d61b942129a03f128ed052badeb68e6aa8c",
+              "previousGenerationCommit": null,
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-13T15:57:13.322Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/eval-ccre",
+            "parent": "d296b355e00e64c4c87df3da9c757133ab80562c"
+          }
+        },
+        "createdAt": "2026-12-13T15:57:13.323Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4659,6 +8154,51 @@
       ],
       "blockedCode": null,
       "recordSha256": "ba401f48ebd6a9bff9ed6e82337f75e51362740e742c830fcdf197993de35d35"
+    },
+    "WT-e31b6a5d4cc8bf2b6dbcd205285c2a7b235c5a11518de4c23ab5e37c8e7cd7c7": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "eval-ccre",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "26ad627dbc0d956593aeb055891fe2032975cb550389e27a5a4c3be4480afa93",
+      "id": "WT-e31b6a5d4cc8bf2b6dbcd205285c2a7b235c5a11518de4c23ab5e37c8e7cd7c7",
+      "inputSha256": "2e42f7e9eee2a04aeaa7c5da7f2b7faeac0ea5672618eef1339b528f39f05034",
+      "revision": 11,
+      "state": "complete",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [
+        "0a7262a7c7e91c1668b00e47c5c822cd3f70488cf6dfe72f40b0208dc749f723"
+      ],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "2e42f7e9eee2a04aeaa7c5da7f2b7faeac0ea5672618eef1339b528f39f05034",
+          "fingerprint": "d064089dc4ad6d78ba95f7a20b0072eab6509ed37fc6961ec4a7c177e581a227"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "2e42f7e9eee2a04aeaa7c5da7f2b7faeac0ea5672618eef1339b528f39f05034",
+          "fingerprint": "312c5ea2c1782f7da21ef1dcbffec6e77cf276d8a9a9498495fe414ffe7beabb"
+        },
+        {
+          "kind": "publication-requested",
+          "inputSha256": "2e42f7e9eee2a04aeaa7c5da7f2b7faeac0ea5672618eef1339b528f39f05034",
+          "fingerprint": "2e42f7e9eee2a04aeaa7c5da7f2b7faeac0ea5672618eef1339b528f39f05034"
+        },
+        {
+          "kind": "publication",
+          "inputSha256": "2e42f7e9eee2a04aeaa7c5da7f2b7faeac0ea5672618eef1339b528f39f05034",
+          "fingerprint": "01d62567c67305a817740ca7edb4b7462be1365126b44509782a3350b2d050bf"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "48f1475d7a2bac0fbb54cb6e15ea52f51430ecea60842d2ddd3a7851eda2aeb6"
     }
   },
   "scopeRevisions": [
@@ -4738,6 +8278,34 @@
       "turn": "ea4d5b3b-5f32-47ae-9b5e-2ef5b7e25387",
       "typedAt": "2026-12-13T14:32:57.548Z",
       "recordedAt": "2026-12-13T14:37:40.043Z"
+    }
+  ],
+  "testCommandPins": [
+    {
+      "id": "TCP-001",
+      "phase": "implementation",
+      "commandId": ".-maven-tests",
+      "source": {
+        "kind": "inferred"
+      },
+      "argv": [
+        "mvn",
+        "test"
+      ],
+      "workingDirectory": ".",
+      "affectedRoots": [
+        "."
+      ],
+      "adapter": "junit-xml",
+      "definition": [],
+      "definitionVersion": 3,
+      "sha256": "sha256:0d7956a6d96f05c925e996a693a5f49ec2911637ec3d54a0e413d627c0b290c0",
+      "baseline": {
+        "discovered": 9,
+        "skipped": 0,
+        "attemptId": "TA-8b9827e66dd75f767d70"
+      },
+      "at": "2026-12-13T15:57:15.018Z"
     }
   ]
 }

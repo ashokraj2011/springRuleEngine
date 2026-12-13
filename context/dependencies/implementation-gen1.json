@@ -1,0 +1,183 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "eval-ccre",
+  "phase": "implementation",
+  "generation": 1,
+  "publishedAt": "2026-12-13T15:58:44.300Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:c6bce01c0196e94c0678a7c8307e42b8be6b91b1cb2bcf0b245eb727b525bcc6"
+  },
+  "receipt": {
+    "path": "context/implementation-gen1.json",
+    "sha256": "sha256:0567f93f282f4e2a88da1876ce72ed6e16087ed91fe3c35f9b147f32f72e5763"
+  },
+  "claimMaps": [
+    {
+      "phase": "planning",
+      "kind": "planned",
+      "generation": 1,
+      "path": "context/claims/planning-gen1-planned.json",
+      "sha256": "30c9e91943c33bf56cd304f7b193c73541b071cf152f9c27e01ab40fda4255b6"
+    }
+  ],
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:239672878405e1e1f72a0e37fc9faeb4aba99d12eb806422c4550d071292eab1"
+  },
+  "edges": [
+    {
+      "kind": "input",
+      "clause": "EVAL-CCRE:AC-001",
+      "statementSha256": "8ddc1583dcd79deec554f51ea7970ceea3790f329eb4422af20afd4d8aa46d78"
+    },
+    {
+      "kind": "input",
+      "clause": "EVAL-CCRE:REQ-001",
+      "statementSha256": "283b07d91652b8135657dc5a719c3230b2c8930d54af99f135b00b5f9e13609c"
+    },
+    {
+      "kind": "input",
+      "clause": "EVAL-CCRE:REQ-002",
+      "statementSha256": "09e6e74b3c977576a3d437425a394c7554aedaa2a3850a5e60e24c8233877eac"
+    },
+    {
+      "kind": "input",
+      "clause": "EVAL-CCRE:REQ-003",
+      "statementSha256": "35f2d01479ea9370d8638e98b2d4cfd310f177bcdaf2cc240651e2484b4a6b2e"
+    },
+    {
+      "kind": "claim",
+      "clause": "EVAL-CCRE:AC-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "EVAL-CCRE:REQ-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "EVAL-CCRE:REQ-002"
+    },
+    {
+      "kind": "claim",
+      "clause": "EVAL-CCRE:REQ-003"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:AC-001",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-001",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-001",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/api/RuleController.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "EVAL-CCRE:REQ-003",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "test",
+      "clause": "EVAL-CCRE:AC-001",
+      "test": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "witness",
+      "clause": "EVAL-CCRE:AC-001",
+      "test": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 108
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-001",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/api/RuleController.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/model/RowEvaluationRequest.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/model/RowEvaluationResponse.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "citation",
+      "clause": "EVAL-CCRE:REQ-001",
+      "path": ".sflow-state/artifacts/implementation/implementation-summary.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "EVAL-CCRE:REQ-002",
+      "path": ".sflow-state/artifacts/implementation/implementation-summary.md"
+    }
+  ],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:2dae018fafdae29a9aff8e7fa8aae0a58710a7a2f369108c4fe940665a6dc580"
+}
