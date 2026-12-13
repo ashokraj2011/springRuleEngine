@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "evaluation-groups-5",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "43b66e259b6166e11540b227d9fd80cb737964c58b2b63c66e42be1003eb2b85",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "b87e3c5bf8154ca8068fb2dba902876424dae820335619dd5e57b98249c9ed0e",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The approved specification requires one Boolean result per row but does not choose an API contract. The repository currently has `POST /api/evaluate` for one rule and one data map, and `/api/evaluate/batch` for several rules against one data map. Which interface should the plan target? I recommend an additive endpoint so existing contracts remain unchanged.",
+      "answer": "Add POST /api/evaluate/group; accept one rule and rows; return ordered Boolean results",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-13T23:16:17.842Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
