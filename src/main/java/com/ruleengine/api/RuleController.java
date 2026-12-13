@@ -29,6 +29,11 @@ public class RuleController {
         return service.evaluateBatch(request);
     }
 
+    @PostMapping("/evaluate/rows")
+    public RowEvaluationResponse evaluateRows(@Valid @RequestBody RowEvaluationRequest request) {
+        return service.evaluateRows(request);
+    }
+
     @PostMapping("/rules/validate")
     public ValidationResult validate(@RequestBody RuleDefinition rule) {
         return service.validateRule(rule);

@@ -11,6 +11,8 @@ import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
+import com.ruleengine.model.RowEvaluationRequest;
+import com.ruleengine.model.RowEvaluationResponse;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
 import com.ruleengine.model.ValidationResult;
 import org.springframework.stereotype.Service;
@@ -46,6 +48,12 @@ public class RuleService {
                 request.getData(),
                 request.isStopOnFirstMatch(),
                 request.isIncludeTrace()
+        );
+    }
+
+    public RowEvaluationResponse evaluateRows(RowEvaluationRequest request) {
+        return new RowEvaluationResponse(
+                evaluator.evaluateRows(request.getRule(), request.getRows(), request.isIncludeTrace())
         );
     }
 

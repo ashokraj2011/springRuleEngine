@@ -85,6 +85,20 @@ public class RuleEvaluator {
         );
     }
 
+    // @clause:EVAL-CCRE:REQ-001
+    // Evaluates the complete condition group against each row independently, so values from separate rows are never combined.
+    // @clause:EVAL-CCRE:REQ-002
+    // Returns one evaluation result per input row in the same order as the request.
+    public List<EvaluationResponse> evaluateRows(
+            RuleDefinition rule,
+            List<Map<String, Object>> rows,
+            boolean includeTrace
+    ) {
+        return rows.stream()
+                .map(row -> evaluate(rule, row, includeTrace))
+                .toList();
+    }
+
     public BatchEvaluationResponse evaluateBatch(
             List<RuleDefinition> rules,
             Map<String, Object> data,
