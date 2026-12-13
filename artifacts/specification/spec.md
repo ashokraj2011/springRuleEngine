@@ -94,3 +94,14 @@ This change does not define a user interface, rule persistence or authoring work
 ## Sources
 
 Pinned Story: `.sflow-state/source.json` (description and acceptance criteria). Clarifications recorded for specification generation 1: evaluation group conditions match within the same row; the input consists of tuples and returns a result per row; the example grammar is `balance > 100 AND status = active`. No supporting documents were supplied.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** How should the new row-wise evaluation fit the existing endpoints? _(version 1)_
+  - **Answer:** Add a dedicated endpoint accepting one existing rule and multiple rows (recommended proposal); preserve current endpoints unchanged.
+- **Q-002:** The current API models data as JSON objects. What should each row look like? _(version 1)_
+  - **Answer:** A JSON object per row with named attributes; identify each row by its position (recommended proposal).
+<!-- singularity-flow:planning-clarifications:end -->
