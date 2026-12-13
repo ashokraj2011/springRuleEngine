@@ -1,0 +1,44 @@
+{
+  "createdAt": "2026-12-13T15:58:57.200Z",
+  "createdBy": "88361104+ashokraj2011@users.noreply.github.com",
+  "id": "K-5cc5793fbd23",
+  "lesson": {
+    "at": "fa10bc2eebcc3d06491517dc258541e23a91ce29",
+    "kind": "mutation-survivor",
+    "origin": {
+      "phase": "implementation",
+      "workId": "eval-ccre"
+    },
+    "pinned": false,
+    "repeats": 0,
+    "signature": "mutation-survivor:src/main/java/com/ruleengine/engine/RuleEvaluator.java:boolean-literal:evaluate",
+    "topicKey": "src/main/java/com/ruleengine/engine/ruleevaluator.java:evaluate:missing-test-case",
+    "topicKind": "missing-test-case",
+    "trust": "noticed"
+  },
+  "provenance": [
+    {
+      "artifact": "mutation survivor M-006",
+      "kind": "story-record",
+      "phase": "implementation",
+      "sha256": "c4f251b516c0de46ca8744b9bab59b71c2c4b640f397eeb5f7ba0a9da74d9342",
+      "workId": "eval-ccre"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": {
+    "paths": [
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    ],
+    "steps": [
+      "code",
+      "plan"
+    ]
+  },
+  "status": "active",
+  "supersedes": null,
+  "text": "When changing src/main/java/com/ruleengine/engine/RuleEvaluator.java (evaluate), add a test for Add a test asserting the exact true/false outcome controlled by, because stress test left a surviving boolean-literal in eval-ccre. Check: mutation stress test kills boolean-literal in.",
+  "type": "gotcha",
+  "validFrom": "2026-12-13T15:58:57.194Z",
+  "validUntil": null
+}
