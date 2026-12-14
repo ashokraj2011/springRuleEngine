@@ -106,3 +106,14 @@ None: this Story pinned no constitution.
 ## Sources
 
 - No supporting documents; the pinned Story source and recorded clarification responses are the governing inputs.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Which existing integration surface should implement the approved row-wise account evaluation? The repository currently exposes `POST /api/evaluate/batch` for multiple rules over one data map, so silently repurposing it could break its existing contract. Recommended default: add a separate row-evaluation operation (preserving the current batch endpoint), using the existing `POST /api/evaluate` rule model as the grammar source and a new request/result shape for multiple rows. _(version 1)_
+  - **Answer:** Add a separate row-evaluation operation and preserve POST /api/evaluate/batch.
+- **Q-002:** The specification says matching rows plus a boolean outcome per row. Confirm whether the new operation should return an ordered per-row result list and a matching-row subset, preserving input order. Recommended: yes. _(version 1)_
+  - **Answer:** Return ordered per-row boolean results and the matching-row subset, preserving input order.
+<!-- singularity-flow:planning-clarifications:end -->
