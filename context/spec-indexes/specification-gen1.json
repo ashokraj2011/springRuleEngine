@@ -1,0 +1,119 @@
+{
+  "clauses": [
+    {
+      "anchor": "[ASHOK-101:REQ-001]",
+      "body": "A rule's namespace identifies the relation group whose rows are evaluated. *(S1, S2)*",
+      "bodySha256": "5f0ce2e89dd2a67d18ae31a6b9325113bc05ebdb987538d3acfb42c5be5534e8",
+      "dependsOn": [],
+      "id": "ASHOK-101:REQ-001",
+      "namespace": "ASHOK-101",
+      "number": 1,
+      "source": {
+        "line": 62,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-101:REQ-002]",
+      "body": "The engine evaluates the rule independently against each row in the named namespace and makes a row-level match/no-match result observable. *(S1)*",
+      "bodySha256": "5fa15e797f7c698c60799a986cd2712d791142e988c28351952d09f32ccd94e2",
+      "dependsOn": [],
+      "id": "ASHOK-101:REQ-002",
+      "namespace": "ASHOK-101",
+      "number": 2,
+      "source": {
+        "line": 63,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-101:REQ-003]",
+      "body": "The proposed minimum SQL-like grammar supports a namespace-qualified predicate, numeric `>` comparisons, string `=` comparisons, and `AND`, sufficient to express the pinned account example; attribute names may vary by namespace. The Maven test suite includes functional tests of this grammar and row-wise namespace evaluation [scope:SRI-e2761826092c]. *(S1, S2)*\nFor any: account row with numeric `balance` and string `status`, evaluated against the pinned account example\nRule: match(row) = (row.balance > 100 AND row.status = 'active')",
+      "bodySha256": "1796dbd929d8994864fe38b2937872ecdba1d50d5dd267500920bcc72eafd34a",
+      "dependsOn": [],
+      "id": "ASHOK-101:REQ-003",
+      "namespace": "ASHOK-101",
+      "number": 3,
+      "propertySpec": {
+        "forAny": "account row with numeric `balance` and string `status`, evaluated against the pinned account example",
+        "proofKind": "property",
+        "rule": "match(row) = (row.balance > 100 AND row.status = 'active')"
+      },
+      "source": {
+        "line": 64,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-101:AC-001]",
+      "body": "For the example predicate, a row matches only when its balance is greater than 100 and its status equals `active`; the test cases include balance 100 and an inactive row. *(S1)*",
+      "bodySha256": "d523a43d3406d3a37d1c5e5c2399b7914b37f7fcaf36e5315bd094d3abc6c5a3",
+      "dependsOn": [],
+      "id": "ASHOK-101:AC-001",
+      "namespace": "ASHOK-101",
+      "number": 1,
+      "source": {
+        "line": 68,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASHOK-101:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-101:AC-002]",
+      "body": "Maven tests include functional tests of the rule grammar and row-wise namespace evaluation, including the account example and namespace-specific attributes. *(S1, S2)*",
+      "bodySha256": "0d4a57bbf2079ecea4b8d4cfb1280bc344c32e00ff81082dea0c6ad787ac2609",
+      "dependsOn": [],
+      "id": "ASHOK-101:AC-002",
+      "namespace": "ASHOK-101",
+      "number": 2,
+      "source": {
+        "line": 69,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASHOK-101:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "f47aa695fb24b75cc6aa4ccd035ac4e510e7335da764d23ca310d7aef9b618e0",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5575,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "1e7f44e151e0207c20a492ee494908b242cf26bf2fbe3bccd947fc2d270279b6"
+  },
+  "workId": "ashok-101"
+}

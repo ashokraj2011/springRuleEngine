@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "ashok-101",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "f18fbf3cedb9dfc5847412752580aa61d0e3fd18b2eb47bf344e87e3604499e6",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "b861bc60bff27aa579be40c24a9cbeff2bdad06a551b12d60a6ca78581a90c92",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The example names balance and status, while the Story says three attributes. What are the three tuple fields, their order, and how should a rule refer to them? If unspecified, say unknown/defer.",
+      "answer": "that is an example ,it could differnet for every namespace",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What makes accounts belong to the same evaluation group, and should each group be evaluated independently? If unspecified, say unknown/defer.",
+      "answer": "yes",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "For each account row, what result should evaluation produce, and what should happen when balance is exactly 100, status is inactive, or an attribute is missing/invalid? If unspecified, say unknown/defer.",
+      "answer": "think account like a relation table and rule is sql",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "The acceptance criterion asks for a rule grammar and functional tests. Is there an existing grammar/API or expected test scenario to follow? If not, may the specification propose the smallest grammar that expresses the example? Say unknown/defer if needed.",
+      "answer": "yes",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "One detail remains ambiguous in your answers: when you say evaluation should be grouped, what determines which relation rows are in the same group? For example, is the namespace itself the group, or is there a namespace-specific grouping attribute? Please answer or say “unknown/defer.”",
+      "answer": "rule condition will have namespace that will be the key and in this case its account",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-14T20:54:26.583Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
