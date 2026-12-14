@@ -1,0 +1,119 @@
+{
+  "clauses": [
+    {
+      "anchor": "[ASHOK-11:REQ-001]",
+      "body": "The engine accepts rows containing an account identifier, numeric balance, and status text and evaluates the supported comparison-and-AND rule independently for every row. *(S1)*\nFor any: numeric balance b and status text s\nRule: matchesRule(b, s) = (b > 100) && (s == \"active\")",
+      "bodySha256": "8af5d3df17e67dd51512fe241a31084c81aed3d64325ce3594a8e811b726d29e",
+      "dependsOn": [],
+      "id": "ASHOK-11:REQ-001",
+      "namespace": "ASHOK-11",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "numeric balance b and status text s",
+        "proofKind": "property",
+        "rule": "matchesRule(b, s) = (b > 100) && (s == \"active\")"
+      },
+      "source": {
+        "line": 67,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-11:REQ-002]",
+      "body": "The engine returns a boolean outcome for every valid row and identifies the rows whose outcome is true. *(S1)*",
+      "bodySha256": "217e76d3e82756cd75956ce7fdba47d33314546fae1837c48d182954c50ce322",
+      "dependsOn": [],
+      "id": "ASHOK-11:REQ-002",
+      "namespace": "ASHOK-11",
+      "number": 2,
+      "source": {
+        "line": 70,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-11:REQ-003]",
+      "body": "The engine rejects a row with a missing/null required field or non-numeric balance with an explicit validation failure. *(S2)*",
+      "bodySha256": "7e2f3088ce14c446b7566a2f3debb0b06327a16891deca0b71dcdff8539ff07f",
+      "dependsOn": [],
+      "id": "ASHOK-11:REQ-003",
+      "namespace": "ASHOK-11",
+      "number": 3,
+      "source": {
+        "line": 71,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-11:REQ-004]",
+      "body": "The engine returns an empty result for empty input. *(S2)*",
+      "bodySha256": "1bf51275cba250f78783dc95a5ffd14049def541e1121761657b7b83bc1abc24",
+      "dependsOn": [],
+      "id": "ASHOK-11:REQ-004",
+      "namespace": "ASHOK-11",
+      "number": 4,
+      "source": {
+        "line": 72,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-11:AC-001]",
+      "body": "Maven tests and functional tests based on the supported rule grammar verify row-wise evaluation, matching-row results, and malformed-input behavior. *(S1, S2)* [scope:SRI-e2761826092c]",
+      "bodySha256": "ce6c3fd1366214a4592e9d1caf0e48b28c12ee41d1e7a346b2a1d86c837db9a2",
+      "dependsOn": [],
+      "id": "ASHOK-11:AC-001",
+      "namespace": "ASHOK-11",
+      "number": 1,
+      "source": {
+        "line": 74,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASHOK-11:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "1942b9cc0282e2ecea29057210d65464295df8d074892c6890ac9db037f96df3",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 5601,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "47f1db9a687a39cc78652f478a1a5342bf526d59e70b3c156ec4f831a0c048ec"
+  },
+  "workId": "ashok-11"
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "ashok-11",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "1c9d782aaa8ae1f77caa5eef22ba47154fad1776a213b70ceca5206efb194733",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "b275589ba74d1b4ffa2bfa0060efea853ec38c0b195ee0848d2802e175e0c0f0",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should each input row contain exactly the three fields account identifier, balance, and status (with the account identifier used only to identify the row)? If not, specify the field names/types. Recommended default: exactly three fields, with balance numeric and status text.",
+      "answer": "Go ahead with exactly three fields: account identifier, numeric balance, and text status.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What should the rule engine return for each row: a boolean match/non-match, a filtered list of matching rows, or another result? Recommended default: evaluate each row independently and return the matching rows plus a boolean outcome per row.",
+      "answer": "Go ahead with matching rows plus a boolean outcome per row.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should balance > 100 and status == active be combined with logical AND within each row, and should all rows be evaluated independently without short-circuiting across rows? Recommended default: yes.",
+      "answer": "Go ahead with logical AND per row and independent evaluation of every row.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "The pinned acceptance criterion asks for Maven tests and functional tests based on a rule grammar. Should the grammar support only the demonstrated comparison-and-AND form initially, or a broader expression grammar? Recommended default: cover the demonstrated form and its invalid-input cases, with broader grammar deferred.",
+      "answer": "Go ahead with the demonstrated comparison-and-AND form plus invalid-input functional tests; defer broader grammar.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "What should happen for empty input, missing/null fields, non-numeric balance, or unknown status values? Recommended default: explicit validation failure for malformed rows, empty input produces an empty result, and no performance/availability requirement beyond existing project conventions.",
+      "answer": "Go ahead with explicit malformed-row validation failure, empty input returning an empty result, and no additional non-functional requirements.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-14T14:21:42.244Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

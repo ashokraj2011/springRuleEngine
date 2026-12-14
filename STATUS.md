@@ -9,11 +9,12 @@
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
-| 1 | Specification (`specification`) | product-owner | **in_progress** | 0 | 0 | unavailable |
+| 1 | Specification (`specification`) | product-owner | **in_progress** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **not_started** | 0 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-14T14:23:58.673Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
 - 2026-12-14T14:12:04.091Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch ashok-11
