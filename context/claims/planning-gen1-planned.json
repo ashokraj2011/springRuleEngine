@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-14T21:01:19.276Z",
+  "claims": {
+    "ASHOK-101:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "For the account predicate, balance 101 with active status matches; balance 100 and an inactive row do not."
+    },
+    "ASHOK-101:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Maven functional tests exercise the grammar and grouped row-wise evaluation for the account example and namespace-specific attributes."
+    },
+    "ASHOK-101:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The predicate namespace selects its corresponding relation rows."
+    },
+    "ASHOK-101:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "There is exactly one match result per selected input row, in input order, and each result reflects that row's predicate evaluation."
+    },
+    "ASHOK-101:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The accepted grammar parses the namespace-qualified account comparisons and conjunction; it does not claim full SQL compatibility."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "ASHOK-101:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "account-boundary",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "ASHOK-101:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grammar-and-rows",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "ashok-101",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "95a549a57da1db436f5959ecea111bd77eadcd1cf3773efaff9a86a06bfa5f8e",
+    "bytes": 17727
+  }
+}

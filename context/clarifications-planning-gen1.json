@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "ashok-101",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "1437b0e0d3f52573a1763a2317fec0fba3be59936d0d0ae66801104000a9a85e",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "3237bbe52dfe731f7f9b05b46c91b811bdbe9c592d91e253e28b651ca7e906e7",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The repository inspection found a material interface mismatch to resolve before I can write an implementable plan. The current `/api/evaluate` accepts one JSON `RuleDefinition` and one data object; `/api/evaluate/batch` accepts multiple rules against one data object. Neither accepts a namespace’s relation rows, and the engine currently evaluates a `ConditionNode` tree rather than parsing a SQL-like expression. Please choose or describe the interface you want; the suggestions below preserve the existing endpoint contracts by default.",
+      "answer": "new_endpoint",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "The approved specification asks for a SQL-like rule grammar; the current engine accepts a JSON condition tree. Which should callers provide?",
+      "answer": "sql_text",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Suggested shape: input rows grouped under their namespace (for example `account: [...]`) and output gives one match/no-match result corresponding to each input row. Confirm or describe your preferred JSON input and output shape.",
+      "answer": "Use the suggested namespace-to-rows input and per-row match/no-match output",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-14T20:57:21.347Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
