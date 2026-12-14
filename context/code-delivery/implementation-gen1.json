@@ -98,7 +98,13 @@
       {
         "clauseId": "EVALUATION-GROUPS-5:AC-001",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -551,7 +557,15 @@
       "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-5d6306a9aae9f2a2226f",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-5d6306a9aae9f2a2226f.json",
+      "receiptSha256": "f5665f86d7d1cfd6d3f7ddae19c21a770e0bb81bc9c15be041d85321fb8816ec",
+      "status": "passed"
+    }
+  ],
   "security": {
     "status": "attention",
     "message": "Security · 1 finding to review.",
@@ -753,8 +767,8 @@
   "tree": {
     "workingStateDigest": "sha256:55f7c126ec9fe77d0e7607dd208008c344ba79d7c4488c95b05faebc2dd4d497",
     "codeTreeSha256": "sha256:3da9555eb649b16e037b77b0be9f4d1badc5227e825bb94510624242f1f46f96",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "5a5471f3096378ba1b1503d61c0a46ca19442324",
+    "generationTree": "c66a1ac3ef59a5c3278d797117ab8d5557596d9d"
   },
   "model": {
     "task": "code",
@@ -773,6 +787,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-14T00:03:13.817Z"
+  "status": "ready",
+  "capturedAt": "2026-12-14T00:03:13.817Z",
+  "validatedAt": "2026-12-14T00:03:20.205Z"
 }
