@@ -1,0 +1,46 @@
+{
+  "createdAt": "2026-12-14T00:45:25.209Z",
+  "createdBy": "88361104+ashokraj2011@users.noreply.github.com",
+  "id": "K-1a198fdd56d5",
+  "lesson": {
+    "at": "0608d497071590ebb81bf246aa43cfbc1b546ca3",
+    "kind": "agent",
+    "origin": {
+      "phase": "implementation",
+      "workId": "evaluation-groups-5"
+    },
+    "pinned": false,
+    "repeats": 0,
+    "signature": "agent:src/main/java/com/ruleengine/api:changing+strict:boundary",
+    "topicKey": "src/main/java/com/ruleengine/api:changing+strict:boundary",
+    "topicKind": "boundary",
+    "trust": "agent"
+  },
+  "provenance": [
+    {
+      "approvedRevision": 1,
+      "artifact": ".sflow-state/artifacts/implementation/implementation-summary.md",
+      "sha256": "fc037781fffc287910c44e908b51294833a489d09b463b2e67ccdca56e6c221d",
+      "workId": "evaluation-groups-5"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": {
+    "paths": [
+      "src/main/java/com/ruleengine/api",
+      "src/main/java/com/ruleengine/model",
+      "src/main/java/com/ruleengine/service",
+      "src/test/java/com/ruleengine"
+    ],
+    "steps": [
+      "code",
+      "plan"
+    ]
+  },
+  "status": "active",
+  "supersedes": null,
+  "text": "When changing a strict numeric predicate, test the exact boundary and both predicate outcomes, because happy-path-only coverage can miss evaluation gaps. Check: the API tests assert balance 100 fails, balance 101 with active status passes, and inactive status fails.",
+  "type": "insight",
+  "validFrom": "2026-12-14T00:45:25.205Z",
+  "validUntil": null
+}
