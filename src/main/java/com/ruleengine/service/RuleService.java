@@ -9,6 +9,8 @@ import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.GroupEvaluationRequest;
+import com.ruleengine.model.GroupEvaluationResponse;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
@@ -38,6 +40,22 @@ public class RuleService {
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+    }
+
+    // @clause:EVALUATION-GROUPS-5:REQ-001
+    // Reuses rule evaluation independently for each row, so a match requires balance > 100 and active status.
+    // @clause:EVALUATION-GROUPS-5:REQ-002
+    // Collects each row's Boolean match without changing the input order or dropping results.
+    public GroupEvaluationResponse evaluateGroup(GroupEvaluationRequest request) {
+        ValidationResult validation = validator.validate(request.getRule());
+        if (!validation.valid()) {
+            throw new RuleValidationException(validation.errors());
+        }
+
+        List<Boolean> results = request.getRows().stream()
+                .map(row -> evaluator.evaluate(request.getRule(), row, false).matched())
+                .toList();
+        return new GroupEvaluationResponse(results);
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {

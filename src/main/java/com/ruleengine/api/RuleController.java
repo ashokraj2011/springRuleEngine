@@ -24,6 +24,15 @@ public class RuleController {
         return service.evaluateAdHoc(request);
     }
 
+    // @clause:EVALUATION-GROUPS-5:AC-001
+    // Exposes the account-rule evaluation as a functional API route covered by Maven tests.
+    // @clause:EVALUATION-GROUPS-5:REQ-002
+    // Returns one Boolean per submitted row in its original order, including for empty input.
+    @PostMapping("/evaluate/group")
+    public GroupEvaluationResponse evaluateGroup(@Valid @RequestBody GroupEvaluationRequest request) {
+        return service.evaluateGroup(request);
+    }
+
     @PostMapping("/evaluate/batch")
     public BatchEvaluationResponse evaluateBatch(@Valid @RequestBody BatchEvaluationRequest request) {
         return service.evaluateBatch(request);
