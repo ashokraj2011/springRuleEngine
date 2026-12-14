@@ -2367,7 +2367,7 @@
     "policySha256": "sha256:4ccd507d6f434800667602ea35157c2ac87ddb62fff2863709c26c1a523276a8"
   },
   "status": "in_progress",
-  "currentPhase": "implementation",
+  "currentPhase": "release",
   "phaseOrder": [
     "specification",
     "planning",
@@ -3178,7 +3178,7 @@
       "label": "Build & review",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -3267,7 +3267,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-14T21:01:27.524Z",
       "submittedAt": "2026-12-14T21:14:28.993Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-14T21:14:33.697Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -3385,12 +3385,14 @@
         {
           "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 18839,
           "sha256": "9cc02a7ff7dd4e73fdc95ce2caea0e73559c71036223a01be18aaa9369609f73",
           "registeredAt": "2026-12-14T21:13:17.436Z",
-          "updatedAt": "2026-12-14T21:14:28.994Z"
+          "updatedAt": "2026-12-14T21:14:28.994Z",
+          "approvedAt": "2026-12-14T21:14:33.697Z",
+          "approvedBy": null
         },
         {
           "path": "src/main/java/com/ruleengine/api/RuleController.java",
@@ -7825,6 +7827,196 @@
           "verified": true,
           "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
         }
+      },
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "ashok-101",
+          "phase": "implementation",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "c81f85d6474fad031d38c9807e0ea2b2bd22d7bb37b4f606c50cc75624e9bd42",
+          "candidate": "351e1804ab81d7854953097496882c67a1c4094b0d636bc18834591ac9c74a1c",
+          "evidence": [
+            "bdd5c4feb5fb3ea7cc6a65f33a280a2f176786fd97460895eb9496204e5cfdac",
+            "7d59330bcaed3b38e29f898e4bb31dd4e611e303e334ba7126bd2e3679c1ee23",
+            "331f71907a88186b03d1e1b6929c97c17bb40e7059e4a72e92b572f6c2d1403c",
+            "a305c752564dbcf95d969fea289ade41ba8cdafc7737555cff65880ccc983462",
+            "ff01cb2969749c572167f2744db819ed183ee2ee7996b6ca8937546ac9e0fb61",
+            "faeba74fb5f2254d5a54f306bbfbd4ce0084ffefdb57c3927d8d661051a90f48",
+            "a6184915d10a86bc4e526d15a489b55623efeabe171dcdc322f30e0d1e996fd0",
+            "dd5e60923238afc3ce63a6e2a6fc30413b71541d021377a6dbebe91d1a9b8dc9",
+            "e313883192b289aa7168acd261ac0fe1d955af78f2a353c9b88eab6bf204b32f",
+            "43c206c39a1bddcd7e29fafca308485e746f81c0501f06338256486c9ae95ce0",
+            "82d7ccc60f1bf8cb9266264de4e6ebc8e6c70cb30785085fc51a979756ae91cf",
+            "5cb5941caef7f99eea153b49cea464d7de7573e173edbac02dc0ff74267d88bd",
+            "9d3a9670ff9423c6ef5f2700cc6203c5ff80ffb87422628a666cbb04c28950b2",
+            "b3e05080620472f722ca0266cb1df53fa9cf8fe0f0203fa6894e6b1193883bb4",
+            "88eee73192457934ef9be87d8ab375006f58c1bd75d0c009df6dff95b68b3dd0",
+            "f961543da214632738945a1adffab127eeaa3a1de8e2073344274db7d542f3f0",
+            "8b9e6af81849a0267b03eb540afdd434c739f4d229584264354fb40cc7f50d36",
+            "79e808ce73b6acb479472a5b58f90529f89e6363740612b077cbee3ac0183692",
+            "87b8276851dc97130f2f2de98ae5895a86b8721a81ebe2eaf3c1816703ceea31",
+            "8e3b3ab5fa0e5b9b3d8a2c1443edac102ecd5fad23caa9aba41ebbbe98dd6f3f",
+            "07a4ec304a120ca1daf07132ea4aefdf8f4882f0f524a99c756d0884d246b3b5",
+            "c084c91bb69d24815d6751856fdfbfbf482a2032a649257a52579cbaa42062a7",
+            "5493445d090ac314f870f1e9d3df2f9387e2e58358192a2f5ad6aad2a42b082f",
+            "4d7ee86a121d92bdd9bd8c11c3087e629a13ba8104b5813f879669363543e0c9"
+          ],
+          "review": {
+            "required": true,
+            "observed": "absent",
+            "disposition": "skipped",
+            "complete": false,
+            "reusable": false,
+            "packetsRequired": 1,
+            "packetsCompleted": 0,
+            "missingPacketIds": [
+              "36221d5f613be8621ae4b07c97e6a3e65bad9c0e3dc25d32691b96aad776bfa5"
+            ],
+            "reason": "REVIEW_INCOMPLETE",
+            "snapshot": {
+              "version": 1,
+              "identity": "incomplete",
+              "reviewerVerified": false,
+              "credit": false,
+              "verdict": null,
+              "providerId": "copilot-cli",
+              "route": "kernel",
+              "isolation": null,
+              "packetTimings": [],
+              "model": null,
+              "fallbackFrom": null,
+              "failureCode": "REVIEW_SCHEMA_INVALID",
+              "nextAction": "inspect",
+              "attempt": 1,
+              "packetIndex": 1,
+              "elapsedMs": 74248,
+              "budgetMs": 90000,
+              "status": "incomplete",
+              "mode": "enforce",
+              "provider": null,
+              "attested": false,
+              "badgeStatus": "attention",
+              "stageState": "skipped",
+              "rounds": 0,
+              "autoFixedCount": 0,
+              "blockingCount": 0,
+              "advisoryCount": 0,
+              "flagAndContinue": false,
+              "label": "Code Review",
+              "summary": "Independent review incomplete. The reviewer response could not be verified after one correction.",
+              "candidateSha256": "sha256:517203fbb3d1aa9ae8ea673d837a2f15ef68560633684f653cd1cb75b39428c5",
+              "coverage": {
+                "files": null,
+                "unitsCompleted": 0,
+                "unitsTotal": 1,
+                "expected": [
+                  "36221d5f613be8621ae4b07c97e6a3e65bad9c0e3dc25d32691b96aad776bfa5"
+                ],
+                "covered": [],
+                "missing": [
+                  "36221d5f613be8621ae4b07c97e6a3e65bad9c0e3dc25d32691b96aad776bfa5"
+                ],
+                "synthesis": "not-required"
+              },
+              "automaticApproval": null,
+              "storyId": "ashok-101",
+              "stepId": "implementation",
+              "generation": 1,
+              "source": "published",
+              "requestedProvider": "auto",
+              "required": false,
+              "disposition": "skipped",
+              "withheld": [],
+              "repositories": []
+            },
+            "candidateSha256": "sha256:517203fbb3d1aa9ae8ea673d837a2f15ef68560633684f653cd1cb75b39428c5",
+            "blocked": false,
+            "binding": "03fb9d9ae61c1b93d084c2baa7044b99ac2b68ea06eeee0c73acf4b31e0f2714",
+            "reviewer": null,
+            "reviewStatus": "incomplete",
+            "findings": []
+          },
+          "withheld": [],
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [
+            {
+              "id": "mutation",
+              "code": "CODE_MUTATION_SURVIVED",
+              "label": "Bug stress test",
+              "clauses": [],
+              "rule": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:126 (Flip boundary comparison '>=' to '>') and 1 more",
+              "passes": 1,
+              "words": "Bug stress test found a planted bug that survived after 1 repair; approved hands-free with this flagged: src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:126 (Flip boundary comparison '>=' to '>') and 1 more"
+            },
+            {
+              "id": "3d6e0a572f77d05e589b90b7b629c26a91be794676affd67e43499ae1b631f0c",
+              "rule": "SEC-EVAL-001",
+              "code": "CODE_SECURITY_INJECTION",
+              "words": "Review this change against the approved behavior. Use a data parser for supplied values."
+            },
+            {
+              "id": "code-review",
+              "code": "REVIEW_SKIPPED",
+              "words": "Independent review skipped with 0 of 1 packets received. No review credit."
+            }
+          ],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "ashok-101",
+              "phase": "implementation"
+            },
+            "prerequisites": []
+          },
+          "id": "eac2d9e5d94ce5396189f94b227831c8354e36b8c8b2aa96c997578df6a6317a"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "no reviewer reviews this step (hands-free)",
+          "its other checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "notRun": [
+          "Property checks ran in part: no property test or reason for evaluateGroups (src/main/java/com/ruleengine/api/RuleController.java:32), evaluateGrouped (src/main/java/com/ruleengine/service/RuleService.java:51)",
+          "Independent check not run: the approved rule for ASHOK-101:REQ-003 is not one expression SFlow can read: `match(row) = (row.balance > 100 AND row.status = 'active')`. This is the approved rule's shape, not the code; the code step's own tests check it",
+          "Edge cases and assertions ran in part: 15 changed edge cases have no matching test (nullability-guard in evaluate at src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java:34; error-path in evaluate at src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java:35; error-path in parseComparison at src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:78; and 12 more)",
+          "Independent code review not run: Independent review skipped with 0 of 1 packets received. No review credit"
+        ],
+        "failed": [
+          "Bug stress test failed; approved: 2 planted bugs survived on changed lines"
+        ],
+        "flaggedFailures": [
+          "Bug stress test found a planted bug that survived after 1 repair; approved hands-free with this flagged: src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:126 (Flip boundary comparison '>=' to '>') and 1 more",
+          "Review this change against the approved behavior. Use a data parser for supplied values",
+          "Independent review skipped with 0 of 1 packets received. No review credit"
+        ],
+        "review": {
+          "status": "not-required",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:6b29767af93674127d9f2c593063d38cb1ff3ce38df099b59f783219eb842cf8",
+        "decisionListSha256": "sha256:b1ccd87fe984ff9a0221e1cad62d598c51af0cecccc5dfb9829a2c967c8a23f1",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-14T21:14:33.697Z",
+        "reviewPacketSha256": "654e749c786a4d2a38fa6a0d61851ffbf14338541deb0142bcc602f14f96832e",
+        "evidenceCommit": "c8462f4eaa086b3acefa1b17bc046c0dc7e1b3f6"
       }
     },
     "release": {
@@ -7832,7 +8024,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -7927,7 +8119,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-14T21:14:33.697Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -8182,6 +8374,34 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "9 artifacts"
+    },
+    {
+      "at": "2026-12-14T21:14:33.697Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "work_interval_closed",
+      "phase": "implementation",
+      "detail": "interval INT-implementation-G1-001 closed after phase approval"
+    },
+    {
+      "at": "2026-12-14T21:14:33.697Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "implementation",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "654e749c786a4d2a38fa6a0d61851ffbf14338541deb0142bcc602f14f96832e",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): Bug stress test found a planted bug that survived after 1 repair; approved hands-free with this flagged: src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:126 (Flip boundary comparison '>=' to '>') and 1 more; Review this change against the approved behavior. Use a data parser for supplied values; Independent review skipped with 0 of 1 packets received. No review credit; no reviewer reviews this step (hands-free); its other checks passed; nothing was open for it; Bug stress test failed; approved: 2 planted bugs survived on changed lines; Property checks ran in part: no property test or reason for evaluateGroups (src/main/java/com/ruleengine/api/RuleController.java:32), evaluateGrouped (src/main/java/com/ruleengine/service/RuleService.java:51); Independent check not run: the approved rule for ASHOK-101:REQ-003 is not one expression SFlow can read: `match(row) = (row.balance > 100 AND row.status = 'active')`. This is the approved rule's shape, not the code; the code step's own tests check it; Edge cases and assertions ran in part: 15 changed edge cases have no matching test (nullability-guard in evaluate at src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java:34; error-path in evaluate at src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java:35; error-path in parseComparison at src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:78; and 12 more); Independent code review not run: Independent review skipped with 0 of 1 packets received. No review credit; advanced to release"
     }
   ],
   "measurement": {
@@ -10026,6 +10246,144 @@
         },
         "createdAt": "2026-12-14T21:14:27.496Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "7c7b0231-7fbe-48fb-85cc-1b74ca4cee81",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "ashok-101",
+          "branch": "ashok-101"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "654e749c786a4d2a38fa6a0d61851ffbf14338541deb0142bcc602f14f96832e",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-14T21:14:32.678Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "7c7b0231-7fbe-48fb-85cc-1b74ca4cee81",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "ashok-101"
+          ],
+          "branch": "ashok-101",
+          "canonicalBranch": "ashok-101",
+          "createdAt": "2026-12-14T20:45:02.625Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups 6 (copy) (copy)",
+          "updatedAt": "2026-12-14T21:14:33.697Z",
+          "workId": "ashok-101",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "7c7b0231-7fbe-48fb-85cc-1b74ca4cee81",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "654e749c786a4d2a38fa6a0d61851ffbf14338541deb0142bcc602f14f96832e",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "7c7b0231-7fbe-48fb-85cc-1b74ca4cee81",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "ashok-101",
+              "branch": "ashok-101"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "654e749c786a4d2a38fa6a0d61851ffbf14338541deb0142bcc602f14f96832e",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-14T21:14:32.678Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/ashok-101",
+            "parent": "c8462f4eaa086b3acefa1b17bc046c0dc7e1b3f6"
+          }
+        },
+        "createdAt": "2026-12-14T21:14:32.678Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -10039,13 +10397,14 @@
       "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
       "escalationTarget": null,
       "path": "context/work-intervals/implementation-gen1-baseline.json",
-      "status": "reconciled",
+      "status": "closed",
       "finalReconciliation": {
         "reconciliationSha256": "84e6a68559f62f1beee99e98e40deb2f6181818beea25a31eb72b563d3f82bf2",
         "path": "context/work-intervals/reconciliations/84e6a68559f62f1beee99e98e40deb2f6181818beea25a31eb72b563d3f82bf2.json",
         "targetHead": "d58a2e8bdcfd13a35dc4d2160ae5463babd6cdd0",
         "recordedAt": "2026-12-14T21:14:28.993Z"
-      }
+      },
+      "closedAt": "2026-12-14T21:14:33.697Z"
     },
     "history": [
       {
