@@ -1,0 +1,44 @@
+{
+  "createdAt": "2026-12-14T21:14:34.316Z",
+  "createdBy": "88361104+ashokraj2011@users.noreply.github.com",
+  "id": "K-001fd56e5fca",
+  "lesson": {
+    "at": "d58a2e8bdcfd13a35dc4d2160ae5463babd6cdd0",
+    "kind": "mutation-survivor",
+    "origin": {
+      "phase": "implementation",
+      "workId": "ashok-101"
+    },
+    "pinned": false,
+    "repeats": 0,
+    "signature": "mutation-survivor:src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:boundary-comparison:parseString",
+    "topicKey": "src/main/java/com/ruleengine/engine/sqllikepredicateparser.java:parsestring:boundary",
+    "topicKind": "boundary",
+    "trust": "noticed"
+  },
+  "provenance": [
+    {
+      "artifact": "mutation survivor M-007",
+      "kind": "story-record",
+      "phase": "implementation",
+      "sha256": "56ac3262011e45da8fe21fbcf1fc1a82265f61f80c66902f403955dc853ef33c",
+      "workId": "ashok-101"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": {
+    "paths": [
+      "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java"
+    ],
+    "steps": [
+      "code",
+      "plan"
+    ]
+  },
+  "status": "active",
+  "supersedes": null,
+  "text": "When changing src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java (parseString), add a test for Add a boundary test for src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java:138 right on the exact, because stress test left a surviving boundary-comparison in ashok-101. Check: mutation stress test kills boundary-comparison in.",
+  "type": "gotcha",
+  "validFrom": "2026-12-14T21:14:34.312Z",
+  "validUntil": null
+}
