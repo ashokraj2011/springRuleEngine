@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-14-1",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "667f85400d4ef29bfc0c5d2eea5c41a91e6c5968a042dfafd8b0f838127b1deb",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "8079e7fdb7ec6a80187c6f6c5a76c6703a40b360593a70b4a84dc82d5488b32e",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "For a customer with multiple account rows, how should a rule involving balance and status evaluate?",
+      "answer": "Any row must match: the group passes if at least one account row satisfies the rule.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What rule grammar and input shape should the specification assume?",
+      "answer": "Use the existing rule grammar and row-wise tuple input.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What should the functional outcome expose?",
+      "answer": "A Boolean group result only.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-14T01:20:03.174Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

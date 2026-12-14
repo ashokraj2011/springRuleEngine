@@ -1,0 +1,144 @@
+{
+  "clauses": [
+    {
+      "anchor": "[DEC-14-1:REQ-001]",
+      "body": "Evaluate an ordered collection of account attribute tuples with the existing rule grammar, applying the rule to each row independently. *(S1)*",
+      "bodySha256": "f15eadba076751ed04ef4ffbd57ae5b53322abac0a544dd7b11a8f315fa3634d",
+      "dependsOn": [],
+      "id": "DEC-14-1:REQ-001",
+      "namespace": "DEC-14-1",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "account attribute tuple row",
+        "proofKind": "property",
+        "rule": "the existing rule grammar determines whether that row matches"
+      },
+      "source": {
+        "line": 75,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-14-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-14-1:REQ-002]",
+      "body": "Return one Boolean group result: true if at least one row matches and false if no row matches or the group is empty. *(S1)* [scope:SRI-e89f8ccc66ab]",
+      "bodySha256": "6faa72514bd9c18c9bbe8d6011c8c5d8112aa25565851e6c42620cba85752895",
+      "dependsOn": [],
+      "id": "DEC-14-1:REQ-002",
+      "namespace": "DEC-14-1",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "account row group G containing rowMatch values",
+        "proofKind": "property",
+        "rule": "groupResult(G) == any(rowMatch)"
+      },
+      "source": {
+        "line": 78,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-14-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-14-1:REQ-003]",
+      "body": "Provide Maven test and functional test coverage for row-wise evaluation using the existing rule grammar. *(S2)* [scope:SRI-e2761826092c]",
+      "bodySha256": "3341c7ce137eae794eb1abe2e3a6e9d194a6085fa4c945372d16fc9005116d55",
+      "dependsOn": [],
+      "id": "DEC-14-1:REQ-003",
+      "namespace": "DEC-14-1",
+      "number": 3,
+      "source": {
+        "line": 81,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-14-1:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-14-1:BEH-001]",
+      "body": "The example account rule is satisfied by a row only when that row has balance greater than 100 and status active. *(S1)*",
+      "bodySha256": "223443bba59c296c099e83bf2c2765437d90b7860a0a6a8a772478a1c40cb7ed",
+      "dependsOn": [],
+      "id": "DEC-14-1:BEH-001",
+      "namespace": "DEC-14-1",
+      "number": 1,
+      "source": {
+        "line": 82,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "BEH",
+      "verification": {
+        "criterionId": "DEC-14-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-14-1:AC-001]",
+      "body": "The group evaluation has a Boolean true outcome for at least one matching account row and a false outcome when no row matches. *(S1)*",
+      "bodySha256": "cb76c7bd135156edab17af3ce0f470341f1f5eedddfb7f8806fa6be614ebde87",
+      "dependsOn": [],
+      "id": "DEC-14-1:AC-001",
+      "namespace": "DEC-14-1",
+      "number": 1,
+      "source": {
+        "line": 84,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-14-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-14-1:AC-002]",
+      "body": "Maven test and functional test results cover a matching row, a non-matching row, and an empty group. *(S2)*",
+      "bodySha256": "bd141bf70bf87ce213eaeba2367849dd85bc54943607a6c71077657ba7b8fbcd",
+      "dependsOn": [],
+      "id": "DEC-14-1:AC-002",
+      "namespace": "DEC-14-1",
+      "number": 2,
+      "source": {
+        "line": 85,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-14-1:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "2b31a1499acec96c912ea5c9cc970ea10ffc7cc2ec377fddc17b329a6dd17020",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6346,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "c06718f509a15e3c0835081550cce3ef70a120dfbefaa02382d7bea825394599"
+  },
+  "workId": "dec-14-1"
+}
