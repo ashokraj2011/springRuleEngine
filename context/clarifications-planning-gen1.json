@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "ashok-11",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "a2d9304500724c9f7c33a9ab3e150e17185cecc25b81b948e106ea7003f43a6c",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "b2feb3856d3359c964546b276b856b6223ca390749f5167b2d1d25ade4d12e6c",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which existing integration surface should implement the approved row-wise account evaluation? The repository currently exposes `POST /api/evaluate/batch` for multiple rules over one data map, so silently repurposing it could break its existing contract. Recommended default: add a separate row-evaluation operation (preserving the current batch endpoint), using the existing `POST /api/evaluate` rule model as the grammar source and a new request/result shape for multiple rows.",
+      "answer": "Add a separate row-evaluation operation and preserve POST /api/evaluate/batch.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "The specification says matching rows plus a boolean outcome per row. Confirm whether the new operation should return an ordered per-row result list and a matching-row subset, preserving input order. Recommended: yes.",
+      "answer": "Return ordered per-row boolean results and the matching-row subset, preserving input order.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-14T14:25:50.592Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}

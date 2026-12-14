@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-14T14:28:24.698Z",
+  "claims": {
+    "ASHOK-11:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "MockMvc functional tests exercise the supported rule grammar, row-wise results, matching subset, and malformed-input response."
+    },
+    "ASHOK-11:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Every submitted row is evaluated with the existing comparison-and-AND grammar."
+    },
+    "ASHOK-11:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Response preserves input order, gives each valid row a boolean, and contains only true rows in the matching subset."
+    },
+    "ASHOK-11:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/RowEvaluationRequest.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Missing/null fields and non-numeric balance are rejected with the existing API validation failure behavior."
+    },
+    "ASHOK-11:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/RowEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Empty row input returns an empty result."
+    }
+  },
+  "supportingFiles": [
+    "pom.xml"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "pom.xml",
+      "class": "build-configuration",
+      "reason": "existing Maven/Surefire configuration used by the required test run."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "ASHOK-11:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "row-evaluation-functional",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "ashok-11",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "757519660e13fa29137d0096cfd8557ce30516b053906836963772998886f8b4",
+    "bytes": 16538
+  }
+}
