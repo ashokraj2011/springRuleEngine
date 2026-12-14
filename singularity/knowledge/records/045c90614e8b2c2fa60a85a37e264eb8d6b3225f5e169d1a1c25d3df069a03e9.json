@@ -1,0 +1,41 @@
+{
+  "createdAt": "2026-12-14T00:45:45.398Z",
+  "createdBy": "88361104+ashokraj2011@users.noreply.github.com",
+  "id": "K-045c90614e8b",
+  "lesson": {
+    "at": "0608d497071590ebb81bf246aa43cfbc1b546ca3",
+    "kind": "agent",
+    "origin": {
+      "phase": "release",
+      "workId": "evaluation-groups-5"
+    },
+    "pinned": false,
+    "repeats": 0,
+    "signature": "agent:repo:changing+strict:boundary",
+    "topicKey": "repo:changing+strict:boundary",
+    "topicKind": "boundary",
+    "trust": "agent"
+  },
+  "provenance": [
+    {
+      "approvedRevision": 1,
+      "artifact": ".sflow-state/artifacts/release/conformance.md",
+      "sha256": "1a0e642c24364f1641a989192f294bf54437f1c91352ce71add53e66581c6814",
+      "workId": "evaluation-groups-5"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": {
+    "steps": [
+      "code",
+      "plan",
+      "review"
+    ]
+  },
+  "status": "active",
+  "supersedes": null,
+  "text": "When changing a strict numeric predicate, test the exact boundary and both predicate outcomes, because happy-path-only coverage can miss evaluation gaps. Check: the API tests assert balance 100 fails, balance 101 with active status passes, and inactive status fails.",
+  "type": "insight",
+  "validFrom": "2026-12-14T00:45:45.395Z",
+  "validUntil": null
+}
