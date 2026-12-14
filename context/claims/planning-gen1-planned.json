@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-14T01:24:09.098Z",
+  "claims": {
+    "DEC-14-1:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "At least one matching row yields true; no match and an empty group yield false."
+    },
+    "DEC-14-1:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven executes functional cases for matching, non-matching, and empty groups."
+    },
+    "DEC-14-1:BEH-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A row matches only when balance is greater than 100 and status is active."
+    },
+    "DEC-14-1:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Every supplied row is evaluated independently with the existing rule grammar."
+    },
+    "DEC-14-1:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "The group result is the Boolean OR of per-row matches."
+    },
+    "DEC-14-1:REQ-003": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven test results verify the row-wise grammar behavior."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-14-1:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-14-1:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "maven",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-14-1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "73e3d203d2700ee1ed51c7210b2a84b93d18ead1cfbfe82961c332a0977fb314",
+    "bytes": 12458
+  }
+}
