@@ -24,6 +24,15 @@ public class RuleController {
         return service.evaluateAdHoc(request);
     }
 
+    // @clause:ASHOK-101:REQ-001 The predicate namespace selects the relation rows evaluated by this endpoint.
+    // @clause:ASHOK-101:REQ-002 The response preserves one match result per selected row in input order.
+    // @clause:ASHOK-101:AC-001 The account predicate matches only rows with balance above 100 and active status.
+    // @clause:ASHOK-101:AC-002 This route evaluates namespace-specific attributes using the supported predicate grammar.
+    @PostMapping("/evaluate/groups")
+    public GroupedEvaluationResponse evaluateGroups(@Valid @RequestBody GroupedEvaluationRequest request) {
+        return service.evaluateGrouped(request);
+    }
+
     @PostMapping("/evaluate/batch")
     public BatchEvaluationResponse evaluateBatch(@Valid @RequestBody BatchEvaluationRequest request) {
         return service.evaluateBatch(request);

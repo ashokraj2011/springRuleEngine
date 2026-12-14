@@ -1,6 +1,7 @@
 package com.ruleengine.service;
 
 import com.ruleengine.engine.RuleEvaluator;
+import com.ruleengine.engine.GroupedRuleEvaluator;
 import com.ruleengine.engine.RuleNotFoundException;
 import com.ruleengine.engine.RuleValidationException;
 import com.ruleengine.engine.RuleValidator;
@@ -9,6 +10,8 @@ import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.GroupedEvaluationRequest;
+import com.ruleengine.model.GroupedEvaluationResponse;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
@@ -24,20 +27,29 @@ public class RuleService {
 
     private final InMemoryRuleRepository repository;
     private final RuleEvaluator evaluator;
+    private final GroupedRuleEvaluator groupedEvaluator;
     private final RuleValidator validator;
 
     public RuleService(
             InMemoryRuleRepository repository,
             RuleEvaluator evaluator,
+            GroupedRuleEvaluator groupedEvaluator,
             RuleValidator validator
     ) {
         this.repository = repository;
         this.evaluator = evaluator;
+        this.groupedEvaluator = groupedEvaluator;
         this.validator = validator;
     }
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+    }
+
+    // @clause:ASHOK-101:REQ-001
+    // @clause:ASHOK-101:REQ-002
+    public GroupedEvaluationResponse evaluateGrouped(GroupedEvaluationRequest request) {
+        return groupedEvaluator.evaluate(request.rule(), request.data());
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {
