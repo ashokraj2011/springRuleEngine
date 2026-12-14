@@ -1,0 +1,1347 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "ashok-101",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "6892e65a-a244-46fb-9fbb-aaca16cbfb12",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:0d748d9f1e2a6eacbbc0bad5bc1e603eef31fc029cb0108ad0ee203178402586",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/api/RuleController.java",
+      "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+      "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+      "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+      "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+      "src/main/java/com/ruleengine/service/RuleService.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 6,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:c4faf1bc20743aca590fc2ea695fac00930b65ce4446f7d731b98b44211240aa",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:f5442811f8f822ed4c3544ade546b4b75417de5e958907f01052d47a570431f4",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:3ff96feea554b9f0f73c9f1e1247de38d8582a1bf89672266965f226200a0c3e",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:a87707f88660659cc3db5603804ad33f960a6d1d43a1950d112824578af6a8b7",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:dc4d4f5d311537130c36e6e51dda72b16edbf81667c6a746435c6a8186a7140e",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:461259ada6233b551ac1abbffe2e6badc3da5c4b672655231649897121524e21",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "newPath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:afbf0a663f0276628fd8025abd66868bf339d3702ba6370e4d5121a24a6beb7b",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "newPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:d8013fbe78d125cdccc0548d1cee16eb7aac3cf1009312aaee4f97ff75a69246",
+        "status": "modified",
+        "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "ASHOK-101:AC-001",
+      "ASHOK-101:AC-002"
+    ],
+    "bound": [
+      "ASHOK-101:AC-001",
+      "ASHOK-101:AC-002"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "ASHOK-101:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "testSource": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "ASHOK-101:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluatesEachAccountRowAndReportsTheStrictBoundary",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:d2338fa969e8cad8752fd59d9d28ec180fa08a96dd4ec51570eeda3deb404d5e",
+        "declarationSha256": "sha256:73b271446aae787086ced0f7f8e705047854ab219ede935118995ae6b9f6a7da",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 38,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "testSource": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.SqlLikePredicateParserTest",
+          "methodName": "parsesTheSupportedAccountGrammar",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:34a77b62150f738c4ff7c0c20904d452b779bc7b910396d4fd6846472e5aa641",
+        "declarationSha256": "sha256:405df2cd512a15f23c3c74cd44001acc46627e92c0b08d44c04df1e8e71f1e3c",
+        "supportSha256": null,
+        "assertions": {
+          "count": 9,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 20,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "testSource": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.SqlLikePredicateParserTest",
+          "methodName": "rejectsUnsupportedAndCrossNamespaceExpressions",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:7f89678a3a1711b93805d1690bb844b08e40743a8220690e3d3337123ea5f743",
+        "declarationSha256": "sha256:b82cf8f3cd1eb2b3f05052a782bdb6d6dc46ffa337baac1222308c44ea7a6c80",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 64,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluatesNamespaceSpecificAttributes",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:4ebe67dd6d1a114d449ccf166113622659d4bd7e5366e1ed9e604b59fbf01a5f",
+        "declarationSha256": "sha256:6111446c15d8f7f09f10b00b11eec6f43f7e245c18eaa5dfcdd098fb9e377ce3",
+        "supportSha256": null,
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 58,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "ASHOK-101:AC-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+          "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+          "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+          "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "ASHOK-101:AC-001",
+        "sourcePath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "line": 29,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:AC-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "line": 16,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "sourcePath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "line": 30,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "line": 17,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "line": 27,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "line": 14,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+        "line": 9,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "line": 49,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "line": 28,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+        "line": 15,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "line": 5,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "line": 50,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+        "line": 11,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "ASHOK-101:AC-001",
+        "explanation": {
+          "text": "The account predicate matches only rows with balance above 100 and active status.",
+          "path": "src/main/java/com/ruleengine/api/RuleController.java",
+          "line": 29
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 27,
+                "afterLines": 9
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroups",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 55
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "class",
+                "line": 19
+              },
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "constructor",
+                "line": 24
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 29
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 256
+              }
+            ],
+            "symbols": [
+              {
+                "name": "SqlLikePredicateParser",
+                "kind": "class",
+                "line": 13
+              },
+              {
+                "name": "parse",
+                "kind": "method",
+                "line": 15
+              },
+              {
+                "name": "ParsedPredicate",
+                "kind": "class",
+                "line": 55
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 15
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationRequest",
+                "kind": "class",
+                "line": 10
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 11
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationResponse",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 3,
+                "beforeLines": 0,
+                "afterStart": 4,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 11,
+                "beforeLines": 0,
+                "afterStart": 13,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 30,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 36,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 35,
+                "beforeLines": 0,
+                "afterStart": 41,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 42,
+                "beforeLines": 0,
+                "afterStart": 49,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 26
+              },
+              {
+                "name": "RuleService",
+                "kind": "constructor",
+                "line": 33
+              },
+              {
+                "name": "evaluateGrouped",
+                "kind": "method",
+                "line": 51
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:AC-002",
+        "explanation": {
+          "text": "This route evaluates namespace-specific attributes using the supported predicate grammar.",
+          "path": "src/main/java/com/ruleengine/api/RuleController.java",
+          "line": 30
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 27,
+                "afterLines": 9
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroups",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 55
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "class",
+                "line": 19
+              },
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "constructor",
+                "line": 24
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 29
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 256
+              }
+            ],
+            "symbols": [
+              {
+                "name": "SqlLikePredicateParser",
+                "kind": "class",
+                "line": 13
+              },
+              {
+                "name": "parse",
+                "kind": "method",
+                "line": 15
+              },
+              {
+                "name": "ParsedPredicate",
+                "kind": "class",
+                "line": 55
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 15
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationRequest",
+                "kind": "class",
+                "line": 10
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 11
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationResponse",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 3,
+                "beforeLines": 0,
+                "afterStart": 4,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 11,
+                "beforeLines": 0,
+                "afterStart": 13,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 30,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 36,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 35,
+                "beforeLines": 0,
+                "afterStart": 41,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 42,
+                "beforeLines": 0,
+                "afterStart": 49,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 26
+              },
+              {
+                "name": "RuleService",
+                "kind": "constructor",
+                "line": 33
+              },
+              {
+                "name": "evaluateGrouped",
+                "kind": "method",
+                "line": 51
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-001",
+        "explanation": {
+          "text": "The predicate namespace selects the relation rows evaluated by this endpoint.",
+          "path": "src/main/java/com/ruleengine/api/RuleController.java",
+          "line": 27
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 27,
+                "afterLines": 9
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroups",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 55
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "class",
+                "line": 19
+              },
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "constructor",
+                "line": 24
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 29
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 15
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationRequest",
+                "kind": "class",
+                "line": 10
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 11
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationResponse",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 3,
+                "beforeLines": 0,
+                "afterStart": 4,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 11,
+                "beforeLines": 0,
+                "afterStart": 13,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 30,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 36,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 35,
+                "beforeLines": 0,
+                "afterStart": 41,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 42,
+                "beforeLines": 0,
+                "afterStart": 49,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 26
+              },
+              {
+                "name": "RuleService",
+                "kind": "constructor",
+                "line": 33
+              },
+              {
+                "name": "evaluateGrouped",
+                "kind": "method",
+                "line": 51
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-002",
+        "explanation": {
+          "text": "The response preserves one match result per selected row in input order.",
+          "path": "src/main/java/com/ruleengine/api/RuleController.java",
+          "line": 28
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 27,
+                "afterLines": 9
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroups",
+                "kind": "method",
+                "line": 32
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 55
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "class",
+                "line": 19
+              },
+              {
+                "name": "GroupedRuleEvaluator",
+                "kind": "constructor",
+                "line": 24
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 29
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 11
+              }
+            ],
+            "symbols": [
+              {
+                "name": "GroupedEvaluationResponse",
+                "kind": "class",
+                "line": 6
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 3,
+                "beforeLines": 0,
+                "afterStart": 4,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 11,
+                "beforeLines": 0,
+                "afterStart": 13,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 30,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 36,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 35,
+                "beforeLines": 0,
+                "afterStart": 41,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 42,
+                "beforeLines": 0,
+                "afterStart": 49,
+                "afterLines": 6
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 26
+              },
+              {
+                "name": "RuleService",
+                "kind": "constructor",
+                "line": 33
+              },
+              {
+                "name": "evaluateGrouped",
+                "kind": "method",
+                "line": 51
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-101:REQ-003",
+        "explanation": {
+          "text": "Parses the approved qualified comparison grammar into the existing condition model.",
+          "path": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+          "line": 11
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 256
+              }
+            ],
+            "symbols": [
+              {
+                "name": "SqlLikePredicateParser",
+                "kind": "class",
+                "line": 13
+              },
+              {
+                "name": "parse",
+                "kind": "method",
+                "line": 15
+              },
+              {
+                "name": "ParsedPredicate",
+                "kind": "class",
+                "line": 55
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:215af2ee03c4a6e7cae30c9197c7bdfc29b42f6cbe52bd3481f94e6c2b68fc7f"
+  },
+  "testExecutions": [],
+  "security": {
+    "status": "attention",
+    "message": "Security · 1 finding to review.",
+    "action": "publish",
+    "owner": "code-author",
+    "passed": 4,
+    "required": 4,
+    "findings": 1,
+    "issues": [
+      {
+        "id": "3d6e0a572f77d05e589b90b7b629c26a91be794676affd67e43499ae1b631f0c",
+        "rule": "SEC-EVAL-001",
+        "clause": null,
+        "owner": "code-author",
+        "confidence": "review",
+        "message": "Review this change against the approved behavior.",
+        "fix": "Use a data parser for supplied values.",
+        "file": "src/main/java/com/ruleengine/service/RuleService.java",
+        "line": 52
+      }
+    ],
+    "withheld": [],
+    "digest": "56a5803289c9ea1a2f5e467ce28ea43f56af4ea83c6631832e5b3c18dcd910f3",
+    "check": {
+      "id": "security",
+      "label": "Security",
+      "stage": "draft",
+      "outcome": "attention",
+      "why": "Security · 1 finding to review.",
+      "receipt": "56a5803289c9ea1a2f5e467ce28ea43f56af4ea83c6631832e5b3c18dcd910f3",
+      "coverage": [
+        "SEC-SECRET-001 · passed",
+        "SEC-SQLI-001 · unavailable · review-only",
+        "SEC-CMD-001 · unavailable · review-only",
+        "SEC-EVAL-001 · failed · review-only",
+        "SEC-XSS-001 · unavailable · review-only",
+        "SEC-DESER-001 · unavailable · review-only",
+        "SEC-TLS-001 · passed",
+        "SEC-AUTH-001 · passed",
+        "SEC-CRYPTO-001 · unavailable · review-only",
+        "SEC-COOKIE-001 · unavailable · review-only",
+        "SEC-PATH-001 · unavailable · review-only",
+        "SEC-BIND-001 · unavailable · review-only",
+        "SEC-SUPPRESS-001 · passed",
+        "SEC-PACKAGE-001 · not-applicable",
+        "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+        "SEC-TOOL-BANDIT · not-applicable · outside-scope",
+        "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+        "SEC-TOOL-OSV · not-applicable · outside-scope"
+      ]
+    },
+    "checks": [
+      {
+        "rule": "SEC-SECRET-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SQLI-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CMD-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-EVAL-001",
+        "status": "failed",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-XSS-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-DESER-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-TLS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-AUTH-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CRYPTO-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-COOKIE-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PATH-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-BIND-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SUPPRESS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PACKAGE-001",
+        "status": "not-applicable",
+        "required": false,
+        "reason": null,
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-SEMGREP",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 8,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-BANDIT",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-GOSEC",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-OSV",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      }
+    ]
+  },
+  "tree": {
+    "workingStateDigest": "sha256:58ed5c634ff2ec6facd156d8ff84f190a6461b6e51b25ae31d25fb259b8f7198",
+    "codeTreeSha256": "sha256:98a3ff986e9f833f76249fbf2efbcc73e1c7da0ab937d4b2ebf61a4e45c15da8",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-14T21:14:21.528Z"
+}
