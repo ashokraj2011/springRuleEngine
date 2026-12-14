@@ -105,3 +105,16 @@ This specification does not claim full SQL compatibility, aggregation, projectio
 - Pinned Story source: `.sflow-state/source.json` (description and Maven/functional-test acceptance criterion).
 - Recorded human clarifications: specification generation 1.
 - No supporting documents were supplied.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The repository inspection found a material interface mismatch to resolve before I can write an implementable plan. The current `/api/evaluate` accepts one JSON `RuleDefinition` and one data object; `/api/evaluate/batch` accepts multiple rules against one data object. Neither accepts a namespace’s relation rows, and the engine currently evaluates a `ConditionNode` tree rather than parsing a SQL-like expression. Please choose or describe the interface you want; the suggestions below preserve the existing endpoint contracts by default. _(version 1)_
+  - **Answer:** new_endpoint
+- **Q-002:** The approved specification asks for a SQL-like rule grammar; the current engine accepts a JSON condition tree. Which should callers provide? _(version 1)_
+  - **Answer:** sql_text
+- **Q-003:** Suggested shape: input rows grouped under their namespace (for example `account: [...]`) and output gives one match/no-match result corresponding to each input row. Confirm or describe your preferred JSON input and output shape. _(version 1)_
+  - **Answer:** Use the suggested namespace-to-rows input and per-row match/no-match output
+<!-- singularity-flow:planning-clarifications:end -->
