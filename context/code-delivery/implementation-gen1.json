@@ -133,17 +133,35 @@
       {
         "clauseId": "ASHOK-101:AC-001",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "ASHOK-101:AC-002",
         "testSource": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "ASHOK-101:AC-002",
         "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -1120,7 +1138,15 @@
     ],
     "bindingsSha256": "sha256:215af2ee03c4a6e7cae30c9197c7bdfc29b42f6cbe52bd3481f94e6c2b68fc7f"
   },
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-eeb8178e97a0778325b6",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-eeb8178e97a0778325b6.json",
+      "receiptSha256": "6b430ba9fca7df599d7b17cf8b87e8fb90c47f0ddca9be1802681efa144810b9",
+      "status": "passed"
+    }
+  ],
   "security": {
     "status": "attention",
     "message": "Security · 1 finding to review.",
@@ -1322,8 +1348,8 @@
   "tree": {
     "workingStateDigest": "sha256:58ed5c634ff2ec6facd156d8ff84f190a6461b6e51b25ae31d25fb259b8f7198",
     "codeTreeSha256": "sha256:98a3ff986e9f833f76249fbf2efbcc73e1c7da0ab937d4b2ebf61a4e45c15da8",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "f0a1e92c716ad3d62ed824039832d67a44cab222",
+    "generationTree": "93d2091964bd5447fba8397e74d2ba487f2cc63e"
   },
   "model": {
     "task": "code",
@@ -1342,6 +1368,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-14T21:14:21.528Z"
+  "status": "ready",
+  "capturedAt": "2026-12-14T21:14:21.528Z",
+  "validatedAt": "2026-12-14T21:14:28.908Z"
 }

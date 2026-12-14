@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "ashok-101",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "2545b0dac8297d8d17515ea919b589620399b857c4c9be0e3dcc6063f6dd4313",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "2545b0dac8297d8d17515ea919b589620399b857c4c9be0e3dcc6063f6dd4313",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "ashok-101",
+    "head": "d58a2e8bdcfd13a35dc4d2160ae5463babd6cdd0",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/api/RuleController.java",
+      "status": "present",
+      "sha256": "6b92cdabe2091577325cf5c8dd95354b3ce9cf2127e7c46eef929d541879936b",
+      "bytes": 3126,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-001",
+        "ASHOK-101:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java",
+      "status": "present",
+      "sha256": "4859fdc6970406ebbda8d446a7da86833c36cc9c25e9586f535a6b99273ba006",
+      "bytes": 1943,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-001",
+        "ASHOK-101:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java",
+      "status": "present",
+      "sha256": "bbdffe059359f97c6487ee189df778276d361048fc82ecf6345b86b84599a499",
+      "bytes": 8757,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+      "status": "present",
+      "sha256": "3f3ccfe1733adc2c2ff362cd7a5ea42e751f5c470a3d594335e6ec87a5c2163f",
+      "bytes": 435,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+      "status": "present",
+      "sha256": "9056d86c4e922ec6b337b4cfdac27d38a5225b8978dd9a91ea3fadf550100570",
+      "bytes": 255,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-001",
+        "ASHOK-101:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "2e1be2f7b1eac75e418cf412257bcc520f5851b2c96c1eb92a4e915e572480fa",
+      "bytes": 4533,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-001",
+        "ASHOK-101:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "eeac6009135dec04c9bf3ec4ed8518fdde3149d53fdffa092a316736ad068e65",
+      "bytes": 7836,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-001",
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-001",
+        "ASHOK-101:REQ-002",
+        "ASHOK-101:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java",
+      "status": "present",
+      "sha256": "21847c7b34bb26ae926a4181025d875800452e67e7c8337c2ae11176a3382671",
+      "bytes": 3594,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-101:AC-002",
+        "ASHOK-101:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 8,
+    "planned": 8,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "84e6a68559f62f1beee99e98e40deb2f6181818beea25a31eb72b563d3f82bf2",
+  "reconciledAt": "2026-12-14T21:14:28.992Z",
+  "final": true,
+  "recordedAt": "2026-12-14T21:14:28.993Z",
+  "path": "context/work-intervals/reconciliations/84e6a68559f62f1beee99e98e40deb2f6181818beea25a31eb72b563d3f82bf2.json"
+}

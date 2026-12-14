@@ -4,7 +4,7 @@
   "workId": "ashok-101",
   "phase": "implementation",
   "baseline": "b5510979b346186da936990613781eb71f1ac0dc",
-  "explanationSetSha256": "sha256:8558251c97e70517e8803ce0cde8a3facd185f844155a8a3d77b7fbb2649b0ed",
+  "explanationSetSha256": "sha256:bed305f19113ad18ad67e71490e63aa97da5b0de92639d15f2d032ae54bb6647",
   "explanation": {
     "schemaVersion": 1,
     "kind": "comprehension-code-explanation",
@@ -16,7 +16,7 @@
     "reason": null,
     "candidate": {
       "binding": "repository-change-set-compatibility",
-      "sha256": "sha256:269c9a3047457c1b7ef9b987bd4072d6b9af24fff270ca288084fa6425fd7ed6",
+      "sha256": "sha256:83a82e4056023805f6bced263786fb8d5d4d59fe6af99d7bebbd53f9ba7f4605",
       "truth": "working-tree",
       "context": {
         "workId": "ashok-101",
@@ -37,20 +37,20 @@
       "reason": null
     },
     "sources": {
-      "manifestSha256": "sha256:e2d609e071cb28554a96d3f784911fd1438b20012c9c08819fec227a1310904b",
-      "diffPreviewSha256": "sha256:416a78fe625a132d4d53dbdc55f5b8221766c99917de95f30bf91f49f1ac0efe",
+      "manifestSha256": "sha256:c2d4ff7aa9ae86acb7a7c6e86528692d285d79e3cc60b38f27f4e1f6254e86b5",
+      "diffPreviewSha256": "sha256:19e157f4677035ae82ce92a22af6b021cc8dd565370af952bbab83ba4c62fa09",
       "cachedStructureSha256": "sha256:c327708f1f32f81a8f8d9c121b22614dd8dee9005dda3a2085bfbaf8795c9953",
-      "evidenceProjectionSha256": "sha256:4edefa83e66543ca5543e050eb08258415230e665da10144665df60368eadc38",
-      "graphSha256": "sha256:a77d961cff137da4ab57dd09caf3edcbe802e803710644a6b8aea4ebed0bf5be"
+      "evidenceProjectionSha256": "sha256:1165291293e7280cea44bbfeccf29a681399afa4e50f96b80a1a665505942370",
+      "graphSha256": "sha256:1f93b3d73cd557de5cc0f20ddc0c9a6bb2ecd0024aa924b926b0ca7c83ef4fa5"
     },
     "whyEachChange": [
       {
         "unitId": "H-001",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-1760D0BFB2C1A382E3AB",
-        "regionSha256": "sha256:1760d0bfb2c1a382e3ab680feece51c9ce7d89facbb4738049a7c95f45f8d8f4",
-        "sourceChangeId": "sha256:461259ada6233b551ac1abbffe2e6badc3da5c4b672655231649897121524e21",
+        "regionId": "REG-02B3F0E76068CF3EF40B",
+        "regionSha256": "sha256:02b3f0e76068cf3ef40b26614087fda1c26dad36778a8ac059323493a62977e2",
+        "sourceChangeId": "sha256:04114f8996b91a624b0a85df3636fb683f7fc7a357bc4094ac1e1bb8827b9fbd",
         "operation": "modified",
         "location": {
           "pathBefore": "src/main/java/com/ruleengine/api/RuleController.java",
@@ -82,142 +82,182 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:baeac9dc990dee6fa5ee1b93b1449e75758451beea17f1ec4a90be73f4cf5153"
-      },
-      {
-        "unitId": "O-001",
-        "unitKind": "untracked-region-opaque",
-        "explanationStatus": "opaque",
-        "regionId": "REG-44BB1A73A0B9D81FEF34",
-        "regionSha256": "sha256:44bb1a73a0b9d81fef3462fd49c07780d94cd925bebca49bb93f8cb43f550976",
-        "sourceChangeId": "sha256:c4faf1bc20743aca590fc2ea695fac00930b65ce4446f7d731b98b44211240aa",
-        "operation": "added",
-        "location": {
-          "pathBefore": null,
-          "pathAfter": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java"
-        },
-        "hunk": null,
-        "opacity": {
-          "status": "opaque",
-          "reason": "untracked-content-not-projected"
-        },
-        "declarations": [],
-        "structure": {
-          "status": "unavailable",
-          "reason": "opaque-change-unit"
-        },
-        "cause": {
-          "status": "unavailable",
-          "reason": "hunk-cause-authority-unavailable",
-          "clauseIds": [],
-          "references": []
-        },
-        "explanationUnitSha256": "sha256:e9761e0cc1fc9121aad2065116c8d04d12842b1e325ec459c4cd5f1e0ea2a0c4"
-      },
-      {
-        "unitId": "O-002",
-        "unitKind": "untracked-region-opaque",
-        "explanationStatus": "opaque",
-        "regionId": "REG-8F24D5908D8385F9777A",
-        "regionSha256": "sha256:8f24d5908d8385f9777a76a650a0671392e2be0e185b369cb46ff9762de9fbf5",
-        "sourceChangeId": "sha256:f5442811f8f822ed4c3544ade546b4b75417de5e958907f01052d47a570431f4",
-        "operation": "added",
-        "location": {
-          "pathBefore": null,
-          "pathAfter": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java"
-        },
-        "hunk": null,
-        "opacity": {
-          "status": "opaque",
-          "reason": "untracked-content-not-projected"
-        },
-        "declarations": [],
-        "structure": {
-          "status": "unavailable",
-          "reason": "opaque-change-unit"
-        },
-        "cause": {
-          "status": "unavailable",
-          "reason": "hunk-cause-authority-unavailable",
-          "clauseIds": [],
-          "references": []
-        },
-        "explanationUnitSha256": "sha256:318adf17518bab44590753976d2036c2969083eb62e57b4a189731cf0c31945a"
-      },
-      {
-        "unitId": "O-003",
-        "unitKind": "untracked-region-opaque",
-        "explanationStatus": "opaque",
-        "regionId": "REG-37BFCC34FF1A91B7E59E",
-        "regionSha256": "sha256:37bfcc34ff1a91b7e59e05859b08271c348f7b2229ecb0cb17af48098f57d194",
-        "sourceChangeId": "sha256:3ff96feea554b9f0f73c9f1e1247de38d8582a1bf89672266965f226200a0c3e",
-        "operation": "added",
-        "location": {
-          "pathBefore": null,
-          "pathAfter": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java"
-        },
-        "hunk": null,
-        "opacity": {
-          "status": "opaque",
-          "reason": "untracked-content-not-projected"
-        },
-        "declarations": [],
-        "structure": {
-          "status": "unavailable",
-          "reason": "opaque-change-unit"
-        },
-        "cause": {
-          "status": "unavailable",
-          "reason": "hunk-cause-authority-unavailable",
-          "clauseIds": [],
-          "references": []
-        },
-        "explanationUnitSha256": "sha256:452510df3ac795279886b4bf0a8b9a8f6ee2d8ad12004cec22a5446ce24870ec"
-      },
-      {
-        "unitId": "O-004",
-        "unitKind": "untracked-region-opaque",
-        "explanationStatus": "opaque",
-        "regionId": "REG-731296884470957BAA4B",
-        "regionSha256": "sha256:731296884470957baa4b92ebd152b1bab7d5ab33d3eef88a1b81ae86e59bf746",
-        "sourceChangeId": "sha256:a87707f88660659cc3db5603804ad33f960a6d1d43a1950d112824578af6a8b7",
-        "operation": "added",
-        "location": {
-          "pathBefore": null,
-          "pathAfter": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java"
-        },
-        "hunk": null,
-        "opacity": {
-          "status": "opaque",
-          "reason": "untracked-content-not-projected"
-        },
-        "declarations": [],
-        "structure": {
-          "status": "unavailable",
-          "reason": "opaque-change-unit"
-        },
-        "cause": {
-          "status": "unavailable",
-          "reason": "hunk-cause-authority-unavailable",
-          "clauseIds": [],
-          "references": []
-        },
-        "explanationUnitSha256": "sha256:b3e76b984051eccec4ef51e558f485822be7262d8536388f36f7969b0ae723d0"
+        "explanationUnitSha256": "sha256:32a5230adc7a497dbee733402ffb8c7bd62b0067bd26904793891c6c0938d780"
       },
       {
         "unitId": "H-002",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-C221C75DA5F339E51A85",
-        "regionSha256": "sha256:c221c75da5f339e51a85c476c22bf957a353024c91ecb6f9620e82861992fc89",
-        "sourceChangeId": "sha256:afbf0a663f0276628fd8025abd66868bf339d3702ba6370e4d5121a24a6beb7b",
+        "regionId": "REG-45BEF70571EFD09861CF",
+        "regionSha256": "sha256:45bef70571efd09861cf126e465a653d4efc41bb2ec4b77155016d9af6a48950",
+        "sourceChangeId": "sha256:f6b021f95e3295d5ea38269cd4cef8997b028de60d471f6849f1748d93a9670b",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "src/main/java/com/ruleengine/engine/GroupedRuleEvaluator.java"
+        },
+        "hunk": {
+          "hunkId": "H-002",
+          "header": "@@ -0,0 +1,55 @@",
+          "before": {
+            "start": 0,
+            "lines": 0,
+            "end": null
+          },
+          "after": {
+            "start": 1,
+            "lines": 55,
+            "end": 55
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:5a2efe747416168187ef0c2562d4f580aa40ac85ea6d77ffd565c84813475085"
+      },
+      {
+        "unitId": "H-003",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-2B4D6BA0D19A872A042F",
+        "regionSha256": "sha256:2b4d6ba0d19a872a042f4b33e22da4cdb232b134c7d396a48a9d178a0d8e87b0",
+        "sourceChangeId": "sha256:1b2653c79e0ffc36a23b4c8e1a35b40f294f1075bf58e37b7e656e14527bdad3",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "src/main/java/com/ruleengine/engine/SqlLikePredicateParser.java"
+        },
+        "hunk": {
+          "hunkId": "H-003",
+          "header": "@@ -0,0 +1,256 @@",
+          "before": {
+            "start": 0,
+            "lines": 0,
+            "end": null
+          },
+          "after": {
+            "start": 1,
+            "lines": 256,
+            "end": 256
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:506ecafd15d4e9b82899bcb0e829540165b60f874d2da83927e2db06fefa4870"
+      },
+      {
+        "unitId": "H-004",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-5EDDCD051ADD2D57BBCB",
+        "regionSha256": "sha256:5eddcd051add2d57bbcbba6c1bf9bc8d6504c3156ff80ceaedb75964a0266d7a",
+        "sourceChangeId": "sha256:f06a15c814a4642853e1dc5a92cfee865417f573a6ecd676e8289e101b08cdf1",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java"
+        },
+        "hunk": {
+          "hunkId": "H-004",
+          "header": "@@ -0,0 +1,15 @@",
+          "before": {
+            "start": 0,
+            "lines": 0,
+            "end": null
+          },
+          "after": {
+            "start": 1,
+            "lines": 15,
+            "end": 15
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:c7c40c43a0f76a697aa3d35dab8c7d9b3efb4070f9b9b1038bab4503d23fb47d"
+      },
+      {
+        "unitId": "H-005",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-152E266971695E27648F",
+        "regionSha256": "sha256:152e266971695e27648fb3a6bb0d920da061268833047c1d499a94702c67d049",
+        "sourceChangeId": "sha256:8286af5bc65d02bd3f84422a1469ef383130ef19cbd613fec3a5d4e8b0453e78",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java"
+        },
+        "hunk": {
+          "hunkId": "H-005",
+          "header": "@@ -0,0 +1,11 @@",
+          "before": {
+            "start": 0,
+            "lines": 0,
+            "end": null
+          },
+          "after": {
+            "start": 1,
+            "lines": 11,
+            "end": 11
+          }
+        },
+        "opacity": null,
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "cache-miss"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:a338df87123ab98cd9ef0eb2ce6efa85b4dcb7e7948d1b2ea8a7a3fd1deb7b6c"
+      },
+      {
+        "unitId": "H-006",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-714EF75B69F7968654F3",
+        "regionSha256": "sha256:714ef75b69f7968654f3afcf508e0d52537270766310497c50451895bc9ce482",
+        "sourceChangeId": "sha256:909c4285d66a22947186c5cbad690158de84ec0e15983f5b21012bacb98395f6",
         "operation": "modified",
         "location": {
           "pathBefore": "src/main/java/com/ruleengine/service/RuleService.java",
           "pathAfter": "src/main/java/com/ruleengine/service/RuleService.java"
         },
         "hunk": {
-          "hunkId": "H-002",
+          "hunkId": "H-006",
           "header": "@@ -1,6 +1,7 @@",
           "before": {
             "start": 1,
@@ -242,22 +282,22 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:b062b45841cd14195c4d29ad5bf20f3426c9f2d8978e8b9fca468bb4024d418f"
+        "explanationUnitSha256": "sha256:a4e2def1ba1e7193c5abba30d3d63dfb2944ecd459e60a88edba9e50eeff6ae3"
       },
       {
-        "unitId": "H-003",
+        "unitId": "H-007",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-C221C75DA5F339E51A85",
-        "regionSha256": "sha256:c221c75da5f339e51a85c476c22bf957a353024c91ecb6f9620e82861992fc89",
-        "sourceChangeId": "sha256:afbf0a663f0276628fd8025abd66868bf339d3702ba6370e4d5121a24a6beb7b",
+        "regionId": "REG-714EF75B69F7968654F3",
+        "regionSha256": "sha256:714ef75b69f7968654f3afcf508e0d52537270766310497c50451895bc9ce482",
+        "sourceChangeId": "sha256:909c4285d66a22947186c5cbad690158de84ec0e15983f5b21012bacb98395f6",
         "operation": "modified",
         "location": {
           "pathBefore": "src/main/java/com/ruleengine/service/RuleService.java",
           "pathAfter": "src/main/java/com/ruleengine/service/RuleService.java"
         },
         "hunk": {
-          "hunkId": "H-003",
+          "hunkId": "H-007",
           "header": "@@ -9,6 +10,8 @@ import com.ruleengine.model.BatchEvaluationResponse;",
           "before": {
             "start": 9,
@@ -282,22 +322,22 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:a3c34566feee66d2ed689346d13af1f1250a01ffa46e7cc7a3de7ef7f54d615a"
+        "explanationUnitSha256": "sha256:f650d66feafbe7394b8071a3f029022aa4cf85845abeefa878d3de0daf2a7188"
       },
       {
-        "unitId": "H-004",
+        "unitId": "H-008",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-C221C75DA5F339E51A85",
-        "regionSha256": "sha256:c221c75da5f339e51a85c476c22bf957a353024c91ecb6f9620e82861992fc89",
-        "sourceChangeId": "sha256:afbf0a663f0276628fd8025abd66868bf339d3702ba6370e4d5121a24a6beb7b",
+        "regionId": "REG-714EF75B69F7968654F3",
+        "regionSha256": "sha256:714ef75b69f7968654f3afcf508e0d52537270766310497c50451895bc9ce482",
+        "sourceChangeId": "sha256:909c4285d66a22947186c5cbad690158de84ec0e15983f5b21012bacb98395f6",
         "operation": "modified",
         "location": {
           "pathBefore": "src/main/java/com/ruleengine/service/RuleService.java",
           "pathAfter": "src/main/java/com/ruleengine/service/RuleService.java"
         },
         "hunk": {
-          "hunkId": "H-004",
+          "hunkId": "H-008",
           "header": "@@ -24,15 +27,18 @@ public class RuleService {",
           "before": {
             "start": 24,
@@ -322,22 +362,22 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:a5fb5513a837174226ded82774ecda094f91c8c1da77df66f3031f44ebed9b09"
+        "explanationUnitSha256": "sha256:11d172396d909a3cb116a68945025e854675a44a0622063289fcef7ea436c0e9"
       },
       {
-        "unitId": "H-005",
+        "unitId": "H-009",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-C221C75DA5F339E51A85",
-        "regionSha256": "sha256:c221c75da5f339e51a85c476c22bf957a353024c91ecb6f9620e82861992fc89",
-        "sourceChangeId": "sha256:afbf0a663f0276628fd8025abd66868bf339d3702ba6370e4d5121a24a6beb7b",
+        "regionId": "REG-714EF75B69F7968654F3",
+        "regionSha256": "sha256:714ef75b69f7968654f3afcf508e0d52537270766310497c50451895bc9ce482",
+        "sourceChangeId": "sha256:909c4285d66a22947186c5cbad690158de84ec0e15983f5b21012bacb98395f6",
         "operation": "modified",
         "location": {
           "pathBefore": "src/main/java/com/ruleengine/service/RuleService.java",
           "pathAfter": "src/main/java/com/ruleengine/service/RuleService.java"
         },
         "hunk": {
-          "hunkId": "H-005",
+          "hunkId": "H-009",
           "header": "@@ -40,6 +46,12 @@ public class RuleService {",
           "before": {
             "start": 40,
@@ -362,22 +402,22 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:bfef408b715b690e8fb18340da166bf995667bbca28fc92cb9e08ead8ccb8276"
+        "explanationUnitSha256": "sha256:4c083d9dd2f2948eb945648bcbc8b11ef6c20fd0ce562222b35e6a8a7085b033"
       },
       {
-        "unitId": "H-006",
+        "unitId": "H-010",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-A3128E9EC1DD59009251",
-        "regionSha256": "sha256:a3128e9ec1dd59009251839f5e0fc8dfd8ef97d97bdf7ef3f3eac622a3000b35",
-        "sourceChangeId": "sha256:d8013fbe78d125cdccc0548d1cee16eb7aac3cf1009312aaee4f97ff75a69246",
+        "regionId": "REG-888CB32CE2D989331E8C",
+        "regionSha256": "sha256:888cb32ce2d989331e8c750ba02e512c66b758f982a82b69709c61eaa9046c19",
+        "sourceChangeId": "sha256:caa34357938d375ca3b26d789cdce2799b64928c7180d28eaff3cd72d20dc2ab",
         "operation": "modified",
         "location": {
           "pathBefore": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
           "pathAfter": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
         },
         "hunk": {
-          "hunkId": "H-006",
+          "hunkId": "H-010",
           "header": "@@ -1,5 +1,6 @@",
           "before": {
             "start": 1,
@@ -402,22 +442,22 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:f7b86184a6111ec03a0c446312b026a1c272773f64484b8a0bd021be9ad54240"
+        "explanationUnitSha256": "sha256:62111c6a088673d6f3d8e7b15e0d401b0d2180090b951b1f6b96d29e4e61a21e"
       },
       {
-        "unitId": "H-007",
+        "unitId": "H-011",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-A3128E9EC1DD59009251",
-        "regionSha256": "sha256:a3128e9ec1dd59009251839f5e0fc8dfd8ef97d97bdf7ef3f3eac622a3000b35",
-        "sourceChangeId": "sha256:d8013fbe78d125cdccc0548d1cee16eb7aac3cf1009312aaee4f97ff75a69246",
+        "regionId": "REG-888CB32CE2D989331E8C",
+        "regionSha256": "sha256:888cb32ce2d989331e8c750ba02e512c66b758f982a82b69709c61eaa9046c19",
+        "sourceChangeId": "sha256:caa34357938d375ca3b26d789cdce2799b64928c7180d28eaff3cd72d20dc2ab",
         "operation": "modified",
         "location": {
           "pathBefore": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
           "pathAfter": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
         },
         "hunk": {
-          "hunkId": "H-007",
+          "hunkId": "H-011",
           "header": "@@ -7,6 +8,13 @@ import org.springframework.boot.test.context.SpringBootTest;",
           "before": {
             "start": 7,
@@ -442,22 +482,22 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:c1f11ed012c3281c7469bd363435f94b0ad80ab79b307fce3c5afb3cc82c9e0f"
+        "explanationUnitSha256": "sha256:8df108152b2fa2d5c08e7b1e1210767686fd999af072b3472cd52d24ed83682a"
       },
       {
-        "unitId": "H-008",
+        "unitId": "H-012",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-A3128E9EC1DD59009251",
-        "regionSha256": "sha256:a3128e9ec1dd59009251839f5e0fc8dfd8ef97d97bdf7ef3f3eac622a3000b35",
-        "sourceChangeId": "sha256:d8013fbe78d125cdccc0548d1cee16eb7aac3cf1009312aaee4f97ff75a69246",
+        "regionId": "REG-888CB32CE2D989331E8C",
+        "regionSha256": "sha256:888cb32ce2d989331e8c750ba02e512c66b758f982a82b69709c61eaa9046c19",
+        "sourceChangeId": "sha256:caa34357938d375ca3b26d789cdce2799b64928c7180d28eaff3cd72d20dc2ab",
         "operation": "modified",
         "location": {
           "pathBefore": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
           "pathAfter": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
         },
         "hunk": {
-          "hunkId": "H-008",
+          "hunkId": "H-012",
           "header": "@@ -18,11 +26,93 @@ class RuleEngineApiTest {",
           "before": {
             "start": 18,
@@ -482,29 +522,39 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:0cf77b4a7f49d9bc97f021a31ceacf6160a24ee465a37a74df8f2efe378eecaf"
+        "explanationUnitSha256": "sha256:fd29fb66ce033fef0af5cfb18189e73ea3972ac4fed72caf1b493b48ef99e118"
       },
       {
-        "unitId": "O-005",
-        "unitKind": "untracked-region-opaque",
-        "explanationStatus": "opaque",
-        "regionId": "REG-A5584C85DA051D181255",
-        "regionSha256": "sha256:a5584c85da051d181255f05d27cefded982af06a92db23370177d4d0635750fd",
-        "sourceChangeId": "sha256:dc4d4f5d311537130c36e6e51dda72b16edbf81667c6a746435c6a8186a7140e",
+        "unitId": "H-013",
+        "unitKind": "diff-hunk",
+        "explanationStatus": "unexplained",
+        "regionId": "REG-657C034AABBED2ACCF5D",
+        "regionSha256": "sha256:657c034aabbed2accf5debcbbca00064f33e75421405e4eaaacd832533b811ff",
+        "sourceChangeId": "sha256:c37d8e20a79f1fd4c329d4aa986f055d0e3f0278969a74c11470af02fa37f298",
         "operation": "added",
         "location": {
           "pathBefore": null,
           "pathAfter": "src/test/java/com/ruleengine/engine/SqlLikePredicateParserTest.java"
         },
-        "hunk": null,
-        "opacity": {
-          "status": "opaque",
-          "reason": "untracked-content-not-projected"
+        "hunk": {
+          "hunkId": "H-013",
+          "header": "@@ -0,0 +1,80 @@",
+          "before": {
+            "start": 0,
+            "lines": 0,
+            "end": null
+          },
+          "after": {
+            "start": 1,
+            "lines": 80,
+            "end": 80
+          }
         },
+        "opacity": null,
         "declarations": [],
         "structure": {
           "status": "unavailable",
-          "reason": "opaque-change-unit"
+          "reason": "cache-miss"
         },
         "cause": {
           "status": "unavailable",
@@ -512,7 +562,7 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:b6b11171cd3191331502e3ec55d065a7e9154705bbb1f0ab4d23247e04b98ddf"
+        "explanationUnitSha256": "sha256:a7e0091a3c78d8d281ad24ad20e04309570f7b9db28186d95e0b2fd8f30881d8"
       }
     ],
     "impact": {
@@ -538,18 +588,18 @@
     },
     "counts": {
       "regions": 8,
-      "trackedFiles": 3,
-      "untrackedRegions": 5,
+      "trackedFiles": 8,
+      "untrackedRegions": 0,
       "unclassifiedRegions": 0,
-      "diffHunks": 8,
-      "opaqueUnits": 5,
+      "diffHunks": 13,
+      "opaqueUnits": 0,
       "explanationUnits": 13,
       "declarationLinks": 0,
       "causeBoundHunks": 0,
-      "unexplainedHunks": 8,
+      "unexplainedHunks": 13,
       "returnedUnits": 13,
-      "returnedHunks": 8,
-      "returnedOpaqueUnits": 5
+      "returnedHunks": 13,
+      "returnedOpaqueUnits": 0
     },
     "availability": {
       "diff": {
@@ -585,17 +635,16 @@
         "H-005",
         "H-006",
         "H-007",
-        "H-008"
+        "H-008",
+        "H-009",
+        "H-010",
+        "H-011",
+        "H-012",
+        "H-013"
       ],
-      "opaqueUnitIds": [
-        "O-001",
-        "O-002",
-        "O-003",
-        "O-004",
-        "O-005"
-      ]
+      "opaqueUnitIds": []
     },
-    "explanationSetSha256": "sha256:8558251c97e70517e8803ce0cde8a3facd185f844155a8a3d77b7fbb2649b0ed",
-    "explanationSha256": "sha256:1e0ba5123547bd33cf67dbdc6b8ce9e7846c43229b4bf65d216e8be55e623af5"
+    "explanationSetSha256": "sha256:bed305f19113ad18ad67e71490e63aa97da5b0de92639d15f2d032ae54bb6647",
+    "explanationSha256": "sha256:bb133ca788ac5e9d27725b760d6cd3e064f3fda94469ae9def007397da6b04d4"
   }
 }
