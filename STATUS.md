@@ -10,12 +10,13 @@
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
-| 2 | Planning (`planning`) | architect | **in_progress** | 1 | 0 | unavailable |
+| 2 | Planning (`planning`) | architect | **awaiting_approval** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **not_started** | 0 | 0 | unavailable |
 | 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-15T22:52:44.449Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-15T22:52:36.457Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-15T22:49:42.409Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (The rule for DEC-16:REQ-001 uses `customerId`, which is not one of its inputs, so the independent check cannot run it in Java); advanced to planning
 - 2026-12-15T22:49:38.726Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
