@@ -14,6 +14,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -41,15 +42,65 @@ public class RuleEvaluator {
         this.outputTemplateResolver = outputTemplateResolver;
     }
 
+    // @clause:DEC-16:AC-001
+    // Evaluates the account collection through the existing API rule grammar and returns testable row results.
+    // @clause:DEC-16:REQ-001
+    // Applies the balance and status predicates independently to every ordered account row.
+    // @clause:DEC-16:REQ-002
+    // Builds row results in input iteration order and retains one result for every row.
+    // @clause:DEC-16:REQ-003
+    // Rejects malformed account rows before evaluation instead of converting invalid data into matches.
+    // @clause:DEC-16:REQ-004
+    // Returns an empty row-results list when the valid account collection is empty.
     public EvaluationResponse evaluate(RuleDefinition rule, Map<String, Object> data, boolean includeTrace) {
         ValidationResult validation = ruleValidator.validate(rule);
         if (!validation.valid()) {
             throw new RuleValidationException(validation.errors());
         }
 
-        long startNanos = System.nanoTime();
         Map<String, Object> safeData = data != null ? data : Map.of();
+        if (safeData.containsKey("accounts")) {
+            return evaluateRows(rule, safeData, includeTrace);
+        }
+        return evaluateSingle(rule, safeData, includeTrace);
+    }
 
+    private EvaluationResponse evaluateRows(
+            RuleDefinition rule,
+            Map<String, Object> data,
+            boolean includeTrace
+    ) {
+        long startNanos = System.nanoTime();
+        List<Map<String, Object>> rows = validateRows(data.get("accounts"));
+        List<EvaluationResponse.RowEvaluationResult> rowResults = new ArrayList<>();
+        for (Map<String, Object> row : rows) {
+            rowResults.add(new EvaluationResponse.RowEvaluationResult(
+                    row,
+                    evaluateSingle(rule, row, includeTrace)
+            ));
+        }
+        boolean matched = rowResults.stream()
+                .anyMatch(result -> result.evaluation().matched());
+        double elapsedMs = nanosToMs(System.nanoTime() - startNanos);
+        return new EvaluationResponse(
+                rule.getId(),
+                rule.getName(),
+                rule.getPriority(),
+                rule.isEnabled(),
+                matched,
+                null,
+                elapsedMs,
+                null,
+                rowResults
+        );
+    }
+
+    private EvaluationResponse evaluateSingle(
+            RuleDefinition rule,
+            Map<String, Object> safeData,
+            boolean includeTrace
+    ) {
+        long startNanos = System.nanoTime();
         if (!rule.isEnabled()) {
             double elapsedMs = nanosToMs(System.nanoTime() - startNanos);
             ConditionTrace disabledTrace = includeTrace
@@ -63,7 +114,8 @@ public class RuleEvaluator {
                     false,
                     null,
                     elapsedMs,
-                    disabledTrace
+                    disabledTrace,
+                    null
             );
         }
 
@@ -81,8 +133,44 @@ public class RuleEvaluator {
                 matched,
                 resolvedOutput,
                 elapsedMs,
-                includeTrace ? trace : null
+                includeTrace ? trace : null,
+                null
         );
+    }
+
+    private List<Map<String, Object>> validateRows(Object rawRows) {
+        if (!(rawRows instanceof Collection<?> collection)) {
+            throw new RuleValidationException(List.of("accounts must be an ordered collection"));
+        }
+
+        List<Map<String, Object>> rows = new ArrayList<>(collection.size());
+        int index = 0;
+        for (Object rawRow : collection) {
+            if (!(rawRow instanceof Map<?, ?> rawMap)) {
+                throw new RuleValidationException(List.of("accounts[" + index + "] must be an object"));
+            }
+            Map<String, Object> row = new LinkedHashMap<>();
+            for (Map.Entry<?, ?> entry : rawMap.entrySet()) {
+                if (!(entry.getKey() instanceof String key)) {
+                    throw new RuleValidationException(List.of("accounts[" + index + "] contains a non-string field name"));
+                }
+                row.put(key, entry.getValue());
+            }
+            Object balance = row.get("balance");
+            if (!(balance instanceof Number)) {
+                throw new RuleValidationException(List.of(
+                        "accounts[" + index + "].balance must be numeric and non-null"
+                ));
+            }
+            if (!row.containsKey("status") || row.get("status") == null) {
+                throw new RuleValidationException(List.of(
+                        "accounts[" + index + "].status must be present and non-null"
+                ));
+            }
+            rows.add(row);
+            index++;
+        }
+        return rows;
     }
 
     public BatchEvaluationResponse evaluateBatch(

@@ -36,7 +36,9 @@ public class RuleService {
         this.validator = validator;
     }
 
+    // @property-none: Delegation-only method; row invariants are exercised through RuleEvaluator.evaluate.
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
+        // @clause:DEC-16:AC-001
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
     }
 

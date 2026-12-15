@@ -7,6 +7,7 @@ import java.util.Map;
 
 public class EvaluationRequest {
 
+    // @clause:DEC-16:AC-001
     @NotNull(message = "Rule definition must not be null")
     @Valid
     private RuleDefinition rule;
