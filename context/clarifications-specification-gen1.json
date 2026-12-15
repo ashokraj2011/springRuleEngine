@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-16",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "291a651938c3342242240064a57953f745d2e97568d41b736f0c244638538b89",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "911023363936f3da37b6c9ac5057560e354d58a4a7dfd2d616aa6ce561973ac8",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should a rule evaluate each tuple independently, and what should the overall result contain (for example, matching tuples, booleans per row, or an aggregate)?",
+      "answer": "Evaluate each tuple independently and return the per-row evaluation results, including which rows match.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What exact representation should the engine accept for the ordered pair/tuples and their attributes? Please identify the tuple fields and whether field names or positional values are authoritative.",
+      "answer": "Use named attributes for account balance and status; preserve tuple order and support multiple customer accounts.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "For the requested rule grammar, should this Story support only comparisons combined with logical AND for the example, or also OR, parentheses, and additional operators?",
+      "answer": "Support the example grammar: named-field comparisons combined with AND; defer OR, parentheses, and additional operators.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "What should happen for missing attributes, malformed rules, null values, or non-numeric balances?",
+      "answer": "Reject malformed rules and invalid input explicitly; do not silently treat missing, null, or non-numeric values as matches.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Are there performance, compatibility, or API constraints beyond passing Maven tests and adding grammar-based functional tests?",
+      "answer": "Preserve existing behavior and public APIs outside this feature; no new performance target unless established by existing project conventions.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-15T22:48:20.639Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
