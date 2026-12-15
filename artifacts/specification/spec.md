@@ -125,3 +125,14 @@ None: this Story specifies functional rule evaluation and test evidence, but no 
 - `SRC-001 — Pinned Story source dec-16`: requests evaluation-group row-wise rule evaluation and Maven/grammar-based functional tests.
 - `SRC-002 — Specification clarification responses generation 1`: confirms per-row ordered results, named attributes, scoped AND grammar, explicit invalid-input rejection, and preservation of existing APIs.
 - No supporting documents or retained execution results were available for this phase.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Repository inspection found a material interface gap: the existing API evaluates one `data` map per rule at `POST /api/evaluate`, while `POST /api/evaluate/batch` evaluates multiple rules against the same map and returns one result per rule. The approved specification requires one result per account tuple, preserving tuple order. Which integration shape should the implementation plan target? _(version 1)_
+  - **Answer:** Extend POST /api/evaluate data to contain an ordered account collection and return per-row results; evolve the response contract as needed.
+- **Q-002:** The selected `POST /api/evaluate` extension still leaves the response compatibility shape material: existing callers receive one `EvaluationResponse`, while row-wise evaluation needs ordered per-row results. Which response policy should the plan implement? _(version 1)_
+  - **Answer:** Keep the existing EvaluationResponse shape and add an optional ordered row-results field when data contains accounts; preserve existing scalar fields for legacy requests.
+<!-- singularity-flow:planning-clarifications:end -->
