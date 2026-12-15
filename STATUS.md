@@ -16,6 +16,8 @@
 
 ## Recent history
 
+- 2026-12-15T23:12:04.017Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 2 opened (requested-change) on the person's yes (decisions-card)
+- 2026-12-15T23:12:05.677Z — **work_interval_started** (implementation) by system: baseline 6b12d49b32a5 at 6db12d7062a6
 - 2026-12-15T23:03:59.120Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
 - 2026-12-15T23:00:35.665Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instruction 3.
 - 2026-12-15T22:57:04.368Z — **asked_for_recorded** (implementation) by ashokraj2011 · agent developer: What the person asked for in implementation generation 1: instruction 2.
@@ -29,4 +31,3 @@
 - 2026-12-15T22:49:42.409Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (The rule for DEC-16:REQ-001 uses `customerId`, which is not one of its inputs, so the independent check cannot run it in Java); advanced to planning
 - 2026-12-15T22:49:38.726Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-15T22:49:32.717Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-15T22:46:33.999Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch dec-16
