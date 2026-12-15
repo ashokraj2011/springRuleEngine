@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-16",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "0cfacb692bcef1a79b788fd0cfea3b1cbab5d52214de08e9689b1a96a34358fc",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "25b7a60987e2a5bfedb9b9a6235b14364bd19700ab6b6e670824227ef1fdffc9",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Repository inspection found a material interface gap: the existing API evaluates one `data` map per rule at `POST /api/evaluate`, while `POST /api/evaluate/batch` evaluates multiple rules against the same map and returns one result per rule. The approved specification requires one result per account tuple, preserving tuple order. Which integration shape should the implementation plan target?",
+      "answer": "Extend POST /api/evaluate data to contain an ordered account collection and return per-row results; evolve the response contract as needed.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "The selected `POST /api/evaluate` extension still leaves the response compatibility shape material: existing callers receive one `EvaluationResponse`, while row-wise evaluation needs ordered per-row results. Which response policy should the plan implement?",
+      "answer": "Keep the existing EvaluationResponse shape and add an optional ordered row-results field when data contains accounts; preserve existing scalar fields for legacy requests.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-15T22:51:28.547Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
