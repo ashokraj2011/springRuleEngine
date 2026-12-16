@@ -170,3 +170,12 @@ None: this Story pinned no constitution.
   functional-test acceptance criterion.
 - Recorded clarification answers for specification generation 1: scope, grammar,
   configurable key metadata, validation failure behavior, and test/order acceptance.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Which public interface should the implementation use for row-wise evaluation? The current `/api/evaluate/batch` endpoint accepts one data map and a list of rules, so extending it to accept ordered rows would change its contract; adding a dedicated endpoint/model would preserve existing callers but introduce a new surface. _(version 1)_
+  - **Answer:** extend_batch
+<!-- singularity-flow:planning-clarifications:end -->
