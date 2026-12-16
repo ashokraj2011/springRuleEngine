@@ -2004,7 +2004,7 @@
     "policySha256": "sha256:1313d357642c70ef9e4c070776699b3d463b8f626c0920287694d62b98ebe158"
   },
   "status": "in_progress",
-  "currentPhase": "planning",
+  "currentPhase": "implementation",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2407,7 +2407,7 @@
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2481,7 +2481,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-16T04:58:49.280Z",
       "submittedAt": "2026-12-16T05:01:47.875Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-16T05:01:55.553Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2599,12 +2599,14 @@
         {
           "path": ".sflow-state/artifacts/planning/plan.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 17492,
           "sha256": "76958284acb5174d09bbe46a6ca2ee539cdaf42ecd3fb1886316b807ef26b9c6",
           "registeredAt": "2026-12-16T05:01:33.997Z",
-          "updatedAt": "2026-12-16T05:01:47.878Z"
+          "updatedAt": "2026-12-16T05:01:47.878Z",
+          "approvedAt": "2026-12-16T05:01:55.553Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2718,14 +2720,72 @@
       ],
       "generationCommit": "d5ab99c4f9f072181fc0f3a780868703bdcdc346",
       "publicationCommit": "d5ab99c4f9f072181fc0f3a780868703bdcdc346",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "gx-story",
+          "phase": "planning",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "7172244e536bb00f13f6a13089e20434ed9b64b13e1509bfc33d32408e0962ed",
+          "candidate": null,
+          "evidence": [],
+          "review": null,
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "gx-story",
+              "phase": "planning"
+            },
+            "prerequisites": []
+          },
+          "id": "faa7a3d9731510969456cce4eae65819d26acc2e7225f1994f9fcef9cb90e3e3"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "no reviewer reviews this step (hands-free)",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "notRun": [
+          "Independent check not run: Planning published under warn without the input it needs (The approved Specification states 1 rule a check can compute, but this plan names no function for the independent check to call, so it will not run)"
+        ],
+        "review": {
+          "status": "not-required",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:2ef3f13bbb2b0f40fbcbb92546479a7f2c2f43d0140390469b354f784342228f",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-16T05:01:55.553Z",
+        "reviewPacketSha256": "83ffd7db99f814712f80d1748774e2aee31aef9a4e08cf29f69c6d20306babea",
+        "evidenceCommit": "8c225d9738a26e434e9b93f476430beae87ef28a"
+      }
     },
     "implementation": {
       "id": "implementation",
       "label": "Build & review",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -2812,7 +2872,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-16T05:01:55.553Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3082,6 +3142,34 @@
       "event": "phase_submitted",
       "phase": "planning",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-16T05:01:55.553Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "planning",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "83ffd7db99f814712f80d1748774e2aee31aef9a4e08cf29f69c6d20306babea",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Planning published under warn without the input it needs (The approved Specification states 1 rule a check can compute, but this plan names no function for the independent check to call, so it will not run); advanced to implementation"
+    },
+    {
+      "at": "2026-12-16T05:01:55.655Z",
+      "actor": "system",
+      "agent": null,
+      "event": "work_interval_started",
+      "phase": "implementation",
+      "detail": "baseline ec09e9b6e3fc at b5510979b346"
     }
   ],
   "measurement": {
@@ -3909,13 +3997,171 @@
         },
         "createdAt": "2026-12-16T05:01:45.545Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "81261311-dede-406e-af39-0cdf0f4ab7bc",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "gx-story",
+          "branch": "gx-story"
+        },
+        "phaseId": "planning",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "83ffd7db99f814712f80d1748774e2aee31aef9a4e08cf29f69c6d20306babea",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-16T05:01:53.298Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "81261311-dede-406e-af39-0cdf0f4ab7bc",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "gx-story"
+          ],
+          "branch": "gx-story",
+          "canonicalBranch": "gx-story",
+          "createdAt": "2026-12-16T04:53:05.124Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups 8",
+          "updatedAt": "2026-12-16T05:01:55.655Z",
+          "workId": "gx-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "81261311-dede-406e-af39-0cdf0f4ab7bc",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "83ffd7db99f814712f80d1748774e2aee31aef9a4e08cf29f69c6d20306babea",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "81261311-dede-406e-af39-0cdf0f4ab7bc",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "gx-story",
+              "branch": "gx-story"
+            },
+            "phaseId": "planning",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "83ffd7db99f814712f80d1748774e2aee31aef9a4e08cf29f69c6d20306babea",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-16T05:01:53.298Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/gx-story",
+            "parent": "8c225d9738a26e434e9b93f476430beae87ef28a"
+          }
+        },
+        "createdAt": "2026-12-16T05:01:53.299Z"
+      }
     }
   ],
   "repairBudgets": {},
   "workIntervals": {
     "schemaVersion": 1,
-    "current": null,
-    "history": [],
+    "current": {
+      "intervalId": "INT-implementation-G1-001",
+      "phaseId": "implementation",
+      "generation": 1,
+      "baselineSha256": "ec09e9b6e3fc52d3df8e5c0c9ab5fc0c1fc5351db7a6e0de09367f1fedd65f87",
+      "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "escalationTarget": null,
+      "path": "context/work-intervals/implementation-gen1-baseline.json",
+      "status": "open"
+    },
+    "history": [
+      {
+        "intervalId": "INT-implementation-G1-001",
+        "phaseId": "implementation",
+        "generation": 1,
+        "baselineSha256": "ec09e9b6e3fc52d3df8e5c0c9ab5fc0c1fc5351db7a6e0de09367f1fedd65f87",
+        "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+        "escalationTarget": null,
+        "path": "context/work-intervals/implementation-gen1-baseline.json",
+        "status": "open"
+      }
+    ],
     "escalations": []
   },
   "taskOperations": {
