@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-16-2",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "b6ced83e867ae1c3402a52f231d9cdf4ef3e8595e4cfd5e303019d2da7713dea",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "4c0799e56f866f6076bcbd9b4d759b2469077530583b1abe46cbfed76dee0224",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which public interface should the implementation use for row-wise evaluation? The current `/api/evaluate/batch` endpoint accepts one data map and a list of rules, so extending it to accept ordered rows would change its contract; adding a dedicated endpoint/model would preserve existing callers but introduce a new surface.",
+      "answer": "extend_batch",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-16T02:58:53.592Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}

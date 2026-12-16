@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-16T03:00:13.042Z",
+  "claims": {
+    "DEC-16-2:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Maven and functional tests pass for the row-wise composite-key example using the existing rule grammar."
+    },
+    "DEC-16-2:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Functional assertions demonstrate grammar evaluation, row-wise outcomes, configurable key metadata, and preserved input order."
+    },
+    "DEC-16-2:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Each valid ordered row is evaluated independently with the existing grammar, including the balance/status expression."
+    },
+    "DEC-16-2:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Result sequence order matches input order and each result exposes configured key values."
+    },
+    "DEC-16-2:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Missing keys/attributes, malformed rows, and invalid expressions produce a validation failure rather than a successful result."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-16-2:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "maven-functional",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-16-2:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "row-order-metadata",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-16-2",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "03882223931726a3f8eee2de874b8fb70c1c5064b4abdef261fd163d87369e6f",
+    "bytes": 17989
+  }
+}
