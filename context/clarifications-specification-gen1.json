@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "gx-story",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "bf0b62038885696eeb87ac50dd6d45939c9d876c95103689b3ac9b79fb8b9950",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "677bb137fac4eeead8468719b4474aad7037a20f526bef738206610e8d5c48de",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should a rule evaluate each ordered tuple independently, and must all tuples for one customer/account satisfy the rule or only one matching tuple count as success?",
+      "answer": "Each tuple is evaluated independently as a row, with primary-key metadata preserved.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "CustomerId and accountNumber are proposed for this example. In other rule contexts, who identifies/configures the primary-key fields and whether they must be present in every input row?",
+      "answer": "Treat primary-key field names as rule/context metadata supplied before evaluation; require them in each row.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should primary-key values be carried as named fields inside each tuple row or separately as an ordered metadata object?",
+      "answer": "Named fields in an ordered row metadata object alongside tuple attributes.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "How should evaluation behave when a row lacks required values or primary-key metadata?",
+      "answer": "Defer: define after the rule grammar and existing engine behavior are reviewed.",
+      "status": "deferred",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Which existing rule grammar/example should group-based evaluation extend, and may Maven tests include functional tests that exercise row-wise evaluation?",
+      "answer": "Go ahead: apply the requested row-wise semantics to the existing Maven rule grammar and add functional tests.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-16T04:56:30.222Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

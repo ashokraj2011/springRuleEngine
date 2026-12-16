@@ -1,0 +1,199 @@
+{
+  "clauses": [
+    {
+      "anchor": "[GX-STORY:REQ-001]",
+      "body": "Each ordered tuple is evaluated independently as a row by the existing rule grammar. *(S1)*",
+      "bodySha256": "c1f5419c8ab3b50a8a71f2246f8cab584cbf9b39055dea7baa6454f10cd895cb",
+      "dependsOn": [],
+      "id": "GX-STORY:REQ-001",
+      "namespace": "GX-STORY",
+      "number": 1,
+      "source": {
+        "line": 84,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:REQ-002]",
+      "body": "A row satisfies the example active-account rule only when status is active and balance is greater than 100. *(S1)*\nFor any: number balance and string status\nRule: activeAccountRow(balance, status) == (status == \"active\" AND balance > 100)",
+      "bodySha256": "ae0cd21be3be0128f07c9c41d5b6e89126fd16ee37908d19aebc3b3c9ac30bcd",
+      "dependsOn": [],
+      "id": "GX-STORY:REQ-002",
+      "namespace": "GX-STORY",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "number balance and string status",
+        "proofKind": "property",
+        "rule": "activeAccountRow(balance, status) == (status == \"active\" AND balance > 100)"
+      },
+      "source": {
+        "line": 85,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:REQ-003]",
+      "body": "Primary-key values must remain associated with their tuple row as named metadata. *(S2)*",
+      "bodySha256": "b7ae78656eb8aca5aa216481f194c23a5c0c604a939f924becafcbc05f1368b2",
+      "dependsOn": [],
+      "id": "GX-STORY:REQ-003",
+      "namespace": "GX-STORY",
+      "number": 3,
+      "source": {
+        "line": 88,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:REQ-004]",
+      "body": "Primary-key field names may be configured differently for other evaluation contexts and must be supplied for each row. *(S2)*",
+      "bodySha256": "47949769f410c886fe44cf31da5bbe24357023654279683d65af6fb25e58eaa1",
+      "dependsOn": [],
+      "id": "GX-STORY:REQ-004",
+      "namespace": "GX-STORY",
+      "number": 4,
+      "source": {
+        "line": 89,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:AC-001]",
+      "body": "Maven tests shall include functional tests based on the rule grammar for independently evaluated and grouped account tuples. *(S3)* [scope:SRI-e2761826092c]",
+      "bodySha256": "d0dc81bfd1d9db1e8fb3322493cc448fbca02430896bdddf60bc2227f58eadb4",
+      "dependsOn": [],
+      "id": "GX-STORY:AC-001",
+      "namespace": "GX-STORY",
+      "number": 1,
+      "source": {
+        "line": 90,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GX-STORY:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:AC-002]",
+      "body": "The Maven test suite shall cover at least one satisfying row, one non-satisfying row, and the association of each result with its primary-key metadata. *(S1, S2, S3)* [scope:SRI-e2761826092c]",
+      "bodySha256": "a853e723e50fa821595657589f98a632b66f0441a1433c27271172116360ff1b",
+      "dependsOn": [],
+      "id": "GX-STORY:AC-002",
+      "namespace": "GX-STORY",
+      "number": 2,
+      "source": {
+        "line": 91,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:REQ-005]",
+      "body": "The row-wise evaluation shall not require an application to evaluate all tuples again when only one tuple changes. Verification method: functional tests inspect independent row inputs and outcomes. [scope:SRI-e2761826092c]",
+      "bodySha256": "fe7808f8adea5ddc06f0ec783ba8c84cd45323a588028a02435cfac55b9225e1",
+      "dependsOn": [],
+      "id": "GX-STORY:REQ-005",
+      "namespace": "GX-STORY",
+      "number": 5,
+      "source": {
+        "line": 113,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GX-STORY:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:REQ-006]",
+      "body": "The specification introduces no prescribed latency, throughput, availability, privacy, retention, or visual requirement. *(N/A)*",
+      "bodySha256": "00f954904cc93574f080739c827e34569a46b44627abf25e15b09a265f61e3f0",
+      "dependsOn": [],
+      "id": "GX-STORY:REQ-006",
+      "namespace": "GX-STORY",
+      "number": 6,
+      "source": {
+        "line": 114,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "GX-STORY:AC-003",
+        "methods": [
+          "inspection"
+        ]
+      }
+    },
+    {
+      "anchor": "[GX-STORY:AC-003]",
+      "body": "Inspection confirms that this specification adds no UI, endpoint, database, migration, security, or deployment requirement beyond the pinned request. *(S1)*",
+      "bodySha256": "407dabba9e8dd8f5785de1f4fa868c9ca7d77690c87dd87b763c5d424b74877f",
+      "dependsOn": [],
+      "id": "GX-STORY:AC-003",
+      "namespace": "GX-STORY",
+      "number": 3,
+      "source": {
+        "line": 116,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GX-STORY:AC-003",
+        "methods": [
+          "inspection"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "fbb0f6d6b7e2e82925d8cea59370fe7b500cfa698e04c1ea55282427ed55eea3",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 8142,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "215445076914275a2414160c6b004b6a84a5de600c1c41e2355665c272f4e419"
+  },
+  "workId": "gx-story"
+}
