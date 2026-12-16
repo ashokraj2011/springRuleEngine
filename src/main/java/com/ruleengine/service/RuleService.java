@@ -41,6 +41,19 @@ public class RuleService {
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {
+        // @clause:GX-STORY:REQ-001
+        // The service selects row-wise evaluation only when ordered rows are supplied.
+        // @clause:GX-STORY:REQ-005
+        // The grouped evaluator isolates each row while preserving existing batch behavior.
+        if (request.getRows() != null) {
+            return evaluator.evaluateGroupedBatch(
+                    request.getRules(),
+                    request.getRows(),
+                    request.getPrimaryKeyFields(),
+                    request.isStopOnFirstMatch(),
+                    request.isIncludeTrace()
+            );
+        }
         return evaluator.evaluateBatch(
                 request.getRules(),
                 request.getData(),

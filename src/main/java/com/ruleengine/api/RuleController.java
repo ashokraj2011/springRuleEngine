@@ -19,6 +19,8 @@ public class RuleController {
     }
 
     // ---- Ad-hoc evaluation: send rule JSON + data in one request ----
+    // @clause:GX-STORY:REQ-001
+    // The existing batch endpoint now accepts ordered row data and returns independent row outcomes.
     @PostMapping("/evaluate")
     public EvaluationResponse evaluate(@Valid @RequestBody EvaluationRequest request) {
         return service.evaluateAdHoc(request);

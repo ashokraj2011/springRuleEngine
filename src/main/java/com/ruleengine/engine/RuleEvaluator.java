@@ -136,6 +136,88 @@ public class RuleEvaluator {
         );
     }
 
+    // @clause:GX-STORY:REQ-001
+    // Each submitted row is evaluated once without substituting another row.
+    // @clause:GX-STORY:REQ-003
+    // Primary-key values are captured for each row and returned alongside nested row results.
+    // @clause:GX-STORY:REQ-005
+    // Row iteration is isolated so a change in one row cannot change another row's result.
+    public BatchEvaluationResponse evaluateGroupedBatch(
+            List<RuleDefinition> rules,
+            List<Map<String, Object>> rows,
+            List<String> primaryKeyFields,
+            boolean stopOnFirstMatch,
+            boolean includeTrace
+    ) {
+        long batchStart = System.nanoTime();
+        List<EvaluationResponse> flattenedResults = new ArrayList<>();
+        List<String> matchedRuleNames = new ArrayList<>();
+        List<Map<String, Object>> rowMetadata = new ArrayList<>();
+        List<List<EvaluationResponse>> rowResults = new ArrayList<>();
+
+        for (Map<String, Object> row : rows) {
+            Map<String, Object> safeRow = row != null ? row : Map.of();
+            Map<String, Object> metadata = new java.util.LinkedHashMap<>();
+            if (primaryKeyFields != null) {
+                for (String field : primaryKeyFields) {
+                    if (field != null && !field.isBlank() && safeRow.containsKey(field)) {
+                        metadata.put(field, safeRow.get(field));
+                    }
+                }
+            }
+            rowMetadata.add(metadata);
+
+            BatchEvaluationResponse rowResponse = evaluateBatch(
+                    rules,
+                    safeRow,
+                    stopOnFirstMatch,
+                    includeTrace
+            );
+            rowResults.add(rowResponse.results());
+            flattenedResults.addAll(rowResponse.results());
+            matchedRuleNames.addAll(rowResponse.matchedRuleNames());
+        }
+
+        double totalMs = nanosToMs(System.nanoTime() - batchStart);
+        return new BatchEvaluationResponse(
+                flattenedResults.size(),
+                matchedRuleNames.size(),
+                matchedRuleNames,
+                flattenedResults,
+                totalMs,
+                rowMetadata,
+                rowResults
+        );
+    }
+
+    // @clause:GX-STORY:REQ-002
+    // This public predicate requires active status and a numeric balance strictly greater than 100.
+    public static boolean activeAccountRow(Object balance, Object status) {
+        if (!"active".equals(status)) {
+            return false;
+        }
+        Optional<BigDecimal> numericBalance = toBigDecimal(balance);
+        return numericBalance.isPresent()
+                && numericBalance.get().compareTo(BigDecimal.valueOf(100)) > 0;
+    }
+
+    private static Optional<BigDecimal> toBigDecimal(Object value) {
+        if (value instanceof BigDecimal decimal) {
+            return Optional.of(decimal);
+        }
+        if (value instanceof Number number) {
+            return Optional.of(new BigDecimal(number.toString()));
+        }
+        if (value instanceof String text) {
+            try {
+                return Optional.of(new BigDecimal(text));
+            } catch (NumberFormatException ignored) {
+                return Optional.empty();
+            }
+        }
+        return Optional.empty();
+    }
+
     private ConditionTrace evaluateNode(ConditionNode node, Map<String, Object> data) {
         if (node.isLogicalNode()) {
             return evaluateLogicalNode(node, data);
