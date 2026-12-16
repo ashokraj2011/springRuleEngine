@@ -1,0 +1,124 @@
+{
+  "clauses": [
+    {
+      "anchor": "[DEC-16-2:REQ-001]",
+      "body": "The engine evaluates an ordered tuple sequence row by row using the existing rule\ngrammar/parser, including the example `balance > 100 AND status = active`, and returns\none outcome per valid input row. *(S1)* [scope:SRI-6012010b7ce8]\nFor any: ordered input sequence whose rows contain the configured rule attributes\nRule: outcome[i] = (balance[i] > 100 AND status[i] = active) for every valid row index i.",
+      "bodySha256": "ffd843df7c512958631199bf6a46436c71a7e780cbf9fe5a9a9c94c06110d1f7",
+      "dependsOn": [],
+      "id": "DEC-16-2:REQ-001",
+      "namespace": "DEC-16-2",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "ordered input sequence whose rows contain the configured rule attributes",
+        "proofKind": "property",
+        "rule": "outcome[i] = (balance[i] > 100 AND status[i] = active) for every valid row index i."
+      },
+      "source": {
+        "line": 110,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-16-2:REQ-002]",
+      "body": "The engine preserves input order in its row outcomes and retains every caller-configured\nkey field and value as result metadata; the example composite key is `customerId` plus\n`accountNumber`. *(S1)*\nFor any: valid ordered input sequence and configured key-field names\nRule: result[i].metadata[key] = input[i][key] for every configured key and result[i] corresponds to input[i].",
+      "bodySha256": "6766dd38e561d506ebf9fe8c80c3102087f029d91c6743e51707c3e4e4f75f18",
+      "dependsOn": [],
+      "id": "DEC-16-2:REQ-002",
+      "namespace": "DEC-16-2",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "valid ordered input sequence and configured key-field names",
+        "proofKind": "property",
+        "rule": "result[i].metadata[key] = input[i][key] for every configured key and result[i] corresponds to input[i]."
+      },
+      "source": {
+        "line": 115,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-16-2:REQ-003]",
+      "body": "The engine rejects missing configured keys, missing rule attributes, malformed rows, and\ninvalid rule expressions with a clear repository-standard validation error and no\nsuccessful evaluation result. *(S2)*",
+      "bodySha256": "511bceb88f80844a7a7cb91ee1fc0bc85e20f2c78823c36b09d0e48ec68fce62",
+      "dependsOn": [],
+      "id": "DEC-16-2:REQ-003",
+      "namespace": "DEC-16-2",
+      "number": 3,
+      "source": {
+        "line": 120,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-16-2:AC-001]",
+      "body": "Maven tests and functional tests based on the rule grammar cover the row-wise\ncomposite-key example and pass. *(S3)* [scope:SRI-e2761826092c]",
+      "bodySha256": "a7cb904bb01ba42aede860b7423f27dcf2b7046de2c816571cc2bb13d2f1d33c",
+      "dependsOn": [],
+      "id": "DEC-16-2:AC-001",
+      "namespace": "DEC-16-2",
+      "number": 1,
+      "source": {
+        "line": 122,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-16-2:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-16-2:AC-002]",
+      "body": "Functional verification demonstrates the grammar expression, row-wise evaluation,\ncomposite-key metadata, and preserved input order. *(S1, S3)* [scope:SRI-60b2220be12d]",
+      "bodySha256": "68a0419461305c49258252710e28985457cfa77a47071e7e533c4aacde834bf5",
+      "dependsOn": [],
+      "id": "DEC-16-2:AC-002",
+      "namespace": "DEC-16-2",
+      "number": 2,
+      "source": {
+        "line": 124,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-16-2:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "cf95c680c58d2af2c7e60827e84227e3605c715eec43e43a08cf51b647e5ecb4",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 8107,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "951755e120aa69933b9040ef3b08e9f019a933d911b723a328971767c3785dc0"
+  },
+  "workId": "dec-16-2"
+}

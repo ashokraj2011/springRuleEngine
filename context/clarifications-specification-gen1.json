@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-16-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "1b14465a85235317f507b7c21a2fec5707b0a7dfd487aa1580e487edac6ec78b",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "82530b0188c235c4d5e39fb27684ad9b40adfacfcfb0341112bfff535a1a5d28",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should evaluation-group support cover only row-wise evaluation over ordered tuples with composite keys as metadata, or also grouping/aggregation, updates, deletes, and persistence? State inclusions and exclusions.",
+      "answer": "Only row-wise evaluation over ordered tuples, with composite key fields retained as metadata; exclude grouping/aggregation and persistence changes unless already supported.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What rule grammar should functional tests use? If an existing grammar/parser is the source of truth, name it; otherwise specify the minimum supported expression shape and operators.",
+      "answer": "Use the existing rule grammar/parser if present; functional tests must cover balance > 100 AND status = active for each row.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "How should the engine identify and expose keys when the key fields vary by use case? Specify whether callers configure key field names and what output should contain.",
+      "answer": "Callers configure the key field names; each evaluated row preserves those key values in result metadata, with customerId and accountNumber as the example composite key.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "What should happen for missing key fields, missing rule attributes, malformed rows, or invalid rule expressions?",
+      "answer": "Reject invalid input with a clear validation error and do not produce a successful evaluation result; exact error wording can follow repository conventions.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Beyond Maven tests and functional tests based on the rule grammar, what measurable acceptance criteria are required (for example supported row counts, ordering guarantees, compatibility, or performance)?",
+      "answer": "Maven tests must pass, functional tests must exercise the rule grammar and row-wise composite-key example, and input row order must be preserved in results; no new performance target.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-16T02:56:24.666Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
