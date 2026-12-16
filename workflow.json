@@ -1817,7 +1817,7 @@
     "policySha256": "sha256:1313d357642c70ef9e4c070776699b3d463b8f626c0920287694d62b98ebe158"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -1830,7 +1830,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -1882,7 +1882,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-16T04:53:05.124Z",
       "submittedAt": "2026-12-16T04:58:42.036Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-16T04:58:49.280Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2000,12 +2000,14 @@
         {
           "path": ".sflow-state/artifacts/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 8142,
           "sha256": "215445076914275a2414160c6b004b6a84a5de600c1c41e2355665c272f4e419",
           "registeredAt": "2026-12-16T04:58:30.206Z",
-          "updatedAt": "2026-12-16T04:58:42.039Z"
+          "updatedAt": "2026-12-16T04:58:42.039Z",
+          "approvedAt": "2026-12-16T04:58:49.280Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2153,14 +2155,72 @@
       ],
       "generationCommit": "27bac84357ca303b2bb6ab46f9e79ff5017841ce",
       "publicationCommit": "27bac84357ca303b2bb6ab46f9e79ff5017841ce",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "gx-story",
+          "phase": "specification",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "f958eef72b538a2007dee45a319649847ab4bec129499441780dbe13f5a353cb",
+          "candidate": null,
+          "evidence": [],
+          "review": null,
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "gx-story",
+              "phase": "specification"
+            },
+            "prerequisites": []
+          },
+          "id": "3a50431beee8a427ae462546bc1ae2966b5dc541688ba742d72b5512de53e853"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "no reviewer reviews this step (hands-free)",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "notRun": [
+          "Independent check not run: Specification published under warn without the input it needs (The rule for GX-STORY:REQ-002 uses `status`, which is not one of its inputs, so the independent check cannot run it in Java)"
+        ],
+        "review": {
+          "status": "not-required",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:0a22d3d0d88bade8deb881716c2f038b04a52087691cf2655110c23e7ab4d67b",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-16T04:58:49.280Z",
+        "reviewPacketSha256": "2a8c021a330b1814637b6a3cdb952f0cbf57153668c77a095ee940f4385e0030",
+        "evidenceCommit": "1973d0930e24a50fc659cfa9c5e9007db507e53c"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2232,7 +2292,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-16T04:58:49.280Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -2568,6 +2628,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-16T04:58:49.280Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "2a8c021a330b1814637b6a3cdb952f0cbf57153668c77a095ee940f4385e0030",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification published under warn without the input it needs (The rule for GX-STORY:REQ-002 uses `status`, which is not one of its inputs, so the independent check cannot run it in Java); advanced to planning"
     }
   ],
   "measurement": {
@@ -2993,6 +3073,144 @@
         },
         "createdAt": "2026-12-16T04:58:39.965Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "c3d4eb18-c4cc-4543-beaa-96588de5ce25",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "gx-story",
+          "branch": "gx-story"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "2a8c021a330b1814637b6a3cdb952f0cbf57153668c77a095ee940f4385e0030",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-16T04:58:47.428Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "c3d4eb18-c4cc-4543-beaa-96588de5ce25",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "gx-story"
+          ],
+          "branch": "gx-story",
+          "canonicalBranch": "gx-story",
+          "createdAt": "2026-12-16T04:53:05.124Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups 8",
+          "updatedAt": "2026-12-16T04:58:49.280Z",
+          "workId": "gx-story",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "c3d4eb18-c4cc-4543-beaa-96588de5ce25",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "2a8c021a330b1814637b6a3cdb952f0cbf57153668c77a095ee940f4385e0030",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "c3d4eb18-c4cc-4543-beaa-96588de5ce25",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "gx-story",
+              "branch": "gx-story"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "2a8c021a330b1814637b6a3cdb952f0cbf57153668c77a095ee940f4385e0030",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-16T04:58:47.428Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/gx-story",
+            "parent": "1973d0930e24a50fc659cfa9c5e9007db507e53c"
+          }
+        },
+        "createdAt": "2026-12-16T04:58:47.428Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3050,5 +3268,121 @@
       "blockedCode": null,
       "recordSha256": "c0c28b01c2bddd07ceb2c3aad0b495c729f2fbb768eb417f39a4b4fa76cf406a"
     }
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "GX-STORY:AC-001",
+          "bodySha256": "d0dc81bfd1d9db1e8fb3322493cc448fbca02430896bdddf60bc2227f58eadb4",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:AC-002",
+          "bodySha256": "a853e723e50fa821595657589f98a632b66f0441a1433c27271172116360ff1b",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:AC-003",
+          "bodySha256": "407dabba9e8dd8f5785de1f4fa868c9ca7d77690c87dd87b763c5d424b74877f",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:REQ-001",
+          "bodySha256": "c1f5419c8ab3b50a8a71f2246f8cab584cbf9b39055dea7baa6454f10cd895cb",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:REQ-002",
+          "bodySha256": "ae0cd21be3be0128f07c9c41d5b6e89126fd16ee37908d19aebc3b3c9ac30bcd",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:REQ-003",
+          "bodySha256": "b7ae78656eb8aca5aa216481f194c23a5c0c604a939f924becafcbc05f1368b2",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:REQ-004",
+          "bodySha256": "47949769f410c886fe44cf31da5bbe24357023654279683d65af6fb25e58eaa1",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:REQ-005",
+          "bodySha256": "fe7808f8adea5ddc06f0ec783ba8c84cd45323a588028a02435cfac55b9225e1",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "GX-STORY:REQ-006",
+          "bodySha256": "00f954904cc93574f080739c827e34569a46b44627abf25e15b09a265f61e3f0",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:9c04349fab4b723b5563e0aee25f31c57016c32b7c2769312eaa2bc445304efb",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-16T04:58:49.280Z",
+      "stale": [
+        {
+          "clause": "GX-STORY:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:AC-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:REQ-004",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:REQ-005",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "GX-STORY:REQ-006",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:52572558d7d96339b0b973c40249e34fa1e1b057e19a1a86377e3763f7c8932e"
+    }
+  ]
 }
