@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-16T05:01:36.712Z",
+  "claims": {
+    "GX-STORY:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven executes functional tests using the existing rule grammar for independently evaluated account tuples."
+    },
+    "GX-STORY:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Tests observe one satisfied row, one unsatisfied row, and each result associated with the matching primary-key metadata."
+    },
+    "GX-STORY:AC-003": {
+      "expectedPaths": [
+        ".sflow-state/artifacts/evidence/gx-story/ac-003.txt"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "GX-STORY:AC-003",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "An inspection witness confirms no UI, endpoint, database, migration, security, or deployment change is added beyond the existing batch contract."
+    },
+    "GX-STORY:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The batch path produces one independent evaluation outcome for each ordered tuple."
+    },
+    "GX-STORY:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A row matches only for status active and balance greater than 100."
+    },
+    "GX-STORY:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Each returned result retains the submitted row's named primary-key metadata."
+    },
+    "GX-STORY:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Supplied primary-key field names define metadata for the evaluation context and are present on each row."
+    },
+    "GX-STORY:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Replacing or changing one tuple does not alter the independent evaluation result of another tuple."
+    },
+    "GX-STORY:REQ-006": {
+      "expectedPaths": [
+        ".sflow-state/artifacts/evidence/gx-story/ac-003.txt"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "GX-STORY:AC-003",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Inspection witness confirms the plan introduces no unstated NFR, UI, or infrastructure obligation."
+    }
+  },
+  "supportingFiles": [
+    "pom.xml"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "pom.xml",
+      "class": "build-configuration",
+      "reason": "supplies the existing Maven and Spring test runtime; no dependency is planned solely for this feature."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "GX-STORY:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "specification-boundary",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "gx-story",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "76958284acb5174d09bbe46a6ca2ee539cdaf42ecd3fb1886316b807ef26b9c6",
+    "bytes": 17492
+  }
+}
