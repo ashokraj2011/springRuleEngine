@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-17-1",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "f9092083f8166a5b35d91eab608c84852dd784cd868d5e7622085063bceb0b47",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "54d8e0a207b3cbbc144deac73ba76a0d8287354339c17f46e7b60fd500de99d8",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should this change cover only the rule-evaluation library/API and its Maven/functional tests, or also add a user-facing interface, persistence, or batch integration?",
+      "answer": "Rule-evaluation library/API plus Maven and functional tests only; no UI, persistence, or batch integration.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should callers provide the grouping/key metadata, and should every configured key uniquely identify each evaluated row within a group? Please state behavior for duplicate or missing key values.",
+      "answer": "Callers provide a configurable list of grouping keys in row metadata; each row must contain non-null key values, and duplicate or missing keys are rejected.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "For a row with balance > 100 and status = active, should evaluation return one result per row (pass/fail), and how should a group result be derived?",
+      "answer": "Return one pass/fail result per row; a group passes only when every row in that group passes.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "What rule grammar should the functional tests target? If no new grammar is prescribed, may the implementation reuse the repository’s existing rule syntax and extend it only as needed for row-wise fields and comparisons?",
+      "answer": "Reuse the existing repository rule syntax and extend it only as needed for row-wise field access and comparisons.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Please specify handling for missing/non-numeric balance, unknown fields, empty input, and any ordering/performance/backward-compatibility requirements.",
+      "answer": "Reject invalid rows with explicit errors; empty input produces no row results; preserve existing behavior for non-grouped rules; no new performance target beyond Maven test validation.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-17T02:41:31.599Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

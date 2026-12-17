@@ -1,0 +1,164 @@
+{
+  "clauses": [
+    {
+      "anchor": "[DEC-17-1:REQ-001]",
+      "body": "The engine shall accept a caller-configured set of grouping keys and evaluate the\nsupplied rule independently against each row, using each row's business fields\nand key metadata. *(S1)* [scope:SRI-db2e010ed68b]\nFor any: non-empty list of rows with a configured grouping-key set and valid\nfields\nRule: exactly one pass/fail result is produced for each input row.",
+      "bodySha256": "1b72c98b09a2ebbabce4bf25a7c6af19b55371bedffbfae53c598c3372ad9285",
+      "dependsOn": [],
+      "id": "DEC-17-1:REQ-001",
+      "namespace": "DEC-17-1",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "non-empty list of rows with a configured grouping-key set and valid",
+        "proofKind": "property",
+        "rule": "exactly one pass/fail result is produced for each input row."
+      },
+      "source": {
+        "line": 115,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-17-1:REQ-002]",
+      "body": "The engine shall retain the configured grouping-key values as metadata on each\nrow result and derive the group result from the row results. *(S1)*\nFor any: boolean groupResult and boolean rowResults for every row in a\nnon-empty valid group\nRule: groupResult == everyRowPasses(rowResults)",
+      "bodySha256": "ea11776afcf8456c73946ba686a796343eac0b3eb02b583846b221b3773bb43c",
+      "dependsOn": [],
+      "id": "DEC-17-1:REQ-002",
+      "namespace": "DEC-17-1",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "boolean groupResult and boolean rowResults for every row in a",
+        "proofKind": "property",
+        "rule": "groupResult == everyRowPasses(rowResults)"
+      },
+      "source": {
+        "line": 121,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-17-1:REQ-003]",
+      "body": "The engine shall reject missing, null, or duplicate configured key values and\ninvalid rule data with explicit errors rather than returning success-shaped\nresults. *(S2)*",
+      "bodySha256": "6c330dd4177a8a782c820100243264c51b3402d05c3d6568c5c7122c717f86df",
+      "dependsOn": [],
+      "id": "DEC-17-1:REQ-003",
+      "namespace": "DEC-17-1",
+      "number": 3,
+      "source": {
+        "line": 128,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-17-1:REQ-004]",
+      "body": "The engine shall return no row results for empty grouped input. *(S3)*",
+      "bodySha256": "984b01a9784d49b660f357e426188345a13e4259970d8577776c8f4894f67f5d",
+      "dependsOn": [],
+      "id": "DEC-17-1:REQ-004",
+      "namespace": "DEC-17-1",
+      "number": 4,
+      "source": {
+        "line": 131,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-17-1:REQ-005]",
+      "body": "The engine shall preserve existing behavior for non-grouped rule evaluation and\nuse the existing rule grammar, extended only as needed for row-wise field access\nand comparisons. *(S3)*",
+      "bodySha256": "ce1a0033bd43bde9d7788eccdfca049f4be015442ec8c48eb048de372470d946",
+      "dependsOn": [],
+      "id": "DEC-17-1:REQ-005",
+      "namespace": "DEC-17-1",
+      "number": 5,
+      "source": {
+        "line": 135,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-17-1:AC-001]",
+      "body": "Maven tests and functional tests shall exercise the rule grammar and demonstrate\ngrouped row-wise evaluation for the balance-greater-than-100 and active-status\nexample. *(S1)* [scope:SRI-e2761826092c]",
+      "bodySha256": "f844d4c337369cf5955e67d46a2ee94bf021cba8a35fb0b9d9eb9aa68ae61e90",
+      "dependsOn": [],
+      "id": "DEC-17-1:AC-001",
+      "namespace": "DEC-17-1",
+      "number": 1,
+      "source": {
+        "line": 139,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-17-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-17-1:AC-002]",
+      "body": "The functional test suite shall verify explicit rejection of missing/null or\nduplicate keys, invalid balance data, and unknown fields. *(S2)*",
+      "bodySha256": "c4378359998a08d47d2a9f190f882e0d95b5d80267e9901ca077b0532bdf08f3",
+      "dependsOn": [],
+      "id": "DEC-17-1:AC-002",
+      "namespace": "DEC-17-1",
+      "number": 2,
+      "source": {
+        "line": 143,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-17-1:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "e8d731c5240c3db2c8a22b820b8fa68a3f1f2f3803885f5bbf4abcb90ef399a5",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 7683,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "43610e5d8db0e7d02c9a006f59a9dad54da74ec3f05aaffec2762aaea3b469e4"
+  },
+  "workId": "dec-17-1"
+}
