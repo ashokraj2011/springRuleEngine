@@ -190,3 +190,12 @@ None: this Story pinned no constitution.
   grammar-based functional tests.
 - Recorded clarification responses for scope, grouping keys, result semantics,
   grammar compatibility, and boundary/non-functional behavior.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Repository inspection shows the current API accepts one `Map<String,Object>` at `POST /api/evaluate`, while grouped evaluation needs a list of rows plus configurable key names. To preserve existing non-grouped behavior, should the plan add a separate grouped endpoint and request/response models, or keep grouped evaluation library-only with functional tests calling the engine directly? _(version 1)_
+  - **Answer:** separate-endpoint
+<!-- singularity-flow:planning-clarifications:end -->
