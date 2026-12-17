@@ -2565,8 +2565,8 @@
     },
     "policySha256": "sha256:be932b59c3308f726e660de1edd3f7fe86b3684ffa9510abc83208c6a4d3c163"
   },
-  "status": "in_progress",
-  "currentPhase": "release",
+  "status": "closed",
+  "currentPhase": null,
   "phaseOrder": [
     "specification",
     "planning",
@@ -8265,7 +8265,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -8362,7 +8362,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-17T04:10:35.447Z",
       "submittedAt": "2026-12-17T04:11:58.077Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-17T04:12:07.330Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -8480,12 +8480,14 @@
         {
           "path": ".sflow-state/artifacts/release/conformance.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 20902,
           "sha256": "60a2f87f6d2be767f9b5c76de85a9db708cc1ea932f493ed3263ee3a68c6b8d1",
           "registeredAt": "2026-12-17T04:11:40.893Z",
-          "updatedAt": "2026-12-17T04:11:58.081Z"
+          "updatedAt": "2026-12-17T04:11:58.081Z",
+          "approvedAt": "2026-12-17T04:12:07.330Z",
+          "approvedBy": null
         },
         {
           "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
@@ -8578,7 +8580,61 @@
       ],
       "generationCommit": "5b835173d523376432be6fdf0610c625c9bb685b",
       "publicationCommit": "5b835173d523376432be6fdf0610c625c9bb685b",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "dec-17-1",
+          "phase": "release",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "0cfab5e5a5a941538db3e809d8ab47baf81b6e836f4b565c944e39405906197f",
+          "candidate": null,
+          "evidence": [],
+          "review": null,
+          "autonomy": "guided",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "dec-17-1",
+              "phase": "release"
+            },
+            "prerequisites": []
+          },
+          "id": "16890ec6ed3e9963418a2248598d93d7ee011f8f4ae87ec0e01f40f67b8516d6"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "recordDocumentVerified": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "written by SFlow from its verified records without manual edits",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "recordDocument": {
+          "path": ".sflow-state/artifacts/release/conformance.md",
+          "sha256": "sha256:60a2f87f6d2be767f9b5c76de85a9db708cc1ea932f493ed3263ee3a68c6b8d1",
+          "seal": "sha256:cfd2d7061f87db5e8e3be26325b330a1cbe6d98e3fc82fd139ba9f4c95242757"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:27c53b94eecaebe0c37c1adfd490f1a935464e1aede76ebb03c3548336183b41",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-17T04:12:07.330Z",
+        "reviewPacketSha256": "1e4ab268982c1f81c047797518a7c83711b31630a1a05ee3c4942e83acffccb3",
+        "evidenceCommit": "f838204cffaca0de7d4d954b507d0fefec03e47d"
+      }
     }
   },
   "usage": {
@@ -8893,6 +8949,26 @@
       "event": "phase_submitted",
       "phase": "release",
       "detail": "2 artifacts"
+    },
+    {
+      "at": "2026-12-17T04:12:07.330Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "release",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "1e4ab268982c1f81c047797518a7c83711b31630a1a05ee3c4942e83acffccb3",
+      "predicates": {
+        "recordDocumentVerified": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved automatically: written by SFlow from its verified records without manual edits; its checks passed; nothing was open for it; closed"
     }
   ],
   "measurement": {
@@ -11997,6 +12073,144 @@
         },
         "createdAt": "2026-12-17T04:11:53.940Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "85906e29-058f-4582-af30-2f7646915da4",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "dec-17-1",
+          "branch": "dec-17-1"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "1e4ab268982c1f81c047797518a7c83711b31630a1a05ee3c4942e83acffccb3",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-17T04:12:05.476Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "85906e29-058f-4582-af30-2f7646915da4",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "dec-17-1"
+          ],
+          "branch": "dec-17-1",
+          "canonicalBranch": "dec-17-1",
+          "createdAt": "2026-12-17T02:40:03.892Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": null,
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": null,
+              "status": null,
+              "generation": null
+            },
+            "reason": null
+          },
+          "status": "closed",
+          "title": "evaluation groups 8 (copy)",
+          "updatedAt": "2026-12-17T04:12:07.330Z",
+          "workId": "dec-17-1",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "85906e29-058f-4582-af30-2f7646915da4",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "1e4ab268982c1f81c047797518a7c83711b31630a1a05ee3c4942e83acffccb3",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "85906e29-058f-4582-af30-2f7646915da4",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "dec-17-1",
+              "branch": "dec-17-1"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "1e4ab268982c1f81c047797518a7c83711b31630a1a05ee3c4942e83acffccb3",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-17T04:12:05.476Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/dec-17-1",
+            "parent": "f838204cffaca0de7d4d954b507d0fefec03e47d"
+          }
+        },
+        "createdAt": "2026-12-17T04:12:05.476Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -12537,5 +12751,20 @@
       },
       "at": "2026-12-17T04:05:31.771Z"
     }
-  ]
+  ],
+  "completion": {
+    "label": "Complete with accepted exceptions",
+    "kind": "complete-with-exceptions",
+    "mode": "decision",
+    "boundary": "terminal",
+    "decision": {
+      "gate": "allow-with-risk"
+    },
+    "inputSha256": "sha256:3c0d26da8c93716474c292072c4a189355e03dbfcdce8110677b5c1553b67b44",
+    "assuranceFloor": "exact-local-observed",
+    "advisoryFlags": [
+      "Property-based verification ran in part in Build & review v1, so it is not passed: 0 of 3 verified, 3 not run (SFlow's limit: P1, P2, P5)"
+    ],
+    "evaluatedAt": "2026-12-17T04:12:11.091Z"
+  }
 }
