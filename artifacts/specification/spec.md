@@ -141,3 +141,12 @@ None: this Story pinned no constitution.
 
 - Pinned Story source: `dec-17-2` - evaluation groups 9.
 - No supporting documents were supplied for this specification.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The specification requires an evaluation-group construct, but the repository has no existing group surface in the inspected code. Which interface should the implementation plan target? _(version 1)_
+  - **Answer:** Both: add the construct to rule grammar and expose row groups through the HTTP API
+<!-- singularity-flow:planning-clarifications:end -->
