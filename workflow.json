@@ -7477,6 +7477,14 @@
       "event": "phase_generated",
       "phase": "implementation",
       "detail": "generation 1"
+    },
+    {
+      "at": "2026-12-17T20:28:40.944Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": null,
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-007 (story-selection) settled by SFlow: Opened dec-17-2: the only Story whose branch, dec-17-2, is checked out where this session runs. Evidence: dec-17-2 is dec-17-2's own branch, recorded in its Story record (.sflow-state/workflow.json on dec-17-2); no other Story records a branch checked out where this session runs (the session's checkout)"
     }
   ],
   "measurement": {
@@ -9195,6 +9203,144 @@
         },
         "createdAt": "2026-12-17T13:34:35.997Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "d6ad93a0-4588-4719-9a4b-cfeb9a4ce275",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "dec-17-2",
+          "branch": "dec-17-2"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": null,
+          "githubLookup": "unavailable"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-007",
+          "kind": "story-selection"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-17T20:28:41.083Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "d6ad93a0-4588-4719-9a4b-cfeb9a4ce275",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "dec-17-2"
+          ],
+          "branch": "dec-17-2",
+          "canonicalBranch": "dec-17-2",
+          "createdAt": "2026-12-17T13:22:14.566Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "evaluation groups 9",
+          "updatedAt": "2026-12-17T20:28:40.944Z",
+          "workId": "dec-17-2",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": null,
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "d6ad93a0-4588-4719-9a4b-cfeb9a4ce275",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-007",
+            "kind": "story-selection"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "d6ad93a0-4588-4719-9a4b-cfeb9a4ce275",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "dec-17-2",
+              "branch": "dec-17-2"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": null,
+              "githubLookup": "unavailable"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-007",
+              "kind": "story-selection"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-17T20:28:41.083Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/dec-17-2",
+            "parent": "b239f59e7eb06d7a3ee14ab9b3eac0fe4569fed7"
+          }
+        },
+        "createdAt": "2026-12-17T20:28:41.083Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -9671,6 +9817,29 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-17T13:33:48.197Z"
+    },
+    {
+      "id": "STL-007",
+      "kind": "story-selection",
+      "subject": "dec-17-2 on dec-17-2",
+      "answer": "Opened dec-17-2: the only Story whose branch, dec-17-2, is checked out where this session runs.",
+      "evidence": [
+        {
+          "what": "dec-17-2 is dec-17-2's own branch, recorded in its Story record",
+          "where": ".sflow-state/workflow.json on dec-17-2"
+        },
+        {
+          "what": "no other Story records a branch checked out where this session runs",
+          "where": "the session's checkout"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "workId": "dec-17-2",
+        "branch": "dec-17-2"
+      },
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "at": "2026-12-17T20:28:40.944Z"
     }
   ],
   "testCommandPins": [
