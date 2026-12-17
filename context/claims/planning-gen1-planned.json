@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-17T02:51:31.901Z",
+  "claims": {
+    "DEC-17-1:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven functional tests exercise the grammar and grouped account example."
+    },
+    "DEC-17-1:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven functional tests verify explicit rejection of all listed invalid inputs."
+    },
+    "DEC-17-1:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/GroupedRowEvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Each valid input row yields exactly one rule result."
+    },
+    "DEC-17-1:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java",
+        "src/main/java/com/ruleengine/model/GroupedRowEvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Key metadata is returned per row and group pass is true only when every row passes."
+    },
+    "DEC-17-1:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Invalid keys, balance data, and unknown fields return explicit HTTP errors."
+    },
+    "DEC-17-1:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Empty grouped input returns no row results and no passing group."
+    },
+    "DEC-17-1:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java",
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Existing non-grouped requests and grammar behavior remain passing."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-17-1:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grouped-grammar",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-17-1:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grouped-rejections",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-17-1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "9f281a839791da07e7fdc17be30b0f35c32e7f4a1efedbaa3493ddbb7fe757ac",
+    "bytes": 18376
+  }
+}
