@@ -19,9 +19,16 @@ public class RuleController {
     }
 
     // ---- Ad-hoc evaluation: send rule JSON + data in one request ----
+    // @clause:DEC-17-1:REQ-005
+    // Keeps the established non-grouped endpoint and request flow unchanged.
     @PostMapping("/evaluate")
     public EvaluationResponse evaluate(@Valid @RequestBody EvaluationRequest request) {
         return service.evaluateAdHoc(request);
+    }
+
+    @PostMapping("/evaluate/grouped")
+    public GroupedEvaluationResponse evaluateGrouped(@Valid @RequestBody GroupedEvaluationRequest request) {
+        return service.evaluateGrouped(request);
     }
 
     @PostMapping("/evaluate/batch")

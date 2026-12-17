@@ -17,6 +17,8 @@ import java.util.Map;
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
+    // @clause:DEC-17-1:REQ-003
+    // Converts grouped validation failures into explicit HTTP 400 error responses.
     @ExceptionHandler(RuleValidationException.class)
     public ResponseEntity<Map<String, Object>> invalidRule(RuleValidationException ex) {
         return body(HttpStatus.BAD_REQUEST, "Invalid rule definition", ex.getErrors());

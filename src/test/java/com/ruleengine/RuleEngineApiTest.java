@@ -24,6 +24,7 @@ class RuleEngineApiTest {
     }
 
     @Test
+    // @ac:DEC-17-1:REQ-005
     void matchesNestedRuleAndResolvesOutput() throws Exception {
         String body = """
             {"rule":{"name":"adult-vip","condition":{"logic":"ALL","conditions":[

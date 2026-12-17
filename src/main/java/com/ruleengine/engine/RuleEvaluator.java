@@ -5,6 +5,8 @@ import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.ConditionNode;
 import com.ruleengine.model.ConditionTrace;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.GroupedEvaluationResponse;
+import com.ruleengine.model.GroupedRowEvaluationResponse;
 import com.ruleengine.model.LogicalOperator;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.ValidationResult;
@@ -14,11 +16,14 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
 import java.util.OptionalInt;
+import java.util.Set;
 import java.util.regex.Pattern;
 
 @Component
@@ -101,6 +106,7 @@ public class RuleEvaluator {
                 for (String err : result.errors()) {
                     allErrors.add("rules[" + i + "]: " + err);
                 }
+
             }
         }
         if (!allErrors.isEmpty()) {
@@ -134,6 +140,100 @@ public class RuleEvaluator {
                 results,
                 totalMs
         );
+    }
+
+    // @clause:DEC-17-1:REQ-001
+    // Evaluates each valid grouped row independently and returns one result per input row.
+    // @clause:DEC-17-1:REQ-002
+    // Copies configured key values into each row result and derives the group match from all rows.
+    // @clause:DEC-17-1:REQ-003
+    // Rejects missing, null, duplicate, unknown, and incompatible grouped evaluation data explicitly.
+    // @clause:DEC-17-1:REQ-004
+    // Returns an empty row list and a false group result when grouped input is empty.
+    public GroupedEvaluationResponse evaluateGrouped(
+            RuleDefinition rule,
+            List<Map<String, Object>> rows,
+            List<String> groupingKeys,
+            boolean includeTrace
+    ) {
+        ValidationResult validation = ruleValidator.validate(rule);
+        if (!validation.valid()) {
+            throw new RuleValidationException(validation.errors());
+        }
+        if (rows == null) {
+            throw new RuleValidationException(List.of("Grouped rows must not be null"));
+        }
+        if (groupingKeys == null || groupingKeys.isEmpty()
+                || groupingKeys.stream().anyMatch(key -> key == null || key.isBlank())
+                || new HashSet<>(groupingKeys).size() != groupingKeys.size()) {
+            throw new RuleValidationException(List.of("Grouping keys must be non-empty, non-blank, and unique"));
+        }
+
+        List<GroupedRowEvaluationResponse> results = new ArrayList<>();
+        Set<List<Object>> seenKeys = new HashSet<>();
+        for (int i = 0; i < rows.size(); i++) {
+            Map<String, Object> row = rows.get(i);
+            if (row == null) {
+                throw new RuleValidationException(List.of("rows[" + i + "] must not be null"));
+            }
+            Map<String, Object> keyMetadata = new LinkedHashMap<>();
+            for (String key : groupingKeys) {
+                if (!row.containsKey(key) || row.get(key) == null) {
+                    throw new RuleValidationException(List.of(
+                            "rows[" + i + "]: grouping key '" + key + "' must be present and non-null"));
+                }
+                keyMetadata.put(key, row.get(key));
+            }
+            if (!seenKeys.add(groupingKeys.stream().map(row::get).toList())) {
+                throw new RuleValidationException(List.of(
+                        "rows[" + i + "]: duplicate grouping key values"));
+            }
+            validateRuleFields(rule.getCondition(), row, "rows[" + i + "]");
+            EvaluationResponse response = evaluate(rule, row, includeTrace);
+            results.add(new GroupedRowEvaluationResponse(
+                    keyMetadata,
+                    response.matched(),
+                    response.output(),
+                    response.trace()
+            ));
+        }
+        return new GroupedEvaluationResponse(
+                !results.isEmpty() && results.stream().allMatch(GroupedRowEvaluationResponse::matched),
+                results
+        );
+    }
+
+    private void validateRuleFields(ConditionNode node, Map<String, Object> row, String path) {
+        if (node.isLogicalNode()) {
+            if (node.getLogic() == LogicalOperator.NOT && node.getCondition() != null) {
+                validateRuleFields(node.getCondition(), row, path);
+            } else if (node.getConditions() != null) {
+                for (ConditionNode child : node.getConditions()) {
+                    validateRuleFields(child, row, path);
+                }
+            }
+            return;
+        }
+        FieldResolver.ResolvedField actual = fieldResolver.resolve(row, node.getField());
+        if (!actual.exists()) {
+            throw new RuleValidationException(List.of(path + ": unknown or missing field '" + node.getField() + "'"));
+        }
+        if (node.getValueField() != null && !node.getValueField().isBlank()
+                && !fieldResolver.resolve(row, node.getValueField()).exists()) {
+            throw new RuleValidationException(List.of(path + ": unknown or missing field '" + node.getValueField() + "'"));
+        }
+        if (node.getOperator() == ComparisonOperator.GREATER_THAN
+                || node.getOperator() == ComparisonOperator.GREATER_THAN_OR_EQUALS
+                || node.getOperator() == ComparisonOperator.LESS_THAN
+                || node.getOperator() == ComparisonOperator.LESS_THAN_OR_EQUALS) {
+            Object expected = node.getValueField() == null
+                    ? node.getValue()
+                    : fieldResolver.resolve(row, node.getValueField()).value();
+            if (comparator.compare(actual.value(), expected, node.isCaseSensitiveOrDefault()).isEmpty()) {
+                throw new RuleValidationException(List.of(
+                        path + ": incompatible values for " + node.getOperator() + " comparison"));
+            }
+        }
     }
 
     private ConditionTrace evaluateNode(ConditionNode node, Map<String, Object> data) {

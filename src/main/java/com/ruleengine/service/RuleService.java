@@ -9,6 +9,8 @@ import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.GroupedEvaluationRequest;
+import com.ruleengine.model.GroupedEvaluationResponse;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
@@ -36,6 +38,7 @@ public class RuleService {
         this.validator = validator;
     }
 
+    // @clause:DEC-17-1:REQ-005
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
     }
@@ -45,6 +48,15 @@ public class RuleService {
                 request.getRules(),
                 request.getData(),
                 request.isStopOnFirstMatch(),
+                request.isIncludeTrace()
+        );
+    }
+
+    public GroupedEvaluationResponse evaluateGrouped(GroupedEvaluationRequest request) {
+        return evaluator.evaluateGrouped(
+                request.getRule(),
+                request.getRows(),
+                request.getGroupingKeys(),
                 request.isIncludeTrace()
         );
     }
