@@ -5,7 +5,7 @@
 - **Story:** dec-17-1
 - **Phase:** implementation
 - **Baseline:** `b5510979b346186da936990613781eb71f1ac0dc`
-- **Explanation digest:** `sha256:05737d205902efed9f35fe22b9a47998d613931d1721437a20e8697b6aaefe51`
+- **Explanation digest:** `sha256:919cc05b0318e742c94cc6500c96148a821291c3ad219b78ded057ead944e35a`
 - **Change units:** 14 total (0 explained, 14 unexplained)
 
 ## Evidence Availability
@@ -38,26 +38,26 @@
 ### `H-006` — `src/main/java/com/ruleengine/engine/RuleEvaluator.java` (modified, L142–241)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-001` — `src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `O-002` — `src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `O-003` — `src/main/java/com/ruleengine/model/GroupedRowEvaluationResponse.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-007` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L9–16)
+### `H-007` — `src/main/java/com/ruleengine/model/GroupedEvaluationRequest.java` (added, L1–55)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-008` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L38–44)
+### `H-008` — `src/main/java/com/ruleengine/model/GroupedEvaluationResponse.java` (added, L1–12)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-009` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L52–66)
+### `H-009` — `src/main/java/com/ruleengine/model/GroupedRowEvaluationResponse.java` (added, L1–14)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-004` — `src/test/java/com/ruleengine/GroupedEvaluationApiTest.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
+### `H-010` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L9–16)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-010` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L24–30)
+### `H-011` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L38–44)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-012` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L52–66)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-013` — `src/test/java/com/ruleengine/GroupedEvaluationApiTest.java` (added, L1–219)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-014` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L24–30)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable

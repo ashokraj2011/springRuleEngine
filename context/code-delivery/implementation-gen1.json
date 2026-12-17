@@ -144,12 +144,24 @@
       {
         "clauseId": "DEC-17-1:AC-001",
         "testSource": "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       },
       {
         "clauseId": "DEC-17-1:AC-002",
         "testSource": "src/test/java/com/ruleengine/GroupedEvaluationApiTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -823,7 +835,15 @@
     ],
     "bindingsSha256": "sha256:7006b9b3dac9e4a5ac09295a8064ca00cc3e4bcffa08172c883a4666e6b028ac"
   },
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-dea35d0445f2c3f44d7e",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-dea35d0445f2c3f44d7e.json",
+      "receiptSha256": "6b361049f669262019d82d8504135d3b654349ae47a4c0e5aa40dbac6dc44312",
+      "status": "passed"
+    }
+  ],
   "security": {
     "status": "passed",
     "message": "Security · 4 of 4 required checks passed.",
@@ -1013,8 +1033,8 @@
   "tree": {
     "workingStateDigest": "sha256:548c7153c8cfd02f49926acabdf883fb55ce108d1bc1bdd2decf9363de7e963a",
     "codeTreeSha256": "sha256:c2c985e15a70c69c117bdb9d70761336a70b63e55c5fd9d0d4e5e12daa99ef14",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "e82eee619e87db64a41fb6265ecc76c827c3c63a",
+    "generationTree": "4c9aa875646b1b6e3fe351ffae1e80a5d4def55d"
   },
   "model": {
     "task": "code",
@@ -1033,6 +1053,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-17T04:09:32.530Z"
+  "status": "ready",
+  "capturedAt": "2026-12-17T04:09:32.530Z",
+  "validatedAt": "2026-12-17T04:09:40.639Z"
 }
