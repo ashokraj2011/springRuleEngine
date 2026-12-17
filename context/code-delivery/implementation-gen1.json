@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "dec-17-2",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "3536c030-e574-4f24-93bc-8702561bd071",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:ffe5c22b2527a269eb81c3c59d2a23aad83ad9c34432260bd8a14eecc4e79e2b",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/api/RuleController.java",
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+      "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+      "src/main/java/com/ruleengine/model/ConditionNode.java",
+      "src/main/java/com/ruleengine/model/EvaluationGroupRequest.java",
+      "src/main/java/com/ruleengine/model/EvaluationGroupResponse.java",
+      "src/main/java/com/ruleengine/model/EvaluationGroupResult.java",
+      "src/main/java/com/ruleengine/model/LogicalOperator.java",
+      "src/main/java/com/ruleengine/model/RuleDefinition.java",
+      "src/main/java/com/ruleengine/service/RuleService.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 12,
+      "test-source": 1
+    },
+    "entries": [
+      {
+        "changeId": "sha256:77d701e9e1ce9c092a548e27d8d6695eadc93f777bdefa39e01ba745d6921a1d",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/EvaluationGroupRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:d9e7fc49e37da4e56641236e3c58959df67a7c99f8a06a2aa06652353e353a14",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/EvaluationGroupResponse.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:0b375cb3ade4724e3efe3899cb702411d8e424d4dd75ae1fae6a23de5ea852ac",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/EvaluationGroupResult.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:70edd6c7238d89ff4c361a0e28304d28964d4c69dcab89c4b9064eadfb67e979",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "newPath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:130de7b104a11e438187df174bf35bd661f995997b13164159c376008ebc5e8f",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:31c98dbc5694697965561cdc62d5d2aee9158043e2b1481aeccec7315089042a",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "newPath": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:0501ab53a2131c13f37987658dc6a8c6a34ec52c451661d10de109fff0af0bb0",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "newPath": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:dfd8b9965b619ef9fac2ae66c0f0399672ab1268f4497ce0cf075099ebb70df2",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "newPath": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:4f5e0cde20094156083acc3343f861a3e8fe715c0307b30665c35c17502e0729",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "newPath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:fd6c20558819610d315ec4b0d1776a0929478955bea45d465c81b3b26bc4f8cc",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/LogicalOperator.java",
+        "newPath": "src/main/java/com/ruleengine/model/LogicalOperator.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:a2f62be1e2abceb9bf388724facb53bdc4f21861eeeee0ba538516fa5c65f239",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/RuleDefinition.java",
+        "newPath": "src/main/java/com/ruleengine/model/RuleDefinition.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:c148444a3bddc70e7a050c8b38df902389d19f30368f1c3354fd72e7a6b5c06f",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "newPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:d2b1249687439b82527c7d3bdee0b991bf725c310f7bfc58e0f2dffdf733ca43",
+        "status": "modified",
+        "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "DEC-17-2:AC-001",
+      "DEC-17-2:AC-002",
+      "DEC-17-2:AC-003",
+      "DEC-17-2:AC-004"
+    ],
+    "bound": [
+      "DEC-17-2:AC-001",
+      "DEC-17-2:AC-002",
+      "DEC-17-2:AC-003",
+      "DEC-17-2:AC-004"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "DEC-17-2:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "DEC-17-2:AC-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "DEC-17-2:AC-003",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "DEC-17-2:AC-004",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "DEC-17-2:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupMatchesActiveBalanceAboveBoundaryPerRow",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:c7cea5048d3cc3f94cb0989d098b2e361c7dcbff43607cab0ca54bb795d6cd91",
+        "declarationSha256": "sha256:a5690fe79db819c174e5772bb45679028fe4596bf07d49b95745fc4fd3c0a901",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 92,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "DEC-17-2:AC-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupMatchesActiveBalanceAboveBoundaryPerRow",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:c7cea5048d3cc3f94cb0989d098b2e361c7dcbff43607cab0ca54bb795d6cd91",
+        "declarationSha256": "sha256:a5690fe79db819c174e5772bb45679028fe4596bf07d49b95745fc4fd3c0a901",
+        "supportSha256": null,
+        "assertions": {
+          "count": 5,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 92,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "DEC-17-2:AC-003",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupPreservesPrimaryKeyMetadataPerRow",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:6c0f10bac669d778fc69585e848a2e16f9f475701e180f299444d588ba7290a8",
+        "declarationSha256": "sha256:066a637868210f0112158549217b2a21889de1cb6fa33d343fb7c24411b6e291",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 114,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "DEC-17-2:AC-004",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "evaluationGroupRejectsInvalidRuleGrammar",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:1fb4fb4a66262c234a626051afedcfd5cb5ddb4174447eed509ac05edeb62ed2",
+        "declarationSha256": "sha256:04dbb1d94716ca83393feb6fcac4654bf09d78c3296d3d241898c172fc95dd88",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 135,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": ".-maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "DEC-17-2:AC-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:AC-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:AC-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java"
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/RuleController.java",
+          "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "src/main/java/com/ruleengine/model/RuleDefinition.java"
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java"
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "DEC-17-2:AC-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 141,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:AC-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 143,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:AC-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "line": 5,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/api/RuleController.java",
+        "line": 32,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "line": 9,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/RuleDefinition.java",
+        "line": 10,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "line": 145,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "line": 10,
+        "tag": "clause"
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "DEC-17-2:AC-001",
+        "explanation": {
+          "text": "A grouped row matches only when active and its balance is greater than 100.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 141
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 138,
+                "beforeLines": 0,
+                "afterStart": 141,
+                "afterLines": 41
+              },
+              {
+                "beforeStart": 148,
+                "beforeLines": 0,
+                "afterStart": 192,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 194,
+                "beforeLines": 0,
+                "afterStart": 239,
+                "afterLines": 16
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroup",
+                "kind": "method",
+                "line": 149
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:AC-002",
+        "explanation": {
+          "text": "Balance 100 or inactive status produces a normal per-row no-match result.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 143
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 138,
+                "beforeLines": 0,
+                "afterStart": 141,
+                "afterLines": 41
+              },
+              {
+                "beforeStart": 148,
+                "beforeLines": 0,
+                "afterStart": 192,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 194,
+                "beforeLines": 0,
+                "afterStart": 239,
+                "afterLines": 16
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroup",
+                "kind": "method",
+                "line": 149
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:AC-003",
+        "explanation": {
+          "text": "Distinct account rows keep independent outcomes and primary-key metadata.",
+          "path": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+          "line": 5
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 5,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-001",
+        "explanation": {
+          "text": "The grouped endpoint exposes evaluation-group rules to HTTP callers.",
+          "path": "src/main/java/com/ruleengine/api/RuleController.java",
+          "line": 32
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/RuleController.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 32,
+                "afterLines": 7
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroups",
+                "kind": "method",
+                "line": 35
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 8,
+                "beforeLines": 0,
+                "afterStart": 9,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/RuleDefinition.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 9,
+                "beforeLines": 0,
+                "afterStart": 10,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-002",
+        "explanation": {
+          "text": "Each row is evaluated independently through the existing rule evaluator.",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "line": 145
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 138,
+                "beforeLines": 0,
+                "afterStart": 141,
+                "afterLines": 41
+              },
+              {
+                "beforeStart": 148,
+                "beforeLines": 0,
+                "afterStart": 192,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 194,
+                "beforeLines": 0,
+                "afterStart": 239,
+                "afterLines": 16
+              }
+            ],
+            "symbols": [
+              {
+                "name": "evaluateGroup",
+                "kind": "method",
+                "line": 149
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 5,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "DEC-17-2:REQ-003",
+        "explanation": {
+          "text": "The existing batch request remains the row-and-rules boundary with primary-key data.",
+          "path": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+          "line": 10
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 9,
+                "beforeLines": 0,
+                "afterStart": 10,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 5,
+                "afterLines": 2
+              }
+            ],
+            "symbols": [],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:3685ff6c98c1139713af4d133bcf741f26a99ef473f7475720c7a95fe95ea773"
+  },
+  "advisoryFindings": [
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "DEC-17-2:AC-001",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 92,
+      "message": "Property P1 for DEC-17-2:AC-001 is example-only: A row matches exactly when status is active and balance is greater than 100..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "DEC-17-2:AC-003",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 114,
+      "message": "Property P3 for DEC-17-2:AC-003 is example-only: Each output preserves its own customer ID and account number and its own matched flag..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "DEC-17-2:REQ-002",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 93,
+      "message": "Property P4 for DEC-17-2:REQ-002 is example-only: The result count and each result position correspond independently to the input row sequence..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "DEC-17-2:REQ-003",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "line": 115,
+      "message": "Property P5 for DEC-17-2:REQ-003 is example-only: Primary-key metadata is neither removed nor shared across rows..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    }
+  ],
+  "testExecutions": [],
+  "security": {
+    "status": "passed",
+    "message": "Security · 4 of 4 required checks passed.",
+    "action": "publish",
+    "owner": null,
+    "passed": 4,
+    "required": 4,
+    "findings": 0,
+    "issues": [],
+    "withheld": [],
+    "digest": "8cd9dcd171d17a7fa1ec8c6868e6fd7f8bc4fb83e0cb1eb2d17fb54994c7037b",
+    "check": {
+      "id": "security",
+      "label": "Security",
+      "stage": "draft",
+      "outcome": "passed",
+      "why": "Security · 4 of 4 required checks passed.",
+      "receipt": "8cd9dcd171d17a7fa1ec8c6868e6fd7f8bc4fb83e0cb1eb2d17fb54994c7037b",
+      "coverage": [
+        "SEC-SECRET-001 · passed",
+        "SEC-SQLI-001 · unavailable · review-only",
+        "SEC-CMD-001 · unavailable · review-only",
+        "SEC-EVAL-001 · unavailable · review-only",
+        "SEC-XSS-001 · unavailable · review-only",
+        "SEC-DESER-001 · unavailable · review-only",
+        "SEC-TLS-001 · passed",
+        "SEC-AUTH-001 · passed",
+        "SEC-CRYPTO-001 · unavailable · review-only",
+        "SEC-COOKIE-001 · unavailable · review-only",
+        "SEC-PATH-001 · unavailable · review-only",
+        "SEC-BIND-001 · unavailable · review-only",
+        "SEC-SUPPRESS-001 · passed",
+        "SEC-PACKAGE-001 · not-applicable",
+        "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+        "SEC-TOOL-BANDIT · not-applicable · outside-scope",
+        "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+        "SEC-TOOL-OSV · not-applicable · outside-scope"
+      ]
+    },
+    "checks": [
+      {
+        "rule": "SEC-SECRET-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SQLI-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CMD-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-EVAL-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-XSS-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-DESER-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-TLS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-AUTH-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CRYPTO-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-COOKIE-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PATH-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-BIND-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SUPPRESS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PACKAGE-001",
+        "status": "not-applicable",
+        "required": false,
+        "reason": null,
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-SEMGREP",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 13,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-BANDIT",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-GOSEC",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-OSV",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      }
+    ]
+  },
+  "tree": {
+    "workingStateDigest": "sha256:2f7807758cb1bcfd0c034b5b4013f49fab600b46ce0a299a56ba2e1eae1a7fae",
+    "codeTreeSha256": "sha256:52b8624bda4747ff5da80acc8f1cee58e415b0e5bd99c700a59576395452a610",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-17T13:34:38.897Z"
+}
