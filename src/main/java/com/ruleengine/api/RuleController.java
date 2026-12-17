@@ -29,6 +29,13 @@ public class RuleController {
         return service.evaluateBatch(request);
     }
 
+    // @clause:DEC-17-2:REQ-001
+    // The grouped endpoint exposes evaluation-group rules to HTTP callers.
+    @PostMapping("/evaluate/groups")
+    public EvaluationGroupResponse evaluateGroups(@Valid @RequestBody EvaluationGroupRequest request) {
+        return service.evaluateGroup(request);
+    }
+
     @PostMapping("/rules/validate")
     public ValidationResult validate(@RequestBody RuleDefinition rule) {
         return service.validateRule(rule);

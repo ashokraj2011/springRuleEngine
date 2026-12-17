@@ -85,4 +85,61 @@ class RuleEngineApiTest {
                         .content("{\"data\":{}}"))
                 .andExpect(status().isNotFound());
     }
+
+    // @ac:DEC-17-2:AC-001
+    // @ac:DEC-17-2:AC-002
+    // @ac:DEC-17-2:REQ-002
+    @Test
+    void evaluationGroupMatchesActiveBalanceAboveBoundaryPerRow() throws Exception {
+        String body = """
+            {"rule":{"name":"active-account","condition":{"logic":"EVALUATION_GROUP","conditions":[
+              {"field":"balance","operator":"GT","value":100},
+              {"field":"status","operator":"EQUALS","value":"active"}]}},
+             "rows":[
+              {"customerId":"C1","accountNumber":"A1","balance":101,"status":"active"},
+              {"customerId":"C1","accountNumber":"A2","balance":100,"status":"active"},
+              {"customerId":"C1","accountNumber":"A3","balance":150,"status":"inactive"}],
+             "metadataFields":["customerId","accountNumber"]}
+            """;
+        mvc.perform(post("/api/evaluate/groups").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.totalEvaluated").value(3))
+                .andExpect(jsonPath("$.results[0].result.matched").value(true))
+                .andExpect(jsonPath("$.results[1].result.matched").value(false))
+                .andExpect(jsonPath("$.results[2].result.matched").value(false));
+    }
+
+    // @ac:DEC-17-2:AC-003
+    // @ac:DEC-17-2:REQ-003
+    @Test
+    void evaluationGroupPreservesPrimaryKeyMetadataPerRow() throws Exception {
+        String body = """
+            {"rule":{"name":"account-check","condition":{"logic":"EVALUATION_GROUP","conditions":[
+              {"field":"balance","operator":"GT","value":100},
+              {"field":"status","operator":"EQUALS","value":"active"}]}},
+             "rows":[
+              {"customerId":"C1","accountNumber":"A1","balance":101,"status":"active"},
+              {"customerId":"C1","accountNumber":"A2","balance":50,"status":"active"}]}
+            """;
+        mvc.perform(post("/api/evaluate/groups").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.results[0].metadata.customerId").value("C1"))
+                .andExpect(jsonPath("$.results[0].metadata.accountNumber").value("A1"))
+                .andExpect(jsonPath("$.results[1].metadata.accountNumber").value("A2"))
+                .andExpect(jsonPath("$.results[0].result.matched").value(true))
+                .andExpect(jsonPath("$.results[1].result.matched").value(false));
+    }
+
+    // @ac:DEC-17-2:AC-004
+    // @ac:DEC-17-2:REQ-004
+    @Test
+    void evaluationGroupRejectsInvalidRuleGrammar() throws Exception {
+        String body = """
+            {"rule":{"name":"bad-group","condition":{"logic":"EVALUATION_GROUP","conditions":[]}},
+             "rows":[{"customerId":"C1","accountNumber":"A1","balance":101,"status":"active"}],
+             "metadataFields":["customerId","accountNumber"]}
+            """;
+        mvc.perform(post("/api/evaluate/groups").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
 }

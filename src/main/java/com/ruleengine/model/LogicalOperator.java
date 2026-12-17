@@ -7,7 +7,8 @@ import java.util.Locale;
 public enum LogicalOperator {
     ALL,
     ANY,
-    NOT;
+    NOT,
+    EVALUATION_GROUP;
 
     @JsonCreator
     public static LogicalOperator fromValue(String raw) {
@@ -19,8 +20,9 @@ public enum LogicalOperator {
             case "ALL", "AND" -> ALL;
             case "ANY", "OR" -> ANY;
             case "NOT", "NONE" -> NOT;
+            case "EVALUATION_GROUP", "EVAL_GROUP" -> EVALUATION_GROUP;
             default -> throw new IllegalArgumentException(
-                    "Unsupported logical operator: '" + raw + "'. Supported values: ALL (AND), ANY (OR), NOT");
+                    "Unsupported logical operator: '" + raw + "'. Supported values: ALL (AND), ANY (OR), NOT, EVALUATION_GROUP");
         };
     }
 }

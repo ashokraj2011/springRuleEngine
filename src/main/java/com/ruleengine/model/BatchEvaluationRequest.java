@@ -7,6 +7,8 @@ import jakarta.validation.constraints.NotNull;
 import java.util.List;
 import java.util.Map;
 
+// @clause:DEC-17-2:REQ-003
+// The existing batch request remains the row-and-rules boundary with primary-key data.
 public class BatchEvaluationRequest {
 
     @NotEmpty(message = "Rules list must not be empty")

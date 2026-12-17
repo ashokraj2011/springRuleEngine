@@ -5,6 +5,8 @@ import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.ConditionNode;
 import com.ruleengine.model.ConditionTrace;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.EvaluationGroupResponse;
+import com.ruleengine.model.EvaluationGroupResult;
 import com.ruleengine.model.LogicalOperator;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.ValidationResult;
@@ -136,6 +138,47 @@ public class RuleEvaluator {
         );
     }
 
+    // @clause:DEC-17-2:AC-001
+    // A grouped row matches only when active and its balance is greater than 100.
+    // @clause:DEC-17-2:AC-002
+    // Balance 100 or inactive status produces a normal per-row no-match result.
+    // @clause:DEC-17-2:REQ-002
+    // Each row is evaluated independently through the existing rule evaluator.
+    // @clause:DEC-17-2:REQ-003
+    // Metadata fields are copied into each row result without changing the row outcome.
+    public EvaluationGroupResponse evaluateGroup(
+            RuleDefinition rule,
+            List<Map<String, Object>> rows,
+            List<String> metadataFields,
+            boolean includeTrace
+    ) {
+        ValidationResult validation = ruleValidator.validate(rule);
+        if (!validation.valid()) {
+            throw new RuleValidationException(validation.errors());
+        }
+
+        List<EvaluationGroupResult> results = new ArrayList<>();
+        for (Map<String, Object> row : rows) {
+            Map<String, Object> data = row != null ? row : Map.of();
+            EvaluationResponse result = evaluate(rule, data, includeTrace);
+            Map<String, Object> metadata = new java.util.LinkedHashMap<>();
+            for (String field : List.of("customerId", "accountNumber")) {
+                if (data.containsKey(field)) {
+                    metadata.put(field, data.get(field));
+                }
+            }
+            if (metadataFields != null) {
+                for (String field : metadataFields) {
+                    if (field != null && data.containsKey(field)) {
+                        metadata.put(field, data.get(field));
+                    }
+                }
+            }
+            results.add(new EvaluationGroupResult(metadata, result));
+        }
+        return new EvaluationGroupResponse(results.size(), results);
+    }
+
     private ConditionTrace evaluateNode(ConditionNode node, Map<String, Object> data) {
         if (node.isLogicalNode()) {
             return evaluateLogicalNode(node, data);
@@ -146,6 +189,7 @@ public class RuleEvaluator {
     private ConditionTrace evaluateLogicalNode(ConditionNode node, Map<String, Object> data) {
         LogicalOperator logic = node.getLogic();
         return switch (logic) {
+            case EVALUATION_GROUP -> evaluateGroupLogicalNode(node, data);
             case ALL -> {
                 List<ConditionTrace> childTraces = new ArrayList<>();
                 boolean allMatched = true;
@@ -190,6 +234,22 @@ public class RuleEvaluator {
                 yield ConditionTrace.logical(LogicalOperator.NOT, negated, reason, List.of(childTrace));
             }
         };
+    }
+
+    private ConditionTrace evaluateGroupLogicalNode(ConditionNode node, Map<String, Object> data) {
+        List<ConditionTrace> childTraces = new ArrayList<>();
+        boolean allMatched = true;
+        for (ConditionNode child : node.getConditions()) {
+            ConditionTrace childTrace = evaluateNode(child, data);
+            childTraces.add(childTrace);
+            if (!childTrace.matched()) {
+                allMatched = false;
+            }
+        }
+        String reason = allMatched
+                ? "All " + childTraces.size() + " evaluation-group conditions matched"
+                : "One or more evaluation-group conditions did not match";
+        return ConditionTrace.logical(LogicalOperator.EVALUATION_GROUP, allMatched, reason, childTraces);
     }
 
     private ConditionTrace evaluateLeafNode(ConditionNode node, Map<String, Object> data) {

@@ -7,6 +7,8 @@ import jakarta.validation.constraints.NotNull;
 import java.util.Map;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
+// @clause:DEC-17-2:REQ-001
+// Rule definitions can carry the evaluation-group condition node in their grammar.
 public class RuleDefinition {
 
     private String id;

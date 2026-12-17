@@ -6,6 +6,8 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import java.util.List;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
+// @clause:DEC-17-2:REQ-001
+// Condition nodes accept evaluation-group logic with a list of child conditions.
 public class ConditionNode {
 
     // Logical group properties

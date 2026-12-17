@@ -94,7 +94,7 @@ public class RuleValidator {
             return;
         }
 
-        // ALL or ANY
+        // ALL, ANY or EVALUATION_GROUP
         if (node.getCondition() != null) {
             errors.add(path + ": " + logic + " operator uses 'conditions' array, not singular 'condition'");
         }

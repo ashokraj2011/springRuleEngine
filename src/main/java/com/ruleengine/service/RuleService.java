@@ -9,6 +9,8 @@ import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.EvaluationGroupRequest;
+import com.ruleengine.model.EvaluationGroupResponse;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
@@ -45,6 +47,15 @@ public class RuleService {
                 request.getRules(),
                 request.getData(),
                 request.isStopOnFirstMatch(),
+                request.isIncludeTrace()
+        );
+    }
+
+    public EvaluationGroupResponse evaluateGroup(EvaluationGroupRequest request) {
+        return evaluator.evaluateGroup(
+                request.getRule(),
+                request.getRows(),
+                request.getMetadataFields(),
                 request.isIncludeTrace()
         );
     }
