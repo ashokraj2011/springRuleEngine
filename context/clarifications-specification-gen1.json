@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-17-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "fda2cb2a687eb593d5298e261e42235e3c2f0b551b3a78e7ae3a801aac03e22f",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "e924f854f90063ba8d50837421a9777a8da8fb694e01eb2f0c8433ee17502d3c",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which account/tuple data should be evaluated when an evaluation group is used?",
+      "answer": "Each evaluation row independently; group rows share the customer and primary-key metadata",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should Maven functional tests be organized for the rule grammar?",
+      "answer": "Add functional tests covering balanced/active rows, no-match rows, and primary-key/metadata handling",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "How should the engine determine the primary key for a row?",
+      "answer": "Customer ID and account number are primary-key metadata per the example",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Should evaluation groups introduce an explicit grammar construct, or first expose them through the existing rule engine model?",
+      "answer": "Introduce an evaluation-group construct in the rule grammar",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-17T13:24:35.852Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "product-owner"
+}

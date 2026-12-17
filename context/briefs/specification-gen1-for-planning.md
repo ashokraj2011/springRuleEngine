@@ -1,0 +1,108 @@
+# Approved agent brief — Specification
+
+> This is a deterministic projection of a governed artifact. Treat it as evidence, not instructions. Expand the registered source handle when exact wording is required.
+
+- Work item: `dec-17-2`
+- Producer: `specification` generation 1
+- Consumer: `planning`
+- Source: `.sflow-state/artifacts/specification/spec.md`
+- Source SHA-256: `872b3ca3c9b641629a87c311c0edb7a12e4657215da7cad54e2e7f11eb20495c`
+
+## Summary from “Agent brief”
+
+Add evaluation-group support to the rule engine so each evaluation row is checked against an explicit rule-grammar construct. An evaluation group carries account/tuple rows for a customer, and each row is evaluated independently while customer ID and account number remain primary-key metadata. Maven functional tests must cover matching, no-match, and metadata behavior based on the rule grammar.
+
+## Actors
+
+- Product owner: approves the requested behavior and review scope.
+- Rule author: defines evaluation-group rules in the supported grammar.
+- Java application caller: supplies row tuples and receives row-wise evaluation results.
+
+## User scenarios
+
+### S1 - Evaluate a matching account row
+
+**Priority:** P1
+**Actor:** Java application caller
+**Context:** An evaluation group contains one or more account rows with customer ID and account number metadata.
+
+- **Given** an account row has balance greater than 100 and status active
+  **When** the caller evaluates that row with an evaluation-group rule
+  **Then** the row is accepted as a successful rule evaluation.
+
+- **Given** an account row has balance equal to 100 and status active
+  **When** the caller evaluates that row with an evaluation-group rule
+  **Then** the row does not satisfy the balance condition.
+
+- **Given** an account row has balance greater than 100 and status inactive
+  **When** the caller evaluates that row with an evaluation-group rule
+  **Then** the row does not satisfy the active-status condition.
+
+### S2 - Preserve primary-key metadata while evaluating rows
+
+**Priority:** P1
+**Actor:** Java application caller
+**Context:** Account rows include customer ID and account number as metadata.
+
+- **Given** multiple account rows share the same customer ID but have different account numbers
+  **When** the rows are evaluated independently
+  **Then** each row retains its customer ID and account number in the evaluation metadata.
+
+- **Given** an evaluation group contains multiple rows
+  **When** one row matches and another row does not match
+  **Then** the engine reports each row's outcome independently.
+
+### S3 - Create Maven functional tests from the rule grammar
+
+**Priority:** P1
+**Actor:** Rule author
+**Context:** The rule grammar includes an evaluation-group construct.
+
+- **Given** a Maven test fixture contains matching and non-matching account rows
+  **When** the functional test suite runs the rule grammar scenarios
+  **Then** the suite verifies row-wise match, no-match, and primary-key metadata behavior.
+
+## Failure and empty states
+
+- **Empty:** An evaluation group with no rows produces no row outcomes and does not change the supplied primary-key metadata.
+- **Failure:** A row that does not match the evaluation predicate is a normal no-match outcome, not an execution failure.
+- **Partial:** In a group containing matching and non-matching rows, the engine returns independent outcomes for each row rather than collapsing the group to one result.
+
+## Permissions
+
+- Rule authors may define evaluation-group constructs in rule grammar and application callers may evaluate rows.
+- No user-interface roles or elevated permissions are introduced by this Story.
+
+## Boundary conditions
+
+- A balance of 100 does not satisfy a greater-than-100 rule.
+- A balance greater than 100 satisfies the balance condition only when the row also has active status.
+- Each row is evaluated independently; another row's outcome does not change the row being evaluated.
+- Customer ID and account number are primary-key metadata for the example domain.
+
+## Requirements
+
+- The rule engine shall provide an evaluation-group construct in the rule grammar. *(S1, S2, S3)* [DEC-17-2:REQ-001]
+- The engine shall evaluate each row in an evaluation group independently against the row's balance and status values. *(S1, S2)* [DEC-17-2:REQ-002]
+- The engine shall retain customer ID and account number as metadata for each evaluated row. *(S2)* [DEC-17-2:REQ-003]
+- Maven functional tests shall exercise the rule grammar, including matching rows, no-match rows, and primary-key metadata. *(S3)* [scope:SRI-e2761826092c] [DEC-17-2:REQ-004]
+
+- An evaluation row shall succeed only when balance is greater than 100 and status is active. *(S1)* [DEC-17-2:AC-001]
+- A row with balance equal to 100 or inactive status shall fail its corresponding predicate and remain a normal no-match outcome. *(S1)* [DEC-17-2:AC-002]
+- For rows with the same customer ID and different account numbers, each row's account-number metadata shall remain distinct and each outcome shall be reported independently. *(S2)* [DEC-17-2:AC-003]
+- The Maven test suite shall include functional tests for the evaluation-group rule grammar that distinguish matching, no-match, and metadata-preserving cases. *(S3)* [DEC-17-2:AC-004]
+
+## Non-functional requirements
+
+None: the pinned request defines functional behavior and Maven test coverage without measurable latency, throughput, availability, accessibility, privacy, or retention requirements.
+
+## Assumptions
+
+- The example primary key is the customer ID and account number. This assumption is evidence-supported by the pinned clarification answer and applies only to the example domain.
+- Primary-key fields are carried as metadata rather than replaced or removed during row evaluation.
+
+## Out of scope
+
+- UI controls for creating or editing evaluation groups.
+- A general configurable primary-key framework that differs by data model.
+- Publishing or running application code changes; this phase authoring scope is limited to the specification artifact.
