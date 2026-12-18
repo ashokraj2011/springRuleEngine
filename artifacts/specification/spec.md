@@ -105,3 +105,18 @@ None: this Story pinned no constitution.
 ## Sources
 
 - Pinned Story source: `dec-18-2` — evaluation groups (copy)
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Which representation should this Story use? _(version 1)_
+  - **Answer:** Row array plus declared key field names; each output row carries the original row, declared key values and its own evaluation result.
+- **Q-002:** Since the chosen row-array contract is a different input shape, should planning use a new dedicated endpoint (recommended: `POST /api/evaluate/group`) to preserve existing request validation, or extend `/api/evaluate` with an alternate request shape? _(version 1)_
+  - **Answer:** Extend `POST /api/evaluate` with an alternate row-array request shape.
+- **Q-003:** The `/api/evaluate` row-array variant needs a response shape distinct from the existing single `EvaluationResponse`. Which output should this plan target? A response envelope is recommended because it clearly names per-row data, key metadata and that row's evaluation result. _(version 1)_
+  - **Answer:** Envelope with results array; each entry has row, keys and evaluation.
+- **Q-004:** How should the endpoint handle an empty rows array and a malformed row? Suggested defaults are an empty results array for no rows, and rejecting the whole request for a malformed row rather than returning a partial result. _(version 1)_
+  - **Answer:** Return the normal response envelope with an empty results array for an empty row list; return an error result for a malformed row and continue evaluating other rows.
+<!-- singularity-flow:planning-clarifications:end -->
