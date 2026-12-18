@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-18-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "dac860c01b98e4dc7f1fd4b84a131aac12eb55b20c816d84d23ee1a62df0bae1",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "a414d0d991e83772f30c0b1b0367b63d74fb3c7d9a454f4d534b34ba2eecb899",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "How should rows and evaluation groups be represented in the existing rule grammar/API? If unspecified, say unknown.",
+      "answer": "Unknown",
+      "status": "deferred",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Should keys be supplied as configurable metadata per use case (customerId + accountNumber here), or should the engine infer grouping keys?",
+      "answer": "Configurable metadata per use case",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should rules be evaluated independently for each row, and what result should be returned for matching/nonmatching rows?",
+      "answer": "Evaluate each row independently; preserve each row with its evaluation result",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Should evaluation-group support be additive while preserving existing non-grouped rule evaluation?",
+      "answer": "Additive; preserve existing behavior",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-18T10:21:46.999Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
