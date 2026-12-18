@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-18T10:29:12.024Z",
+  "claims": {
+    "DEC-18-2:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven tests include grammar-driven functional coverage for grouped account rows and key metadata."
+    },
+    "DEC-18-2:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/GroupEvaluationResponse.java",
+        "src/main/java/com/ruleengine/model/RowEvaluationResult.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Each row is evaluated against its own data and retained with its own result; empty input has no results and a malformed row does not prevent other rows from being evaluated."
+    },
+    "DEC-18-2:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/RowEvaluationResult.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The response includes each row's original data and caller-declared key values, including the customerId/accountNumber example, without hard-coded domain key names."
+    },
+    "DEC-18-2:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Existing object-shaped `/api/evaluate` requests retain their established status and evaluation response behavior."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-18-2:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grammar-functional",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-18-2",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "8e1e94d06cfb36b2536c43a2e8f9950d7696713fa036f06917a6d44720fe00a5",
+    "bytes": 15315
+  }
+}

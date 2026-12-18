@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-18-2",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "2ef2cbf3c054227a2d88b57a241038c3e375e6fc731ac74ee870e102df8a1387",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "0d7655c0ee2b00c7fe9ef1e23397428742d45ce0709795a00c80b922d56074bd",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which representation should this Story use?",
+      "answer": "Row array plus declared key field names; each output row carries the original row, declared key values and its own evaluation result.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Since the chosen row-array contract is a different input shape, should planning use a new dedicated endpoint (recommended: `POST /api/evaluate/group`) to preserve existing request validation, or extend `/api/evaluate` with an alternate request shape?",
+      "answer": "Extend `POST /api/evaluate` with an alternate row-array request shape.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "The `/api/evaluate` row-array variant needs a response shape distinct from the existing single `EvaluationResponse`. Which output should this plan target? A response envelope is recommended because it clearly names per-row data, key metadata and that row's evaluation result.",
+      "answer": "Envelope with results array; each entry has row, keys and evaluation.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "How should the endpoint handle an empty rows array and a malformed row? Suggested defaults are an empty results array for no rows, and rejecting the whole request for a malformed row rather than returning a partial result.",
+      "answer": "Return the normal response envelope with an empty results array for an empty row list; return an error result for a malformed row and continue evaluating other rows.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-18T10:26:15.876Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
