@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workId": "group-us",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "0e4814afee78f664af7094152b552b44375bfe4af429c894efa963cf00b29fa5",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "01e2ac70744be51449f6bf27f298993f9833f21958c052c0064a5da0a1fe651c",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What rule grammar and JSON record shape should be supported? Suggested default: reuse the rule engine’s existing grammar, and evaluate each object in an entity array independently; defer exact schema details if unknown.",
+      "answer": "Rule grammar: {\"op\":\"AND\",\"terms\":[{\"field\":{\"name\":\"age\",\"namespace\":\"customer\",\"datasource\":\"customerDb\"},\"operator\":\"gte\",\"value\":18},{\"field\":{\"name\":\"country\",\"namespace\":\"customer\",\"datasource\":\"customerDb\"},\"operator\":\"equal_to\",\"value\":\"US\"}]}. Data will be like {\"op\":\"AND\",\"terms\":[{\"field\":{\"name\":\"age\",\"namespace\":\"customer\",\"datasource\":\"customerDb\"},\"operator\":\"gte\",\"value\":18},{\"op\":\"OR\",\"terms\":[{\"op\":\"AND\",\"terms\":[{\"field\":{\"name\":\"account_type\",\"namespace\":\"accounts\",\"datasource\":\"CASGraphQL\",\"evaluation_group\":\"1\"},\"operator\":\"equal_to\",\"value\":\"BROKERAGE\"},{\"field\":{\"name\":\"balance\",\"namespace\":\"accounts\",\"datasource\":\"CASGraphQL\",\"evaluation_group\":\"1\"},\"operator\":\"gt\",\"value\":10000}]},{\"op\":\"AND\",\"terms\":[{\"field\":{\"name\":\"account_type\",\"namespace\":\"accounts\",\"datasource\":\"CASGraphQL\",\"evaluation_group\":\"2\"},\"operator\":\"equal_to\",\"value\":\"CRYPTO\"},{\"field\":{\"name\":\"status\",\"namespace\":\"accounts\",\"datasource\":\"CASGraphQL\",\"evaluation_group\":\"2\"},\"operator\":\"equal_to\",\"value\":\"ACTIVE\"}]}]}]}",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should the evaluator know which fields identify a record, given keys vary by entity, and how should those keys be carried as metadata? Suggested default: caller supplies entity-specific key field names; preserve their values with each row’s evaluation result.",
+      "answer": "Namespace should group it.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What should happen for each row and for invalid/missing fields (for example balance/status)? Suggested default: return a per-row result associated with its keys, with a clear error for malformed input; defer exact output format if unknown.",
+      "answer": "We can skip it.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Does this request cover only the rule-evaluation/library behavior, or any particular integration? What should functional tests prove beyond the pinned requirement to create tests based on a rule grammar? Suggested default: library behavior only, with tests for multiple rows, row-wise independence, key preservation, and the example condition; defer integrations.",
+      "answer": "Tests and functional test using rule and data.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-18T21:36:01.324Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

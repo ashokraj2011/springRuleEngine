@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "anchor": "[GROUP-US:REQ-001]",
+      "body": "The rule-evaluation input supports nested `AND`/`OR` terms whose conditions identify a field by name, namespace, and datasource, and provide an operator and comparison value. *(S1)*",
+      "bodySha256": "61f57dc927a7c5fda30935c2eb3d1cd1c093d83a7c2e05a29199b9ea3740fa5a",
+      "dependsOn": [],
+      "id": "GROUP-US:REQ-001",
+      "namespace": "GROUP-US",
+      "number": 1,
+      "source": {
+        "line": 63,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GROUP-US:REQ-002]",
+      "body": "Namespace data supplied as JSON arrays is evaluated row-wise; each condition sharing an evaluation-group value within a namespace is matched against the same entity row, not values combined across rows. *(S1)*",
+      "bodySha256": "e2357f0c389d9f282143a76faa8364fa37c8c66777f2a7a25c29a19c6bde6dbd",
+      "dependsOn": [],
+      "id": "GROUP-US:REQ-002",
+      "namespace": "GROUP-US",
+      "number": 2,
+      "source": {
+        "line": 64,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GROUP-US:REQ-003]",
+      "body": "Entity identifying keys are retained as metadata associated with their namespace rows during evaluation. *(S1)*",
+      "bodySha256": "712b7a847aa5dfdbc493edcb80132b4af768d837b6fcdef09139d9e225de27f2",
+      "dependsOn": [],
+      "id": "GROUP-US:REQ-003",
+      "namespace": "GROUP-US",
+      "number": 3,
+      "source": {
+        "line": 65,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[GROUP-US:AC-001]",
+      "body": "Maven tests include a functional test using a rule and data in the confirmed grammar and shape, verifying grouped row-wise evaluation. *(S2)* [scope:SRI-e2761826092c]",
+      "bodySha256": "d9bfbdb399edca5e1e30bab68799debb4b303030ad08084cfb123d0d2c6e1210",
+      "dependsOn": [],
+      "id": "GROUP-US:AC-001",
+      "namespace": "GROUP-US",
+      "number": 1,
+      "source": {
+        "line": 66,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "GROUP-US:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "f1b24114e8bf59a61225704d9b18184b05b642128013645297ddf303ae0355e8",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 4978,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "3827cfe3a9bc2bf059b124a5962d09696897f83706c12105586fd07a6c6f9dd0"
+  },
+  "workId": "group-us"
+}
