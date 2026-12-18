@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "group-us",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "ff261026c2a92acdd03b91c7f2603b2742f1d7062fcc6bf5c03997ad0cb8930c",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "356fe852fdd41699ffddccc732856bd862e2b25dc843d3097666c5d4fed806b8",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should implementation extend the existing POST /api/evaluate request to accept your new op/terms + field-object grammar while retaining the existing logic/conditions + string-path grammar?",
+      "answer": "Extend the existing POST /api/evaluate request to accept the new op/terms grammar.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "In the example, field descriptors name datasource values but the JSON data is grouped by namespace. Should namespace alone select the array (datasource is descriptive metadata), or should data also be partitioned/selected by datasource?",
+      "answer": "Yes; namespace selects the array and datasource is descriptive metadata, as in the recommended default.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Given the request is to check whether an account meets the conditions, what should make an evaluation group pass?",
+      "answer": "At least one matching row in that namespace satisfies all predicates assigned to the evaluation group; distinct groups evaluate independently.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-18T21:39:59.986Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
