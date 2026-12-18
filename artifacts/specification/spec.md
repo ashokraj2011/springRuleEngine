@@ -102,3 +102,16 @@ None: this Story pinned no constitution.
 
 - Pinned Story request and acceptance criterion in `.sflow-state/source.json`.
 - Clarification answers recorded for specification generation 1.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Should implementation extend the existing POST /api/evaluate request to accept your new op/terms + field-object grammar while retaining the existing logic/conditions + string-path grammar? _(version 1)_
+  - **Answer:** Extend the existing POST /api/evaluate request to accept the new op/terms grammar.
+- **Q-002:** In the example, field descriptors name datasource values but the JSON data is grouped by namespace. Should namespace alone select the array (datasource is descriptive metadata), or should data also be partitioned/selected by datasource? _(version 1)_
+  - **Answer:** Yes; namespace selects the array and datasource is descriptive metadata, as in the recommended default.
+- **Q-003:** Given the request is to check whether an account meets the conditions, what should make an evaluation group pass? _(version 1)_
+  - **Answer:** At least one matching row in that namespace satisfies all predicates assigned to the evaluation group; distinct groups evaluate independently.
+<!-- singularity-flow:planning-clarifications:end -->
