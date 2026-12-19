@@ -138,3 +138,12 @@ None: The pinned request specifies no measurable latency, throughput, availabili
 
 - The pinned Story source `.sflow-state/source.json` records the evaluation-group request and Maven functional-test acceptance criterion.
 - The recorded specification clarification responses define configurable namespace metadata, row-wise AND evaluation, per-row pass/fail results, validation boundaries, and Maven test scope.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** How should evaluation groups use the existing REST API for namespace arrays and primary-key metadata? _(version 1)_
+  - **Answer:** Keep POST /api/evaluate/batch and add namespace arrays plus primary-key configuration to its data/request.
+<!-- singularity-flow:planning-clarifications:end -->
