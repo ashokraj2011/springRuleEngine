@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-19T15:06:07.536Z",
+  "claims": {
+    "X99:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Balance 100 fails and balance 101 with active status passes."
+    },
+    "X99:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "One pass/fail result is returned for every namespace row."
+    },
+    "X99:AC-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Empty namespace arrays produce no row results."
+    },
+    "X99:AC-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Missing primary-key metadata or rule attributes return HTTP 400 validation failure and no partial results."
+    },
+    "X99:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Namespace rows carry configurable metadata and row-level rule attributes."
+    },
+    "X99:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Every row is evaluated independently with AND conditions."
+    },
+    "X99:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/BatchEvaluationResponse.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Each valid row has a pass/fail result identified by primary-key metadata."
+    },
+    "X99:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Invalid namespace input fails validation without partial results."
+    },
+    "X99:REQ-005": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven functional tests prove AND, status, boundary, empty, and invalid-metadata behavior."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "X99:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "balance-boundary",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "X99:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "multiple-rows",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "X99:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "empty-array",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "X99:AC-004",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "invalid-metadata",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "x99",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "53bdd2eacc16514e8c3051b4d00897b95beb3c0d88cffd56c413bff43fd5a72b",
+    "bytes": 16864
+  }
+}
