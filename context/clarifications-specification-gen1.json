@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "x99",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "a02f8b3695bb09dffe1d7bfb78922b109d274febb24ed3d5457c464eaad4f517",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "4f322a5f87068cfac6cff16fc881e35c355b5b1a76460400a6ec5390e3cfb796",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "In the pinned source, data arrives as a JSON array for an entity namespace. Which namespace/key names identify the array and each row, and should the primary-key fields be outside the rule attributes or included as metadata?",
+      "answer": "Use the namespace as the entity name, configurable primary-key fields as metadata, and rule attributes as row values.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "For a customer with multiple accounts, should the account row pass only when both balance > 100 and status is active, and should rule groups support additional AND/OR combinations?",
+      "answer": "Evaluate each row independently; all conditions in a group must pass unless the grammar explicitly defines otherwise.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What should the rule engine return for an evaluation group (for example matching rows, pass/fail booleans, matched primary keys, or a group result)?",
+      "answer": "Return a pass/fail result for each row, identified by its metadata keys.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Should primary-key fields be configurable per namespace, and how should missing keys, missing attributes, or an empty array be treated?",
+      "answer": "Primary-key fields are configurable per namespace; missing keys or attributes fail validation, while an empty array returns no row failures.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "What rule grammar syntax and Maven test scenarios are required for functional coverage?",
+      "answer": "Use Maven tests to cover basic AND conditions, active-status matching, balance boundary behavior, empty arrays, and invalid or missing metadata.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-19T15:00:37.007Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

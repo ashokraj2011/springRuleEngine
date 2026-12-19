@@ -1,0 +1,209 @@
+{
+  "clauses": [
+    {
+      "anchor": "[X99:REQ-001]",
+      "body": "The namespace represents the entity and carries an array of row data, while configured primary-key fields are included as metadata for each row. *(S1, S2)* [scope:SRI-a0e075133f01]\nFor any: namespace row with configured primary-key metadata and rule attributes\nRule: each row is evaluated separately and is identified in the result by its primary-key metadata",
+      "bodySha256": "2aad95d668806ff4bc4c1a4c22611c90d23ddfb94aea012ef1032144f9357e1d",
+      "dependsOn": [],
+      "id": "X99:REQ-001",
+      "namespace": "X99",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "namespace row with configured primary-key metadata and rule attributes",
+        "proofKind": "property",
+        "rule": "each row is evaluated separately and is identified in the result by its primary-key metadata"
+      },
+      "source": {
+        "line": 81,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "X99:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:REQ-002]",
+      "body": "A rule evaluation group evaluates all conditions against the attributes of one row independently. *(S1)* [scope:SRI-a0e075133f01]\nFor any: row with numeric balance and status\nRule: row passes only when balance > 100 and status equals active",
+      "bodySha256": "68111d8077d030219de97f9a1c9f294746ec9ba7a6ea1feb4f496342eda7babe",
+      "dependsOn": [],
+      "id": "X99:REQ-002",
+      "namespace": "X99",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "row with numeric balance and status",
+        "proofKind": "property",
+        "rule": "row passes only when balance > 100 and status equals active"
+      },
+      "source": {
+        "line": 84,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "X99:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:REQ-003]",
+      "body": "The engine returns a pass/fail result for each valid row, identified by that row's primary-key metadata. *(S1)*",
+      "bodySha256": "d8b3bad6e470189cbf9f86a41629eaadc35ec3b526b01542a6aecfb596c91daf",
+      "dependsOn": [],
+      "id": "X99:REQ-003",
+      "namespace": "X99",
+      "number": 3,
+      "source": {
+        "line": 87,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "X99:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:REQ-004]",
+      "body": "The engine rejects input with missing configured primary-key metadata or missing rule attributes instead of returning partial per-row results. *(S2)*",
+      "bodySha256": "eddc12df3d79f86d3f8f6321f208c97743c70c39a285e68b320e4991bec3ab14",
+      "dependsOn": [],
+      "id": "X99:REQ-004",
+      "namespace": "X99",
+      "number": 4,
+      "source": {
+        "line": 88,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "X99:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:REQ-005]",
+      "body": "Maven tests cover rule grammar use cases, including AND conditions, status matching, the balance boundary, empty arrays, and invalid or missing metadata. *(S1, S2)* [scope:SRI-e2761826092c]",
+      "bodySha256": "d7a957344f81ea7df9ce2a0f1fd40cd0f0e7c31f5e4a3d9e395df1d63b1fc994",
+      "dependsOn": [],
+      "id": "X99:REQ-005",
+      "namespace": "X99",
+      "number": 5,
+      "source": {
+        "line": 89,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:AC-001]",
+      "body": "A balance of 100 does not satisfy a `balance greater than 100` condition, and a balance above 100 satisfies that condition only when status is active. *(S1)*\nFor any: row with numeric balance and status\nRule: balance = 100 fails; balance > 100 passes only when status equals active",
+      "bodySha256": "8ab4b8ca9a959aa07c72730d10cec70f6839eede38f148ed89459976a5643d32",
+      "dependsOn": [],
+      "id": "X99:AC-001",
+      "namespace": "X99",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "row with numeric balance and status",
+        "proofKind": "property",
+        "rule": "balance = 100 fails"
+      },
+      "source": {
+        "line": 90,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "X99:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:AC-002]",
+      "body": "Multiple namespace rows produce one pass/fail result per row. *(S1)*",
+      "bodySha256": "be466611e2c64a547eba7458aeb0ab2dd90fe73ac6c97f02c8a4870d9c20f367",
+      "dependsOn": [],
+      "id": "X99:AC-002",
+      "namespace": "X99",
+      "number": 2,
+      "source": {
+        "line": 93,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "X99:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:AC-003]",
+      "body": "An empty namespace array produces no row results. *(S2)*",
+      "bodySha256": "c80bb69bd805af360ae6fb9de0b8b55f0b0e0e1ff62a6e6f6b49a154fd8ead38",
+      "dependsOn": [],
+      "id": "X99:AC-003",
+      "namespace": "X99",
+      "number": 3,
+      "source": {
+        "line": 94,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "X99:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X99:AC-004]",
+      "body": "Missing primary-key metadata or missing rule attributes cause validation failure. *(S2)*",
+      "bodySha256": "5dbbbe4a64bba31e91fa9e19a67f618c80990b2e76fa17cb70807c823d4d6dbb",
+      "dependsOn": [],
+      "id": "X99:AC-004",
+      "namespace": "X99",
+      "number": 4,
+      "source": {
+        "line": 95,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "X99:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "332eb29ec2d43d5919fa256c16c3e38abcb795265faeaffc826fa3569d5c9603",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 7649,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "bbabed0c6bc99d2e29bd501cc0a873165a2197f56cfc582d308f45bf03aee334"
+  },
+  "workId": "x99"
+}
