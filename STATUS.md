@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-20T10:45:29.336Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-20T10:45:12.961Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Property checks ran in part: the property checks verified 0 of 1 planned property; SFlow did not run the check that the test can fail for 1: P1 (The test ran, but SFlow could not count the inputs it checked (SFlow's limit, not the test).). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs it on the code approval, or run the checks again once what stopped it is fixed; Independent check not run: the approved rule for DEC-20-1:REQ-001 uses ``b == (balance > 100 AND status == "active")``, which SFlow cannot compute. This is the approved rule's shape, not the code; the code step's own tests check it; advanced to release
 - 2026-12-20T10:45:12.961Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-20T10:45:05.494Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 8 artifacts
@@ -30,4 +31,3 @@
 - 2026-12-20T10:29:41.153Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (The rule for DEC-20-1:REQ-001 uses ``b == (balance > 100 AND status == "active")``, which SFlow cannot compute, so the independent check cannot run it in Java); advanced to planning
 - 2026-12-20T10:29:36.194Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-20T10:29:27.999Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-20T10:25:19.215Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch dec-20-1
