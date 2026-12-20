@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 3,
+  "workId": "dec-20-1",
+  "epicId": null,
+  "planId": null,
+  "jiraIssueId": "dec-20-1",
+  "initialJiraKey": null,
+  "currentJiraKey": null,
+  "canonicalBranch": "dec-20-1",
+  "submittedBranch": "dec-20-1",
+  "submissionCommit": "b669c77735375875b2635879d6cc98496a604550",
+  "sourceCommit": "b669c77735375875b2635879d6cc98496a604550",
+  "sourceTreeSha256": "sha256:020dc081348856956744f5c5b0045c130bd9ff503af1c746522e00861cde18c7",
+  "codeTreeSha256": "sha256:7d09aedccd87c9c40f062239c65397165db3215807e4d17ebcb32e2504980c47",
+  "documentationSha256": "sha256:d5c3e01420df58282ef1525b9b2c4e38229af5b461831a77f4a5ee1fed83551f",
+  "phase": "implementation",
+  "generation": 1,
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "developer"
+    },
+    "kernelModel": {
+      "invoked": false,
+      "status": "exact",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "implementation-summary.md",
+      "mediaType": "text/markdown",
+      "sha256": "cf1540e3a6fdfb1c20ed5a19c8f8f4f92898163e638640bc0ca0a4d5761f6e37",
+      "bytes": 1845
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-20T10:44:54.092Z"
+  },
+  "artifacts": [
+    {
+      "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+      "kind": "document",
+      "sha256": "f490aca04503206d84731d6907546009eb23eae9948535047795ffdc8c07e8e7",
+      "size": 16389,
+      "reference": {
+        "handle": "sfref:v1:story:dec-20-1:85045c37f28a9675e605a9ef292421c662925fb5dc2644f3e13057f1ca75b5c7",
+        "recordHash": "85045c37f28a9675e605a9ef292421c662925fb5dc2644f3e13057f1ca75b5c7"
+      }
+    },
+    {
+      "path": "src/main/java/com/ruleengine/api/RuleController.java",
+      "kind": "code",
+      "sha256": "2ed02464a45c9542ac5717ab1115e361ce087bda1bbf03af07578d6eba22467b",
+      "size": 2769
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupRequest.java",
+      "kind": "code",
+      "sha256": "9f6ee8d7063aa548a39d80d8c5569ba996e842103f3b14ac3df2c97e0a477e5f",
+      "size": 928
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupResponse.java",
+      "kind": "code",
+      "sha256": "fd9c77a9b5384728e2b24c0a5ad88e0ddeaf6001c5b1d71a62601e9ced1e176b",
+      "size": 170
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupResult.java",
+      "kind": "code",
+      "sha256": "980e214b045ce645303985490d11ea379e833a3e5872eb2de41eb661dcd9c9f2",
+      "size": 159
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupRow.java",
+      "kind": "code",
+      "sha256": "7da37c4d17ce1211b3c643bd052132dfe65b102054aeee08c26d7fbdc52cec3a",
+      "size": 819
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "kind": "code",
+      "sha256": "0b7444b112cd2215d085fc7ec95e1317aa974966d274ff40f92ed285f37e16ed",
+      "size": 5091
+    },
+    {
+      "path": "src/test/java/com/ruleengine/GroupEvaluationApiTest.java",
+      "kind": "test",
+      "sha256": "867226e266385efc0b2fd8c3deede0fb63bd4dbe23998b1e003a5f1c27c877f7",
+      "size": 8809
+    }
+  ],
+  "references": [
+    {
+      "handle": "sfref:v1:story:dec-20-1:85045c37f28a9675e605a9ef292421c662925fb5dc2644f3e13057f1ca75b5c7",
+      "recordHash": "85045c37f28a9675e605a9ef292421c662925fb5dc2644f3e13057f1ca75b5c7",
+      "purpose": "review-evidence",
+      "required": true
+    }
+  ],
+  "agentBriefs": [],
+  "checks": [
+    {
+      "id": ".-maven-tests",
+      "command": "mvn test",
+      "kind": "test",
+      "requirement": "required",
+      "workingDirectory": ".",
+      "resultIsolated": true,
+      "externalModelPolicy": "never",
+      "timeoutMs": 1800000,
+      "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "sourceTreeSha256": "sha256:020dc081348856956744f5c5b0045c130bd9ff503af1c746522e00861cde18c7",
+      "codeTreeSha256": "sha256:7d09aedccd87c9c40f062239c65397165db3215807e4d17ebcb32e2504980c47",
+      "testRuntime": {
+        "node": "v26.12.0",
+        "platform": "darwin",
+        "arch": "arm64",
+        "profile": {
+          "nodeOptions": []
+        },
+        "nodeOptionsSha256": "sha256:12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "sha256": "sha256:f15dcad9c80b6efa9c83161aec98ae14475b39f8c90cbe5c3c5f656cc23e1fb0"
+      },
+      "startedAt": "2026-12-20T10:42:26.652Z",
+      "completedAt": "2026-12-20T10:42:36.839Z",
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "stdout": "",
+      "stderr": "",
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "evidenceUse": "reused",
+      "reusedFrom": {
+        "attemptId": "TA-9f021879dbe2f14f807d",
+        "phase": "implementation",
+        "generation": 1,
+        "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+        "treeSha256": "sha256:020dc081348856956744f5c5b0045c130bd9ff503af1c746522e00861cde18c7",
+        "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-9f021879dbe2f14f807d.json",
+        "receiptSha256": "c61f2a7b96256852fe231296c8fd0402abca5bd5ffda09cc58d69a81645a3840",
+        "counts": {
+          "discovered": 10,
+          "passed": 10,
+          "failed": 0,
+          "skipped": 0
+        }
+      }
+    }
+  ],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-20T10:44:54.092Z",
+      "completedAt": "2026-12-20T10:44:54.092Z",
+      "agent": "developer",
+      "generation": 1
+    }
+  ],
+  "approvals": [],
+  "visualAssurance": null,
+  "submissionEvidence": {
+    "architectureIntent": null,
+    "architectureDecision": null,
+    "codeDelivery": {
+      "path": "context/code-delivery/implementation-gen1.json",
+      "sha256": "393ba5e1b73554011d674272b208550f3ecf4646da4bb9913881d1dbcd40185e",
+      "changeSetPath": "context/code-delivery/implementation-gen1-changes.json",
+      "changeSetDigest": "sha256:257c32156fff0a390c4eee9a28d44d4ea7ca3301ded3ea8db0d2a9dd9cf0e4e3",
+      "status": "ready",
+      "autoCandidate": null,
+      "autoCandidateVerification": null
+    },
+    "testExecutions": [
+      {
+        "commandId": ".-maven-tests",
+        "path": "context/code-delivery/tests/attempts/implementation/TA-9f021879dbe2f14f807d.json",
+        "sha256": "c61f2a7b96256852fe231296c8fd0402abca5bd5ffda09cc58d69a81645a3840",
+        "status": "passed"
+      }
+    ],
+    "claimMaps": [
+      {
+        "kind": "observed",
+        "generation": 1,
+        "path": "context/claims/implementation-gen1-observed.json",
+        "sha256": "d05a8c31352d09678b84f76ee390ef22a7412d5283b0c7564f74d99ed083cca2"
+      }
+    ],
+    "checksSha256": "65bde63d1fd7eba06aac80161a054ad7368d2a765fedb5390a46a94d30eaf94a",
+    "artifactSetSha256": "c1a6a021ff77c6efae38f64a3c68a5bced376de1815f51c7b25096229a4e61fc"
+  },
+  "witnessReview": {
+    "enrollment": {
+      "schemaVersion": 1,
+      "mode": "disabled",
+      "witnessedClauses": {
+        "enabled": false,
+        "profiles": []
+      },
+      "testcaseExact": {
+        "mode": "disabled",
+        "profile": null,
+        "requiredAssurance": "unavailable",
+        "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+      },
+      "claimMapContractVersion": 2,
+      "cab": null,
+      "sgos": null,
+      "rollout": {
+        "id": "wel-v0.2-observe",
+        "version": 1,
+        "enrollment": "new-story-only"
+      },
+      "configurationAuthority": {
+        "repository": "https://github.com/ashokraj2011/springRuleEngine",
+        "branch": "sflow/config",
+        "commit": "de39663acf69874a82874ca5da4947c044528e8c",
+        "projectionSha256": "ab9ea6ed7a0531086edd1c30fb5276da85e6c40fb42a9e0f5441cb28080cffe9"
+      }
+    },
+    "enrollmentClassification": "enrolled",
+    "enrollmentReason": null,
+    "clauseMappings": [
+      {
+        "mappingSha256": "sha256:8c6d6bcf1bfc9c9d94f236fd77b50fa0ab5cf05d29bee04d11ff7b6c42b60d50",
+        "clauseId": "DEC-20-1:AC-002",
+        "witnessType": "test",
+        "executionProfile": "junit5-surefire-v2",
+        "logicalTestId": "sha256:82ab65b0a0f3c2049d20b61ba939ab95bfcd6cd272df7e8ca87bcfb19e0ed8ed",
+        "sourcePath": "src/test/java/com/ruleengine/GroupEvaluationApiTest.java",
+        "sourceDeclarationSha256": "sha256:1fb8b41654b7824096d12861083deee0f9863f9a82044c3a052172058a0898c2",
+        "supportSha256": null,
+        "clauseBodySha256": "sha256:e2ff5908c88eec9958183ab898689014c634f061f0baf085bd3df634095ebf84",
+        "contractSha256": "sha256:7511ac2fc9b2a729b8534c6a005979570fa00e5276ae13ce3a1e96f0528ec6ba",
+        "slot": "json-functional",
+        "test": "com.ruleengine.GroupEvaluationApiTest#evaluatesJsonGrammarAndReturnsEachRowsMetadata",
+        "reviewStatus": "unreviewed",
+        "decision": null,
+        "reason": null,
+        "expiresAt": null
+      },
+      {
+        "mappingSha256": "sha256:8d0d39db8427c86970b74e82f9df7b6cc63d9f716c0bf6af70f6d80997d960cb",
+        "clauseId": "DEC-20-1:AC-001",
+        "witnessType": "test",
+        "executionProfile": "junit5-surefire-v2",
+        "logicalTestId": "sha256:1a2f84a28f0714fe3e2b16c28e1041ed5567a4580e3890c4e755c83df2060402",
+        "sourcePath": "src/test/java/com/ruleengine/GroupEvaluationApiTest.java",
+        "sourceDeclarationSha256": "sha256:5940bf51339e527e1b275ae91efe2ea58e03a5336f7ac168a0ee8e515907254e",
+        "supportSha256": null,
+        "clauseBodySha256": "sha256:021d869ec6341e9d89f1ca2057c157a5d712d87166102eb98c8b17450e48cdbd",
+        "contractSha256": "sha256:9bdc7734445429632776b8d165c6b1746b74efbbc382cd132ecdde94d75cad4f",
+        "slot": "maven-rowwise",
+        "test": "com.ruleengine.GroupEvaluationApiTest#evaluatesEachRowAndReturnsBooleanOutcomes",
+        "reviewStatus": "unreviewed",
+        "decision": null,
+        "reason": null,
+        "expiresAt": null
+      }
+    ],
+    "testcaseObservations": []
+  },
+  "submittedAt": "2026-12-20T10:45:05.494Z",
+  "submittedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "status": "awaiting_review",
+  "packetSha256": "3829cdc30354f66eb6e3622295af52a33fdcaa32f008f8e996803e31fbaaaafb"
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "dec-20-1",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "ab57ad220f88666f47d2f74c510b43a89fea80306021a16ef683e39acfa24e9c",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "ab57ad220f88666f47d2f74c510b43a89fea80306021a16ef683e39acfa24e9c",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "dec-20-1",
+    "head": "774dbc02c7f1059e220983824608811191567381",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/api/RuleController.java",
+      "status": "present",
+      "sha256": "2ed02464a45c9542ac5717ab1115e361ce087bda1bbf03af07578d6eba22467b",
+      "bytes": 2769,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupRequest.java",
+      "status": "present",
+      "sha256": "9f6ee8d7063aa548a39d80d8c5569ba996e842103f3b14ac3df2c97e0a477e5f",
+      "bytes": 928,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupResponse.java",
+      "status": "present",
+      "sha256": "fd9c77a9b5384728e2b24c0a5ad88e0ddeaf6001c5b1d71a62601e9ced1e176b",
+      "bytes": 170,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupResult.java",
+      "status": "present",
+      "sha256": "980e214b045ce645303985490d11ea379e833a3e5872eb2de41eb661dcd9c9f2",
+      "bytes": 159,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:REQ-001",
+        "DEC-20-1:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationGroupRow.java",
+      "status": "present",
+      "sha256": "7da37c4d17ce1211b3c643bd052132dfe65b102054aeee08c26d7fbdc52cec3a",
+      "bytes": 819,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:REQ-001",
+        "DEC-20-1:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "0b7444b112cd2215d085fc7ec95e1317aa974966d274ff40f92ed285f37e16ed",
+      "bytes": 5091,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:REQ-001",
+        "DEC-20-1:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/GroupEvaluationApiTest.java",
+      "status": "present",
+      "sha256": "867226e266385efc0b2fd8c3deede0fb63bd4dbe23998b1e003a5f1c27c877f7",
+      "bytes": 8809,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-20-1:AC-001",
+        "DEC-20-1:AC-002",
+        "DEC-20-1:REQ-001",
+        "DEC-20-1:REQ-002",
+        "DEC-20-1:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 7,
+    "planned": 7,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "3bef1442c12f44ac881042e4faa76018851a716630d88bbb301479136ef28b07",
+  "reconciledAt": "2026-12-20T10:45:05.491Z",
+  "final": true,
+  "recordedAt": "2026-12-20T10:45:05.493Z",
+  "path": "context/work-intervals/reconciliations/3bef1442c12f44ac881042e4faa76018851a716630d88bbb301479136ef28b07.json"
+}
