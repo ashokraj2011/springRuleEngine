@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "evaluation-groups-2",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "4aa921538f8b5da5c5ec37fb8f9a446f8482a1d400011baca81a047349157255",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "08ec799f1b1e9e8039f2b5027b59b36f5c695a4158ad5b0c35711e8cd28f1dd3",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which existing interface should the implementation plan target for grouped evaluation? The repository currently exposes `/api/evaluate` for one rule and `/api/evaluate/batch` for multiple rules over a map. Extending an existing endpoint is the least disruptive option; a new endpoint or library-only surface would be a different contract.",
+      "answer": "extend-existing-api",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-20T05:05:18.267Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
