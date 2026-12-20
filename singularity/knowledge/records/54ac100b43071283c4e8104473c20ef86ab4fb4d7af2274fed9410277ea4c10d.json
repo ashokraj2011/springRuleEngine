@@ -1,0 +1,49 @@
+{
+  "createdAt": "2026-12-20T05:22:20.665Z",
+  "createdBy": "88361104+ashokraj2011@users.noreply.github.com",
+  "id": "K-54ac100b4307",
+  "lesson": {
+    "at": "fa10bc2eebcc3d06491517dc258541e23a91ce29",
+    "kind": "mutation-survivor",
+    "lastRepeat": {
+      "phase": "implementation",
+      "workId": "evaluation-groups-2"
+    },
+    "occurrences": 2,
+    "origin": {
+      "phase": "implementation",
+      "workId": "eval-ccre"
+    },
+    "pinned": false,
+    "repeats": 1,
+    "signature": "mutation-survivor:src/main/java/com/ruleengine/engine/RuleEvaluator.java:arithmetic-operator:evaluate",
+    "topicKey": "src/main/java/com/ruleengine/engine/ruleevaluator.java:evaluate:boundary",
+    "topicKind": "boundary",
+    "trust": "noticed"
+  },
+  "provenance": [
+    {
+      "artifact": "mutation survivor M-007",
+      "kind": "story-record",
+      "phase": "implementation",
+      "sha256": "0b464fc629f1adda57d2bca936a4211854ee4ff566e8c661f9c1cf383af88453",
+      "workId": "eval-ccre"
+    }
+  ],
+  "schemaVersion": 2,
+  "scope": {
+    "paths": [
+      "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    ],
+    "steps": [
+      "code",
+      "plan"
+    ]
+  },
+  "status": "active",
+  "supersedes": "cea5c78fd3939573dd690b7389aea019cb3e9053bb47b13f02beb174f05eed1d",
+  "text": "When changing src/main/java/com/ruleengine/engine/RuleEvaluator.java (evaluate), add a test for Add a test checking the exact calculated numeric output at, because stress test left a surviving arithmetic-operator in eval-ccre. Check: mutation stress test kills arithmetic-operator in.",
+  "type": "gotcha",
+  "validFrom": "2026-12-20T05:22:20.654Z",
+  "validUntil": null
+}
