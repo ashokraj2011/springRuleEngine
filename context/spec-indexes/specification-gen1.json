@@ -1,0 +1,104 @@
+{
+  "clauses": [
+    {
+      "anchor": "[EVALUATION-GROUPS-2:REQ-001]",
+      "body": "Evaluation accepts a namespace/entity JSON array and explicitly configured grouping keys, evaluates each row/group against the rule, and returns a boolean result while retaining the grouping-key values as metadata. *(S1)*\nFor any: valid input row with all configured grouping keys and referenced fields present and correctly typed\nRule: result.metadata contains each configured grouping-key value and result.boolean is true if and only if every supported comparison matches",
+      "bodySha256": "df3bbf0beba9103536e719bae56c48c1be82b4751069ae3fc84cfc55ffcc0ad0",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-2:REQ-001",
+      "namespace": "EVALUATION-GROUPS-2",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "valid input row with all configured grouping keys and referenced fields present and correctly typed",
+        "proofKind": "property",
+        "rule": "result.metadata contains each configured grouping-key value and result.boolean is true if and only if every supported comparison matches"
+      },
+      "source": {
+        "line": 73,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVALUATION-GROUPS-2:REQ-002]",
+      "body": "The evaluation contract preserves the input row order and produces deterministic results for the same input, grouping configuration, and rule. *(S1)*\nFor any: two evaluations with identical valid input, configuration, and rule\nRule: their ordered result arrays are equal and result[i] corresponds to input row i",
+      "bodySha256": "fdaa49bf6e95e3a2894a9cfbd1109ee652c40f387b924aa30500ddd8ad9b3e29",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-2:REQ-002",
+      "namespace": "EVALUATION-GROUPS-2",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "two evaluations with identical valid input, configuration, and rule",
+        "proofKind": "property",
+        "rule": "their ordered result arrays are equal and result[i] corresponds to input row i"
+      },
+      "source": {
+        "line": 77,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVALUATION-GROUPS-2:REQ-003]",
+      "body": "Evaluation rejects malformed JSON, missing grouping keys or referenced fields, and wrong field types with a clear validation error; a valid empty input array returns an empty result. *(S2)*",
+      "bodySha256": "f40ac43a494e443dc42982ced1ec64442e43237dc85404a6abdffc0bb0ea5ec0",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-2:REQ-003",
+      "namespace": "EVALUATION-GROUPS-2",
+      "number": 3,
+      "source": {
+        "line": 81,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[EVALUATION-GROUPS-2:AC-001]",
+      "body": "Maven tests and functional tests exercise the supported rule grammar and the observable grouped-evaluation outcomes, including valid, empty, and invalid-input cases. *(S1, S2)* [scope:SRI-e2761826092c]",
+      "bodySha256": "00003879d824eaa09f54c3707ea55291d461c06cd3ecaf26359d6eab09af1704",
+      "dependsOn": [],
+      "id": "EVALUATION-GROUPS-2:AC-001",
+      "namespace": "EVALUATION-GROUPS-2",
+      "number": 1,
+      "source": {
+        "line": 83,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "EVALUATION-GROUPS-2:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "780288153f0e89e8bf9eb7edb68d896f4905cc81299c70b2f1711e13d1b838d9",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6907,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "315929b586f1ae6eecd5c3858cd251e6bbc73c746974ab3c68acc6ae7538eeed"
+  },
+  "workId": "evaluation-groups-2"
+}

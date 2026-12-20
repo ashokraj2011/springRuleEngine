@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "evaluation-groups-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "36ada7b0ce705d9b858af8a207a3e49aa983676628fc4e82a4b8310c31ca9340",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "c070b5ed6aa2564f3aa7127337e2e81b2cad89052e1aa6f2610c92346d779f9f",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What should a grouped evaluation return for each row/group: boolean pass/fail only, matching rows, transformed data, or another shape? Include the expected JSON shape if known.",
+      "answer": "Return a boolean result for each evaluated row/group, preserving the grouping keys as metadata.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Should grouping keys be explicitly configured in the rule/request, inferred from metadata, or support both? How should a group be identified when keys differ by namespace/entity?",
+      "answer": "Grouping keys are explicitly configured per rule/request; key names may differ by namespace.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What should happen for missing grouping keys, missing balance/status, wrong types, empty arrays, or malformed JSON: reject the request, skip rows, or return per-row errors?",
+      "answer": "Reject malformed input and report validation errors for missing keys/fields or wrong types; an empty array yields an empty result.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "For the first functional grammar tests, should scope be limited to comparisons such as balance > 100 and status == active combined with AND, or include OR, nested expressions, and additional operators?",
+      "answer": "Limit the initial scope to field comparisons combined with AND; defer OR, nesting, and additional operators.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Are there required compatibility, performance, ordering, determinism, or error-reporting expectations beyond Maven tests and functional grammar coverage?",
+      "answer": "Preserve input row order, produce deterministic results, and use clear validation errors; no performance target is specified.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-20T05:00:42.915Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
