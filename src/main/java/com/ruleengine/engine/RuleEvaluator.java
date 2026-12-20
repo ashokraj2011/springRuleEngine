@@ -5,6 +5,7 @@ import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.ConditionNode;
 import com.ruleengine.model.ConditionTrace;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.GroupedEvaluationResult;
 import com.ruleengine.model.LogicalOperator;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.ValidationResult;
@@ -15,6 +16,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.List;
+import java.util.LinkedHashMap;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
@@ -83,6 +85,154 @@ public class RuleEvaluator {
                 elapsedMs,
                 includeTrace ? trace : null
         );
+    }
+
+    // @clause:EVALUATION-GROUPS-2:REQ-001 evaluates each configured row and retains key metadata.
+    // @clause:EVALUATION-GROUPS-2:REQ-002 preserves input order and deterministic results.
+    // @clause:EVALUATION-GROUPS-2:REQ-003 rejects invalid grouped rows before evaluation.
+    public EvaluationResponse evaluateGrouped(
+            RuleDefinition rule,
+            List<Map<String, Object>> rows,
+            List<String> groupingKeys
+    ) {
+        ValidationResult ruleValidation = ruleValidator.validate(rule);
+        List<String> errors = new ArrayList<>(ruleValidation.errors());
+        if (groupingKeys == null || groupingKeys.isEmpty()) {
+            errors.add("groupingKeys must contain at least one key");
+        } else if (groupingKeys.stream().anyMatch(key -> key == null || key.isBlank())) {
+            errors.add("groupingKeys must not contain blank keys");
+        }
+        validateGroupedCondition(rule == null ? null : rule.getCondition(), "condition", errors);
+        if (rows == null) {
+            errors.add("Grouped input data must not be null");
+        }
+        if (!errors.isEmpty()) {
+            throw new RuleValidationException(errors);
+        }
+
+        List<GroupedEvaluationResult> groupedResults = new ArrayList<>();
+        long startNanos = System.nanoTime();
+        for (int rowIndex = 0; rowIndex < rows.size(); rowIndex++) {
+            Map<String, Object> row = rows.get(rowIndex);
+            if (row == null) {
+                errors.add("rows[" + rowIndex + "]: row must not be null");
+                continue;
+            }
+            for (String key : groupingKeys) {
+                if (!row.containsKey(key)) {
+                    errors.add("rows[" + rowIndex + "]: missing grouping key '" + key + "'");
+                }
+            }
+            validateGroupedRow(rule.getCondition(), row, rowIndex, errors);
+            Map<String, Object> metadata = new LinkedHashMap<>();
+            for (String key : groupingKeys) {
+                if (row.containsKey(key)) {
+                    metadata.put(key, row.get(key));
+                }
+            }
+            boolean matched = rule.isEnabled() && evaluateNode(rule.getCondition(), row).matched();
+            groupedResults.add(new GroupedEvaluationResult(metadata, matched));
+        }
+        if (!errors.isEmpty()) {
+            throw new RuleValidationException(errors);
+        }
+
+        return new EvaluationResponse(
+                rule.getId(),
+                rule.getName(),
+                rule.getPriority(),
+                rule.isEnabled(),
+                groupedResults.stream().allMatch(GroupedEvaluationResult::matched),
+                null,
+                nanosToMs(System.nanoTime() - startNanos),
+                null,
+                groupedResults
+        );
+    }
+
+    private void validateGroupedCondition(ConditionNode node, String path, List<String> errors) {
+        if (node == null) {
+            errors.add(path + ": condition node must not be null");
+            return;
+        }
+        if (node.isLogicalNode()) {
+            if (node.getLogic() != LogicalOperator.ALL) {
+                errors.add(path + ": grouped evaluation supports only ALL (AND) logical nodes");
+                return;
+            }
+            if (node.getConditions() == null || node.getConditions().isEmpty()) {
+                errors.add(path + ": ALL requires a non-empty conditions array");
+                return;
+            }
+            for (int i = 0; i < node.getConditions().size(); i++) {
+                validateGroupedCondition(node.getConditions().get(i), path + ".conditions[" + i + "]", errors);
+            }
+        } else if (node.getField() == null || node.getField().isBlank() || node.getOperator() == null) {
+            errors.add(path + ": grouped leaf requires a field and operator");
+        }
+    }
+
+    private void validateGroupedRow(
+            ConditionNode node,
+            Map<String, Object> row,
+            int rowIndex,
+            List<String> errors
+    ) {
+        if (node.isLogicalNode()) {
+            for (ConditionNode child : node.getConditions()) {
+                validateGroupedRow(child, row, rowIndex, errors);
+            }
+            return;
+        }
+        validateGroupedField(node.getField(), node.getValue(), row, rowIndex, errors);
+        if (node.getValueField() != null && !node.getValueField().isBlank()) {
+            validateGroupedFieldCompatibility(node.getField(), node.getValueField(), row, rowIndex, errors);
+        }
+    }
+
+    private void validateGroupedField(
+            String field,
+            Object expected,
+            Map<String, Object> row,
+            int rowIndex,
+            List<String> errors
+    ) {
+        FieldResolver.ResolvedField resolved = fieldResolver.resolve(row, field);
+        if (!resolved.exists()) {
+            errors.add("rows[" + rowIndex + "]: missing required field '" + field + "'");
+            return;
+        }
+        if (expected instanceof Number && !(resolved.value() instanceof Number)
+                || expected instanceof String && !(resolved.value() instanceof String)
+                || expected instanceof Boolean && !(resolved.value() instanceof Boolean)
+                || expected instanceof Collection<?> && !(resolved.value() instanceof Collection<?>)) {
+            errors.add("rows[" + rowIndex + "]: field '" + field + "' has the wrong type");
+        }
+    }
+
+    private void validateGroupedFieldCompatibility(
+            String actualField,
+            String expectedField,
+            Map<String, Object> row,
+            int rowIndex,
+            List<String> errors
+    ) {
+        FieldResolver.ResolvedField actual = fieldResolver.resolve(row, actualField);
+        FieldResolver.ResolvedField expected = fieldResolver.resolve(row, expectedField);
+        if (!expected.exists()) {
+            errors.add("rows[" + rowIndex + "]: missing required field '" + expectedField + "'");
+        } else if (actual.exists() && actual.value() != null && expected.value() != null
+                && !sameGroupedValueType(actual.value(), expected.value())) {
+            errors.add("rows[" + rowIndex + "]: fields '" + actualField
+                    + "' and '" + expectedField + "' have incompatible types");
+        }
+    }
+
+    private boolean sameGroupedValueType(Object actual, Object expected) {
+        if (actual instanceof Number && expected instanceof Number) {
+            return true;
+        }
+        return actual.getClass().equals(expected.getClass());
     }
 
     public BatchEvaluationResponse evaluateBatch(

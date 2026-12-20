@@ -3,6 +3,7 @@ package com.ruleengine.model;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 
+import java.util.List;
 import java.util.Map;
 
 public class EvaluationRequest {
@@ -12,14 +13,16 @@ public class EvaluationRequest {
     private RuleDefinition rule;
 
     @NotNull(message = "Input data must not be null")
-    private Map<String, Object> data;
+    private Object data;
+
+    private List<String> groupingKeys;
 
     private boolean includeTrace = true;
 
     public EvaluationRequest() {
     }
 
-    public EvaluationRequest(RuleDefinition rule, Map<String, Object> data, boolean includeTrace) {
+    public EvaluationRequest(RuleDefinition rule, Object data, boolean includeTrace) {
         this.rule = rule;
         this.data = data;
         this.includeTrace = includeTrace;
@@ -33,12 +36,26 @@ public class EvaluationRequest {
         this.rule = rule;
     }
 
-    public Map<String, Object> getData() {
+    public Object getData() {
         return data;
     }
 
-    public void setData(Map<String, Object> data) {
+    public void setData(Object data) {
         this.data = data;
+    }
+
+    // @property-none: Accessor returns the configured request data without transformation.
+    public List<String> getGroupingKeys() {
+        return groupingKeys;
+    }
+
+    public void setGroupingKeys(List<String> groupingKeys) {
+        this.groupingKeys = groupingKeys;
+    }
+
+    // @property-none: A request-shape discriminator is fully covered by grouped and legacy API examples.
+    public boolean isGrouped() {
+        return data instanceof List<?> || (groupingKeys != null && !groupingKeys.isEmpty());
     }
 
     public boolean isIncludeTrace() {

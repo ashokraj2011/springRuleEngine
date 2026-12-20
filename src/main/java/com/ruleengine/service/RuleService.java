@@ -17,6 +17,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 
 @Service
@@ -37,7 +38,24 @@ public class RuleService {
     }
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
-        return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+        if (request.isGrouped()) {
+            if (!(request.getData() instanceof List<?> rawRows)) {
+                throw new RuleValidationException(List.of("Grouped input data must be a JSON array"));
+            }
+            List<Map<String, Object>> rows = rawRows.stream()
+                    .filter(Map.class::isInstance)
+                    .map(value -> (Map<String, Object>) value)
+                    .toList();
+            if (rows.size() != rawRows.size()) {
+                throw new RuleValidationException(List.of("Each grouped input row must be a JSON object"));
+            }
+            return evaluator.evaluateGrouped(request.getRule(), rows, request.getGroupingKeys());
+        }
+        if (!(request.getData() instanceof Map<?, ?> rawData)) {
+            throw new RuleValidationException(List.of("Input data must be a JSON object"));
+        }
+        Map<String, Object> data = (Map<String, Object>) rawData;
+        return evaluator.evaluate(request.getRule(), data, request.isIncludeTrace());
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {

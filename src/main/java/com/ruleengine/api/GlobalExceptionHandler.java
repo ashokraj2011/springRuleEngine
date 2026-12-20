@@ -17,6 +17,7 @@ import java.util.Map;
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
+    // @clause:EVALUATION-GROUPS-2:REQ-003 exposes grouped validation failures as clear HTTP errors.
     @ExceptionHandler(RuleValidationException.class)
     public ResponseEntity<Map<String, Object>> invalidRule(RuleValidationException ex) {
         return body(HttpStatus.BAD_REQUEST, "Invalid rule definition", ex.getErrors());

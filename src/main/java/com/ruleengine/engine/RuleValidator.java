@@ -28,6 +28,7 @@ public class RuleValidator {
         this.maxNestingDepth = maxNestingDepth;
     }
 
+    // @clause:EVALUATION-GROUPS-2:REQ-003 supplies the shared rule validation used before grouped evaluation.
     public ValidationResult validate(RuleDefinition rule) {
         List<String> errors = new ArrayList<>();
         if (rule == null) {
