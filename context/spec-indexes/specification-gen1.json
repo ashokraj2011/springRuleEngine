@@ -1,0 +1,119 @@
+{
+  "clauses": [
+    {
+      "anchor": "[DEC-20-1:REQ-001]",
+      "body": "The engine must accept a JSON array of records for a namespace and evaluate the supplied JSON-based condition against each record independently, producing one boolean outcome per row. The account example's rule is balance greater than 100 AND status equal to active. *(S1)*\nFor any: account row with numeric balance, status text, and result boolean `b`\nRule: `b == (balance > 100 AND status == \"active\")`",
+      "bodySha256": "27cb0980b087de2c3d0aee1704e0721f7bc22a517836b9d22ec368d0f813853d",
+      "dependsOn": [],
+      "id": "DEC-20-1:REQ-001",
+      "namespace": "DEC-20-1",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "account row with numeric balance, status text, and result boolean `b`",
+        "proofKind": "property",
+        "rule": "`b == (balance > 100 AND status == \"active\")`"
+      },
+      "source": {
+        "line": 72,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-1:REQ-002]",
+      "body": "Each row must carry its identifying key values as metadata; key-field definitions may vary by namespace. For the account example, the identifying metadata includes customer ID and account number. *(S2)*",
+      "bodySha256": "ad081f532fa3c66956930de8477e11054df335d2e4aa2db0af94e96b63b5acd3",
+      "dependsOn": [],
+      "id": "DEC-20-1:REQ-002",
+      "namespace": "DEC-20-1",
+      "number": 2,
+      "source": {
+        "line": 75,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-1:REQ-003]",
+      "body": "The JSON-based rule grammar must express the account example's conjunction of a greater-than comparison and an equality comparison, and the engine must evaluate those conditions row-wise. *(S1, S3)*",
+      "bodySha256": "0c223690565832923c1b679275d878e65714cc56e5b1ba83bd74ceffedc7208a",
+      "dependsOn": [],
+      "id": "DEC-20-1:REQ-003",
+      "namespace": "DEC-20-1",
+      "number": 3,
+      "source": {
+        "line": 76,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-1:AC-001]",
+      "body": "The Maven test suite must include tests for the specified row-wise behavior. *(S3)*",
+      "bodySha256": "021d869ec6341e9d89f1ca2057c157a5d712d87166102eb98c8b17450e48cdbd",
+      "dependsOn": [],
+      "id": "DEC-20-1:AC-001",
+      "namespace": "DEC-20-1",
+      "number": 1,
+      "source": {
+        "line": 77,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-1:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-1:AC-002]",
+      "body": "Functional tests based on the JSON rule grammar must verify boolean outcomes for multiple rows evaluated against the account example's conditions. *(S3)* [scope:SRI-e2761826092c]",
+      "bodySha256": "e2ff5908c88eec9958183ab898689014c634f061f0baf085bd3df634095ebf84",
+      "dependsOn": [],
+      "id": "DEC-20-1:AC-002",
+      "namespace": "DEC-20-1",
+      "number": 2,
+      "source": {
+        "line": 78,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-1:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "15d676788283cf6812b5d10ab55b7d976c0bd357c2c32db656955d5e9c98725c",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6954,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "1bc25dc3a0833c4eb88e457f09a23927e052000df4249eff0b4d0d4b4d8b7cd9"
+  },
+  "workId": "dec-20-1"
+}
