@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "d4a873fc2110ad5c07de671ae536bdd95a7177e0b26592f3b89f0e563a1ca61d",
+  "lifecycleEventId": "4ad4f7bf-f58b-49ca-a2ff-0286e37bd267",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "evaluation-groups-2",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:main:java:com:ruleengine:api:GlobalExceptionHandler.java",
+          "path": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+          "textSha256": "efe4ce2f0b92f1d51e9be578dd5bd72ba5baf32f62f43fc711d86ccfb24fb15a"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "textSha256": "ddc48d3a9ce236f855b7092132e0527ac625dd1d9cc269cde20966aef245ae2e"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "textSha256": "34b72b00c853eabce3e71336d63cc53a99d6f501dd270fdbec6ef1729df72c4b"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:EvaluationRequest.java",
+          "path": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+          "textSha256": "ac64092586dbaa280b98b2356bd1351e24872aed07da1c86e75ec326be8e510c"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:EvaluationResponse.java",
+          "path": "src/main/java/com/ruleengine/model/EvaluationResponse.java",
+          "textSha256": "b778609870acf6ead48a18f50c48998f507654d9249f4c5c78d9aa8f3f1edd13"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:GroupedEvaluationResult.java",
+          "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResult.java",
+          "textSha256": "556cbb8d449eb113eeb741b6d2cc2ee20400837c9301ab7cbfafb9b209b7b5f2"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:service:RuleService.java",
+          "path": "src/main/java/com/ruleengine/service/RuleService.java",
+          "textSha256": "ccaeea5293a0d54748a0014cdf3a89f63aefdad3c0e55f26cad8ef8a3c103540"
+        },
+        {
+          "id": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+          "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+          "textSha256": "2cd0ae5caaceb4ac2774f2618d7a56d488cbf03194025a2658ae2a5c14ccedbd"
+        }
+      ],
+      "artifact": {
+        "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+        "sha256": "a7817a9a90261cdaec74da9ed9685dd91571ce09901bccde98f9dd4a4ec3907d"
+      },
+      "plan": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "sha256": "3cbb2a386245449d114e7f61fb99fd0a1a1549f136c2830255e9cf7b031a6255"
+      },
+      "evidenceSha256": "7815bc012cc57bfff90f0a741a0264f73232316136716bcf510e5c19fa52d17e"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:main:java:com:ruleengine:api:GlobalExceptionHandler.java",
+      "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+      "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+      "code:src:main:java:com:ruleengine:model:EvaluationRequest.java",
+      "code:src:main:java:com:ruleengine:model:EvaluationResponse.java",
+      "code:src:main:java:com:ruleengine:model:GroupedEvaluationResult.java",
+      "code:src:main:java:com:ruleengine:service:RuleService.java",
+      "code:src:test:java:com:ruleengine:RuleEngineApiTest.java"
+    ],
+    "rows": [
+      {
+        "clauseId": "EVALUATION-GROUPS-2:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 105,
+            "quote": "// @ac:EVALUATION-GROUPS-2:AC-001"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 107,
+            "quote": "void groupedEvaluationPreservesMetadataOrderAndGrammarResults() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVALUATION-GROUPS-2:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 90,
+            "quote": "// @clause:EVALUATION-GROUPS-2:REQ-001 evaluates each configured row and retains key metadata."
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:GroupedEvaluationResult.java",
+            "line": 6,
+            "quote": "Map<String, Object> metadata,"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:model:GroupedEvaluationResult.java",
+            "line": 7,
+            "quote": "boolean matched"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 107,
+            "quote": "void groupedEvaluationPreservesMetadataOrderAndGrammarResults() throws Exception {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 169,
+            "quote": "void groupedEvaluationPropertyChecksUseSeededInputs() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVALUATION-GROUPS-2:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 91,
+            "quote": "// @clause:EVALUATION-GROUPS-2:REQ-002 preserves input order and deterministic results."
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 115,
+            "quote": "for (int rowIndex = 0; rowIndex < rows.size(); rowIndex++) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 185,
+            "quote": "void groupedEvaluationPropertyChecksStableOrder() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "EVALUATION-GROUPS-2:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 100,
+            "quote": "if (groupingKeys == null || groupingKeys.isEmpty()) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 109,
+            "quote": "if (!errors.isEmpty()) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:api:GlobalExceptionHandler.java",
+            "line": 20,
+            "quote": "// @clause:EVALUATION-GROUPS-2:REQ-003 exposes grouped validation failures as clear HTTP errors."
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 130,
+            "quote": "void groupedEvaluationReturnsEmptyForEmptyArray() throws Exception {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 143,
+            "quote": "void groupedEvaluationRejectsMissingKeyAndWrongType() throws Exception {"
+          },
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 199,
+            "quote": "void groupedEvaluationPropertyChecksInvalidInputRejectionShape() {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      }
+    ],
+    "unplannedPaths": [],
+    "qualityReviewed": [],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "d9c2f030fc160295d940678336dd431f6d418b1c6199eeabfb2643bbc37a1d98",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-20T05:22:00.149Z",
+  "recordSha256": "5768a2c28f97eb7ce583d2659ef4a7154c60567ebdc2c04a1b981904f20e2d78"
+}
