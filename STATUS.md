@@ -5,17 +5,19 @@
 - Capability: **ruleengine** (`spring-rulengine`)
 - Capability map: `b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Build & review (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-20T10:45:12.961Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Property checks ran in part: the property checks verified 0 of 1 planned property; SFlow did not run the check that the test can fail for 1: P1 (The test ran, but SFlow could not count the inputs it checked (SFlow's limit, not the test).). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs it on the code approval, or run the checks again once what stopped it is fixed; Independent check not run: the approved rule for DEC-20-1:REQ-001 uses ``b == (balance > 100 AND status == "active")``, which SFlow cannot compute. This is the approved rule's shape, not the code; the code step's own tests check it; advanced to release
+- 2026-12-20T10:45:12.961Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-20T10:45:05.494Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 8 artifacts
 - 2026-12-20T10:45:05.493Z — **work_interval_reconciled** (implementation) by system: aligned; 7 changed path(s)
 - 2026-12-20T10:44:54.449Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
