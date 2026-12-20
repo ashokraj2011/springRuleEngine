@@ -124,3 +124,12 @@ None: this Story pinned no constitution.
 
 - Pinned Story source: `evaluation-groups-2` (manual request and acceptance criterion).
 - Recorded clarification responses for specification generation 1.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Which existing interface should the implementation plan target for grouped evaluation? The repository currently exposes `/api/evaluate` for one rule and `/api/evaluate/batch` for multiple rules over a map. Extending an existing endpoint is the least disruptive option; a new endpoint or library-only surface would be a different contract. _(version 1)_
+  - **Answer:** extend-existing-api
+<!-- singularity-flow:planning-clarifications:end -->
