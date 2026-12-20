@@ -5,7 +5,7 @@
 - **Story:** evaluation-groups-2
 - **Phase:** implementation
 - **Baseline:** `b5510979b346186da936990613781eb71f1ac0dc`
-- **Explanation digest:** `sha256:afdef0cdfa2e806583f0296bd24196bd843b092115dc7500da47ed0f10727af4`
+- **Explanation digest:** `sha256:b1c4864b4265274e5567d420e87647cc4415e01287536afdac2dbb9466edb857`
 - **Change units:** 16 total (0 explained, 16 unexplained)
 
 ## Evidence Availability
@@ -50,20 +50,20 @@
 ### `H-010` — `src/main/java/com/ruleengine/model/EvaluationResponse.java` (modified, L14–32)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `O-001` — `src/main/java/com/ruleengine/model/GroupedEvaluationResult.java` (added, untracked-content-not-projected)
-- **Status:** OPAQUE · hunk-cause-authority-unavailable
-
-### `H-011` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L17–23)
+### `H-011` — `src/main/java/com/ruleengine/model/GroupedEvaluationResult.java` (added, L1–9)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-012` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L38–61)
+### `H-012` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L17–23)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-013` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L7–28)
+### `H-013` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L38–61)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-014` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L31–39)
+### `H-014` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L7–28)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-015` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L101–218)
+### `H-015` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L31–39)
+- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
+
+### `H-016` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L101–218)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable

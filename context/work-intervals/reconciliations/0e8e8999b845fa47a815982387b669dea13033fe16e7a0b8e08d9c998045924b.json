@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "evaluation-groups-2",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "bcb49fa29d6f7ba9bb3fa9922136fb5a3dbb5c4fc941ad90c09f706fcb032c7b",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "bcb49fa29d6f7ba9bb3fa9922136fb5a3dbb5c4fc941ad90c09f706fcb032c7b",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "evaluation-groups-2",
+    "head": "e271ebc49bc09ac3863ecd1d99438a3d5b32eb2c",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+      "status": "present",
+      "sha256": "efe4ce2f0b92f1d51e9be578dd5bd72ba5baf32f62f43fc711d86ccfb24fb15a",
+      "bytes": 2344,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "status": "present",
+      "sha256": "ddc48d3a9ce236f855b7092132e0527ac625dd1d9cc269cde20966aef245ae2e",
+      "bytes": 26970,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-001",
+        "EVALUATION-GROUPS-2:REQ-002",
+        "EVALUATION-GROUPS-2:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "status": "present",
+      "sha256": "34b72b00c853eabce3e71336d63cc53a99d6f501dd270fdbec6ef1729df72c4b",
+      "bytes": 7395,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+      "status": "present",
+      "sha256": "ac64092586dbaa280b98b2356bd1351e24872aed07da1c86e75ec326be8e510c",
+      "bytes": 1663,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-001",
+        "EVALUATION-GROUPS-2:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationResponse.java",
+      "status": "present",
+      "sha256": "b778609870acf6ead48a18f50c48998f507654d9249f4c5c78d9aa8f3f1edd13",
+      "bytes": 880,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/GroupedEvaluationResult.java",
+      "status": "present",
+      "sha256": "556cbb8d449eb113eeb741b6d2cc2ee20400837c9301ab7cbfafb9b209b7b5f2",
+      "bytes": 161,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "ccaeea5293a0d54748a0014cdf3a89f63aefdad3c0e55f26cad8ef8a3c103540",
+      "bytes": 4926,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "2cd0ae5caaceb4ac2774f2618d7a56d488cbf03194025a2658ae2a5c14ccedbd",
+      "bytes": 9941,
+      "verdict": "planned",
+      "clauseIds": [
+        "EVALUATION-GROUPS-2:AC-001",
+        "EVALUATION-GROUPS-2:REQ-001",
+        "EVALUATION-GROUPS-2:REQ-002",
+        "EVALUATION-GROUPS-2:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 8,
+    "planned": 8,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "0e8e8999b845fa47a815982387b669dea13033fe16e7a0b8e08d9c998045924b",
+  "reconciledAt": "2026-12-20T05:22:12.665Z",
+  "final": true,
+  "recordedAt": "2026-12-20T05:22:12.666Z",
+  "path": "context/work-intervals/reconciliations/0e8e8999b845fa47a815982387b669dea13033fe16e7a0b8e08d9c998045924b.json"
+}
