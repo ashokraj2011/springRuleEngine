@@ -116,3 +116,14 @@ None: this Story pinned no constitution.
 - Pinned Story source `dec-20-1`: description and acceptance criterion (“Maven tests and create functional tests based on a rule grammar”).
 - Recorded specification clarification, generation 1: conditions use a JSON-based grammar; the JSON representation is delegated; outcomes are true/false.
 - No supporting documents were supplied.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** The codebase’s current `/api/evaluate/batch` accepts multiple rules against one data map, while the approved requirement needs one rule evaluated independently across many namespace rows. Which REST contract should the plan target? Recommended default: a new dedicated endpoint with a request carrying the namespace rows and rule, preserving existing batch behavior. _(version 1)_
+  - **Answer:** Add a dedicated endpoint.
+- **Q-002:** The approved specification requires one true/false outcome per input row but does not say how callers correlate outcomes with the namespace-specific keys. For the dedicated endpoint, which response should the plan target? Recommended default: return each row’s metadata alongside its boolean result, so callers can reliably associate outcomes with the primary keys. _(version 1)_
+  - **Answer:** Return metadata and boolean per row.
+<!-- singularity-flow:planning-clarifications:end -->
