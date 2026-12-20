@@ -148,3 +148,14 @@ None: this Story pinned no constitution.
 
 - **Story source:** `dec-20-2` — pinned manual request and acceptance criteria. The pinned request describes evaluation groups, JSON namespace arrays, namespace-specific primary keys, row-wise AND evaluation, skip behavior, and result collection semantics.
 - No supporting documents were attached to this Story.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Should rule terms remain nested as `{field:{name,namespace,datasource,evaluation_group},operator,value}` or should the implementation flatten it to existing fields such as `field`, `operator`, and evaluation group separately? _(version 1)_
+  - **Answer:** Yes, keep the nested rule term field shape.
+- **Q-002:** Where and how should namespace primary keys be supplied? _(version 1)_
+  - **Answer:** In the data; the account array should include `keys`: `["account_mumber", "customer_id"]`.
+<!-- singularity-flow:planning-clarifications:end -->
