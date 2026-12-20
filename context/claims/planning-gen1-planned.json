@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-20T10:35:04.038Z",
+  "claims": {
+    "DEC-20-1:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven tests cover row-wise evaluation outcomes."
+    },
+    "DEC-20-1:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Functional HTTP test evaluates multiple rows using the JSON grammar and asserts boolean results."
+    },
+    "DEC-20-1:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/RuleController.java",
+        "src/main/java/com/ruleengine/model/EvaluationGroupRequest.java",
+        "src/main/java/com/ruleengine/model/EvaluationGroupResponse.java",
+        "src/main/java/com/ruleengine/model/EvaluationGroupResult.java",
+        "src/main/java/com/ruleengine/model/EvaluationGroupRow.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The endpoint returns one independent boolean outcome per input row."
+    },
+    "DEC-20-1:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/EvaluationGroupResult.java",
+        "src/main/java/com/ruleengine/model/EvaluationGroupRow.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Each result carries the corresponding input metadata; key names are not hard-coded."
+    },
+    "DEC-20-1:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ComparisonOperator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "src/main/java/com/ruleengine/model/LogicalOperator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "existing",
+      "observableResult": "Existing JSON grammar expresses the conjunction and comparisons used by the account example."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-20-1:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "maven-rowwise",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-20-1:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "json-functional",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/GroupEvaluationApiTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-20-1",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "d8e26f4c95cfbe5405ce3be84c570a671adace092eb027431d1129bc7734f166",
+    "bytes": 16880
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-20-1",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "7e66364271ff740eff3bb8101c672b3f3cbd2b6dddb70d98e1c9614e67033c66",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "791bf7bb85caeec7763cb0061e61e8f7d1f2efae1a78a34d78452d1fea83a221",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The codebase’s current `/api/evaluate/batch` accepts multiple rules against one data map, while the approved requirement needs one rule evaluated independently across many namespace rows. Which REST contract should the plan target? Recommended default: a new dedicated endpoint with a request carrying the namespace rows and rule, preserving existing batch behavior.",
+      "answer": "Add a dedicated endpoint.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "The approved specification requires one true/false outcome per input row but does not say how callers correlate outcomes with the namespace-specific keys. For the dedicated endpoint, which response should the plan target? Recommended default: return each row’s metadata alongside its boolean result, so callers can reliably associate outcomes with the primary keys.",
+      "answer": "Return metadata and boolean per row.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-20T10:31:49.673Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
