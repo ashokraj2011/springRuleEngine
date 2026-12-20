@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-20T15:23:51.697Z",
+  "claims": {
+    "DEC-20-2:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A row that matches every term in one evaluation group returns true; a row missing or failing any term returns false."
+    },
+    "DEC-20-2:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A mixed accounts array produces one entry per evaluated row with separate primary-key and boolean values."
+    },
+    "DEC-20-2:AC-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "A row missing a required field produces no true result entry."
+    },
+    "DEC-20-2:AC-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/FieldResolver.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Account key values remain tied to each account namespace row and accounts are not merged with customers."
+    },
+    "DEC-20-2:AC-005": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java",
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Maven unit and functional tests execute the nested rule grammar across matching, non-matching, missing-field, and key scenarios."
+    },
+    "DEC-20-2:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/FieldResolver.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Namespace arrays are iterated by row rather than evaluated as a single flattened object."
+    },
+    "DEC-20-2:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Terms sharing an evaluation group use AND semantics."
+    },
+    "DEC-20-2:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Every evaluated row emits its primary-key values and boolean in the result collection."
+    },
+    "DEC-20-2:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Missing required fields cause row skip behavior."
+    },
+    "DEC-20-2:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/FieldResolver.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Namespace-local keys are used without implicit cross-namespace merging."
+    },
+    "DEC-20-2:REQ-006": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Existing flat rule and API behavior remains covered while nested evaluation groups are added."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-20-2:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit-match",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-20-2:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit-result",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-20-2:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit-missing",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-20-2:AC-004",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "unit-keys",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/EvaluationGroupTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-20-2:AC-005",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "functional-grammar",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-20-2",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "04eb401459c271ac07941767a8fee0dc0b63a09d4c75039056b7e6a65421225e",
+    "bytes": 20499
+  }
+}

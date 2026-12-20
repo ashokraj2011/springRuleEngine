@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-20-2",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "f5aee13b4c5d3f99303229ed2f5cfba0663a20573623e7548fd5d2708b718f94",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "37f8c02b895693340e1af56c824e99bc80fe845bc4f23913258bea3fcd097a4a",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should rule terms remain nested as `{field:{name,namespace,datasource,evaluation_group},operator,value}` or should the implementation flatten it to existing fields such as `field`, `operator`, and evaluation group separately?",
+      "answer": "Yes, keep the nested rule term field shape.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Where and how should namespace primary keys be supplied?",
+      "answer": "In the data; the account array should include `keys`: `[\"account_mumber\", \"customer_id\"]`.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-20T15:22:48.218Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
