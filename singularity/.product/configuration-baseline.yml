@@ -1,10 +1,10 @@
 format: singularity-flow-configuration-baseline/v2
 product:
   version: 0.9.0
-  revision: 5d80d5a1dd032ce6c4bfaff349402f2fcda24bda
+  revision: 099b6234ba8aaec9af47e01d299f328ef6e5007b
 build:
-  commit: 5d80d5a1dd032ce6c4bfaff349402f2fcda24bda
-  builtAt: 2026-12-13T02:02:46.000Z
+  commit: 099b6234ba8aaec9af47e01d299f328ef6e5007b
+  builtAt: 2026-12-20T23:10:49.000Z
   version: 0.9.0
 workflow:
   version: 4
@@ -725,20 +725,6 @@ workflow:
               anything else goes to a person.
             repositoryTests: It runs the checks named in its quality commands, which a
               repository replaces or extends with its own test command.
-    careful-change:
-      label: Careful change
-      description: Careful change, run as one step (user-defined agent).
-      phases:
-        - careful-change
-      omits:
-        - responsibility: scope
-          reason: Careful change is a user-defined agent run as one step; it defines no
-            requirement clauses.
-          authority: engineering-reviewers
-        - responsibility: plan
-          reason: Careful change plans and makes the change itself, in its one step, from
-            its own instructions.
-          authority: engineering-reviewers
     test-run:
       label: Test run
       description: Runs the repository's own tests and has a quality reviewer sign off
@@ -1196,7 +1182,6 @@ ownership:
       spec-driven-standard: framework
       bugfix: framework
       quick-fix: framework
-      careful-change: framework
       test-run: framework
     phases:
       specification: framework
@@ -1205,9 +1190,9 @@ ownership:
       release: framework
       verification: framework
       intake: framework
-      careful-change: framework
       test-run: framework
       convergence: framework
+      careful-change: framework
     artifactSets:
       spec-driven-specification: framework
       spec-driven-planning: framework
