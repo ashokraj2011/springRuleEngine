@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-20T05:22:48.854Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-20T05:22:37.125Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-20T05:22:19.099Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): Bug stress test found a planted bug that survived for EVALUATION-GROUPS-2:REQ-003 after 1 repair; approved hands-free with this flagged: src/main/java/com/ruleengine/engine/RuleEvaluator.java:100 (Flip logical operator '||' to '&&'); Independent review reported 1 finding(s). Inspect the review before continuing; the reviewer said ready; its other checks passed; nothing was open for it; Bug stress test failed; approved: 1 planted bug survived on changed lines; Independent check not run: Not run: SFlow's limit for Java: its generated check cannot call RuleEvaluator.evaluateGrouped as declared (takes other arguments); this is not your code; Edge cases and assertions ran in part: 10 changed edge cases have no matching test (nullability-guard in validateGroupedCondition at src/main/java/com/ruleengine/engine/RuleEvaluator.java:154; nullability-guard in validateGroupedCondition at src/main/java/com/ruleengine/engine/RuleEvaluator.java:163; nullability-guard in validateGroupedCondition at src/main/java/com/ruleengine/engine/RuleEvaluator.java:170; and 7 more); Property checks ran in part: Build & review completed only part of the check after 1 repair (No property test or reason for evaluateAdHoc (src/main/java/com/ruleengine/service/RuleService.java:40): add one, or @property-none: <reason> above it); advanced to release
 - 2026-12-20T05:22:19.099Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
@@ -30,4 +31,3 @@
 - 2026-12-20T05:06:12.575Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
 - 2026-12-20T05:06:05.775Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
 - 2026-12-20T05:01:40.230Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Specification still gave it no input it can run after 1 repair (No rule listed under ## Executable rules can run as the independent check: EVALUATION-GROUPS-2:REQ-001's Rule: is not one SFlow can compute (Ambiguous: states an input condition but no checkable result); EVALUATION-GROUPS-2:REQ-002's Rule: is not one SFlow can compute (Ambiguous: states an input condition but no checkable result)); advanced to planning
-- 2026-12-20T05:01:36.617Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
