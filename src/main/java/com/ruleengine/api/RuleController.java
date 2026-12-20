@@ -24,6 +24,12 @@ public class RuleController {
         return service.evaluateAdHoc(request);
     }
 
+    // @clause:DEC-20-1:REQ-001 Expose row-wise evaluation without changing existing evaluation routes.
+    @PostMapping("/evaluate/group")
+    public EvaluationGroupResponse evaluateGroup(@Valid @RequestBody EvaluationGroupRequest request) {
+        return service.evaluateGroup(request);
+    }
+
     @PostMapping("/evaluate/batch")
     public BatchEvaluationResponse evaluateBatch(@Valid @RequestBody BatchEvaluationRequest request) {
         return service.evaluateBatch(request);

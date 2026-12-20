@@ -9,6 +9,10 @@ import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.EvaluationGroupRequest;
+import com.ruleengine.model.EvaluationGroupResponse;
+import com.ruleengine.model.EvaluationGroupResult;
+import com.ruleengine.model.EvaluationGroupRow;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
@@ -38,6 +42,24 @@ public class RuleService {
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+    }
+
+    // @clause:DEC-20-1:REQ-001 Evaluate each row's attributes independently and keep result order aligned to input rows.
+    // @clause:DEC-20-1:REQ-002 Carry each row's namespace-specific identity metadata through to its result.
+    public EvaluationGroupResponse evaluateGroup(EvaluationGroupRequest request) {
+        List<EvaluationGroupResult> results = request.getRows().stream()
+                .map(row -> evaluateGroupRow(request.getRule(), row))
+                .toList();
+        return new EvaluationGroupResponse(request.getNamespace(), results);
+    }
+
+    private EvaluationGroupResult evaluateGroupRow(RuleDefinition rule, EvaluationGroupRow row) {
+        EvaluationResponse evaluation = evaluator.evaluate(
+                rule,
+                row.getAttributes(),
+                false
+        );
+        return new EvaluationGroupResult(row.getMetadata(), evaluation.matched());
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {
