@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-20-2",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "3ce2f9de8b49a22f0ae14dca10ef658da83a6189893bcde3548d1e8c6e07bf33",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "e4c35d5a07a5a95a5c17afd3db0b762751b3587608be59e16d49e3168514b36a",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "The request names customer ID and account number as the example key. Should the rule define the key fields explicitly per namespace, or should the engine infer it from submitted metadata?",
+      "answer": "The data comes with that. The example JSON doesn't have it, but each namespace comes with its key defined in the data.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "For accounts in the JSON array, should each account object form one evaluation row and share the same customer-level namespace metadata?",
+      "answer": "Accounts and customers are different namespaces; accounts will have customer ID and account number as keys.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "How should a row behave if a required field is absent or a value does not match the key/rule fields (for example, fail the row, skip it, or make the whole group fail)?",
+      "answer": "Skip it.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "What output should the engine return: a boolean per row, a list of passing primary keys, or the existing rule result format plus evaluation-group details?",
+      "answer": "In a collection, one should be true.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "The pinned acceptance criterion is Maven tests and functional tests for a rule grammar. Which behavior should be covered first?",
+      "answer": "Unit tests.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-20T15:18:53.091Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

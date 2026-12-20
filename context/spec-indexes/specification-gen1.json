@@ -1,0 +1,234 @@
+{
+  "clauses": [
+    {
+      "anchor": "[DEC-20-2:REQ-001]",
+      "body": "The engine shall read namespace data as arrays and evaluate one namespace element as one row. *(S1)*",
+      "bodySha256": "b358b4541e0a8f65c642cff7db8508348ef80688eeb908c7eb90476bc1ac3dc0",
+      "dependsOn": [],
+      "id": "DEC-20-2:REQ-001",
+      "namespace": "DEC-20-2",
+      "number": 1,
+      "source": {
+        "line": 93,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:REQ-002]",
+      "body": "The engine shall group rule terms by the term field's `evaluation_group` and evaluate terms in the same group together with AND semantics. *(S1)*",
+      "bodySha256": "c8f2a1d77b9b7a5c9f1464865cb87072790974fd0946d049d7ceab7db9adf94f",
+      "dependsOn": [],
+      "id": "DEC-20-2:REQ-002",
+      "namespace": "DEC-20-2",
+      "number": 2,
+      "source": {
+        "line": 94,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:REQ-003]",
+      "body": "The engine shall emit one result entry for each evaluated row containing the row's declared primary-key values and a boolean result. *(S1)*",
+      "bodySha256": "89610ffbdf766828a3e0b10d19e49672f356ce7b3a17f3ab52b4c48453cd3156",
+      "dependsOn": [],
+      "id": "DEC-20-2:REQ-003",
+      "namespace": "DEC-20-2",
+      "number": 3,
+      "source": {
+        "line": 95,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:REQ-004]",
+      "body": "The engine shall skip an evaluated row when a required field is absent. *(S2)*",
+      "bodySha256": "04b396af34c9249e111cd74685f72ec31a40245c0fff65240fc648701e4ad236",
+      "dependsOn": [],
+      "id": "DEC-20-2:REQ-004",
+      "namespace": "DEC-20-2",
+      "number": 4,
+      "source": {
+        "line": 96,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:REQ-005]",
+      "body": "The engine shall apply each namespace's own declared primary-key metadata and shall not infer an implicit key across namespaces. *(S3)*",
+      "bodySha256": "509e5fd5ab2d3d2f00ad0d28cfdd463c3327cac1c9c44ded8d15741fd49e424e",
+      "dependsOn": [],
+      "id": "DEC-20-2:REQ-005",
+      "namespace": "DEC-20-2",
+      "number": 5,
+      "source": {
+        "line": 97,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:REQ-006]",
+      "body": "The engine shall leave existing rule-grammar behavior unchanged while adding evaluation-group support. *(S4)*",
+      "bodySha256": "6bff5d8434d20f2732187331bd0e51468bcc2cc88885b67b43dee4673ac075a0",
+      "dependsOn": [],
+      "id": "DEC-20-2:REQ-006",
+      "namespace": "DEC-20-2",
+      "number": 6,
+      "source": {
+        "line": 98,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-005",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:AC-001]",
+      "body": "A matching row shall produce `true` when every term in its evaluation group matches. *(S1)*",
+      "bodySha256": "a5661247ffa2447d07d3ce2d4e2b0da13f38f2e60484ea6db5a219f7cf197390",
+      "dependsOn": [],
+      "id": "DEC-20-2:AC-001",
+      "namespace": "DEC-20-2",
+      "number": 1,
+      "source": {
+        "line": 100,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:AC-002]",
+      "body": "A collection containing mixed matching and non-matching rows shall preserve a separate boolean entry for each evaluated row. *(S1)*",
+      "bodySha256": "bdbc756031208169d22382f556b14c417689dab317ffb32de937e83ea27333e7",
+      "dependsOn": [],
+      "id": "DEC-20-2:AC-002",
+      "namespace": "DEC-20-2",
+      "number": 2,
+      "source": {
+        "line": 101,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:AC-003]",
+      "body": "A row with an absent required field shall not produce a result entry or true result. *(S2)*",
+      "bodySha256": "2fac0317e78ad91aac294a29f824cebc29bdabcf2ccc3b71578afd36a38ebaa3",
+      "dependsOn": [],
+      "id": "DEC-20-2:AC-003",
+      "namespace": "DEC-20-2",
+      "number": 3,
+      "source": {
+        "line": 102,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-003",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:AC-004]",
+      "body": "Account rows shall use customer ID and account number as their declared account primary-key fields; separate namespaces shall remain separate. *(S3)*",
+      "bodySha256": "b37d5411cbc548cf6707c86737c469163888f9c2a8f3e60bd907a30c75a12d1e",
+      "dependsOn": [],
+      "id": "DEC-20-2:AC-004",
+      "namespace": "DEC-20-2",
+      "number": 4,
+      "source": {
+        "line": 103,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-004",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-20-2:AC-005]",
+      "body": "Maven unit tests shall cover matching, non-matching, missing-field, and namespace-key behavior, and functional tests shall execute a rule-grammar example for this feature. [scope:SRI-e2761826092c] *(S4)*",
+      "bodySha256": "dc420a7c09160003f11344873080f919e8e51cd78c88eaf86a3eb654e55d3451",
+      "dependsOn": [],
+      "id": "DEC-20-2:AC-005",
+      "namespace": "DEC-20-2",
+      "number": 5,
+      "source": {
+        "line": 104,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-20-2:AC-005",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "9eff8b740f4666a2583f86f51f04d2c483ca27e6d6e1dd153ea25132cb177e1a",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 8489,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "f427e0c2a88a83e100d7079369b69bf8d574dbe5406bc121299336f9c1a31002"
+  },
+  "workId": "dec-20-2"
+}
