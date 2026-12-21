@@ -22,7 +22,7 @@ TODO: Describe the defect or small change and the intended fix in one or two sen
 |---|---|---|---|---|
 | `{{work.id}}:AC-001` | TODO: replace with exact backticked repository-relative source paths | TODO: replace with exact backticked repository-relative test paths | new | TODO: what a person can observe when it works |
 
-<!-- sflow:guidance Fulfillment: new, modified, existing (behaviour already at the listed paths), removed, test-only (tests are the whole delivery; Expected paths is -), document, configuration, or evidence (retained files under this Story's evidence/ directory). Do not put screenshots in Planned tests or product-source rows. An evidence AC needs a primary visual/inspection Verification contract; file presence is not a visual pass. Observable result states what is observed. Multi-code-step plans add Steps to allocate each row. -->
+<!-- sflow:guidance Fulfillment: new, modified, existing (behaviour already at the listed paths), removed, test-only (tests are the whole delivery; Expected paths is -), document, configuration, or evidence (retained files under this Story's evidence/ directory). Do not put screenshots in Planned tests or product-source rows. An evidence AC needs a primary visual/inspection Verification contract; file presence is not a visual pass. Observable result states what is observed. Multi-code-step plans add Steps to allocate each row. When the fix adds or changes direct dependencies in a manifest (`package.json`, `pyproject.toml`, `pom.xml`, `Cargo.toml`, `go.mod`, etc.), list each one in a fenced `sflow-security` JSON block (`{"dependencies":[{"manifest":"pyproject.toml","ecosystem":"python","name":"pkg","version":"1.0.0"}]}`) so `SEC-PACKAGE-001` accepts it. -->
 
 ## Executable rules and public interface
 
