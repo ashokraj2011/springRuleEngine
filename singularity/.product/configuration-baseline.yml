@@ -1,10 +1,10 @@
 format: singularity-flow-configuration-baseline/v2
 product:
   version: 0.9.0
-  revision: 099b6234ba8aaec9af47e01d299f328ef6e5007b
+  revision: c0da45e91b05ee1897a4ddfcece749e3a484c3a4
 build:
-  commit: 099b6234ba8aaec9af47e01d299f328ef6e5007b
-  builtAt: 2026-12-20T23:10:49.000Z
+  commit: c0da45e91b05ee1897a4ddfcece749e3a484c3a4
+  builtAt: 2026-12-21T11:19:15.000Z
   version: 0.9.0
 workflow:
   version: 4
@@ -943,27 +943,6 @@ workflow:
           else goes to a person, and a team keeps a person with automatic off.
         clarification.mode: Release compiles final evidence and conformance verdicts
           without asking new questions.
-    careful-change:
-      intent: code
-      label: Careful change
-      description: Runs Careful change, the user-defined agent from the careful-change
-        folder.
-      defaultTemplate: common/careful-change.md
-      artifact:
-        path: artifacts/careful-change/careful-change.md
-        kind: careful-change
-        minimumBytes: 200
-      generation:
-        task: code
-      writeScope: source-and-artifact
-      inputs: []
-      approval:
-        authorities:
-          - engineering-reviewers
-        minimum: 1
-      clarification:
-        mode: when-needed
-        maxQuestions: 5
     test-run:
       intent: test
       label: Run the tests
@@ -1012,8 +991,6 @@ assets:
     sha256: 1b39a4f4caa3242749889a291e2259a361c815712bd762abde3db3cbe9f8a688
   singularity/agents/architect.agent.md:
     sha256: fafcbe5654bcde9034a9688ce46700d265574dd89f8effd9cbc9b37c5bd1aded
-  singularity/agents/careful-change.agent.md:
-    sha256: 2c10baa768720e6eeed2d2ed34b00fed58d94959561a4b468b51221c113fd94c
   singularity/agents/developer.agent.md:
     sha256: e47d149490ea1b535a251cbceed30cb28b3b034c040ca398bb4c67ddbe838705
   singularity/agents/product-designer.agent.md:
@@ -1030,8 +1007,6 @@ assets:
     sha256: 4128acc6930949e4ba1e50e8b8c7c4f7beb23f4361c2e8428475b081712b77db
   singularity/templates/bugfix/spec.md:
     sha256: c770681644b7c540493b9ed3f8f88891ddf6c53329ce4b4a92fefd9c4eb206be
-  singularity/templates/common/careful-change.md:
-    sha256: e1e7055af5d4da3003e4471d4bd20757ad9afb3a5eec74a506320b79fb88e469
   singularity/templates/common/conformance.md:
     sha256: 8c342771cb590be4960267ca307ea181647a7415006994686acc2a04dd8e7fea
   singularity/templates/common/design.md:
@@ -1192,7 +1167,6 @@ ownership:
       intake: framework
       test-run: framework
       convergence: framework
-      careful-change: framework
     artifactSets:
       spec-driven-specification: framework
       spec-driven-planning: framework
@@ -1202,7 +1176,6 @@ ownership:
   assets:
     singularity/agent-mappings.yml: framework
     singularity/agents/architect.agent.md: framework
-    singularity/agents/careful-change.agent.md: framework
     singularity/agents/developer.agent.md: framework
     singularity/agents/product-designer.agent.md: framework
     singularity/agents/product-owner.agent.md: framework
@@ -1211,7 +1184,6 @@ ownership:
     singularity/modelTiers.yml: framework
     singularity/prompts/copilot-planning.md: framework
     singularity/templates/bugfix/spec.md: framework
-    singularity/templates/common/careful-change.md: framework
     singularity/templates/common/conformance.md: framework
     singularity/templates/common/design.md: framework
     singularity/templates/common/document.md: framework

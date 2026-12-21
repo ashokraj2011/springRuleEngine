@@ -855,20 +855,6 @@ phases:
     because:
       generation.producer: SFlow builds the convergence report itself from the specification, the plan and the code.
       approval.automatic: Convergence folds into the code approval, so SFlow approves a clean spec-versus-code check itself; a gap goes back to the code step or to a person's decision.
-  # The sample user-defined agent's one step; its agent's instructions are its folder's main file.
-  careful-change:
-    intent: code
-    label: Careful change
-    description: Runs Careful change, the user-defined agent from the careful-change folder.
-    defaultTemplate: common/careful-change.md
-    artifact: { path: artifacts/careful-change/careful-change.md, kind: careful-change, minimumBytes: 200 }
-    generation: { task: code }
-    writeScope: source-and-artifact
-    inputs: []
-    approval: { authorities: [engineering-reviewers], minimum: 1 }
-    # A user-defined agent follows its own instructions in its one step, and asks only when something is unclear
-    # [owner, 2026-11-20, D2].
-    clarification: { mode: when-needed, maxQuestions: 5 }
 governance:
   requireAcceptanceCriteriaTags: true
   protectedPaths:
