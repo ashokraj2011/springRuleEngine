@@ -198,3 +198,16 @@ None: this Story pinned no constitution.
 - Pinned Story source `yxz`, including its rule JSON, namespace-array data
   example, and acceptance criterion.
 - Clarification responses recorded for specification generation 1.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Which existing interface should the implementation extend for grouped evaluation? The current `/api/evaluate` returns one `EvaluationResponse`, while the approved behavior requires one outcome per group and the pinned rule terms carry metadata (`namespace`, `datasource`, `evaluation_group`). Recommended: extend the existing evaluation model/service in a backward-compatible way, keeping `/api/evaluate` and its single-group behavior unchanged, and add grouped results only through an existing batch/library path if one is suitable; do not add a new endpoint. _(version 1)_
+  - **Answer:** Yes; preserve existing single-group behavior and response fields.
+- **Q-002:** The compatibility answer is recorded, but the interface choice itself is still unanswered. Which existing path should the plan target for grouped outcomes? _(version 1)_
+  - **Answer:** backward_compatible_existing
+- **Q-003:** No metadata option was returned. Please provide one concrete choice so the plan can be implementable: `metadata.primaryKey`, direct namespace key fields, rule-declared key fields, or another exact shape. _(version 1)_
+  - **Answer:** metadata.primaryKey
+<!-- singularity-flow:planning-clarifications:end -->
