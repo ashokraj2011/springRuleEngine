@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "yxz",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "1ea4732109e8e388a752ae4be9f399b40e8f9c80fc3c4f481e1826abcdfffb50",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "24348100a91f40177bcd814a1ec28fbbaf6fdbb484d04df8c647cba5dd3df8b6",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should this change cover the existing rule-engine library/API only, or also add/update an application-facing adapter or CLI? Recommended: existing rule-engine library/API only, with no new interface.",
+      "answer": "Existing rule-engine library/API only; no new adapter or CLI.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should rows be matched into evaluation groups? Recommended: use the namespace-specific primary-key metadata supplied with each data row; the rule declares which fields belong to a group, and missing/duplicate keys are invalid.",
+      "answer": "Use namespace-specific primary-key metadata supplied with each row; missing or duplicate keys are invalid.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should the implementation support the pinned JSON namespace-array shape and nested paths such as balances.total? Recommended: yes, preserving existing field-path semantics and treating absent paths as non-matches or explicit errors according to current engine behavior.",
+      "answer": "Support the pinned namespace-array shape and nested paths such as balances.total, using existing field-path behavior for absent values.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "What should group evaluation return for multiple rows and for malformed/ambiguous input? Recommended: preserve the engine’s existing result model, returning per-group results and explicit validation errors for malformed grouping metadata.",
+      "answer": "Return per-group results using the existing result model; report malformed or ambiguous grouping metadata as explicit validation errors.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "What functional-test expectations should be added beyond “Maven tests and create functional tests based on a rule grammar”? Recommended: unit/functional coverage for matching and non-matching groups, nested fields, multiple groups, missing/duplicate keys, and existing Maven test/build commands; no new performance target unless specified.",
+      "answer": "Add unit/functional coverage for matching and non-matching groups, nested fields, multiple groups, missing/duplicate keys, and run existing Maven tests/build; no new performance target.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-22T00:35:59.295Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

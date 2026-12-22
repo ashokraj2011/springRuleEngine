@@ -1,0 +1,189 @@
+{
+  "clauses": [
+    {
+      "anchor": "[YXZ:REQ-001]",
+      "body": "The existing rule-engine library/API shall evaluate all terms carrying the\nsame evaluation-group identifier against one keyed row/group, rather than\ncombining values from unrelated rows. *(S1)*\nFor any: valid keyed namespace-array input and a rule whose terms share an evaluation-group identifier\nRule: each term in a group is evaluated against the same group identity.",
+      "bodySha256": "410a9294de2772d63aa0f328606424d20470a3fae55df2d7260382dbebd156cb",
+      "dependsOn": [],
+      "id": "YXZ:REQ-001",
+      "namespace": "YXZ",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "valid keyed namespace-array input and a rule whose terms share an evaluation-group identifier",
+        "proofKind": "property",
+        "rule": "each term in a group is evaluated against the same group identity."
+      },
+      "source": {
+        "line": 112,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:REQ-002]",
+      "body": "The engine shall support the pinned rule metadata (`name`, `namespace`,\n`datasource`, and `evaluation_group`) and the pinned JSON namespace-array\ninput, including nested paths such as `balances.total`. *(S1)*",
+      "bodySha256": "1b77fabeb858f31712e971042ad0675e9ffb3742aa238a55d0b628869c8569df",
+      "dependsOn": [],
+      "id": "YXZ:REQ-002",
+      "namespace": "YXZ",
+      "number": 2,
+      "source": {
+        "line": 117,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:REQ-003]",
+      "body": "The engine shall return one outcome per valid evaluation group using the\nexisting result model, preserving both matching and non-matching outcomes.\n*(S2)*\nFor any: a set of valid groups\nRule: result cardinality equals the number of evaluated groups.",
+      "bodySha256": "b1b10ad3392d7a5cd534746fd5422913d941c779881dd94732c40df918bec337",
+      "dependsOn": [],
+      "id": "YXZ:REQ-003",
+      "namespace": "YXZ",
+      "number": 3,
+      "propertySpec": {
+        "forAny": "a set of valid groups",
+        "proofKind": "property",
+        "rule": "result cardinality equals the number of evaluated groups."
+      },
+      "source": {
+        "line": 120,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:REQ-004]",
+      "body": "The engine shall reject missing or duplicate namespace-specific primary-key\nmetadata with an explicit validation error and shall not emit a successful\nevaluation for invalid grouping metadata. *(S3)*",
+      "bodySha256": "a35eaf3cfaccd213d7fd6414d70f52748c4a0e116992493d6b911044764f141a",
+      "dependsOn": [],
+      "id": "YXZ:REQ-004",
+      "namespace": "YXZ",
+      "number": 4,
+      "source": {
+        "line": 125,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:REQ-005]",
+      "body": "The engine shall preserve existing operator and field-path semantics while\nevaluating grouped terms, including equality, greater-than comparison, and\nnested field lookup demonstrated by the pinned example. *(S1)*",
+      "bodySha256": "c7d6894631b5a229cfc872244c9b839b599e0f7b798c29e99e2de3590af1c75a",
+      "dependsOn": [],
+      "id": "YXZ:REQ-005",
+      "namespace": "YXZ",
+      "number": 5,
+      "source": {
+        "line": 128,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:AC-001]",
+      "body": "Maven tests and functional tests based on the rule grammar shall cover\nmatching and non-matching groups, nested fields, multiple groups, and\nmissing or duplicate keys. *(S1, S2, S3)*\n[scope:SRI-e2761826092c]\nFor any: the listed valid and invalid functional-test fixtures\nRule: each fixture has an observable assertion for its expected per-group result or validation error.",
+      "bodySha256": "2241707a0ba8c5cc62494fb2e05cfbfae7329e7d385a2ac7284932731189f4dd",
+      "dependsOn": [],
+      "id": "YXZ:AC-001",
+      "namespace": "YXZ",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "the listed valid and invalid functional-test fixtures",
+        "proofKind": "property",
+        "rule": "each fixture has an observable assertion for its expected per-group result or validation error."
+      },
+      "source": {
+        "line": 131,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "YXZ:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:AC-002]",
+      "body": "Existing Maven test/build commands shall complete successfully with the\ngrouped-evaluation behavior covered by the new functional tests. *(S1, S2,\nS3)*",
+      "bodySha256": "054352345cc159b809f8a5c61d2b387bad1c957b7019434965957ab65acc7986",
+      "dependsOn": [],
+      "id": "YXZ:AC-002",
+      "namespace": "YXZ",
+      "number": 2,
+      "source": {
+        "line": 137,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "YXZ:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[YXZ:AC-003]",
+      "body": "No new application-facing adapter or CLI shall be introduced as part of this\nchange. *(S1)*",
+      "bodySha256": "afdfee2a4838c96d02d91f7b7e7861d8def4bc67b737442564fe5ee8ba1e2773",
+      "dependsOn": [],
+      "id": "YXZ:AC-003",
+      "namespace": "YXZ",
+      "number": 3,
+      "source": {
+        "line": 139,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "YXZ:AC-003",
+        "methods": [
+          "inspection"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "7bd8987979817a00eba2b00344f7d43d880f1baf913a3597efa8e8ce674dc061",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 9347,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "daaacd363fec6362706ebfa41b114ac956d194131c35a0eda1c4a5fe4319a927"
+  },
+  "workId": "yxz"
+}
