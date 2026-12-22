@@ -2487,8 +2487,8 @@
     },
     "policySha256": "sha256:95c109c575b5ed7733797875851af4fe8ebb8e5376ab6c362ce26313cf9e8fca"
   },
-  "status": "in_progress",
-  "currentPhase": "release",
+  "status": "closed",
+  "currentPhase": null,
   "phaseOrder": [
     "specification",
     "planning",
@@ -9151,7 +9151,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -9248,7 +9248,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-22T00:56:46.339Z",
       "submittedAt": "2026-12-22T00:57:09.734Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-22T00:57:19.069Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -9330,12 +9330,14 @@
         {
           "path": ".sflow-state/artifacts/release/conformance.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 24398,
           "sha256": "2840fbf791dd63833e9272d68d120be5729cdcfff18f1ecd3ff2ac45b45b5b04",
           "registeredAt": "2026-12-22T00:56:57.272Z",
-          "updatedAt": "2026-12-22T00:57:09.736Z"
+          "updatedAt": "2026-12-22T00:57:09.736Z",
+          "approvedAt": "2026-12-22T00:57:19.069Z",
+          "approvedBy": null
         },
         {
           "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
@@ -9428,7 +9430,66 @@
       ],
       "generationCommit": "c671d341188861bf399cf4241d92a70a3d8069db",
       "publicationCommit": "c671d341188861bf399cf4241d92a70a3d8069db",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "yxz",
+          "phase": "release",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "7c09a9d78dac37f0a4b1c9dc5256a3e8bba5e957749a5381a3662aed8c59eb2c",
+          "candidate": null,
+          "evidence": [],
+          "review": null,
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "yxz",
+              "phase": "release"
+            },
+            "prerequisites": []
+          },
+          "id": "85e0b24fcab044d4e79ae16db0bef2bb10c5d5810f9a7bdd3084905e057f4851"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "recordDocumentVerified": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "written by SFlow from its verified records without manual edits",
+          "its other checks passed"
+        ],
+        "handsFree": true,
+        "flaggedFailures": [
+          "Accept AC-002 and AC-003 as missing, or send it back? (flag & continue)",
+          "Accept AC-002's missing evidence as a risk? (flag & continue)",
+          "Does the evidence show what AC-003 asks for? (flag & continue)"
+        ],
+        "recordDocument": {
+          "path": ".sflow-state/artifacts/release/conformance.md",
+          "sha256": "sha256:2840fbf791dd63833e9272d68d120be5729cdcfff18f1ecd3ff2ac45b45b5b04",
+          "seal": "sha256:fc39d202c41d2d41526af168fdeef66b6e1ca6238e4c2e899c463b14dfb4a820"
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:0d31a7d59197e8af8a845d7a3ce8067be6c8b620f7a4c97668c796b913225ea4",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-22T00:57:19.069Z",
+        "reviewPacketSha256": "29d9aad41e6a667388c89147ab122c72bee67e71c48664f0be302aab650b2b32",
+        "evidenceCommit": "b1c97d68f101d6834e598c7f2a2d48311d742e1d"
+      }
     }
   },
   "usage": {
@@ -9683,6 +9744,26 @@
       "event": "phase_submitted",
       "phase": "release",
       "detail": "2 artifacts"
+    },
+    {
+      "at": "2026-12-22T00:57:19.069Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "release",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "29d9aad41e6a667388c89147ab122c72bee67e71c48664f0be302aab650b2b32",
+      "predicates": {
+        "recordDocumentVerified": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): Accept AC-002 and AC-003 as missing, or send it back? (flag & continue); Accept AC-002's missing evidence as a risk? (flag & continue); Does the evidence show what AC-003 asks for? (flag & continue); written by SFlow from its verified records without manual edits; its other checks passed; closed"
     }
   ],
   "measurement": {
@@ -11488,6 +11569,144 @@
         },
         "createdAt": "2026-12-22T00:57:05.628Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "6db134b4-0116-4950-851e-e75199dd7717",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "yxz",
+          "branch": "yxz"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "29d9aad41e6a667388c89147ab122c72bee67e71c48664f0be302aab650b2b32",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-22T00:57:16.514Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "6db134b4-0116-4950-851e-e75199dd7717",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "yxz"
+          ],
+          "branch": "yxz",
+          "canonicalBranch": "yxz",
+          "createdAt": "2026-12-22T00:30:23.211Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": null,
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 4,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 0,
+              "approved": 4,
+              "cancelled": 0
+            },
+            "current": {
+              "id": null,
+              "status": null,
+              "generation": null
+            },
+            "reason": null
+          },
+          "status": "closed",
+          "title": "evaluation groups (copy) (copy) (copy)",
+          "updatedAt": "2026-12-22T00:57:19.069Z",
+          "workId": "yxz",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "c9d2a1450207cafc5eb7b6fa7abef1085acb554613cd1405f192b22f098da143",
+          "lifecycleEventId": "6db134b4-0116-4950-851e-e75199dd7717",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "29d9aad41e6a667388c89147ab122c72bee67e71c48664f0be302aab650b2b32",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "6db134b4-0116-4950-851e-e75199dd7717",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "yxz",
+              "branch": "yxz"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "29d9aad41e6a667388c89147ab122c72bee67e71c48664f0be302aab650b2b32",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-22T00:57:16.514Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/yxz",
+            "parent": "b1c97d68f101d6834e598c7f2a2d48311d742e1d"
+          }
+        },
+        "createdAt": "2026-12-22T00:57:16.514Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -11830,5 +12049,39 @@
       },
       "at": "2026-12-22T00:54:12.905Z"
     }
-  ]
+  ],
+  "completion": {
+    "label": "Complete with accepted exceptions",
+    "kind": "complete-with-exceptions",
+    "mode": "decision",
+    "boundary": "terminal",
+    "decision": {
+      "gate": "allow-with-risk"
+    },
+    "inputSha256": "sha256:1b3aab420aa414d74eacfa1aa45336185c561916aab0010c120cad69deb8ec68",
+    "assuranceFloor": "exact-local-observed",
+    "advisoryFlags": [
+      "Bug stress-test left 2 undismissed survivors in Build & review v1 (18/23 caught: src/main/java/com/ruleengine/engine/RuleEvaluator.java:287, src/main/java/com/ruleengine/engine/RuleEvaluator.java:287)",
+      "Property-based verification left 3 unverified properties in Build & review v1 (1/4 verified: P2 (YXZ:REQ-003), P3 (YXZ:REQ-004), P4 (YXZ:REQ-005))",
+      "YXZ:AC-002 changed all 0 planned product-source path(s), but its planned test src/test/java/com/ruleengine/RuleEngineApiTest.java is not in the delivery.",
+      "No submitted test is tagged for YXZ:AC-002 in slot maven-suite (src/test/java/com/ruleengine/RuleEngineApiTest.java).",
+      "No delivered change implements YXZ:AC-003.",
+      "YXZ:AC-003's slot existing-interface needs an inspection of src/main/java/com/ruleengine/service/RuleService.java recorded by a reviewer.",
+      "clause YXZ:AC-002 is not fully implemented",
+      "clause YXZ:AC-003 is not fully implemented",
+      "AC coverage: YXZ:AC-002 has no module test-source binding",
+      "conformance YXZ:AC-002 remains missing: no linked issue; raise one against implementation",
+      "conformance YXZ:AC-003 remains missing: no linked issue; raise one against implementation",
+      "Independent review reported 2 finding(s). Inspect the review before continuing",
+      "Bug stress test failed (one repair tried); approved under warn: 2 planted bugs survived on changed lines",
+      "Property checks failed for YXZ:REQ-003, YXZ:REQ-004, YXZ:REQ-005; approved: 1/4 planned properties verified. Not proven: P2 (its property test 'p2ResultCardinalityMatchesDistinctKeys' completed 8 of 20 required checks); P3 (its property test 'p3InvalidKeysAreAlwaysRejected' completed 2 of 20 required checks); P4 (its property test 'p4StrictGreaterThanHoldsAroundThreshold' completed 3 of 20 required checks)",
+      "Independent check not run: Private examples need a declared Java interface. Use inputStyle \"scalar\" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service",
+      "Edge cases and assertions ran in part: 13 changed edge cases have no matching test (nullability-guard in evaluateLeafNode at src/main/java/com/ruleengine/engine/RuleEvaluator.java:256; nullability-guard in collectGroupedNamespaces at src/main/java/com/ruleengine/engine/RuleEvaluator.java:283; nullability-guard in collectGroupedNamespaces at src/main/java/com/ruleengine/engine/RuleEvaluator.java:287; and 10 more)",
+      "Private examples need a declared Java interface. Use inputStyle \"scalar\" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service.",
+      "Accept AC-002 and AC-003 as missing, or send it back? (flag & continue)",
+      "Accept AC-002's missing evidence as a risk? (flag & continue)",
+      "Does the evidence show what AC-003 asks for? (flag & continue)"
+    ],
+    "evaluatedAt": "2026-12-22T00:57:22.320Z"
+  }
 }
