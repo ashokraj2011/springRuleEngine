@@ -14,7 +14,8 @@ public class ConditionNode {
     private ConditionNode condition;
 
     // Leaf predicate properties
-    private String field;
+    // @clause:YXZ:REQ-002 Accept structured field metadata while retaining legacy field strings.
+    private Object field;
     private ComparisonOperator operator;
     private Object value;
     private String valueField;
@@ -100,11 +101,16 @@ public class ConditionNode {
     }
 
     public String getField() {
-        return field;
+        return getFieldReference().name();
     }
 
-    public void setField(String field) {
+    public void setField(Object field) {
         this.field = field;
+    }
+
+    @JsonIgnore
+    public FieldReference getFieldReference() {
+        return FieldReference.from(field);
     }
 
     public ComparisonOperator getOperator() {

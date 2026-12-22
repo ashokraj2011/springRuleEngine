@@ -17,6 +17,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 
 @Service
@@ -38,6 +39,15 @@ public class RuleService {
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+    }
+
+    // @clause:YXZ:REQ-003 Expose grouped results through the existing service boundary without a new route.
+    public List<EvaluationResponse> evaluateGrouped(
+            RuleDefinition rule,
+            Map<String, Object> data,
+            boolean includeTrace
+    ) {
+        return evaluator.evaluateGrouped(rule, data, includeTrace);
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {

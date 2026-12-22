@@ -5,6 +5,7 @@ import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.ConditionNode;
 import com.ruleengine.model.ConditionTrace;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.FieldReference;
 import com.ruleengine.model.LogicalOperator;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.ValidationResult;
@@ -14,11 +15,14 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Optional;
 import java.util.OptionalInt;
+import java.util.Set;
 import java.util.regex.Pattern;
 
 @Component
@@ -83,6 +87,60 @@ public class RuleEvaluator {
                 elapsedMs,
                 includeTrace ? trace : null
         );
+    }
+
+    // @clause:YXZ:REQ-001 Evaluate every grouped term against one row-scoped group.
+    // @clause:YXZ:REQ-003 Return one existing EvaluationResponse per valid group.
+    // @clause:YXZ:REQ-004 Reject missing and duplicate metadata.primaryKey values.
+    public List<EvaluationResponse> evaluateGrouped(
+            RuleDefinition rule,
+            Map<String, Object> data,
+            boolean includeTrace
+    ) {
+        ValidationResult validation = ruleValidator.validate(rule);
+        if (!validation.valid()) {
+            throw new RuleValidationException(validation.errors());
+        }
+
+        Map<String, Object> safeData = data != null ? data : Map.of();
+        Set<String> namespaces = new LinkedHashSet<>();
+        collectGroupedNamespaces(rule.getCondition(), namespaces);
+        if (namespaces.isEmpty()) {
+            return List.of(evaluate(rule, safeData, includeTrace));
+        }
+
+        List<EvaluationResponse> results = new ArrayList<>();
+        for (String namespace : namespaces) {
+            Object namespaceData = safeData.get(namespace);
+            if (!(namespaceData instanceof Collection<?> rows)) {
+                throw new RuleValidationException(List.of(
+                        "Namespace '" + namespace + "' must contain an array of keyed rows"
+                ));
+            }
+
+            Map<String, Map<String, Object>> groups = new LinkedHashMap<>();
+            for (Object rowValue : rows) {
+                if (!(rowValue instanceof Map<?, ?> rawRow)) {
+                    throw new RuleValidationException(List.of(
+                            "Namespace '" + namespace + "' contains a non-object row"
+                    ));
+                }
+                Map<String, Object> row = stringKeyedMap(rawRow, namespace);
+                String key = primaryKey(row, namespace);
+                if (groups.putIfAbsent(key, row) != null) {
+                    throw new RuleValidationException(List.of(
+                            "Namespace '" + namespace + "' contains duplicate metadata.primaryKey '" + key + "'"
+                    ));
+                }
+            }
+
+            for (Map<String, Object> row : groups.values()) {
+                Map<String, Object> scopedData = new LinkedHashMap<>(safeData);
+                scopedData.put(namespace, row);
+                results.add(evaluate(rule, scopedData, includeTrace));
+            }
+        }
+        return results;
     }
 
     public BatchEvaluationResponse evaluateBatch(
@@ -193,7 +251,12 @@ public class RuleEvaluator {
     }
 
     private ConditionTrace evaluateLeafNode(ConditionNode node, Map<String, Object> data) {
-        FieldResolver.ResolvedField actualField = fieldResolver.resolve(data, node.getField());
+        FieldReference field = node.getFieldReference();
+        Map<String, Object> fieldData = data;
+        if (field.namespace() != null && data.get(field.namespace()) instanceof Map<?, ?> namespaceRow) {
+            fieldData = stringKeyedMap(namespaceRow, field.namespace());
+        }
+        FieldResolver.ResolvedField actualField = fieldResolver.resolve(fieldData, field.name());
         Object actualValue = actualField.value();
         ComparisonOperator op = node.getOperator();
         boolean caseSensitive = node.isCaseSensitiveOrDefault();
@@ -207,13 +270,64 @@ public class RuleEvaluator {
         EvalOutcome outcome = applyOperator(op, actualField, expectedValue, caseSensitive);
 
         return ConditionTrace.leaf(
-                node.getField(),
+                field.name(),
                 op,
                 op.requiresValue() ? expectedValue : null,
                 actualField.exists() ? actualValue : null,
                 outcome.matched(),
                 outcome.reason()
         );
+    }
+
+    private void collectGroupedNamespaces(ConditionNode node, Set<String> namespaces) {
+        if (node == null) {
+            return;
+        }
+        if (node.isLogicalNode()) {
+            if (node.getCondition() != null) {
+                collectGroupedNamespaces(node.getCondition(), namespaces);
+            }
+            if (node.getConditions() != null) {
+                for (ConditionNode child : node.getConditions()) {
+                    collectGroupedNamespaces(child, namespaces);
+                }
+            }
+            return;
+        }
+        FieldReference field = node.getFieldReference();
+        if (field.namespace() != null && !field.namespace().isBlank()
+                && field.evaluationGroup() != null && !field.evaluationGroup().isBlank()) {
+            namespaces.add(field.namespace());
+        }
+    }
+
+    private Map<String, Object> stringKeyedMap(Map<?, ?> rawMap, String namespace) {
+        Map<String, Object> result = new LinkedHashMap<>();
+        for (Map.Entry<?, ?> entry : rawMap.entrySet()) {
+            if (!(entry.getKey() instanceof String key)) {
+                throw new RuleValidationException(List.of(
+                        "Namespace '" + namespace + "' contains a row with a non-string field name"
+                ));
+            }
+            result.put(key, entry.getValue());
+        }
+        return result;
+    }
+
+    private String primaryKey(Map<String, Object> row, String namespace) {
+        Object metadataValue = row.get("metadata");
+        if (!(metadataValue instanceof Map<?, ?> metadata)) {
+            throw new RuleValidationException(List.of(
+                    "Namespace '" + namespace + "' row must contain metadata.primaryKey"
+            ));
+        }
+        Object keyValue = metadata.get("primaryKey");
+        if (keyValue == null || keyValue.toString().isBlank()) {
+            throw new RuleValidationException(List.of(
+                    "Namespace '" + namespace + "' row must contain a non-blank metadata.primaryKey"
+            ));
+        }
+        return keyValue.toString();
     }
 
     private record EvalOutcome(boolean matched, String reason) {
