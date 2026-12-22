@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-22T00:46:36.314Z",
+  "claims": {
+    "YXZ:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Grammar fixtures assert matching/non-matching groups, nested fields, multiple groups, and missing/duplicate-key validation."
+    },
+    "YXZ:AC-002": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Existing Maven test and build commands pass, including grouped behavior and legacy API regression."
+    },
+    "YXZ:AC-003": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Existing route contract remains covered and no new controller/CLI surface is introduced; implementation inspection confirms only existing service/library paths changed."
+    },
+    "YXZ:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Terms in one evaluation group read values from one `metadata.primaryKey` group and never combine rows."
+    },
+    "YXZ:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "src/main/java/com/ruleengine/model/FieldReference.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Object field metadata, namespace arrays, and nested `balances.total` are parsed and evaluated; legacy string fields still work."
+    },
+    "YXZ:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Valid input returns one existing `EvaluationResponse` for each group, preserving match and non-match outcomes."
+    },
+    "YXZ:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Missing or duplicate `metadata.primaryKey` produces the existing explicit validation error and no successful group result."
+    },
+    "YXZ:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Equality, greater-than, nested lookup, and exact boundary behavior retain existing semantics."
+    }
+  },
+  "supportingFiles": [
+    "pom.xml"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "pom.xml",
+      "class": "build-configuration",
+      "reason": "existing Maven/Surefire configuration used by the required test"
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "YXZ:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grouped-functional",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "YXZ:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "maven-suite",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "YXZ:AC-003",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "existing-interface",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "yxz",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "93267aa7bd735490907205f5f7ccb150942043a047e304d28ad64e502efa30e2",
+    "bytes": 20146
+  }
+}
