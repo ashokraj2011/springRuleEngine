@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "yxz",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "b92885dc5b0d96278026aec540dfb69493303f3268593efaaea71f279ee52c9d",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "b92885dc5b0d96278026aec540dfb69493303f3268593efaaea71f279ee52c9d",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "yxz",
+    "head": "c313b29b60f8bb36db84e036621fe0d39637c976",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+      "status": "present",
+      "sha256": "38556ec65519e9709e2dc33fe7becaedbeb7bc2212ccd03da8882788203a0a91",
+      "bytes": 25283,
+      "verdict": "planned",
+      "clauseIds": [
+        "YXZ:REQ-001",
+        "YXZ:REQ-003",
+        "YXZ:REQ-004",
+        "YXZ:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+      "status": "present",
+      "sha256": "5b6f4bcc74d6d1003644d48700140d6783279c314e58881e27d8d2cab2bf4065",
+      "bytes": 3764,
+      "verdict": "planned",
+      "clauseIds": [
+        "YXZ:REQ-002",
+        "YXZ:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/FieldReference.java",
+      "status": "present",
+      "sha256": "8c66869f96b7d1b1cb45795c073deec3c332e7749e6c35499116ac10775b41f9",
+      "bytes": 974,
+      "verdict": "planned",
+      "clauseIds": [
+        "YXZ:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "cc0742d86694e000fc8bcf2c5fb50f99a21698cde27ca8310b587311290598ee",
+      "bytes": 4350,
+      "verdict": "planned",
+      "clauseIds": [
+        "YXZ:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java",
+      "status": "present",
+      "sha256": "790f2c49503337ce882baef43850bed13fd8051c009691895d7c82abad7a7f8a",
+      "bytes": 9183,
+      "verdict": "planned",
+      "clauseIds": [
+        "YXZ:AC-001",
+        "YXZ:AC-002",
+        "YXZ:REQ-001",
+        "YXZ:REQ-002",
+        "YXZ:REQ-003",
+        "YXZ:REQ-004",
+        "YXZ:REQ-005"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 5,
+    "planned": 5,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "37d963a0c9f5b4e27d223537da82e531f62c717f60bdd34e9e1db819b41ec84e",
+  "reconciledAt": "2026-12-22T00:56:40.899Z",
+  "final": true,
+  "recordedAt": "2026-12-22T00:56:40.899Z",
+  "path": "context/work-intervals/reconciliations/37d963a0c9f5b4e27d223537da82e531f62c717f60bdd34e9e1db819b41ec84e.json"
+}

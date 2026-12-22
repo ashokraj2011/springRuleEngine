@@ -101,7 +101,13 @@
       {
         "clauseId": "YXZ:AC-001",
         "testSource": "src/test/java/com/ruleengine/RuleEvaluatorEvaluationGroupTest.java",
-        "bindingAssurance": "namespace-qualified"
+        "bindingAssurance": "namespace-qualified",
+        "testIdentity": null,
+        "moduleRoot": ".",
+        "commandId": ".-maven-tests",
+        "executionAssurance": "module-executed",
+        "testcaseExecutionProven": false,
+        "assuranceNotice": "module executed; tagged test execution not independently proven"
       }
     ],
     "witnesses": [
@@ -806,7 +812,15 @@
       "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
     }
   ],
-  "testExecutions": [],
+  "testExecutions": [
+    {
+      "commandId": ".-maven-tests",
+      "attemptId": "TA-64a753919a0b6006a25f",
+      "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-64a753919a0b6006a25f.json",
+      "receiptSha256": "564793f40f5b9459597c033a6bdaf1f109085a47f3a63c52e7eb398aa02b4417",
+      "status": "passed"
+    }
+  ],
   "security": {
     "status": "passed",
     "message": "Security · 4 of 4 required checks passed.",
@@ -996,8 +1010,8 @@
   "tree": {
     "workingStateDigest": "sha256:2145f166265eee34c99cf52233865e3b0fbcf501839f92d2c2b7561e2ff220ab",
     "codeTreeSha256": "sha256:248d00fcef115fe8da70390fc757952e2ed363cd092a0037c25d01cf6c574c3a",
-    "generationCommit": null,
-    "generationTree": null
+    "generationCommit": "e1eed69caa0d6b06ab394884150f73ac8c8c0285",
+    "generationTree": "f054cd0bdcaa20bf091641e40e3c3f3a8f7ceced"
   },
   "model": {
     "task": "code",
@@ -1016,6 +1030,7 @@
     "observedAt": null,
     "generation": null
   },
-  "status": "pending-tests",
-  "capturedAt": "2026-12-22T00:56:33.913Z"
+  "status": "ready",
+  "capturedAt": "2026-12-22T00:56:33.913Z",
+  "validatedAt": "2026-12-22T00:56:40.808Z"
 }
