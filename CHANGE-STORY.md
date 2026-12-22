@@ -134,3 +134,4 @@ Build & review version 1: The independent check from the approved Specification 
 - Build & review version 1: Planned property P4 (YXZ:REQ-005) is insufficient-inputs: A value equal to `10000` does not satisfy `gt 10000`, while a value greater than `10000` can satisfy it when other terms match.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.
+- Build & review version 1: No independent source-grounded review report exists.

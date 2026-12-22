@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-22T00:57:00.076Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-22T00:56:46.339Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): Independent review reported 2 finding(s). Inspect the review before continuing; no independent review: flag & continue; its other checks passed; Bug stress test failed (one repair tried); approved under warn: 2 planted bugs survived on changed lines; Property checks failed for YXZ:REQ-003, YXZ:REQ-004, YXZ:REQ-005; approved: 1/4 planned properties verified. Not proven: P2 (its property test 'p2ResultCardinalityMatchesDistinctKeys' completed 8 of 20 required checks); P3 (its property test 'p3InvalidKeysAreAlwaysRejected' completed 2 of 20 required checks); P4 (its property test 'p4StrictGreaterThanHoldsAroundThreshold' completed 3 of 20 required checks); Independent check not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service; Edge cases and assertions ran in part: 13 changed edge cases have no matching test (nullability-guard in evaluateLeafNode at src/main/java/com/ruleengine/engine/RuleEvaluator.java:256; nullability-guard in collectGroupedNamespaces at src/main/java/com/ruleengine/engine/RuleEvaluator.java:283; nullability-guard in collectGroupedNamespaces at src/main/java/com/ruleengine/engine/RuleEvaluator.java:287; and 10 more); advanced to release
 - 2026-12-22T00:56:46.339Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-22T00:56:40.900Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 6 artifacts
@@ -30,4 +31,3 @@
 - 2026-12-22T00:37:07.316Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to planning
 - 2026-12-22T00:37:03.611Z — **phase_submitted** (specification) by ashokraj2011 · agent product-owner: 1 artifacts
 - 2026-12-22T00:36:57.541Z — **phase_generated** (specification) by ashokraj2011 · agent product-owner: generation 1
-- 2026-12-22T00:30:23.211Z — **work_started** (specification) by ashokraj2011 · agent product-owner: Created spec-driven-standard branch yxz

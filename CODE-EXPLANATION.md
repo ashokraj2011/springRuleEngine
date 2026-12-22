@@ -3,9 +3,9 @@
 > Deterministic code explanation stored by Singularity Flow. Observe-only evidence — does not replace human review or approval authority.
 
 - **Story:** yxz
-- **Phase:** implementation
+- **Phase:** release
 - **Baseline:** `b5510979b346186da936990613781eb71f1ac0dc`
-- **Explanation digest:** `sha256:321512d8ed7fac636dc6453e6b0c3058e6ecf4f5e1f76f20d22437067f9fab7c`
+- **Explanation digest:** `sha256:e2f3de18c1cc889f2a2b8549bb0bb3430f2675b7861c6d60b8fb43a469e27ea1`
 - **Change units:** 12 total (0 explained, 12 unexplained)
 
 ## Evidence Availability
