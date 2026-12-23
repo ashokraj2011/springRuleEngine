@@ -39,32 +39,6 @@ defaultBaseBranch: main
 workItemRoot: singularity/work-items
 idPattern: '^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$'
 
-# Auto is deliberately opt-in twice: once here and once on each work type allowed to use it.
-# Enabling planning never authorizes execution; start still requires the exact ratification-packet SHA-256.
-auto:
-  enabled: false
-  # Story Auto is the dependency-free core. `auto-select` currently resolves to Story, and an
-  # explicit SGOS selection fails locally without making ordinary Story work unavailable.
-  profile:
-    default: story
-    allowed: [story]
-  defaultPace: phase
-  defaultUntil: first-human-boundary
-  workIdAllocator: ulid
-  planTtlMinutes: 30
-  execution:
-    allowedHosts: [copilot-cli]
-    requireManagedWorktree: true
-    automaticResume: false
-    allowPolicyWaivers: false
-    allowClarificationAnswers: false
-    allowSequenceOverrides: false
-    allowScopeExpansion: false
-  # Refusals produce an exact Repair Plan. Nothing retries until a person confirms that Plan.
-  repair:
-    policy: ask
-    maximumAttempts: 1
-
 # Work may begin without a Story. Direct landing remains bounded: the first release accepts one
 # repository, at most twenty resources, no protected path, one deterministic test command, and an
 # exact human-confirmed reverse-converged packet. Larger work is preserved and promoted.

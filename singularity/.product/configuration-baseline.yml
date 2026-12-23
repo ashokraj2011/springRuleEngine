@@ -1,10 +1,10 @@
 format: singularity-flow-configuration-baseline/v2
 product:
   version: 0.9.0
-  revision: 0d74da1758dd33b46a85c1db697346d58d2ebf4a
+  revision: f6ce54ba9e50c86d10f4cf72d72a133a9e038591
 build:
-  commit: 0d74da1758dd33b46a85c1db697346d58d2ebf4a
-  builtAt: 2026-12-21T14:07:30.000Z
+  commit: f6ce54ba9e50c86d10f4cf72d72a133a9e038591
+  builtAt: 2026-12-23T21:13:27.000Z
   version: 0.9.0
 workflow:
   version: 4
@@ -36,28 +36,6 @@ workflow:
   idPattern: ^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$
   delivery:
     defaultWorkflowProfile: spec-driven-standard
-  auto:
-    enabled: false
-    profile:
-      default: story
-      allowed:
-        - story
-    defaultPace: phase
-    defaultUntil: first-human-boundary
-    workIdAllocator: ulid
-    planTtlMinutes: 30
-    execution:
-      allowedHosts:
-        - copilot-cli
-      requireManagedWorktree: true
-      automaticResume: false
-      allowPolicyWaivers: false
-      allowClarificationAnswers: false
-      allowSequenceOverrides: false
-      allowScopeExpansion: false
-    repair:
-      policy: ask
-      maximumAttempts: 1
   adhoc:
     enabled: true
     entry:
@@ -1002,7 +980,7 @@ assets:
   singularity/impact.yml:
     sha256: eb666db2e94ec9b1935504d736ce2a9eb9c519c837e9564800938faa024171db
   singularity/modelTiers.yml:
-    sha256: da16ef4023221a14aba0b5a87fd80b395d3ea7d48b0ecf65481c291180aec23a
+    sha256: dd7c7449b02a00361cc6677f2ab1df02140b1dae7498cb3d62a89603d3e562e7
   singularity/prompts/copilot-planning.md:
     sha256: 4128acc6930949e4ba1e50e8b8c7c4f7beb23f4361c2e8428475b081712b77db
   singularity/templates/bugfix/spec.md:
@@ -1145,10 +1123,6 @@ assets:
     sha256: 8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6
   singularity/templates/spec-driven/spec.md:
     sha256: c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c
-  singularity/templates/starter-packs/skp-team-notes/draft-input.json:
-    sha256: fbc136911e7dfecf14be06091b6d759770fa72c133c39de74710511bfee57410
-  singularity/templates/starter-packs/skp-team-notes/README.md:
-    sha256: ab3e66d1654df81922a6022c491ac85868cb3b644e0eace77c4f9089c4f599ea
   singularity/templates/test-run/run.md:
     sha256: db3a2ab7f202df79ef93ea75a326be7456ad7dfe86b3682ce85057e8849fae6a
 ownership:
@@ -1253,6 +1227,4 @@ ownership:
     singularity/templates/spec-driven/plan.md: framework
     singularity/templates/spec-driven/release.md: framework
     singularity/templates/spec-driven/spec.md: framework
-    singularity/templates/starter-packs/skp-team-notes/draft-input.json: framework
-    singularity/templates/starter-packs/skp-team-notes/README.md: framework
     singularity/templates/test-run/run.md: framework

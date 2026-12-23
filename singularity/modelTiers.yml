@@ -20,8 +20,8 @@
 # Which tiers' `effort` and Auto routing profile (`autoTier`) are sent to Copilot: `none`, `all`, or
 # a list of tasks. Every tier's params are recorded on each invocation receipt either way. The
 # shipped choice sends only the summarize tier's, so briefs, explanations, narration and PR polish
-# run cheaper, while code, analysis and Auto keep Copilot's defaults. `all` also sends reason's
-# `effort: high`, which raises the cost of code generation and Auto.
+# run cheaper, while code and analysis keep Copilot's defaults. `all` also sends reason's
+# `effort: high`, which raises the cost of code generation.
 sendParameters: [summarize]
 
 modelTiers:
