@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "phase": "implementation",
+  "generation": 1,
+  "reportSha256": "21c41d7f63fe1fa6d31b902f928ac0601a7f5f66ef7a3c15e743cb400d0de1f9",
+  "lifecycleEventId": "d88e1e9e-6ebf-4fba-aaf6-ac9ce09e4227",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "code",
+    "binding": {
+      "workId": "dec-27",
+      "phase": "implementation",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:FieldResolver.java",
+          "path": "src/main/java/com/ruleengine/engine/FieldResolver.java",
+          "textSha256": "d515b7a145eb78d03a600c65613a318db70a0eb03e1299fafebcb26a2ea8e1c6"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "textSha256": "937c86e7085628c1fdc38a6113eadc27eb6f6493465e1287408f568f8d0b81fd"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+          "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "textSha256": "79dcf3955b2d9bad93765f7b1a7d11ad17439215c554a3a8a6a1b9a7ba21bde5"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:ConditionNode.java",
+          "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "textSha256": "d67f22c46d530c816cd8a37f677af48b1bf8d251ef8eb896e3e9cd58639423fa"
+        },
+        {
+          "id": "code:src:main:java:com:ruleengine:model:EvaluationResponse.java",
+          "path": "src/main/java/com/ruleengine/model/EvaluationResponse.java",
+          "textSha256": "46b12f9193076f3d9cfcc9775897aa2be26df5235c9a68b35ef08e8353b93a76"
+        },
+        {
+          "id": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+          "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+          "textSha256": "bd5453810fcb82405dd1fe6479d70716b9e8973e48b179fa24f8d4e9c6369674"
+        }
+      ],
+      "artifact": {
+        "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+        "sha256": "9cef8d1fda1554afce7bfe99cf782baffb5c0d2f535f83fe8054a3b75e88fb90"
+      },
+      "plan": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "sha256": "5effdad7abd60012b73e3e317b864644c9e9b074c70b9da2b2266b47d77c1c92"
+      },
+      "evidenceSha256": "c9d50fc383b920f0acddc4b885ced823341d563d686ad1f3de05fc1a117e673e"
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "code:src:main:java:com:ruleengine:engine:FieldResolver.java",
+      "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+      "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+      "code:src:main:java:com:ruleengine:model:ConditionNode.java",
+      "code:src:main:java:com:ruleengine:model:EvaluationResponse.java",
+      "code:src:test:java:com:ruleengine:RuleEngineApiTest.java"
+    ],
+    "rows": [
+      {
+        "clauseId": "DEC-27:AC-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 127,
+            "quote": "ConditionTrace trace = evaluateNode(rule.getCondition(), row);"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 133,
+            "quote": "Map<String, Object> result = new LinkedHashMap<>();"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 102,
+            "quote": "void evaluatesGroupedRowsAndPreservesKeys() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "DEC-27:AC-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 48,
+            "quote": "// @clause:DEC-27:REQ-003 rejects incomplete grouped metadata before evaluation."
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 79,
+            "quote": "if (field != null && hasUnbalancedBrackets(field)) {"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 171,
+            "quote": "void rejectsIncompleteGroupedMetadata() throws Exception {"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      },
+      {
+        "clauseId": "DEC-27:REQ-001",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 117,
+            "quote": "for (Object rowValue : rows) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 127,
+            "quote": "ConditionTrace trace = evaluateNode(rule.getCondition(), row);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 206,
+            "quote": "void propertyKeepsGroupedRowsIndependent() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "DEC-27:REQ-002",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:FieldResolver.java",
+            "line": 52,
+            "quote": "if (hasUnbalancedBrackets(path)) {"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 164,
+            "quote": "FieldResolver.ResolvedField key = fieldResolver.resolve(row, keyField);"
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 223,
+            "quote": "void preservesLegacyEvaluationAndEmptyGroupedResults() throws Exception {"
+          }
+        ],
+        "assessment": "implemented",
+        "testAssessment": "proves"
+      },
+      {
+        "clauseId": "DEC-27:REQ-003",
+        "implementation": [
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+            "line": 52,
+            "quote": "List<ConditionNode> grouped = leaves.stream()"
+          },
+          {
+            "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+            "line": 109,
+            "quote": "throw new RuleValidationException(List.of("
+          }
+        ],
+        "tests": [
+          {
+            "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+            "line": 124,
+            "quote": "void rejectsGroupedRowsWithMissingOrDuplicateKeys() throws Exception {"
+          }
+        ],
+        "assessment": "not-implemented",
+        "testAssessment": "does-not-prove"
+      }
+    ],
+    "unplannedPaths": [
+      {
+        "assessment": "supporting",
+        "sourceId": "code:src:main:java:com:ruleengine:engine:RuleEvaluator.java",
+        "note": "Supports grouped key extraction and row evaluation for DEC-27:REQ-002."
+      }
+    ],
+    "qualityReviewed": [],
+    "findings": [
+      {
+        "id": "implementation-missing-namespace-validation",
+        "severity": "blocking",
+        "check": "tests",
+        "message": "clauseId: DEC-27:AC-002. The grouped validation path only checks namespace when grouped metadata is present, but the functional test does not directly verify rejection of missing or null namespace metadata. The test covers missing evaluation_group instead. Evidence: \"if (first.getNamespace() == null || first.getNamespace().isBlank()) {\".",
+        "sourceId": "code:src:test:java:com:ruleengine:RuleEngineApiTest.java",
+        "line": 171,
+        "quote": "void rejectsIncompleteGroupedMetadata() throws Exception {"
+      },
+      {
+        "id": "implementation-mixes-grouped-and-ungrouped-terms",
+        "severity": "blocking",
+        "check": "use",
+        "message": "clauseId: DEC-27:REQ-003. Filtering leaves to only nodes containing grouped metadata allows an ungrouped term to coexist with grouped terms; evaluation then uses the first grouped leaf and evaluates the ungrouped term against each row, rather than rejecting inconsistent grouped input through validation. Evidence: \"List<ConditionNode> grouped = leaves.stream()\".",
+        "sourceId": "code:src:main:java:com:ruleengine:engine:RuleValidator.java",
+        "line": 52,
+        "quote": "List<ConditionNode> grouped = leaves.stream()"
+      }
+    ]
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "3b0a66f356ec6ac82dd080f271c0e64cce71d22c660881ef6ccdca0ce1bcadf8",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "dispatch": {
+      "sessionDigest": "522102a4ddde63b4cb19c81473bcb80f74c9fb45db120e673b1a900a4ed22fa1",
+      "turnDigest": "b41f5322ac4b796c81b4d6463c17cf7c74a1f47e3325f974d71d8fb332ed1681",
+      "dispatchDigest": "6dfa89a7574b22c3b3f387a110961d2e8ff36be66a4a7e33109190688d570cbc"
+    },
+    "authorAgentId": "developer",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-26T23:26:50.577Z",
+  "recordSha256": "19e4dfbcf2e384c53b12fe7ca729cc89ff4907b7b49f66fec3f7c37299cc1b58"
+}
