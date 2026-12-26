@@ -1,0 +1,124 @@
+{
+  "clauses": [
+    {
+      "anchor": "[DEC-27:REQ-001]",
+      "body": "Group terms by their declared namespace and evaluation-group metadata, and evaluate all terms in a group against the same data row while preserving that row's key metadata. *(S1)* [scope:SRI-e2761826092c]\nFor any: namespace array with zero or more records and a valid grouped rule\nRule: each group evaluation is row-wise, and a row matches only when all terms in the group match that same row.",
+      "bodySha256": "c23f394b86366dbc7fcbb0428f3d4966d94b86048307be2fb1c1c945a1f52a62",
+      "dependsOn": [],
+      "id": "DEC-27:REQ-001",
+      "namespace": "DEC-27",
+      "number": 1,
+      "propertySpec": {
+        "forAny": "namespace array with zero or more records and a valid grouped rule",
+        "proofKind": "property",
+        "rule": "each group evaluation is row-wise, and a row matches only when all terms in the group match that same row."
+      },
+      "source": {
+        "line": 62,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-27:REQ-002]",
+      "body": "Support key tuples and existing nested-field grammar without changing existing non-grouped rule behavior. *(S1, S2)*\nFor any: valid key metadata and a field path accepted by the existing grammar\nRule: the evaluation result retains the key tuple and resolves the field according to existing path semantics.",
+      "bodySha256": "b01f3ef4fcecc6604d0c198f8dd617eafb183b6af7bb169201bd9675f4cbdf4f",
+      "dependsOn": [],
+      "id": "DEC-27:REQ-002",
+      "namespace": "DEC-27",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "valid key metadata and a field path accepted by the existing grammar",
+        "proofKind": "property",
+        "rule": "the evaluation result retains the key tuple and resolves the field according to existing path semantics."
+      },
+      "source": {
+        "line": 65,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-27:REQ-003]",
+      "body": "Reject or represent invalid grouped inputs using repository-standard validation/error behavior rather than silently succeeding. *(S2)*",
+      "bodySha256": "4f310f40e890cb3cb5c0231c14ad3118c737eb23d7555960beb2de6e12fc382d",
+      "dependsOn": [],
+      "id": "DEC-27:REQ-003",
+      "namespace": "DEC-27",
+      "number": 3,
+      "source": {
+        "line": 68,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-27:AC-001]",
+      "body": "Maven tests and functional tests based on the rule grammar demonstrate matching and non-matching rows across multiple inputs, including key metadata and nested supported fields. *(S1)*",
+      "bodySha256": "3da7b6756dbf354f11d11ad9f8d77c0a6fc65e5fbe6c44e1f09e91c243dc20eb",
+      "dependsOn": [],
+      "id": "DEC-27:AC-001",
+      "namespace": "DEC-27",
+      "number": 1,
+      "source": {
+        "line": 70,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-27:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[DEC-27:AC-002]",
+      "body": "Functional tests demonstrate explicit handling of malformed rules, missing or duplicate group/key metadata, unsupported paths, and empty arrays. *(S2)*",
+      "bodySha256": "fd91a2308a9eb7192c6a1d67364f19add9f5252dbd89bfd0584a0388f6cad8e8",
+      "dependsOn": [],
+      "id": "DEC-27:AC-002",
+      "namespace": "DEC-27",
+      "number": 2,
+      "source": {
+        "line": 71,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "DEC-27:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "832c7d3dae99b116d5986f44d449bd5dac7e3f63c598d74b2f5a322b44351593",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6720,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "1b3eb8e88becb39222959ea0194ec2d8699ebee276d8f7ba2e11b47a2783e2fc"
+  },
+  "workId": "dec-27"
+}

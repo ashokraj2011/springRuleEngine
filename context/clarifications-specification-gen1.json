@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-27",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "876bc696a7230f5f9c28c6e1ed78d02f83da111ef5c68a4fdd68c0c3ad25ad51",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "74fc6999508ce766e4a4bad4cea7458e75a3834c2a21f105a1fffbcb48a8663a",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should this Story cover only rule-model/data-model and row-wise evaluation-group behavior in the existing rule engine, or also API/CLI integration, persistence, and documentation? Please name any exclusions.",
+      "answer": "Cover rule-model/data-model and row-wise evaluation in the existing engine; exclude API, persistence, and UI unless already required by existing interfaces.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Besides Maven tests and functional tests based on the rule grammar, what observable results should tests assert (for example, matching rows, non-matching rows, missing fields, malformed rules, or multiple groups)?",
+      "answer": "Assert matching and non-matching rows, multiple input rows, and clear handling of malformed rules or missing fields.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Who invokes this behavior, and through which existing interface should the specification be expressed (library/service/API/CLI)?",
+      "answer": "An existing rule-engine caller invokes the library/service interface; do not add a new external interface unless required by the current code.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "How should evaluation behave for multiple evaluation groups, absent or null group/key metadata, duplicate keys, empty arrays, and nested fields such as balances.total?",
+      "answer": "Evaluate each group independently by its declared key metadata; define explicit validation/error behavior for absent or duplicate keys and empty input; support nested field paths only where existing grammar supports them.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Are there required compatibility, performance, determinism, error-reporting, or backward-compatibility constraints?",
+      "answer": "Preserve existing rule behavior and grammar compatibility, produce deterministic results, and use repository-standard validation/error reporting; no new performance target unless already documented.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-26T22:47:45.289Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
