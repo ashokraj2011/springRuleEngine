@@ -40,9 +40,87 @@ public class RuleValidator {
             errors.add("Rule 'condition' must not be null");
         } else {
             validateCondition(rule.getCondition(), "condition", 1, errors);
+            validateGroupedMetadata(rule.getCondition(), errors);
         }
         return errors.isEmpty() ? ValidationResult.ok() : ValidationResult.invalid(errors);
     }
+
+    // @clause:DEC-27:REQ-003 rejects incomplete grouped metadata before evaluation.
+    private void validateGroupedMetadata(ConditionNode root, List<String> errors) {
+            List<ConditionNode> leaves = new ArrayList<>();
+            collectLeaves(root, leaves);
+            List<ConditionNode> grouped = leaves.stream()
+                    .filter(this::hasGroupedMetadata)
+                    .toList();
+            if (grouped.isEmpty()) {
+                return;
+            }
+            ConditionNode first = grouped.get(0);
+            if (first.getNamespace() == null || first.getNamespace().isBlank()) {
+                errors.add("Grouped field requires a non-blank 'namespace'");
+            }
+            if (first.getEvaluationGroup() == null || first.getEvaluationGroup().isBlank()) {
+                errors.add("Grouped field requires a non-blank 'evaluationGroup'");
+            }
+            if (first.getKeyFields() == null || first.getKeyFields().isEmpty()) {
+                errors.add("Grouped field requires non-empty 'keyFields'");
+            }
+            for (ConditionNode node : grouped) {
+                if (!java.util.Objects.equals(first.getEvaluationGroup(), node.getEvaluationGroup())
+                        || !java.util.Objects.equals(first.getNamespace(), node.getNamespace())) {
+                    errors.add("All grouped fields must share the same namespace and evaluationGroup");
+                    break;
+                }
+                if (node.getKeyFields() == null || !node.getKeyFields().equals(first.getKeyFields())) {
+                    errors.add("All grouped fields must declare the same keyFields");
+                    break;
+                }
+                String field = node.getField();
+                if (field != null && hasUnbalancedBrackets(field)) {
+                    errors.add("Grouped field path is malformed: " + field);
+                }
+            }
+            if (first.getKeyFields() != null
+                    && (first.getKeyFields().stream().anyMatch(key -> key == null || key.isBlank())
+                    || first.getKeyFields().size() != new java.util.HashSet<>(first.getKeyFields()).size())) {
+                errors.add("Grouped keyFields must be non-blank and unique");
+            }
+        }
+
+    private boolean hasGroupedMetadata(ConditionNode node) {
+        return node.getNamespace() != null
+                || node.getDatasource() != null
+                || node.getEvaluationGroup() != null
+                || node.getKeyFields() != null;
+    }
+
+    private boolean hasUnbalancedBrackets(String path) {
+        int balance = 0;
+        for (int i = 0; i < path.length(); i++) {
+            if (path.charAt(i) == '[') {
+                balance++;
+            } else if (path.charAt(i) == ']' && --balance < 0) {
+                return true;
+            }
+        }
+        return balance != 0;
+    }
+
+    private void collectLeaves(ConditionNode node, List<ConditionNode> leaves) {
+            if (node == null) {
+                return;
+            }
+            if (!node.isLogicalNode()) {
+                leaves.add(node);
+                return;
+            }
+            if (node.getCondition() != null) {
+                collectLeaves(node.getCondition(), leaves);
+            }
+            if (node.getConditions() != null) {
+                node.getConditions().forEach(child -> collectLeaves(child, leaves));
+            }
+        }
 
     private void validateCondition(ConditionNode node, String path, int depth, List<String> errors) {
         if (node == null) {

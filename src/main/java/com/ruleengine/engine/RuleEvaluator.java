@@ -17,6 +17,9 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.LinkedHashMap;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.Optional;
 import java.util.OptionalInt;
 import java.util.regex.Pattern;
@@ -63,8 +66,13 @@ public class RuleEvaluator {
                     false,
                     null,
                     elapsedMs,
-                    disabledTrace
+                    disabledTrace,
+                    null
             );
+        }
+
+        if (hasEvaluationGroup(rule.getCondition())) {
+            return evaluateGrouped(rule, safeData, includeTrace, startNanos);
         }
 
         ConditionTrace trace = evaluateNode(rule.getCondition(), safeData);
@@ -81,8 +89,107 @@ public class RuleEvaluator {
                 matched,
                 resolvedOutput,
                 elapsedMs,
-                includeTrace ? trace : null
+                includeTrace ? trace : null,
+                null
         );
+    }
+
+    // @clause:DEC-27:REQ-001 evaluates every grouped term against one source row.
+    private EvaluationResponse evaluateGrouped(
+            RuleDefinition rule,
+            Map<String, Object> data,
+            boolean includeTrace,
+            long startNanos
+    ) {
+        List<ConditionNode> leaves = new ArrayList<>();
+        collectLeaves(rule.getCondition(), leaves);
+        ConditionNode first = leaves.get(0);
+        Object namespaceValue = data.get(first.getNamespace());
+        if (!(namespaceValue instanceof List<?> rows)) {
+            throw new RuleValidationException(List.of(
+                    "Grouped namespace '" + first.getNamespace() + "' must contain an array of records"));
+        }
+
+        Set<Map<String, Object>> seenKeys = new HashSet<>();
+        List<Map<String, Object>> rowResults = new ArrayList<>();
+        boolean matched = false;
+        ConditionTrace representativeTrace = null;
+        for (Object rowValue : rows) {
+            if (!(rowValue instanceof Map<?, ?> rawRow)) {
+                throw new RuleValidationException(List.of("Grouped namespace rows must be objects"));
+            }
+            Map<String, Object> row = new LinkedHashMap<>();
+            rawRow.forEach((key, value) -> row.put(String.valueOf(key), value));
+            Map<String, Object> keys = extractKeys(row, first.getKeyFields());
+            if (!seenKeys.add(keys)) {
+                throw new RuleValidationException(List.of("Duplicate grouped key tuple: " + keys));
+            }
+            ConditionTrace trace = evaluateNode(rule.getCondition(), row);
+            if (trace.matched()) {
+                matched = true;
+                if (representativeTrace == null) {
+                    representativeTrace = trace;
+                }
+                Map<String, Object> result = new LinkedHashMap<>();
+                result.put("keys", keys);
+                result.put("data", row);
+                rowResults.add(result);
+            }
+        }
+
+        double elapsedMs = nanosToMs(System.nanoTime() - startNanos);
+        Map<String, Object> outputData = rowResults.isEmpty()
+                ? data
+                : (Map<String, Object>) rowResults.get(0).get("data");
+        Map<String, Object> resolvedOutput = outputTemplateResolver.resolveMap(
+                matched ? rule.getOnMatch() : rule.getOnNoMatch(),
+                outputData
+        );
+        return new EvaluationResponse(
+                rule.getId(),
+                rule.getName(),
+                rule.getPriority(),
+                true,
+                matched,
+                resolvedOutput,
+                elapsedMs,
+                includeTrace ? representativeTrace : null,
+                rowResults
+        );
+    }
+
+    private Map<String, Object> extractKeys(Map<String, Object> row, List<String> keyFields) {
+        Map<String, Object> keys = new LinkedHashMap<>();
+        for (String keyField : keyFields) {
+            FieldResolver.ResolvedField key = fieldResolver.resolve(row, keyField);
+            if (!key.exists()) {
+                throw new RuleValidationException(List.of("Missing grouped key field: " + keyField));
+            }
+            keys.put(keyField, key.value());
+        }
+        return keys;
+    }
+
+    private boolean hasEvaluationGroup(ConditionNode node) {
+        List<ConditionNode> leaves = new ArrayList<>();
+        collectLeaves(node, leaves);
+        return !leaves.isEmpty() && leaves.get(0).getEvaluationGroup() != null;
+    }
+
+    private void collectLeaves(ConditionNode node, List<ConditionNode> leaves) {
+        if (node == null) {
+            return;
+        }
+        if (!node.isLogicalNode()) {
+            leaves.add(node);
+            return;
+        }
+        if (node.getCondition() != null) {
+            collectLeaves(node.getCondition(), leaves);
+        }
+        if (node.getConditions() != null) {
+            node.getConditions().forEach(child -> collectLeaves(child, leaves));
+        }
     }
 
     public BatchEvaluationResponse evaluateBatch(

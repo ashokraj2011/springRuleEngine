@@ -1,11 +1,15 @@
 package com.ruleengine;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.ruleengine.engine.FieldResolver;
+import com.ruleengine.model.ConditionNode;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
+import java.util.Random;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
@@ -17,6 +21,12 @@ class RuleEngineApiTest {
 
     @Autowired
     MockMvc mvc;
+
+    @Autowired
+    ObjectMapper objectMapper;
+
+    @Autowired
+    FieldResolver fieldResolver;
 
     private String eval(String json) throws Exception {
         return mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(json))
@@ -84,5 +94,152 @@ class RuleEngineApiTest {
         mvc.perform(post("/api/rules/nope/evaluate").contentType(MediaType.APPLICATION_JSON)
                         .content("{\"data\":{}}"))
                 .andExpect(status().isNotFound());
+    }
+
+    // @ac:DEC-27:AC-001
+    // @ac:DEC-27:REQ-001
+    @Test
+    void evaluatesGroupedRowsAndPreservesKeys() throws Exception {
+        String body = """
+            {"rule":{"name":"grouped-account","condition":{"logic":"ALL","conditions":[
+              {"field":{"name":"account_type","namespace":"accounts","evaluation_group":"1","key_fields":["customer_id","account_number"]},"operator":"EQUALS","value":"BROKERAGE"},
+              {"field":{"name":"balances.total","namespace":"accounts","evaluation_group":"1","key_fields":["customer_id","account_number"]},"operator":"GT","value":100},
+              {"field":{"name":"status","namespace":"accounts","evaluation_group":"1","key_fields":["customer_id","account_number"]},"operator":"EQUALS","value":"ACTIVE"}]}},
+             "data":{"accounts":[
+              {"customer_id":"C1","account_number":"A1","account_type":"BROKERAGE","balances":{"total":101},"status":"ACTIVE"},
+              {"customer_id":"C1","account_number":"A2","account_type":"BROKERAGE","balances":{"total":100},"status":"ACTIVE"},
+              {"customer_id":"C2","account_number":"A3","account_type":"BROKERAGE","balances":{"total":200},"status":"INACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true))
+                .andExpect(jsonPath("$.rowResults.length()").value(1))
+                .andExpect(jsonPath("$.rowResults[0].keys.customer_id").value("C1"))
+                .andExpect(jsonPath("$.rowResults[0].keys.account_number").value("A1"));
+    }
+
+    // @ac:DEC-27:AC-002
+    // @ac:DEC-27:REQ-003
+    @Test
+    void rejectsGroupedRowsWithMissingOrDuplicateKeys() throws Exception {
+        String body = """
+            {"rule":{"name":"grouped-account","condition":{"field":{"name":"status","namespace":"accounts","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"}},
+             "data":{"accounts":[{"status":"ACTIVE"},{"status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+
+        String duplicate = body.replace("\"account_number\"]", "\"account_number\"]")
+                .replace("{\"status\":\"ACTIVE\"},{\"status\":\"ACTIVE\"}",
+                        "{\"account_number\":\"A1\",\"status\":\"ACTIVE\"},{\"account_number\":\"A1\",\"status\":\"ACTIVE\"}");
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(duplicate))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void rejectsMalformedGroupedFieldPath() throws Exception {
+        String body = """
+            {"rule":{"name":"grouped-path","condition":{"field":{"name":"balances[","namespace":"accounts","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":100}},
+             "data":{"accounts":[{"account_number":"A1","balances":100}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void resolverRejectsUnbalancedBracketPaths() {
+        org.junit.jupiter.api.Assertions.assertFalse(
+                fieldResolver.resolve(java.util.Map.of("balances", 100), "balances[").exists()
+        );
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void rejectsDuplicateKeyFields() throws Exception {
+        String body = """
+            {"rule":{"name":"grouped-keys","condition":{"field":{"name":"status","namespace":"accounts","evaluation_group":"1","key_fields":["account_number","account_number"]},"operator":"EQUALS","value":"ACTIVE"}},
+             "data":{"accounts":[{"account_number":"A1","status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void rejectsIncompleteGroupedMetadata() throws Exception {
+        String body = """
+            {"rule":{"name":"incomplete-group","condition":{"field":{"name":"status","namespace":"accounts","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"}},
+             "data":{"accounts":[{"account_number":"A1","status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:REQ-002
+    @Test
+    void preservesDatasourceMetadataWhenReadingGroupedField() throws Exception {
+        ConditionNode node = objectMapper.readTree("""
+            {"field":{"name":"status","namespace":"accounts","datasource":"CASGraphQL","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"}
+            """).traverse(objectMapper).readValueAs(ConditionNode.class);
+        org.junit.jupiter.api.Assertions.assertEquals("CASGraphQL", node.getDatasource());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void propertyRejectsMalformedGroupedPaths() throws Exception {
+        Random random = new Random(1338);
+        for (int i = 0; i < 25; i++) {
+            String path = "balances[" + random.nextInt(100);
+            String body = """
+                {"rule":{"name":"bad-path","condition":{"field":{"name":"%s","namespace":"accounts","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":1}},
+                 "data":{"accounts":[{"account_number":"A1","balances":1}]}}
+                """.formatted(path);
+            mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                    .andExpect(status().isBadRequest());
+        }
+    }
+
+    // @ac:DEC-27:REQ-001
+    @Test
+    void propertyKeepsGroupedRowsIndependent() throws Exception {
+        Random random = new Random(1339);
+        for (int i = 0; i < 25; i++) {
+            int matchingValue = random.nextInt(1000) + 1;
+            String body = """
+                {"rule":{"name":"grouped-property","condition":{"field":{"name":"amount","namespace":"accounts","evaluation_group":"1","key_fields":["account_number"]},"operator":"GT","value":0}},
+                 "data":{"accounts":[{"account_number":"A1","amount":%d},{"account_number":"A2","amount":0}]}}
+                """.formatted(matchingValue);
+            mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.rowResults.length()").value(1))
+                    .andExpect(jsonPath("$.rowResults[0].keys.account_number").value("A1"));
+        }
+    }
+
+    // @ac:DEC-27:REQ-002
+    @Test
+    void preservesLegacyEvaluationAndEmptyGroupedResults() throws Exception {
+        Random random = new Random(1337);
+        for (int i = 0; i < 25; i++) {
+            int threshold = random.nextInt(200);
+            String body = """
+                {"rule":{"name":"legacy","condition":{"field":"amount","operator":"GT","value":%d}},
+                 "data":{"amount":%d}}
+                """.formatted(threshold, threshold + 1);
+            mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.matched").value(true));
+        }
+
+        String empty = """
+            {"rule":{"name":"grouped-empty","condition":{"field":{"name":"status","namespace":"accounts","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"}},
+             "data":{"accounts":[]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(empty))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false))
+                .andExpect(jsonPath("$.rowResults.length()").value(0));
     }
 }

@@ -49,6 +49,9 @@ public class FieldResolver {
         if (path.isBlank()) {
             return ResolvedField.missing();
         }
+        if (hasUnbalancedBrackets(path)) {
+            return ResolvedField.missing();
+        }
 
         String[] segments = path.split("\\.");
         return resolveSegments(data, segments, 0);
@@ -136,5 +139,17 @@ public class FieldResolver {
             }
         }
         return true;
+    }
+
+    private boolean hasUnbalancedBrackets(String path) {
+        int balance = 0;
+        for (int i = 0; i < path.length(); i++) {
+            if (path.charAt(i) == '[') {
+                balance++;
+            } else if (path.charAt(i) == ']' && --balance < 0) {
+                return true;
+            }
+        }
+        return balance != 0;
     }
 }

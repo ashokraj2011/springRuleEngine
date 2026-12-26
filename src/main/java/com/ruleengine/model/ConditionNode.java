@@ -4,6 +4,7 @@ import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonInclude;
 
 import java.util.List;
+import java.util.Map;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
 public class ConditionNode {
@@ -15,6 +16,10 @@ public class ConditionNode {
 
     // Leaf predicate properties
     private String field;
+    private String namespace;
+    private String datasource;
+    private String evaluationGroup;
+    private List<String> keyFields;
     private ComparisonOperator operator;
     private Object value;
     private String valueField;
@@ -103,8 +108,35 @@ public class ConditionNode {
         return field;
     }
 
-    public void setField(String field) {
-        this.field = field;
+    public void setField(Object field) {
+        if (field instanceof String path) {
+            this.field = path;
+            return;
+        }
+        if (field instanceof Map<?, ?> metadata) {
+            Object name = metadata.get("name");
+            if (name instanceof String path) {
+                this.field = path;
+            }
+            this.namespace = stringValue(metadata.get("namespace"));
+            this.datasource = stringValue(metadata.get("datasource"));
+            this.evaluationGroup = metadata.containsKey("evaluation_group")
+                    ? stringValue(metadata.get("evaluation_group"))
+                    : stringValue(metadata.get("evaluationGroup"));
+            Object keys = metadata.containsKey("key_fields")
+                    ? metadata.get("key_fields")
+                    : metadata.get("keyFields");
+            if (keys instanceof List<?> values) {
+                this.keyFields = values.stream()
+                        .filter(String.class::isInstance)
+                        .map(String.class::cast)
+                        .toList();
+            }
+        }
+    }
+
+    private static String stringValue(Object value) {
+        return value == null ? null : String.valueOf(value);
     }
 
     public ComparisonOperator getOperator() {
@@ -137,5 +169,37 @@ public class ConditionNode {
 
     public void setCaseSensitive(Boolean caseSensitive) {
         this.caseSensitive = caseSensitive;
+    }
+
+    public String getNamespace() {
+        return namespace;
+    }
+
+    public void setNamespace(String namespace) {
+        this.namespace = namespace;
+    }
+
+    public String getDatasource() {
+        return datasource;
+    }
+
+    public void setDatasource(String datasource) {
+        this.datasource = datasource;
+    }
+
+    public String getEvaluationGroup() {
+        return evaluationGroup;
+    }
+
+    public void setEvaluationGroup(String evaluationGroup) {
+        this.evaluationGroup = evaluationGroup;
+    }
+
+    public List<String> getKeyFields() {
+        return keyFields;
+    }
+
+    public void setKeyFields(List<String> keyFields) {
+        this.keyFields = keyFields;
     }
 }
