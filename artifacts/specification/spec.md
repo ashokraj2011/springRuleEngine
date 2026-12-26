@@ -115,3 +115,12 @@ None: this change introduces no new latency, throughput, availability, accessibi
 ## Sources
 
 - No supporting documents; the pinned Story source and recorded clarification responses are the governing evidence.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Repository inspection found the current evaluation boundary is the existing `POST /api/evaluate` endpoint and `RuleEvaluator.evaluate(...)`, which return one `EvaluationResponse`; grouped evaluation needs a concrete result shape for multiple matching rows and preserved key metadata. Should the plan extend this existing endpoint/response (recommended), with a `matches`/row-results collection carrying each key tuple, or should grouped evaluation remain library/service-only and use a new internal result type without changing the HTTP contract? This is needed to avoid a conditional implementation plan. _(version 1)_
+  - **Answer:** extend-existing-api
+<!-- singularity-flow:planning-clarifications:end -->
