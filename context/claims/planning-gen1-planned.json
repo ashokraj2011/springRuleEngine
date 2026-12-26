@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-26T22:52:00.099Z",
+  "claims": {
+    "DEC-27:AC-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/FieldResolver.java",
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Existing `/api/evaluate` returns matching grouped row results for multiple records, preserves each key tuple, resolves supported nested fields, and leaves non-matching rows out."
+    },
+    "DEC-27:AC-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/RuleValidator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Existing validation/error response is observed for malformed rules, absent or duplicate group/key metadata, unsupported paths, and empty arrays are deterministic."
+    },
+    "DEC-27:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Every grouped term is evaluated against the same row and only rows satisfying the complete group are returned with key metadata."
+    },
+    "DEC-27:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/FieldResolver.java",
+        "src/main/java/com/ruleengine/model/ConditionNode.java",
+        "src/main/java/com/ruleengine/model/EvaluationResponse.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Key tuples are preserved, supported nested paths resolve, unsupported paths fail, and existing non-grouped tests remain green."
+    },
+    "DEC-27:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+        "src/main/java/com/ruleengine/engine/RuleValidator.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Invalid grouped input is rejected or represented using the existing error path and never silently succeeds."
+    }
+  },
+  "supportingFiles": [
+    "pom.xml"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "pom.xml",
+      "class": "build-configuration",
+      "reason": "existing Maven test/build configuration; no dependency change is planned."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "DEC-27:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grouped-row-results",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "DEC-27:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "grouped-input-validation",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "dec-27",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "e055d1a93050514fb99dbe5f42aaef6f28ccd6ff0821acc011912ee3d650df95",
+    "bytes": 18187
+  }
+}

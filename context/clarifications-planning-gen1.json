@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "dec-27",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "5fcfac1bf1abade40ceef74efa1778301ef41df5ddf4cd1355567dac6cdde79d",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "d3ae7f73f328b0b00cffb771c87fbcf910f691c386387f9eff09223b88e040a7",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Repository inspection found the current evaluation boundary is the existing `POST /api/evaluate` endpoint and `RuleEvaluator.evaluate(...)`, which return one `EvaluationResponse`; grouped evaluation needs a concrete result shape for multiple matching rows and preserved key metadata. Should the plan extend this existing endpoint/response (recommended), with a `matches`/row-results collection carrying each key tuple, or should grouped evaluation remain library/service-only and use a new internal result type without changing the HTTP contract? This is needed to avoid a conditional implementation plan.",
+      "answer": "extend-existing-api",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-26T22:50:04.700Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
