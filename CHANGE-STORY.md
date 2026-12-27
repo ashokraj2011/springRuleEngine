@@ -1,13 +1,13 @@
-<!-- singularity-flow:change-story {"summary":"5 files and 17 functions changed, 10 tests; SFlow's run: 15 passed. Flagged: 1 failure approved hands-free.","steps":["implementation@1"]} -->
+<!-- singularity-flow:change-story {"summary":"5 files and 17 functions changed, 14 tests; SFlow's run: 19 passed. Flagged: 1 failure approved hands-free.","steps":["implementation@2"]} -->
 # What this change does: dec-27, "evaluation groups (copy) (copy) (copy) (copy)"
 
 > Written by SFlow from its records, with the code step's own plain-English notes where they passed its checks. SFlow writes it again when the code or its tests change.
 
-Approval evidence: Build & review v1, published 2026-12-26 23:24 UTC.
+Approval evidence: Build & review v2, published 2026-12-27 01:07 UTC.
 
 ## Flagged: approved hands-free with a failure
 
-- Build & review version 1: Independent review reported 2 finding(s). Inspect the review before continuing.
+- Build & review version 2: Independent review skipped with 0 of 0 packets received. No review credit.
 
 ## 1. What we had to do
 
@@ -34,7 +34,7 @@ Not described yet: the code step wrote no explanation SFlow could show.
 
 ## 4. What we changed
 
-**Edited** `src/main/java/com/ruleengine/engine/FieldResolver.java`
+**Edited** `src/main/java/com/ruleengine/engine/FieldResolver.java` (serves `DEC-27:AC-001`, `DEC-27:REQ-002`)
 
 - **Edited** `FieldResolver.resolve`: not described yet. Also adds a small helper, `FieldResolver.hasUnbalancedBrackets`, used only here.
 
@@ -77,62 +77,52 @@ Removed: nothing.
 - New test "rejectsGroupedRowsWithMissingOrDuplicateKeys", covers `DEC-27:AC-002`, `DEC-27:REQ-003`
 - New test "rejectsMalformedGroupedFieldPath", covers `DEC-27:AC-002`
 - New test "resolverRejectsUnbalancedBracketPaths", covers `DEC-27:AC-002`
+- New test "resolverRejectsNullPaths", covers `DEC-27:AC-001`
 - New test "rejectsDuplicateKeyFields", covers `DEC-27:AC-002`
+- New test "rejectsNonStringKeyFields", covers `DEC-27:AC-002`
 - New test "rejectsIncompleteGroupedMetadata", covers `DEC-27:AC-002`
+- New test "rejectsMissingGroupedNamespace", covers `DEC-27:AC-002`
+- New test "rejectsMixedGroupedAndLegacyLeaves", covers `DEC-27:AC-002`
 - New test "preservesDatasourceMetadataWhenReadingGroupedField", covers `DEC-27:REQ-002`
 - New test "propertyRejectsMalformedGroupedPaths", covers `DEC-27:AC-002`
 - New test "propertyKeepsGroupedRowsIndependent", covers `DEC-27:REQ-001`
 - New test "preservesLegacyEvaluationAndEmptyGroupedResults", covers `DEC-27:REQ-002`
 
-SFlow ran them on the delivered code (Build & review version 1): 15 passed.
+SFlow ran them on the delivered code (Build & review version 2): 19 passed.
 
 ### Property-based tests
 
-Build & review version 1: Ran in part: The property checks verified 0 of 3 planned properties; SFlow did not run the check that the test can fail for 3: P1 (it checks that repeat calls agree and inputs stay unchanged, which the answer-changing bugs SFlow plants never break); P2 (The test ran and can fail, but SFlow could not count the inputs it checked: 25 declared, not measured (SFlow's limit, not the test).); P3 (The test ran and can fail, but SFlow could not count the inputs it checked: 25 declared, not measured (SFlow's limit, not the test).). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs them on the code approval, or run the checks again once what stopped them is fixed.
+Build & review version 2: Ran in part: The property checks verified 0 of 3 planned properties; SFlow did not run the check that the test can fail for 3: P1 (SFlow could not find the function this property targets among the changed files); P2 (SFlow could not find the function this property targets among the changed files); P3 (The test ran and can fail, but SFlow could not count the inputs it checked: 25 declared, not measured (SFlow's limit, not the test).). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs them on the code approval, or run the checks again once what stopped them is fixed.
 
-- Property test "propertyRejectsMalformedGroupedPaths" (`src/test/java/com/ruleengine/RuleEngineApiTest.java:191`) · deterministic-loop · covers `DEC-27:AC-002`
-- Property test "propertyKeepsGroupedRowsIndependent" (`src/test/java/com/ruleengine/RuleEngineApiTest.java:206`) · deterministic-loop · covers `DEC-27:REQ-001`
-- Property test "preservesLegacyEvaluationAndEmptyGroupedResults" (`src/test/java/com/ruleengine/RuleEngineApiTest.java:223`) · deterministic-loop · covers `DEC-27:REQ-002`
-- Planned property `P1` (`DEC-27:AC-002`): not run, SFlow's limit (it checks that repeat calls agree and inputs stay unchanged, which the answer-changing bugs SFlow plants never break) via deterministic-loop (`src/test/java/com/ruleengine/RuleEngineApiTest.java:190`) — invalid-input-rejection: invalid grouped inputs use the repository validation/error path; empty arrays produce deterministic empty results.
-- Planned property `P2` (`DEC-27:REQ-001`): not run, SFlow's limit (The test ran and can fail, but SFlow could not count the inputs it checked: 25 declared, not measured (SFlow's limit, not the test).) via deterministic-loop (`src/test/java/com/ruleengine/RuleEngineApiTest.java:206`) — invariant: each returned row matches every term in its group against that same row, and no non-matching row is returned.
-- Planned property `P3` (`DEC-27:REQ-002`): not run, SFlow's limit (The test ran and can fail, but SFlow could not count the inputs it checked: 25 declared, not measured (SFlow's limit, not the test).) via deterministic-loop (`src/test/java/com/ruleengine/RuleEngineApiTest.java:223`) — invariant: supported paths resolve according to existing semantics and every grouped result retains the source row's key tuple.
+- Property test "propertyRejectsMalformedGroupedPaths" (`src/test/java/com/ruleengine/RuleEngineApiTest.java:234`) · deterministic-loop · covers `DEC-27:AC-002`
+- Property test "propertyKeepsGroupedRowsIndependent" (`src/test/java/com/ruleengine/RuleEngineApiTest.java:249`) · deterministic-loop · covers `DEC-27:REQ-001`
+- Property test "preservesLegacyEvaluationAndEmptyGroupedResults" (`src/test/java/com/ruleengine/RuleEngineApiTest.java:266`) · deterministic-loop · covers `DEC-27:REQ-002`
+- Planned property `P1` (`DEC-27:AC-002`): not run, SFlow's limit (SFlow could not find the function this property targets among the changed files) via deterministic-loop (`src/test/java/com/ruleengine/RuleEngineApiTest.java:233`) — invalid-input-rejection: invalid grouped inputs use the repository validation/error path; empty arrays produce deterministic empty results.
+- Planned property `P2` (`DEC-27:REQ-001`): not run, SFlow's limit (SFlow could not find the function this property targets among the changed files) via deterministic-loop (`src/test/java/com/ruleengine/RuleEngineApiTest.java:249`) — invariant: each returned row matches every term in its group against that same row, and no non-matching row is returned.
+- Planned property `P3` (`DEC-27:REQ-002`): not run, SFlow's limit (The test ran and can fail, but SFlow could not count the inputs it checked: 25 declared, not measured (SFlow's limit, not the test).) via deterministic-loop (`src/test/java/com/ruleengine/RuleEngineApiTest.java:266`) — invariant: supported paths resolve according to existing semantics and every grouped result retains the source row's key tuple.
 
 ### Bugs caught during mutation testing
 
-Build & review version 1: 25/25 valid synthetic bugs caught.
+Build & review version 2: 11/11 valid synthetic bugs caught.
 
-- Caught `M-001` at `src/main/java/com/ruleengine/engine/FieldResolver.java:52` — Negate Java guard 'if (hasUnbalancedBrackets(path))' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-002` at `src/main/java/com/ruleengine/engine/FieldResolver.java:146` — Flip boundary comparison '<' to '<=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-003` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:105` — Remove DEC-27:REQ-001 implementation ('collectLeaves(rule.getCondition(), leaves);') (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-004` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:74` — Negate Java guard 'if (hasEvaluationGroup(rule.getCondition()))' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-006` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:165` — Negate Java guard 'if (!key.exists())' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-007` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:176` — Invert equality '!=' to '==' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-008` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:180` — Invert equality '==' to '!=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-009` at `src/main/java/com/ruleengine/engine/RuleValidator.java:51` — Remove DEC-27:REQ-003 implementation ('collectLeaves(root, leaves);') (caught by `RuleEngineApiTest.rejectsDuplicateKeyFields`)
-- Caught `M-010` at `src/main/java/com/ruleengine/engine/RuleValidator.java:43` — Remove Java statement 'validateGroupedMetadata(rule.getCondition(), errors);' (caught by `RuleEngineApiTest.rejectsDuplicateKeyFields`)
-- Caught `M-011` at `src/main/java/com/ruleengine/engine/RuleValidator.java:55` — Negate Java guard 'if (grouped.isEmpty())' (caught by `RuleEngineApiTest.rejectsDuplicateKeyFields`)
-- Caught `M-012` at `src/main/java/com/ruleengine/engine/RuleValidator.java:91` — Invert equality '!=' to '==' (caught by `RuleEngineApiTest.matchesNestedRuleAndResolvesOutput`)
-- Caught `M-014` at `src/main/java/com/ruleengine/model/ConditionNode.java:139` — Invert equality '==' to '!=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-015` at `src/main/java/com/ruleengine/model/ConditionNode.java:175` — Return empty string instead of 'namespace' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-016` at `src/main/java/com/ruleengine/model/ConditionNode.java:183` — Return empty string instead of 'datasource' (caught by `RuleEngineApiTest.matchesNestedRuleAndResolvesOutput`)
-- Caught `M-017` at `src/main/java/com/ruleengine/model/ConditionNode.java:191` — Return empty string instead of 'evaluationGroup' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-018` at `src/main/java/com/ruleengine/model/ConditionNode.java:199` — Return null instead of 'keyFields' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-019` at `src/main/java/com/ruleengine/engine/FieldResolver.java:53` — Return null instead of 'ResolvedField.missing()' (caught by `RuleEngineApiTest.resolverRejectsUnbalancedBracketPaths`)
-- Caught `M-020` at `src/main/java/com/ruleengine/engine/FieldResolver.java:147` — Invert equality '==' to '!=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-021` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:75` — Return null instead of 'evaluateGrouped(rule, safeData, includeTrace,...' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-022` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:115` — Flip boolean 'false' to 'true' (caught by `RuleEngineApiTest.preservesLegacyEvaluationAndEmptyGroupedResults`)
-- Caught `M-023` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:168` — Remove Java statement 'keys.put(keyField, key.value());' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-024` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:176` — Flip logical operator '&&' to '||' (caught by `RuleEngineApiTest.matchesNestedRuleAndResolvesOutput`)
-- Caught `M-025` at `src/main/java/com/ruleengine/engine/RuleEvaluator.java:183` — Negate Java guard 'if (!node.isLogicalNode())' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-026` at `src/main/java/com/ruleengine/engine/RuleValidator.java:59` — Invert equality '==' to '!=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
-- Caught `M-027` at `src/main/java/com/ruleengine/engine/RuleValidator.java:92` — Invert equality '!=' to '==' (caught by `RuleEngineApiTest.matchesNestedRuleAndResolvesOutput`)
+- Caught `M-001` at `src/main/java/com/ruleengine/engine/FieldResolver.java:42` — Remove DEC-27:AC-001 implementation ('if (data == null || rawPath == null || rawPath.isBlank()) {') (caught by `RuleEngineApiTest.resolverRejectsNullPaths`)
+- Caught `M-002` at `src/main/java/com/ruleengine/engine/FieldResolver.java:54` — Negate Java guard 'if (hasUnbalancedBrackets(path))' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
+- Caught `M-003` at `src/main/java/com/ruleengine/engine/FieldResolver.java:148` — Flip boundary comparison '<' to '<=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
+- Caught `M-004` at `src/main/java/com/ruleengine/engine/RuleValidator.java:52` — Remove DEC-27:REQ-003 implementation ('collectLeaves(root, leaves);') (caught by `RuleEngineApiTest.rejectsDuplicateKeyFields`)
+- Caught `M-005` at `src/main/java/com/ruleengine/engine/RuleValidator.java:44` — Remove Java statement 'validateGroupedMetadata(rule.getCondition(), errors);' (caught by `RuleEngineApiTest.rejectsDuplicateKeyFields`)
+- Caught `M-006` at `src/main/java/com/ruleengine/engine/RuleValidator.java:56` — Negate Java guard 'if (grouped.isEmpty())' (caught by `RuleEngineApiTest.rejectsDuplicateKeyFields`)
+- Caught `M-007` at `src/main/java/com/ruleengine/engine/RuleValidator.java:95` — Invert equality '!=' to '==' (caught by `RuleEngineApiTest.matchesNestedRuleAndResolvesOutput`)
+- Caught `M-009` at `src/main/java/com/ruleengine/model/ConditionNode.java:138` — Invert equality '==' to '!=' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
+- Caught `M-010` at `src/main/java/com/ruleengine/model/ConditionNode.java:174` — Return empty string instead of 'namespace' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
+- Caught `M-011` at `src/main/java/com/ruleengine/model/ConditionNode.java:182` — Return empty string instead of 'datasource' (caught by `RuleEngineApiTest.matchesNestedRuleAndResolvesOutput`)
+- Caught `M-012` at `src/main/java/com/ruleengine/model/ConditionNode.java:190` — Return empty string instead of 'evaluationGroup' (caught by `RuleEngineApiTest.evaluatesGroupedRowsAndPreservesKeys`)
 
 ### Independent check from the approved Specification
 
-Build & review version 1: The independent check from the approved Specification did not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service.
+Build & review version 2: The independent check from the approved Specification did not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service.
 
 ## Flags to review
 
-- Build & review version 1: The independent check from the approved Specification did not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service.
+- Build & review version 2: The independent check from the approved Specification did not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.

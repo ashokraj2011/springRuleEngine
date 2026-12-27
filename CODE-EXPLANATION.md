@@ -4,9 +4,9 @@
 
 - **Story:** dec-27
 - **Phase:** implementation
-- **Baseline:** `b5510979b346186da936990613781eb71f1ac0dc`
-- **Explanation digest:** `sha256:0b3107ffaed34eeeb6dd3f04cb91d03db57558da4ed9c11a48a678413bb3d17a`
-- **Change units:** 15 total (0 explained, 15 unexplained)
+- **Baseline:** `c68a79f963467a03c717b7ae9dc3929af08421d3`
+- **Explanation digest:** `sha256:eeca13c2fc77661952602f1bb17fab49d79c196a5876d8d90db30f4898044451`
+- **Change units:** 7 total (0 explained, 7 unexplained)
 
 ## Evidence Availability
 
@@ -20,47 +20,23 @@
 
 ## Changed Units
 
-### `H-001` — `src/main/java/com/ruleengine/engine/FieldResolver.java` (modified, L49–57)
+### `H-001` — `src/main/java/com/ruleengine/engine/FieldResolver.java` (modified, L37–44)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-002` — `src/main/java/com/ruleengine/engine/FieldResolver.java` (modified, L140–155)
+### `H-002` — `src/main/java/com/ruleengine/engine/RuleValidator.java` (modified, L28–34)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-003` — `src/main/java/com/ruleengine/engine/RuleEvaluator.java` (modified, L17–25)
+### `H-003` — `src/main/java/com/ruleengine/engine/RuleValidator.java` (modified, L56–64)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-004` — `src/main/java/com/ruleengine/engine/RuleEvaluator.java` (modified, L66–80)
+### `H-004` — `src/main/java/com/ruleengine/model/ConditionNode.java` (modified, L128–134)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-005` — `src/main/java/com/ruleengine/engine/RuleEvaluator.java` (modified, L89–197)
+### `H-005` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L155–168)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-006` — `src/main/java/com/ruleengine/engine/RuleValidator.java` (modified, L40–127)
+### `H-006` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L174–190)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
 
-### `H-007` — `src/main/java/com/ruleengine/model/ConditionNode.java` (modified, L4–10)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-008` — `src/main/java/com/ruleengine/model/ConditionNode.java` (modified, L16–25)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-009` — `src/main/java/com/ruleengine/model/ConditionNode.java` (modified, L108–142)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-010` — `src/main/java/com/ruleengine/model/ConditionNode.java` (modified, L170–205)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-011` — `src/main/java/com/ruleengine/model/EvaluationResponse.java` (modified, L3–9)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-012` — `src/main/java/com/ruleengine/model/EvaluationResponse.java` (modified, L14–20)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-013` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L1–15)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-014` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L22–33)
-- **Status:** UNEXPLAINED · hunk-cause-authority-unavailable
-
-### `H-015` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L95–245)
+### `H-007` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L196–225)
 - **Status:** UNEXPLAINED · hunk-cause-authority-unavailable

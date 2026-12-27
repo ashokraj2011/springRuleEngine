@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 5,
+  "kind": "test-execution",
+  "attemptId": "TA-e1bf5a8ed5758264690f",
+  "nonce": "033ad31dedcf850cafdfe61614acac98",
+  "parentAttemptId": "TA-5a93122881ece7b79b4e",
+  "purpose": "preflight",
+  "workId": "dec-27",
+  "phase": "implementation",
+  "generation": 2,
+  "actionId": "004b2a0f-d691-4b1e-8d3d-d898341355d2",
+  "commandId": ".-maven-tests",
+  "commandSha256": "sha256:62a0390bdedcd54c779505ac48c705ddce997353289142b43f5da46001684e2e",
+  "argvSha256": "f0dd930e7bb59b9fef42d9a9c2814789b6df3ebca6edb4bf5aaae66d0ab447ef",
+  "selection": {
+    "selection": "complete",
+    "gaps": [],
+    "selectionSha256": "sha256:2782bfdc2b9f1e16e315331f9f7f9d6471020f44f8b9567594fdc409d8c2cae3"
+  },
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "ci": "1",
+    "removed": [],
+    "declaredSha256": null,
+    "toolchain": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "host": "node 26.12.0"
+  },
+  "environmentSha256": "sha256:52e1ecb86b3dd7833f6a6799dceb1d169619de6cbdd820d83b8179b6955e9532",
+  "platform": "darwin",
+  "workingDirectory": ".",
+  "affectedRoots": [
+    "."
+  ],
+  "adapter": "junit-xml",
+  "profile": "junit5-surefire-v2",
+  "candidate": {
+    "commit": "c68a79f963467a03c717b7ae9dc3929af08421d3",
+    "treeSha256": "sha256:5590f73afff28da0b786750a21dff66258735d9e617e7b5cb86e396c26c918b2",
+    "codeTreeSha256": "sha256:bbddb0a84e31bc6028ef688f8495336507c6a1c3225cb7affd8ff391af0b6acc"
+  },
+  "process": {
+    "status": "passed",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "infrastructureUnavailable": false,
+    "startedAt": "2026-12-26T23:29:39.005Z",
+    "completedAt": "2026-12-26T23:29:48.621Z"
+  },
+  "status": "passed",
+  "terminal": true,
+  "exitCode": 0,
+  "timedOut": false,
+  "skipped": false,
+  "suppressed": false,
+  "tests": {
+    "discovered": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0
+  },
+  "result": {
+    "path": "target/surefire-reports",
+    "sha256": "3694bef0ad2b19a37dab383405d64f779488fd22c5c3384be6cc8b4e638c92af",
+    "bytes": 28883,
+    "files": [
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.RuleEngineApiTest.xml",
+        "sha256": "3694bef0ad2b19a37dab383405d64f779488fd22c5c3384be6cc8b4e638c92af",
+        "bytes": 28883
+      }
+    ]
+  },
+  "rawReports": [
+    {
+      "path": "context/code-delivery/tests/raw/3694bef0ad2b19a37dab383405d64f779488fd22c5c3384be6cc8b4e638c92af.xml",
+      "sha256": "3694bef0ad2b19a37dab383405d64f779488fd22c5c3384be6cc8b4e638c92af",
+      "bytes": 28883
+    }
+  ],
+  "occurrences": [
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "evaluatesGroupedRowsAndPreservesKeys",
+      "outcome": "passed",
+      "durationMs": 1000
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "rejectsDuplicateKeyFields",
+      "outcome": "passed",
+      "durationMs": 20
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "rejectsMixedGroupedAndLegacyLeaves",
+      "outcome": "passed",
+      "durationMs": 10
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "rejectsMalformedGroupedFieldPath",
+      "outcome": "passed",
+      "durationMs": 6
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "matchesNestedRuleAndResolvesOutput",
+      "outcome": "passed",
+      "durationMs": 10
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "invalidRuleReturns400",
+      "outcome": "passed",
+      "durationMs": 7
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "rejectsIncompleteGroupedMetadata",
+      "outcome": "passed",
+      "durationMs": 6
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "doesNotMatchWhenConditionFails",
+      "outcome": "passed",
+      "durationMs": 12
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "propertyRejectsMalformedGroupedPaths",
+      "outcome": "passed",
+      "durationMs": 98
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "rejectsMissingGroupedNamespace",
+      "outcome": "passed",
+      "durationMs": 6
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "storedRuleLifecycle",
+      "outcome": "passed",
+      "durationMs": 24
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "propertyKeepsGroupedRowsIndependent",
+      "outcome": "passed",
+      "durationMs": 53
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "preservesLegacyEvaluationAndEmptyGroupedResults",
+      "outcome": "passed",
+      "durationMs": 73
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "rejectsGroupedRowsWithMissingOrDuplicateKeys",
+      "outcome": "passed",
+      "durationMs": 5
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "preservesDatasourceMetadataWhenReadingGroupedField",
+      "outcome": "passed",
+      "durationMs": 11
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "wildcardPathAndAliasOperators",
+      "outcome": "passed",
+      "durationMs": 10
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "resolverRejectsUnbalancedBracketPaths",
+      "outcome": "passed",
+      "durationMs": 3
+    }
+  ],
+  "reportError": null,
+  "assurance": "module-executed",
+  "dependencies": {
+    "lockfiles": [],
+    "runtime": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "sha256": "sha256:e67a4ffdb370fa74ba9f3fb4244a9304eeecd3d5a9803b1bb8ede41c1bfec737"
+  },
+  "testPolicySha256": "sha256:bece4a96907731b46431107a39d1776262d190cca11bc6fc9c9319b0d87e48d1",
+  "coverage": {
+    "status": "measured",
+    "format": "lcov",
+    "sourcePath": "java:jacoco-artifactory",
+    "capturedBy": "zero-edit-java-jacoco",
+    "lines": {
+      "executable": 982,
+      "covered": 572
+    },
+    "changed": {
+      "base": "b5510979b346186da936990613781eb71f1ac0dc",
+      "files": [
+        {
+          "path": "src/main/java/com/ruleengine/engine/FieldResolver.java",
+          "inReport": true,
+          "executable": 7,
+          "covered": 6,
+          "coveredLines": "147-151,155",
+          "uncoveredLines": "152"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java",
+          "inReport": true,
+          "executable": 67,
+          "covered": 63,
+          "coveredLines": "74-75,104-108,113-118,121-125,127-131,133-136,140-146,148-157,162-166,168,170,174-176,180,183-185,187-188,190-191,193",
+          "uncoveredLines": "109-110,119,181"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+          "inReport": true,
+          "executable": 1,
+          "covered": 1,
+          "coveredLines": "43",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+          "inReport": true,
+          "executable": 22,
+          "covered": 22,
+          "coveredLines": "112-114,116-119,121-133,136,139",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/EvaluationResponse.java",
+          "inReport": true,
+          "executable": 0,
+          "covered": 0,
+          "coveredLines": "",
+          "uncoveredLines": ""
+        }
+      ]
+    },
+    "report": {
+      "path": "context/code-delivery/tests/raw/cbb4a1e882793261d275e36b3440ed301424612a92f4dbaaed04bd0e11581410.info",
+      "sha256": "cbb4a1e882793261d275e36b3440ed301424612a92f4dbaaed04bd0e11581410",
+      "bytes": 10165
+    }
+  },
+  "pin": {
+    "commandId": ".-maven-tests",
+    "source": {
+      "kind": "inferred"
+    },
+    "argv": [
+      "mvn",
+      "test"
+    ],
+    "workingDirectory": ".",
+    "affectedRoots": [
+      "."
+    ],
+    "adapter": "junit-xml",
+    "definition": [],
+    "definitionVersion": 3,
+    "sha256": "sha256:0d7956a6d96f05c925e996a693a5f49ec2911637ec3d54a0e413d627c0b290c0"
+  },
+  "narrowing": {
+    "reasons": [],
+    "filters": [],
+    "focused": [],
+    "skipped": 0,
+    "discovered": 17,
+    "baseline": 9,
+    "shortfall": 0
+  }
+}
