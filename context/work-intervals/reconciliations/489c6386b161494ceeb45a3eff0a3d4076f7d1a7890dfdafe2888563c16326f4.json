@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "dec-27",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G2-002",
+  "phaseId": "implementation",
+  "generation": 2,
+  "baselineSha256": "9721d9b9517c70a68d41dca048af78441e327ccc13e434f8738d15faac87f71d",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen2-baseline.json",
+    "sha256": "9721d9b9517c70a68d41dca048af78441e327ccc13e434f8738d15faac87f71d",
+    "verified": true,
+    "sourceBaseCommit": "c68a79f963467a03c717b7ae9dc3929af08421d3"
+  },
+  "sourceBaseCommit": "c68a79f963467a03c717b7ae9dc3929af08421d3",
+  "target": {
+    "branch": "dec-27",
+    "head": "08d472ee2f406c5384a7bdb352ecea2001d2fc5e",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/FieldResolver.java",
+      "status": "present",
+      "sha256": "d6e2f907606044cb2acdee1e0a61abc128410f8cedaa63d94411b0ce533bd682",
+      "bytes": 5422,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-27:AC-001",
+        "DEC-27:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/RuleValidator.java",
+      "status": "present",
+      "sha256": "1e89aada5a420b5b3556e1f5cb497d54e3d89953ccd4c3004bc001095acc9a68",
+      "bytes": 11091,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-27:AC-002",
+        "DEC-27:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/ConditionNode.java",
+      "status": "present",
+      "sha256": "ac1e9c8429a6ef36e77e0899a00880092359c72f10ac31e5fdf47026fce9a855",
+      "bytes": 5530,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-27:AC-001",
+        "DEC-27:REQ-002"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "ecd2d1063b519f97b14cde04b138951342f25da983bd336ab40fb19b719e7e5f",
+      "bytes": 14656,
+      "verdict": "planned",
+      "clauseIds": [
+        "DEC-27:AC-001",
+        "DEC-27:AC-002",
+        "DEC-27:REQ-001",
+        "DEC-27:REQ-002",
+        "DEC-27:REQ-003"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 4,
+    "planned": 4,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "489c6386b161494ceeb45a3eff0a3d4076f7d1a7890dfdafe2888563c16326f4",
+  "reconciledAt": "2026-12-27T01:07:26.172Z",
+  "final": true,
+  "recordedAt": "2026-12-27T01:07:26.174Z",
+  "path": "context/work-intervals/reconciliations/489c6386b161494ceeb45a3eff0a3d4076f7d1a7890dfdafe2888563c16326f4.json"
+}

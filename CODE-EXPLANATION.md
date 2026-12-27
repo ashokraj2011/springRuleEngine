@@ -5,7 +5,7 @@
 - **Story:** dec-27
 - **Phase:** implementation
 - **Baseline:** `c68a79f963467a03c717b7ae9dc3929af08421d3`
-- **Explanation digest:** `sha256:eeca13c2fc77661952602f1bb17fab49d79c196a5876d8d90db30f4898044451`
+- **Explanation digest:** `sha256:23b85b1befb0dd92b7b194571e3bd6ad85c6d62915247313ff03f20142aaa74b`
 - **Change units:** 7 total (0 explained, 7 unexplained)
 
 ## Evidence Availability
