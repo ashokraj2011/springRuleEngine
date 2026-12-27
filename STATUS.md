@@ -12,10 +12,11 @@
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
 | 3 | Build & review (`implementation`) | developer | **approved** | 2 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **in_progress** | 1 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **awaiting_approval** | 1 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-27T01:07:55.268Z — **phase_submitted** (release) by ashokraj2011 · agent qa: 2 artifacts
 - 2026-12-27T01:07:44.495Z — **phase_generated** (release) by ashokraj2011: generation 1
 - 2026-12-27T01:07:33.385Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): Independent review skipped with 0 of 0 packets received. No review credit; no reviewer reviews this step (hands-free); its other checks passed; Independent check not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service; Edge cases and assertions ran in part: 32 changed edge cases have no matching test (boundary-condition in hasUnbalancedBrackets at src/main/java/com/ruleengine/engine/FieldResolver.java:151; nullability-guard in evaluate at src/main/java/com/ruleengine/engine/RuleEvaluator.java:70; nullability-guard in evaluate at src/main/java/com/ruleengine/engine/RuleEvaluator.java:92; and 29 more); Property checks ran in part: Build & review completed only part of the check after 2 repairs (No property test or reason for setField (src/main/java/com/ruleengine/model/ConditionNode.java:111): add one, or @property-none: <reason> above it); Independent code review not run: Independent review skipped with 0 of 0 packets received. No review credit; advanced to release
 - 2026-12-27T01:07:33.385Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G2-002 closed after phase approval
@@ -30,4 +31,3 @@
 - 2026-12-26T22:52:30.067Z — **version_opened** (implementation) by 88361104+ashokraj2011@users.noreply.github.com · agent developer: version 1 opened (initial)
 - 2026-12-26T22:52:14.922Z — **work_interval_started** (implementation) by system: baseline 4ca502ba3f12 at b5510979b346
 - 2026-12-26T22:52:14.790Z — **planning_clarifications_synced** (specification) by unknown: planning version 1 added 1 answer after the approved text of .sflow-state/artifacts/specification/spec.md; the approved specification text and its hash (1b3eb8e88bec) are unchanged.
-- 2026-12-26T22:52:14.790Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to implementation
