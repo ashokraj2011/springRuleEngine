@@ -126,3 +126,4 @@ Build & review version 2: The independent check from the approved Specification 
 - Build & review version 2: The independent check from the approved Specification did not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.
+- Build & review version 2: Pinned sources, human clarifications, approved upstream specification, artifact, phase, or generation changed after review.
