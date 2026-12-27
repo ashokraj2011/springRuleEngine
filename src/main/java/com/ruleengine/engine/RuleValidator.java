@@ -28,6 +28,7 @@ public class RuleValidator {
         this.maxNestingDepth = maxNestingDepth;
     }
 
+    // @property-none: Validation is exercised through seeded API property tests because the public contract is HTTP-level rejection.
     public ValidationResult validate(RuleDefinition rule) {
         List<String> errors = new ArrayList<>();
         if (rule == null) {
@@ -54,6 +55,9 @@ public class RuleValidator {
                     .toList();
             if (grouped.isEmpty()) {
                 return;
+            }
+            if (grouped.size() != leaves.size()) {
+                errors.add("Grouped metadata must be declared on every leaf in the rule");
             }
             ConditionNode first = grouped.get(0);
             if (first.getNamespace() == null || first.getNamespace().isBlank()) {

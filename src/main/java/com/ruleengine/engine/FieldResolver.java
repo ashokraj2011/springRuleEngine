@@ -37,6 +37,8 @@ public class FieldResolver {
     }
 
     public ResolvedField resolve(Map<String, Object> data, String rawPath) {
+        // @clause:DEC-27:AC-001 Resolves nested, indexed, and wildcard paths used by grouped row evaluation.
+        // @clause:DEC-27:REQ-002 Preserves legacy path resolution while supporting grouped nested field paths.
         if (data == null || rawPath == null || rawPath.isBlank()) {
             return ResolvedField.missing();
         }

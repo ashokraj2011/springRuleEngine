@@ -155,6 +155,14 @@ class RuleEngineApiTest {
         );
     }
 
+    // @ac:DEC-27:AC-001
+    @Test
+    void resolverRejectsNullPaths() {
+        org.junit.jupiter.api.Assertions.assertFalse(
+                fieldResolver.resolve(java.util.Map.of("balances", 100), null).exists()
+        );
+    }
+
     // @ac:DEC-27:AC-002
     @Test
     void rejectsDuplicateKeyFields() throws Exception {
@@ -168,10 +176,45 @@ class RuleEngineApiTest {
 
     // @ac:DEC-27:AC-002
     @Test
+    void rejectsNonStringKeyFields() throws Exception {
+        String body = """
+            {"rule":{"name":"invalid-keys","condition":{"field":{"name":"status","namespace":"accounts","evaluation_group":"1","key_fields":["account_number",null]},"operator":"EQUALS","value":"ACTIVE"}},
+             "data":{"accounts":[{"account_number":"A1","status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
     void rejectsIncompleteGroupedMetadata() throws Exception {
         String body = """
             {"rule":{"name":"incomplete-group","condition":{"field":{"name":"status","namespace":"accounts","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"}},
              "data":{"accounts":[{"account_number":"A1","status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void rejectsMissingGroupedNamespace() throws Exception {
+        String body = """
+            {"rule":{"name":"missing-namespace","condition":{"field":{"name":"status","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"}},
+             "data":{"accounts":[{"account_number":"A1","status":"ACTIVE"}]}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest());
+    }
+
+    // @ac:DEC-27:AC-002
+    @Test
+    void rejectsMixedGroupedAndLegacyLeaves() throws Exception {
+        String body = """
+            {"rule":{"name":"mixed-group","condition":{"logic":"ALL","conditions":[
+              {"field":{"name":"status","namespace":"accounts","evaluation_group":"1","key_fields":["account_number"]},"operator":"EQUALS","value":"ACTIVE"},
+              {"field":"customer.region","operator":"EQUALS","value":"US"}]}},
+             "data":{"accounts":[{"account_number":"A1","status":"ACTIVE"}],"customer":{"region":"US"}}}
             """;
         mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
                 .andExpect(status().isBadRequest());

@@ -128,8 +128,7 @@ public class ConditionNode {
                     : metadata.get("keyFields");
             if (keys instanceof List<?> values) {
                 this.keyFields = values.stream()
-                        .filter(String.class::isInstance)
-                        .map(String.class::cast)
+                        .map(value -> value instanceof String ? (String) value : null)
                         .toList();
             }
         }
