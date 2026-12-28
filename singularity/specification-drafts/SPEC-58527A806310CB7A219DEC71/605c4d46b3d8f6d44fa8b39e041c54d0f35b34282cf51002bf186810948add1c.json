@@ -1,0 +1,106 @@
+{
+  "checkpointSha256": "sha256:605c4d46b3d8f6d44fa8b39e041c54d0f35b34282cf51002bf186810948add1c",
+  "contentSha256": "sha256:75c6264fad7e20b80d1d08afaabeb4c2161406ac5e6b5336217299a2a826510b",
+  "draft": {
+    "areas": [],
+    "assisted": {
+      "findings": [],
+      "runs": [
+        {
+          "at": "2026-12-28T16:19:09.884Z",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "findings": 0
+        }
+      ]
+    },
+    "basedOn": null,
+    "checklist": [],
+    "gaps": [],
+    "kind": "business",
+    "proposals": [
+      {
+        "at": "2026-12-28T16:19:09.884Z",
+        "basis": {
+          "sequence": 2,
+          "specSha256": "sha256:be68f0af14e432af060167bc6930c81ea8582b8badfacf085a2069354c331f9c"
+        },
+        "id": "P-001",
+        "kind": "edit",
+        "notes": [],
+        "patches": [
+          {
+            "after": "## Actors\nThe existing library/service caller is the primary actor. It supplies namespace data and rule expressions and consumes the evaluation result.\n\n## Outcome\nCallers can evaluate grouped rule expressions row-wise, so fields within one evaluation group are evaluated against the same logical record without changing existing grammar or behavior outside this capability.\n\n## Requirements\n[SPEC-58527A806310CB7A219DEC71:REQ-001] The evaluator must support evaluation groups that bind the fields in one group to the same logical record.\n[SPEC-58527A806310CB7A219DEC71:REQ-002] Existing rule-expression grammar and behavior must remain unchanged for callers that do not use evaluation groups.\n[SPEC-58527A806310CB7A219DEC71:REQ-003] Grouping, key metadata, and nested fields must follow the data and expression semantics already supported by the existing evaluator.\n\n## User scenarios\n- As an existing caller, I can evaluate an unchanged rule and receive the same result as before.\n- As a caller using grouped data, I can evaluate fields from one group against one record rather than mixing values from different records.\n- As a maintainer, I can verify grouped and non-grouped behavior with functional tests.\n\n## Scope\nIncluded: rule/data modeling, evaluation grouping, key metadata, supported nested fields, and Maven/functional tests.\nExcluded: API changes, persistence changes, UI changes, and new external interfaces.\n\n## Acceptance\n- Grouped evaluation keeps all fields in a group aligned to the same record.\n- Non-grouped existing evaluations retain their prior behavior.\n- Supported nested fields continue to evaluate according to the existing grammar.\n- Functional tests cover grouped and non-grouped cases, including the agreed boundary behavior for missing or duplicate records.\n\n## Decisions and open questions\nThe specification does not yet decide how a group behaves when no record matches or when more than one record matches its key. This is the next material business decision; implementation details should follow that decision.",
+            "before": "The existing rule-engine caller evaluates JSON rule expressions against namespace data represented as arrays of records. This Story adds evaluation-group-aware, row-wise evaluation so fields in one group are evaluated against the same record, while preserving existing grammar and behavior. The principal actor is the existing library/service caller. The scope covers rule/data modeling, grouping, key metadata, nested fields supported by the existing grammar, and Maven/functional tests; API, persistence, UI, and new external interfaces are excluded."
+          }
+        ],
+        "proposedBy": {
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "name": "Ashok Raj"
+        },
+        "spec": "## Actors\nThe existing library/service caller is the primary actor. It supplies namespace data and rule expressions and consumes the evaluation result.\n\n## Outcome\nCallers can evaluate grouped rule expressions row-wise, so fields within one evaluation group are evaluated against the same logical record without changing existing grammar or behavior outside this capability.\n\n## Requirements\n[SPEC-58527A806310CB7A219DEC71:REQ-001] The evaluator must support evaluation groups that bind the fields in one group to the same logical record.\n[SPEC-58527A806310CB7A219DEC71:REQ-002] Existing rule-expression grammar and behavior must remain unchanged for callers that do not use evaluation groups.\n[SPEC-58527A806310CB7A219DEC71:REQ-003] Grouping, key metadata, and nested fields must follow the data and expression semantics already supported by the existing evaluator.\n\n## User scenarios\n- As an existing caller, I can evaluate an unchanged rule and receive the same result as before.\n- As a caller using grouped data, I can evaluate fields from one group against one record rather than mixing values from different records.\n- As a maintainer, I can verify grouped and non-grouped behavior with functional tests.\n\n## Scope\nIncluded: rule/data modeling, evaluation grouping, key metadata, supported nested fields, and Maven/functional tests.\nExcluded: API changes, persistence changes, UI changes, and new external interfaces.\n\n## Acceptance\n- Grouped evaluation keeps all fields in a group aligned to the same record.\n- Non-grouped existing evaluations retain their prior behavior.\n- Supported nested fields continue to evaluate according to the existing grammar.\n- Functional tests cover grouped and non-grouped cases, including the agreed boundary behavior for missing or duplicate records.\n\n## Decisions and open questions\nThe specification does not yet decide how a group behaves when no record matches or when more than one record matches its key. This is the next material business decision; implementation details should follow that decision.",
+        "status": "staged",
+        "summary": "Structure the business specification around actors, outcome, requirements, scope, scenarios, acceptance, and open decisions while preserving the existing behavior constraint."
+      },
+      {
+        "at": "2026-12-28T16:19:09.884Z",
+        "basis": {
+          "sequence": 2,
+          "specSha256": "sha256:be68f0af14e432af060167bc6930c81ea8582b8badfacf085a2069354c331f9c"
+        },
+        "clauses": [
+          "[SPEC-58527A806310CB7A219DEC71:REQ-001]",
+          "[SPEC-58527A806310CB7A219DEC71:REQ-003]"
+        ],
+        "evidence": [],
+        "gapKind": "missing-boundary",
+        "id": "P-002",
+        "kind": "gap",
+        "notes": [],
+        "options": [
+          {
+            "changesCode": true,
+            "id": "O1",
+            "wording": "A group with no matching record evaluates as no match; duplicate matches are an evaluation error surfaced to the caller."
+          },
+          {
+            "changesCode": true,
+            "id": "O2",
+            "wording": "A group with no matching record evaluates as no match; duplicate matches use the first stable record."
+          },
+          {
+            "changesCode": true,
+            "id": "O3",
+            "wording": "Both missing and duplicate matches are evaluation errors surfaced to the caller."
+          },
+          {
+            "changesCode": false,
+            "id": "O4",
+            "wording": "Missing and duplicate matches are outside this specification and remain deferred."
+          }
+        ],
+        "proposedBy": {
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "name": "Ashok Raj"
+        },
+        "question": "When an evaluation group has no matching record, or its key matches multiple records, what result should the caller receive?",
+        "status": "staged",
+        "summary": null
+      }
+    ],
+    "research": [],
+    "spec": "The existing rule-engine caller evaluates JSON rule expressions against namespace data represented as arrays of records. This Story adds evaluation-group-aware, row-wise evaluation so fields in one group are evaluated against the same record, while preserving existing grammar and behavior. The principal actor is the existing library/service caller. The scope covers rule/data modeling, grouping, key metadata, nested fields supported by the existing grammar, and Maven/functional tests; API, persistence, UI, and new external interfaces are excluded.",
+    "title": "NestedEvaliuation"
+  },
+  "previousCheckpointSha256": null,
+  "savedAt": "2026-12-28T16:19:09.884Z",
+  "savedBy": {
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "name": "Ashok Raj"
+  },
+  "schemaVersion": 1,
+  "sourceSnapshotSha256": "sha256:a814c87704c9087e68c7b958785e6f0571d364557988d632c33b679ef03a0cd9",
+  "specId": "SPEC-58527A806310CB7A219DEC71"
+}
