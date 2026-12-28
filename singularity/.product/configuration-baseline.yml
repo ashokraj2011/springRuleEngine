@@ -1,10 +1,10 @@
 format: singularity-flow-configuration-baseline/v2
 product:
   version: 0.9.0
-  revision: f6ce54ba9e50c86d10f4cf72d72a133a9e038591
+  revision: 92f865736bc01d2265693c8a9ad7f2a128ffc34d
 build:
-  commit: f6ce54ba9e50c86d10f4cf72d72a133a9e038591
-  builtAt: 2026-12-23T21:13:27.000Z
+  commit: 92f865736bc01d2265693c8a9ad7f2a128ffc34d
+  builtAt: 2026-12-28T12:31:56.000Z
   version: 0.9.0
 workflow:
   version: 4
@@ -36,54 +36,6 @@ workflow:
   idPattern: ^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$
   delivery:
     defaultWorkflowProfile: spec-driven-standard
-  adhoc:
-    enabled: true
-    entry:
-      allowExplicitStart: true
-      allowUnstartedLanding: true
-      defaultMode: in-place
-    baseline:
-      requireExactRevision: true
-      dirtyStart: ask
-      upstreamUse: confirm-if-commits-ahead
-    localWork:
-      allowed: true
-    executionUnits:
-      allowed: true
-      default: null
-    scope:
-      maximumTouchedResources: 20
-      maximumRepositoriesForDirectLanding: 1
-    externalEffects:
-      mode: governed-device-only
-      outsideGovernanceBehavior: promote-or-reconcile
-    protectedPaths:
-      behavior: promote
-    directLanding:
-      enabled: true
-      maximumRisk: low
-      requireIntentConfirmation: true
-      requireDispositionCoverage: true
-      requireVerification: true
-      requireHumanDecision: policy
-    promotion:
-      triggers:
-        repositoriesGreaterThan: 1
-        protectedPathTouched: true
-        architectureDecisionRequired: true
-        externalEffectRequired: true
-        estimatedRemainingTasksGreaterThan: 3
-        uncertainEffect: true
-    executionCeilings:
-      activeMinutes: 480
-      modelInvocations: 30
-      deviceCalls: 100
-    discard:
-      backup: required
-      backupRetentionDays: 14
-    telemetry:
-      contentFree: true
-      individualScoring: false
   git:
     remote: origin
     publish: required
