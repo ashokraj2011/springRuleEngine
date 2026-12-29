@@ -162,3 +162,14 @@ None.
 - Human clarification: unit-test sorting, first/last selection, boundaries, ties, and integration.
 - Human clarification: equal sort values preserve original input order.
 - Repository evidence: the existing Java rule evaluation model is implemented under `src/main/java/com/ruleengine/`; no supporting document is available.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Where should pre-filtering operate in the existing rule API? The approved specification requires a pre-filter step before rule evaluation, but the code currently supports one request at a time and batch rule evaluation over one data map. _(version 1)_
+  - **Answer:** Add pre-filter configuration to EvaluationRequest and apply it to a collection in the request data
+- **Q-002:** To make the collection shape concrete in the plan, which location in EvaluationRequest.data should contain the items to pre-filter? _(version 1)_
+  - **Answer:** Use data.items as the collection
+<!-- singularity-flow:planning-clarifications:end -->
