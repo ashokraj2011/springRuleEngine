@@ -41,6 +41,26 @@
       "effect": null,
       "tool": null,
       "answerId": "ans-40b2e54abcc8963c"
+    },
+    {
+      "id": "D3",
+      "kind": "ship",
+      "about": "Build & review v1",
+      "answer": "yes",
+      "by": "sflow",
+      "who": null,
+      "step": "implementation",
+      "via": "hands-free",
+      "covers": {
+        "step": "implementation",
+        "version": 1
+      },
+      "words": null,
+      "at": "2026-12-29T08:18:35.452Z",
+      "accepts": [],
+      "effect": null,
+      "tool": null,
+      "answerId": "ans-399d73039c2ec5bb"
     }
   ],
   "mcpAuthorizations": {},
@@ -2450,7 +2470,7 @@
     "policySha256": "sha256:e4de4eaa13cde51d30d021639850aaf81cce9c7517839fbdd6a78501ee23b05b"
   },
   "status": "in_progress",
-  "currentPhase": "implementation",
+  "currentPhase": "release",
   "phaseOrder": [
     "specification",
     "planning",
@@ -3253,7 +3273,7 @@
       "label": "Build & review",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -3340,7 +3360,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-29T07:57:26.538Z",
       "submittedAt": "2026-12-29T08:18:28.035Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-29T08:18:35.967Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -3458,12 +3478,14 @@
         {
           "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 14809,
           "sha256": "3351b16fd21adbab4c08c8efbdff83669ba24d39d5adc9e0842a54fa28447ad1",
           "registeredAt": "2026-12-29T08:18:13.755Z",
-          "updatedAt": "2026-12-29T08:18:28.038Z"
+          "updatedAt": "2026-12-29T08:18:28.038Z",
+          "approvedAt": "2026-12-29T08:18:35.967Z",
+          "approvedBy": null
         },
         {
           "path": "src/main/java/com/ruleengine/engine/PreFilter.java",
@@ -9227,6 +9249,229 @@
           "verified": true,
           "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
         }
+      },
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "pre-filter",
+          "phase": "implementation",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "c7ab2a953549d8599dc37d235adb27bf0d1c32b475fa198073ecf86d377d4777",
+          "candidate": "ec6c98f3f202ca87653f9aeaee1d65f21a8098f841bbbb171bbe66d593f7e001",
+          "evidence": [
+            "e2c8d684fe3da487eda4ccede41a84e085140a5f16720abab289ff532b7517ec",
+            "cbb815e42af20c6d33b3fa160fb3dd64c1b2e345dd655d072fafca10f227fb7a",
+            "e6663f0d0bb0682516b58eb303eed2d371e361c9587bb06d90dbe2981507173c",
+            "d6326eb1d2f4a4138aeb56d9c44aef459c86f0c41f06c976e2d971292fca3c57",
+            "37c23d79a3064baa90aa2f443e346c92357a527ef2df5c785fb06bedd53f4267",
+            "beae1a29ac72a67880929907066c38b6599fbe65eae8e84e79a6e559d6dda273",
+            "4689b3f1097cf1a74b17eaeeb19270097834fdf06d3e3409bb78e440c73bfa33",
+            "4a1bde15734b2a059c1435630ea512865538db2ec56707eb8519153ba5b5b6d1",
+            "68dee097ef75e52e9c13d58a9ebbbef06678e5bf486d9004016260cfa827f6a3",
+            "215abd99d517f2281e66e51197de34e13eb617b9ed2a7f4563def6ceae67710e",
+            "204aff8f691b096f976b955f4091af9692155ba520d9264e9ca97d617d387ea8",
+            "37d9f6391591f5956ec310e05ee43162717300deda86ded250efdd2eb3d08edb",
+            "36a57457e931cbbe2708e2fa2f73058104cb6dbe6cd61465e0e87ed9b3d44231",
+            "8c6876ba6ddf0b9a9feb8d9227826e74041bcb33e38938b95c5f85af7eaf6899",
+            "de0ae1be50a8fe49022b466a1a4c0123475af545e31e00fe5d18cb7f0a412562",
+            "0bf613d32ac4a6ede4be897b678138c4ad1a8298d1ffa3e76eabc2d75d630376",
+            "842b3d01ef0d4ab55cf4f51d221df902dbe1d1b64f25e5c55a1614b4bdc38e0f",
+            "83b3516d874869a225ad4b30353f943072f65d6fde84d6b1cdf771d073af4f12",
+            "da1714e51e9af486a7647482ebb5fb9f184875812b3d603010003ae4bbfe271f",
+            "ac57878ab3bbbaeaae25795312cab60e9ffe5725b436c8b7a7b79d13418f618f",
+            "016c9755c8bf3d3ecf5bf6b61a49b9190314d799582e22f68d47a41bb9913e16",
+            "7d11039c414ee61524ced5bd61016ff51f0a490075bf04b708cfe6e309b08e2b",
+            "db0e53fe054a86dfab896b84fe0fac870605c34de36bb19e406b66104c4bff0b",
+            "5868eccd87320646e6184072c353a66068df9ae21cbf60f38e9761880d3bdd99",
+            "063321dae049f149d826d7662f12d1455e9e099c0bb0e4b9ed63b937a7486d45"
+          ],
+          "review": {
+            "required": true,
+            "observed": "completed",
+            "disposition": "completed",
+            "complete": true,
+            "reusable": true,
+            "packetsRequired": 1,
+            "packetsCompleted": 1,
+            "missingPacketIds": [],
+            "reason": null,
+            "snapshot": {
+              "version": 1,
+              "identity": "verified",
+              "reviewerVerified": true,
+              "credit": true,
+              "verdict": "pass",
+              "providerId": "copilot-cli",
+              "route": "kernel",
+              "isolation": {
+                "transport": "acp-stdio",
+                "tools": "none",
+                "history": false,
+                "customInstructions": false
+              },
+              "packetTimings": [
+                {
+                  "elapsedMs": 29207,
+                  "calls": 1,
+                  "synthesis": false
+                }
+              ],
+              "model": "auto",
+              "fallbackFrom": null,
+              "failureCode": null,
+              "nextAction": null,
+              "attempt": 1,
+              "packetIndex": 1,
+              "elapsedMs": 29207,
+              "budgetMs": 179945,
+              "requirements": [
+                {
+                  "id": "PRE-FILTER:REQ-001",
+                  "answer": "met",
+                  "file": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+                  "line": 19,
+                  "why": "The ad-hoc request now has an optional valid PreFilter configuration."
+                },
+                {
+                  "id": "PRE-FILTER:REQ-002",
+                  "answer": "met",
+                  "file": "src/main/java/com/ruleengine/engine/PreFilter.java",
+                  "line": 35,
+                  "why": "The helper applies the configured sort direction and selects the configured first or last N items."
+                },
+                {
+                  "id": "PRE-FILTER:REQ-003",
+                  "answer": "met",
+                  "file": "src/main/java/com/ruleengine/engine/PreFilter.java",
+                  "line": 54,
+                  "why": "Equal values have zero comparator difference, preserving stable input order, while null or missing values are ordered after present values."
+                },
+                {
+                  "id": "PRE-FILTER:REQ-004",
+                  "answer": "met",
+                  "file": "src/main/java/com/ruleengine/engine/PreFilter.java",
+                  "line": 23,
+                  "why": "Negative limits are rejected before data sorting or rule evaluation."
+                },
+                {
+                  "id": "PRE-FILTER:AC-002",
+                  "answer": "met",
+                  "file": "src/main/java/com/ruleengine/engine/PreFilter.java",
+                  "line": 38,
+                  "why": "A limit of zero produces an empty selected items list."
+                },
+                {
+                  "id": "PRE-FILTER:AC-001",
+                  "answer": "met",
+                  "file": "src/test/java/com/ruleengine/PreFilterTest.java",
+                  "line": 23,
+                  "why": "The test suite covers ascending and descending selection, boundaries, ties, missing values, negative limits, nested attributes, and API integration was already reviewed."
+                }
+              ],
+              "alsoDoes": {
+                "checked": "whole",
+                "rows": [],
+                "more": 0,
+                "notChecked": [],
+                "moreFiles": 0
+              },
+              "status": "passed",
+              "mode": "enforce",
+              "provider": "kernel",
+              "attested": true,
+              "badgeStatus": "passed",
+              "stageState": "done",
+              "rounds": 1,
+              "autoFixedCount": 0,
+              "blockingCount": 0,
+              "advisoryCount": 0,
+              "flagAndContinue": false,
+              "label": "Code Review",
+              "summary": "Passed (3 unchanged files read in an earlier review of this version)",
+              "candidateSha256": "sha256:dc3921123316d5a1b362033f2bb309a9a85a15af74c0ba2c078f2b0e5309cf57",
+              "coverage": {
+                "files": 6,
+                "filesReadEarlier": 3,
+                "unitsCompleted": 1,
+                "unitsTotal": 1,
+                "expected": [
+                  "df465e829e6223cca3474243873028d4c9fb97d3419cf2f7a4d5bcbc15326413"
+                ],
+                "covered": [
+                  "df465e829e6223cca3474243873028d4c9fb97d3419cf2f7a4d5bcbc15326413"
+                ],
+                "missing": [],
+                "synthesis": "not-required"
+              },
+              "automaticApproval": null,
+              "storyId": "pre-filter",
+              "stepId": "implementation",
+              "generation": 1,
+              "source": "published",
+              "requestedProvider": "auto",
+              "required": false,
+              "disposition": "completed",
+              "withheld": [],
+              "repositories": []
+            },
+            "candidateSha256": "sha256:dc3921123316d5a1b362033f2bb309a9a85a15af74c0ba2c078f2b0e5309cf57",
+            "blocked": false,
+            "binding": "6ef8ca149c54e8ea2c7e965ebd38ed5410c10d53be793ef029c6ddcc3b20c735",
+            "reviewer": "kernel",
+            "reviewStatus": "passed",
+            "findings": []
+          },
+          "withheld": [],
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "pre-filter",
+              "phase": "implementation"
+            },
+            "prerequisites": []
+          },
+          "id": "924f47e8abaeadce988684f94403035422c1550955c16490a4f623413502bd0d"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true
+        },
+        "checked": [
+          "the reviewer said ready",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "notRun": [
+          "Edge cases and assertions ran in part: SFlow can't tell whether a test covers 7 changed edge cases: no changed test calls comparator; resolve by name",
+          "Independent check not run: Build & review still gave it no input it can run after 1 repair (The approved independent holdout could not be verified for implementation)",
+          "Property checks ran in part: Build & review verified 1 planned property, but left uncovered functions after 1 repair (No property test or reason for evaluateAdHoc (src/main/java/com/ruleengine/service/RuleService.java:41): add one, or @property-none: <reason> above it)"
+        ],
+        "review": {
+          "status": "ready",
+          "reportSha256": null,
+          "reportPath": null,
+          "prePublishVerified": true,
+          "binding": "6ef8ca149c54e8ea2c7e965ebd38ed5410c10d53be793ef029c6ddcc3b20c735"
+        },
+        "checksSha256": "sha256:3a7556f97a621bb547c8ead97a1e446efd9f0f7bae784088c78e09829b19bf93",
+        "decisionListSha256": "sha256:ac29862a8961af055b5a3a0e054eaeec47b15c161178386b90a9311a5a265d9c",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-29T08:18:35.967Z",
+        "reviewPacketSha256": "24f5eae167052d2a50c79eb857d75e4214a73485dfeffc2845e533c9bcfd4570",
+        "evidenceCommit": "517368e37f6485fab9298a291dc6f099871bdf7d"
       }
     },
     "release": {
@@ -9234,7 +9479,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -9327,7 +9572,7 @@
         "automatic": "when-ready"
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-29T08:18:35.967Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -9556,6 +9801,33 @@
       "event": "phase_submitted",
       "phase": "implementation",
       "detail": "7 artifacts"
+    },
+    {
+      "at": "2026-12-29T08:18:35.967Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "work_interval_closed",
+      "phase": "implementation",
+      "detail": "interval INT-implementation-G1-001 closed after phase approval"
+    },
+    {
+      "at": "2026-12-29T08:18:35.967Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "implementation",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "24f5eae167052d2a50c79eb857d75e4214a73485dfeffc2845e533c9bcfd4570",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true
+      },
+      "detail": "approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Edge cases and assertions ran in part: SFlow can't tell whether a test covers 7 changed edge cases: no changed test calls comparator; resolve by name; Independent check not run: Build & review still gave it no input it can run after 1 repair (The approved independent holdout could not be verified for implementation); Property checks ran in part: Build & review verified 1 planned property, but left uncovered functions after 1 repair (No property test or reason for evaluateAdHoc (src/main/java/com/ruleengine/service/RuleService.java:41): add one, or @property-none: <reason> above it); advanced to release"
     }
   ],
   "measurement": {
@@ -10959,6 +11231,144 @@
         },
         "createdAt": "2026-12-29T08:18:25.314Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "58170830-a84d-42de-a790-0f8cb2125745",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "pre-filter",
+          "branch": "pre-filter"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "24f5eae167052d2a50c79eb857d75e4214a73485dfeffc2845e533c9bcfd4570",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-29T08:18:33.528Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "58170830-a84d-42de-a790-0f8cb2125745",
+        "eventType": "phase-approved",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "pre-filter"
+          ],
+          "branch": "pre-filter",
+          "canonicalBranch": "pre-filter",
+          "createdAt": "2026-12-29T06:47:25.278Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "Introduce pre-filter",
+          "updatedAt": "2026-12-29T08:18:35.967Z",
+          "workId": "pre-filter",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "03261d6a799b4d8da19fa52b8fbaea62567935628ccd3c038e96afa9c935caa6",
+          "lifecycleEventId": "58170830-a84d-42de-a790-0f8cb2125745",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "24f5eae167052d2a50c79eb857d75e4214a73485dfeffc2845e533c9bcfd4570",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "58170830-a84d-42de-a790-0f8cb2125745",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "pre-filter",
+              "branch": "pre-filter"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "24f5eae167052d2a50c79eb857d75e4214a73485dfeffc2845e533c9bcfd4570",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-29T08:18:33.528Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/pre-filter",
+            "parent": "517368e37f6485fab9298a291dc6f099871bdf7d"
+          }
+        },
+        "createdAt": "2026-12-29T08:18:33.528Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -10972,13 +11382,14 @@
       "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
       "escalationTarget": null,
       "path": "context/work-intervals/implementation-gen1-baseline.json",
-      "status": "reconciled",
+      "status": "closed",
       "finalReconciliation": {
         "reconciliationSha256": "f2ab2399c79284eca48ed7d9e13a9d2d2d3bfd6bd14ecb2efe1738124a2b7339",
         "path": "context/work-intervals/reconciliations/f2ab2399c79284eca48ed7d9e13a9d2d2d3bfd6bd14ecb2efe1738124a2b7339.json",
         "targetHead": "6b2569a28d643c792832664b15069a3b31d8a264",
         "recordedAt": "2026-12-29T08:18:28.034Z"
-      }
+      },
+      "closedAt": "2026-12-29T08:18:35.967Z"
     },
     "history": [
       {
