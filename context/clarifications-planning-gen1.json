@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "workId": "pre-filter",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "58874ac73ce12310ad5902a7c01cfb191e286cc8056779d66719c3364f0ae4d2",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "eea5f6b9eb7c41e29289b6724c587675121931a7d5462885e3d8a80f7ccbf3c2",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Where should pre-filtering operate in the existing rule API? The approved specification requires a pre-filter step before rule evaluation, but the code currently supports one request at a time and batch rule evaluation over one data map.",
+      "answer": "Add pre-filter configuration to EvaluationRequest and apply it to a collection in the request data",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "To make the collection shape concrete in the plan, which location in EvaluationRequest.data should contain the items to pre-filter?",
+      "answer": "Use data.items as the collection",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-29T07:55:07.204Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
