@@ -25,6 +25,28 @@
       "authorityGroup": "product-approvers",
       "at": "2026-12-29T14:30:44.891Z",
       "answerId": "ans-1ef0843f9933580a"
+    },
+    {
+      "id": "D2",
+      "kind": "choice",
+      "about": "plan-accounting: file:README.md",
+      "answer": "Listed README.md in the plan as a supporting change (documentation): it serves the change, not one requirement.",
+      "by": "sflow",
+      "who": null,
+      "via": "hands-free",
+      "tool": null,
+      "at": "2026-12-29T15:01:10.302Z",
+      "accepts": [],
+      "effect": null,
+      "words": null,
+      "step": "implementation",
+      "value": {
+        "settledId": "STL-001",
+        "kind": "plan-accounting",
+        "subject": "file:README.md"
+      },
+      "mirroredFrom": "settled-decision:STL-001",
+      "answerId": "mir-fef286deefd463fa"
     }
   ],
   "mcpAuthorizations": {},
@@ -2004,6 +2026,19 @@
           "operationId": "vo-044b90a1fde1223c2bf4391a95569d51"
         },
         "openedAt": "2026-12-29T14:31:01.219Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:2f2e4d4f435386234544777c12ea97304a5a41c2dc9108c266be64c3e56f147b",
+        "bytes": 1672
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "7096e3d4f9b88cda765287221afe83fcf2d2dca22cab7be91fd0949dc2df5301",
+        "renderedSha256": "386785a197761cfca03ab0b1a22b1b3ba2af720819076d43e35d6f02d4691eb2",
+        "mode": "enforce"
       }
     },
     "verification": {
@@ -2206,6 +2241,14 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-12-29T15:01:10.302Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-001 (plan-accounting) settled by SFlow: Listed README.md in the plan as a supporting change (documentation): it serves the change, not one requirement. Evidence: README.md is documentation (the repository root)"
     }
   ],
   "measurement": {
@@ -3063,6 +3106,144 @@
         },
         "createdAt": "2026-12-29T14:31:01.333Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "a1892f4b-eb36-4c27-84bd-d880c244a058",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "TASK-1",
+          "branch": "TASK-1"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settled": "STL-001",
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-29T15:01:10.355Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "a1892f4b-eb36-4c27-84bd-d880c244a058",
+        "eventType": "decision-made",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "TASK-1"
+          ],
+          "branch": "TASK-1",
+          "canonicalBranch": "TASK-1",
+          "createdAt": "2026-12-29T08:37:08.998Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 3,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ok lets start a new story from this branch for that",
+          "updatedAt": "2026-12-29T15:01:10.302Z",
+          "workId": "TASK-1",
+          "workType": "task-feature"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "3d9ae38e8597644f4200f4fd433eda2224953d2259a9fa5a5f6dd4ad35a78749",
+          "lifecycleEventId": "a1892f4b-eb36-4c27-84bd-d880c244a058",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settled": "STL-001",
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "a1892f4b-eb36-4c27-84bd-d880c244a058",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "TASK-1",
+              "branch": "TASK-1"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settled": "STL-001",
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-29T15:01:10.355Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/TASK-1",
+            "parent": "0a40ec80587a9d6f3d02cd8b67952fc32e30dcd3"
+          }
+        },
+        "createdAt": "2026-12-29T15:01:10.355Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3177,6 +3358,34 @@
       ],
       "blockedCode": null,
       "recordSha256": "535346d0b844080e141f3b0cb119d2d9d9f071402dd96ec9d5e277644ea3b4f1"
+    },
+    "WT-954c141c7e2dae44b2ff9934f6eadce7c9d772b0b4f707bb3d6610469273b658": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "TASK-1",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "0c2567010760a3399b73cce21734ccc2abe5206c5d7ae77aaca62e6ff4e7707a",
+      "id": "WT-954c141c7e2dae44b2ff9934f6eadce7c9d772b0b4f707bb3d6610469273b658",
+      "inputSha256": "49a333099f826047776f2e5c9bbe61ec274024f14877d5e7017397a93689e65b",
+      "revision": 1,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "49a333099f826047776f2e5c9bbe61ec274024f14877d5e7017397a93689e65b",
+          "fingerprint": "386785a197761cfca03ab0b1a22b1b3ba2af720819076d43e35d6f02d4691eb2"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "ca9b95d141e4772133d8b1f88eded51ab3f8f0686d64bd79f7c8f7173de6b639"
     }
   },
   "scopeRevisions": [
@@ -3222,6 +3431,32 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:79774ca899e4e43cd49003e4c0a516e5b73381911dbf7877aac3b5a5c01b75ef"
+    }
+  ],
+  "settledDecisions": [
+    {
+      "id": "STL-001",
+      "kind": "plan-accounting",
+      "subject": "file:README.md",
+      "phase": "implementation",
+      "answer": "Listed README.md in the plan as a supporting change (documentation): it serves the change, not one requirement.",
+      "evidence": [
+        {
+          "what": "README.md is documentation",
+          "where": "the repository root"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "README.md",
+        "class": "documentation",
+        "writer": "copilot",
+        "basis": "recorded-write",
+        "reason": "documents the new public endpoint. Not applicable: documentation-only change; endpoint behavior is covered by API tests."
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-29T15:01:10.302Z"
     }
   ]
 }

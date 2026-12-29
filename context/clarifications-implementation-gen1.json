@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "TASK-1",
+  "phase": "implementation",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/implementation-gen1.md",
+  "promptSha256": "d0c25733d873493248ca6842af35c1f83b0b77895505e3d4ea10e4ede0b08fe9",
+  "groundingRecordPath": "context/implementation-gen1.json",
+  "groundingRecordSha256": "52deda2a118c47a948c3d02c67a296b6b3102735b0ec77033a3fc0b73c423c0e",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "What should happen if any input record cannot be ordered by the rule's sort field?",
+      "answer": "Reject the request if any record cannot be ordered.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should N=0, negative N, or N greater than the number of records behave?",
+      "answer": "Require N > 0; if N exceeds count, select all available records.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Which current evaluation operations should receive record filtering?",
+      "answer": "Ad-hoc POST /api/evaluate only.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-29T14:57:06.399Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "developer"
+}
