@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "pre-filter",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "24e39be0e859d27bfccb76894666ed32697816819163b331db28df61fa830a5e",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "24e39be0e859d27bfccb76894666ed32697816819163b331db28df61fa830a5e",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "pre-filter",
+    "head": "6b2569a28d643c792832664b15069a3b31d8a264",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/engine/PreFilter.java",
+      "status": "present",
+      "sha256": "4dde9280947d69771b2efcfe934affe84bb4f2abbe2bd5dd36e0ac932ebe9866",
+      "bytes": 3705,
+      "verdict": "planned",
+      "clauseIds": [
+        "PRE-FILTER:REQ-002",
+        "PRE-FILTER:REQ-003",
+        "PRE-FILTER:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+      "status": "present",
+      "sha256": "1fc8bbeb382ebbb71985a6be59890a266ebf736237179a80ea71cde83e8ae3a8",
+      "bytes": 1436,
+      "verdict": "planned",
+      "clauseIds": [
+        "PRE-FILTER:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/PreFilter.java",
+      "status": "present",
+      "sha256": "ea854a8aa3b658195ae62bf185a7a7f240675e9d992ed67d7cb821187e543b10",
+      "bytes": 1483,
+      "verdict": "planned",
+      "clauseIds": [
+        "PRE-FILTER:REQ-001",
+        "PRE-FILTER:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "985190c75574b510cfc2102f97725cd95e2bb58bff04a6fd3c227b935352d961",
+      "bytes": 4212,
+      "verdict": "planned",
+      "clauseIds": [
+        "PRE-FILTER:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/PreFilterTest.java",
+      "status": "present",
+      "sha256": "e5553fe7ae49d69446913465716f3e1f757303724d315cbcc820113c42071830",
+      "bytes": 9383,
+      "verdict": "planned",
+      "clauseIds": [
+        "PRE-FILTER:AC-001",
+        "PRE-FILTER:AC-002",
+        "PRE-FILTER:REQ-002",
+        "PRE-FILTER:REQ-003",
+        "PRE-FILTER:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "7040b47544a12c83adb558af82a985c0df78ee4c9699a665a10ac23d4c940162",
+      "bytes": 5682,
+      "verdict": "planned",
+      "clauseIds": [
+        "PRE-FILTER:AC-001",
+        "PRE-FILTER:AC-002",
+        "PRE-FILTER:REQ-001",
+        "PRE-FILTER:REQ-004"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 6,
+    "planned": 6,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "f2ab2399c79284eca48ed7d9e13a9d2d2d3bfd6bd14ecb2efe1738124a2b7339",
+  "reconciledAt": "2026-12-29T08:18:28.033Z",
+  "final": true,
+  "recordedAt": "2026-12-29T08:18:28.034Z",
+  "path": "context/work-intervals/reconciliations/f2ab2399c79284eca48ed7d9e13a9d2d2d3bfd6bd14ecb2efe1738124a2b7339.json"
+}
