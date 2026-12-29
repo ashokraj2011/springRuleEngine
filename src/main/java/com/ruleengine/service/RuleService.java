@@ -4,6 +4,7 @@ import com.ruleengine.engine.RuleEvaluator;
 import com.ruleengine.engine.RuleNotFoundException;
 import com.ruleengine.engine.RuleValidationException;
 import com.ruleengine.engine.RuleValidator;
+import com.ruleengine.engine.PreFilter;
 import com.ruleengine.model.BatchEvaluationRequest;
 import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
@@ -17,6 +18,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 
 @Service
@@ -37,7 +39,9 @@ public class RuleService {
     }
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
-        return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+        // @clause:PRE-FILTER:REQ-001 apply pre-filtering before ad-hoc rule evaluation.
+        Map<String, Object> data = PreFilter.apply(request.getData(), request.getPreFilter());
+        return evaluator.evaluate(request.getRule(), data, request.isIncludeTrace());
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {

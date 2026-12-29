@@ -16,6 +16,10 @@ public class EvaluationRequest {
 
     private boolean includeTrace = true;
 
+    // @clause:PRE-FILTER:REQ-001 add optional pre-filter configuration to ad-hoc evaluation.
+    @Valid
+    private PreFilter preFilter;
+
     public EvaluationRequest() {
     }
 
@@ -47,5 +51,13 @@ public class EvaluationRequest {
 
     public void setIncludeTrace(boolean includeTrace) {
         this.includeTrace = includeTrace;
+    }
+
+    public PreFilter getPreFilter() {
+        return preFilter;
+    }
+
+    public void setPreFilter(PreFilter preFilter) {
+        this.preFilter = preFilter;
     }
 }

@@ -85,4 +85,37 @@ class RuleEngineApiTest {
                         .content("{\"data\":{}}"))
                 .andExpect(status().isNotFound());
     }
+
+    // @ac:PRE-FILTER:REQ-001
+    // @ac:PRE-FILTER:REQ-002
+    // @ac:PRE-FILTER:AC-001
+    @Test
+    void preFiltersItemsBeforeAdHocRuleEvaluation() throws Exception {
+        String body = """
+            {"rule":{"name":"high-score","condition":{"field":"items[*].score","operator":"GTE","value":3},
+              "onMatch":{"selected":"high"},"onNoMatch":{"selected":"none"}},
+             "data":{"items":[{"id":"a","score":1},{"id":"b","score":4},{"id":"c","score":3},{"id":"d","score":2}]},
+             "preFilter":{"sortAttribute":"score","sortDirection":"ASC","selection":"FIRST","limit":2}}
+            """;
+
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false));
+    }
+
+    // @ac:PRE-FILTER:AC-002
+    // @ac:PRE-FILTER:AC-001
+    @Test
+    void zeroLimitPreventsItemsFromRuleEvaluation() throws Exception {
+        String body = """
+            {"rule":{"name":"always-with-data","condition":{"field":"items[*].score","operator":"GTE","value":1},
+              "onMatch":{"selected":"yes"},"onNoMatch":{"selected":"no"}},
+             "data":{"items":[{"score":5}]},
+             "preFilter":{"sortAttribute":"score","sortDirection":"ASC","selection":"FIRST","limit":0}}
+            """;
+
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false));
+    }
 }
