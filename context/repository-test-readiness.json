@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "kind": "story-test-readiness",
+  "workId": "TASK-1",
+  "required": false,
+  "baselineObservation": "pending-not-verified",
+  "repositories": [
+    {
+      "repository": "springruleengine",
+      "sourceCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "receiptSourceCommit": null,
+      "scope": "full",
+      "status": "missing",
+      "receiptSha256": null,
+      "baselineSha256": null,
+      "sourceManifestSha256": null,
+      "planId": null,
+      "testToolStatus": "not-checked",
+      "testTools": [],
+      "commandResults": [],
+      "testResults": [],
+      "existingFailureDisposition": "test-configuration-pending"
+    }
+  ],
+  "guidance": "Test setup and earlier results never hold up a Story's start. SFlow runs the unit tests once in the background on the starting code, and the agent sets them up where they cannot run. A test that failed the same way before the Story is named at Ship; one this Story breaks is repaired. Intake creates no pass and waives no later check.\n- Copilot: /sf-test-setup\n- Shell: singularity-flow capability test-setup --json\n- VS Code (model-free): not available for this action"
+}
