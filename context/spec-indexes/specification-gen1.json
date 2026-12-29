@@ -1,0 +1,144 @@
+{
+  "clauses": [
+    {
+      "anchor": "[PRE-FILTER:REQ-001]",
+      "body": "The rule-evaluation configuration or DSL must support a pre-filter step that applies before rule evaluation and receives the configured sort attribute, direction, and limit. *(S1, S2, S3, S4)*",
+      "bodySha256": "9689067fea3abb3456e1a4afb7b2b49cb336cbedb32aa6192961551e1a9278d6",
+      "dependsOn": [],
+      "id": "PRE-FILTER:REQ-001",
+      "namespace": "PRE-FILTER",
+      "number": 1,
+      "source": {
+        "line": 98,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[PRE-FILTER:REQ-002]",
+      "body": "The pre-filter must sort by the configured attribute in ascending or descending order and select the first or last N items according to the configured direction. *(S1, S2)*",
+      "bodySha256": "0678b7c5b8608fc0c9a87f20ce2c25f39363d553f8aa7f2270cb29f39c439fde",
+      "dependsOn": [],
+      "id": "PRE-FILTER:REQ-002",
+      "namespace": "PRE-FILTER",
+      "number": 2,
+      "source": {
+        "line": 99,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[PRE-FILTER:REQ-003]",
+      "body": "The pre-filter must handle equal and missing values deterministically: equal values retain input order, and null or missing values remain at the end. *(S3)* [scope:SRI-0da7196a213c]",
+      "bodySha256": "2a3745d1f6e7b159d9b361c663595b91d17afaf5d8248ee86086cc8d46395496",
+      "dependsOn": [],
+      "id": "PRE-FILTER:REQ-003",
+      "namespace": "PRE-FILTER",
+      "number": 3,
+      "source": {
+        "line": 100,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[PRE-FILTER:REQ-004]",
+      "body": "The pre-filter must reject negative N values before rule evaluation starts. *(S4)*",
+      "bodySha256": "0fed425d6cf047f618ae5768e327882c93f4375ae13a879ddfd1d7e33fc620aa",
+      "dependsOn": [],
+      "id": "PRE-FILTER:REQ-004",
+      "namespace": "PRE-FILTER",
+      "number": 4,
+      "propertySpec": {
+        "forAny": "integer n less than 0",
+        "proofKind": "property",
+        "rule": "rejected(n) == true"
+      },
+      "source": {
+        "line": 101,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[PRE-FILTER:AC-002]",
+      "body": "When N is zero, the pre-filter must return no items and rule evaluation must receive no items. *(S3)*",
+      "bodySha256": "ebc93e749adc0f9e25a43579e3dad22f5476a2be3fb53ccbcf2dc0da2080aa3d",
+      "dependsOn": [],
+      "id": "PRE-FILTER:AC-002",
+      "namespace": "PRE-FILTER",
+      "number": 2,
+      "propertySpec": {
+        "forAny": "integer n equal to 0",
+        "proofKind": "property",
+        "rule": "selectedCount(n) == 0"
+      },
+      "source": {
+        "line": 106,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "PRE-FILTER:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[PRE-FILTER:AC-001]",
+      "body": "Unit tests must cover ascending and descending sorting, first-N and last-N selection, limit boundaries, equal-value ties, missing values, negative limits, and integration with rule evaluation. [scope:SRI-302075ced360] *(S1, S2, S3, S4)*",
+      "bodySha256": "438b0694100df206f4d170b58e6b1d5551690436a160f0d3ade2d8afd01be22c",
+      "dependsOn": [],
+      "id": "PRE-FILTER:AC-001",
+      "namespace": "PRE-FILTER",
+      "number": 1,
+      "source": {
+        "line": 111,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "PRE-FILTER:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "bc40a66f6dc9c6cc5caa8d9d071e45c44f7c5bf6b82e6535e819b5e94a208c9c",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 7625,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "8ae15561f513d35dc1d8b77fea4544eaf34f98647900ebad4fbf21a765b4558e"
+  },
+  "workId": "pre-filter"
+}
