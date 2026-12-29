@@ -1877,6 +1877,14 @@
       "event": "phase_generated",
       "phase": "intake",
       "detail": "generation 1"
+    },
+    {
+      "at": "2026-12-29T13:34:53.363Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": "sflow-source-reviewer",
+      "event": "source_review_submitted",
+      "phase": "intake",
+      "detail": "98938c4361631283e26fe499f2f8d397ab9a7473066815b5293bd5228a13e7af"
     }
   ],
   "measurement": {
@@ -2170,6 +2178,144 @@
         },
         "createdAt": "2026-12-29T13:33:34.956Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "ff3c168f-6c61-4698-9cc1-ad2f38ac5529",
+        "type": "evidence-recorded",
+        "subject": {
+          "kind": "story",
+          "id": "TASK-1",
+          "branch": "TASK-1"
+        },
+        "phaseId": "intake",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "sflow-source-reviewer",
+        "authorityGroup": null,
+        "payload": {
+          "kind": "source-grounded-review",
+          "reportSha256": "98938c4361631283e26fe499f2f8d397ab9a7473066815b5293bd5228a13e7af",
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-29T13:34:52.241Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "ff3c168f-6c61-4698-9cc1-ad2f38ac5529",
+        "eventType": "evidence-recorded",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "TASK-1"
+          ],
+          "branch": "TASK-1",
+          "canonicalBranch": "TASK-1",
+          "createdAt": "2026-12-29T08:37:08.998Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "intake",
+          "generation": 1,
+          "phase": "intake",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 0,
+            "total": 3,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 0,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "intake",
+              "status": "in_progress",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "ok lets start a new story from this branch for that",
+          "updatedAt": "2026-12-29T13:34:53.363Z",
+          "workId": "TASK-1",
+          "workType": "task-feature"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "sflow-source-reviewer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "3d9ae38e8597644f4200f4fd433eda2224953d2259a9fa5a5f6dd4ad35a78749",
+          "lifecycleEventId": "ff3c168f-6c61-4698-9cc1-ad2f38ac5529",
+          "lifecyclePayload": {
+            "decision": null,
+            "kind": "source-grounded-review",
+            "reportSha256": "98938c4361631283e26fe499f2f8d397ab9a7473066815b5293bd5228a13e7af",
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "e16cd8b47f472973823a1a53294c77ac6551285c4df75e916c739611c3bc1d23",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "ff3c168f-6c61-4698-9cc1-ad2f38ac5529",
+            "type": "evidence-recorded",
+            "subject": {
+              "kind": "story",
+              "id": "TASK-1",
+              "branch": "TASK-1"
+            },
+            "phaseId": "intake",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "sflow-source-reviewer",
+            "authorityGroup": null,
+            "payload": {
+              "kind": "source-grounded-review",
+              "reportSha256": "98938c4361631283e26fe499f2f8d397ab9a7473066815b5293bd5228a13e7af",
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-29T13:34:52.241Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/TASK-1",
+            "parent": "aa3ca16794c975a3a429ad437322a387f5143589"
+          }
+        },
+        "createdAt": "2026-12-29T13:34:52.241Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -2224,6 +2370,46 @@
       ],
       "blockedCode": null,
       "recordSha256": "b8eb52c4ce384a5b31d03f7e0a2cabe937147846b946496ce3c1708f3c80c451"
+    },
+    "WT-ee3fe78f6745d49ed47b1f39c6ee777e85b8cc2420ca4c343c0f99db5be229f2": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "TASK-1",
+      "phaseId": "intake",
+      "generation": 1,
+      "role": "source-reviewer",
+      "repositoryIdentity": "94bc4fcf21785bb000a6b7cf0d5489269bacaf5106ecc3e25c5a297c3929796e",
+      "storyIdentity": "0c2567010760a3399b73cce21734ccc2abe5206c5d7ae77aaca62e6ff4e7707a",
+      "id": "WT-ee3fe78f6745d49ed47b1f39c6ee777e85b8cc2420ca4c343c0f99db5be229f2",
+      "inputSha256": "f1c8f468d0ae8b45926cd4da000ad14c15403d7842eb77f49f570abd79c771ea",
+      "revision": 5,
+      "state": "complete",
+      "continuations": 0,
+      "maximumContinuations": 2,
+      "repairConsumed": 0,
+      "conditions": [
+        "26e650d11291e0fa54ac12da92290dffb8895c3711f0c1a2f7b4fbb993e77c48"
+      ],
+      "checkpoints": [
+        {
+          "kind": "review-check",
+          "inputSha256": "f1c8f468d0ae8b45926cd4da000ad14c15403d7842eb77f49f570abd79c771ea",
+          "fingerprint": "e9d4c5e10d8581b577baaea0001807539fba6d4361e764f17cb365c8304f0564"
+        },
+        {
+          "kind": "retention-requested",
+          "inputSha256": "f1c8f468d0ae8b45926cd4da000ad14c15403d7842eb77f49f570abd79c771ea",
+          "fingerprint": "98938c4361631283e26fe499f2f8d397ab9a7473066815b5293bd5228a13e7af"
+        },
+        {
+          "kind": "retained-review",
+          "inputSha256": "f1c8f468d0ae8b45926cd4da000ad14c15403d7842eb77f49f570abd79c771ea",
+          "fingerprint": "1ba24a839a11d4fc83060b337d50b21dbea6e8e1d0e44194c871ee3a22dab023"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "65c190c6b9671815ccf8f9b303d941b4228b5e665f3768cc8d7296f8a295fb21"
     }
   }
 }

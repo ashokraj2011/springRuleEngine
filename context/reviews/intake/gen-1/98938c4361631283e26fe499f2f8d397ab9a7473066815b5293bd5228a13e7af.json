@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "phase": "intake",
+  "generation": 1,
+  "reportSha256": "98938c4361631283e26fe499f2f8d397ab9a7473066815b5293bd5228a13e7af",
+  "lifecycleEventId": "ff3c168f-6c61-4698-9cc1-ad2f38ac5529",
+  "report": {
+    "schemaVersion": 1,
+    "resultType": "source-grounded-review",
+    "kind": "document",
+    "binding": {
+      "workId": "TASK-1",
+      "phase": "intake",
+      "generation": 1,
+      "sources": [
+        {
+          "id": "story",
+          "path": ".sflow-state/USER-STORY.md",
+          "textSha256": "575a222b9858bfced5c0463f7c4c3128e37ac41798e4fb1ac35b90f982cc2e75",
+          "originalSha256": "2a27ec5671667697a0a575ad4f097532081c3d7dc22918e1a756fc257fc6650f"
+        }
+      ],
+      "clarifications": [
+        {
+          "id": "clarification:current-phase",
+          "phase": "intake",
+          "generation": 1,
+          "path": "context/clarifications-intake-gen1.json",
+          "sha256": "c0e29a441a5a34bfed194376c8248c905c272e4f7e3c0cfb62e1433e25d82c91"
+        }
+      ],
+      "artifact": {
+        "path": ".sflow-state/artifacts/intake/intake.md",
+        "sha256": "60ef6e1ff0d47cdec3652d7e22d10180587e05c8a8e2c9e0ba4765dc3699cf1e"
+      }
+    },
+    "reviewer": {
+      "agentId": "sflow-source-reviewer",
+      "readOnly": true
+    },
+    "sourcesReviewed": [
+      "story"
+    ],
+    "clarificationsReviewed": [
+      "clarification:current-phase"
+    ],
+    "rows": [
+      {
+        "id": "source-request",
+        "sourceId": "story",
+        "outcome": "consistent",
+        "line": 1,
+        "quote": "# TASK-1 — ok lets start a new story from this branch for that"
+      },
+      {
+        "id": "sizing-guidance",
+        "sourceId": "story",
+        "outcome": "consistent",
+        "line": 9,
+        "quote": "## How SFlow sizes this task"
+      }
+    ],
+    "findings": []
+  },
+  "provenance": {
+    "reviewerAgentId": "sflow-source-reviewer",
+    "reviewerAgentSha256": "3b0a66f356ec6ac82dd080f271c0e64cce71d22c660881ef6ccdca0ce1bcadf8",
+    "reviewerActor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "dispatch": {
+      "sessionDigest": "3118b02c997a20b41339b3c61f378bef7b126a232b7ebb838f22c260d0f57c98",
+      "turnDigest": "b16d1c1f5d85e3c45fed57dc2327b71521ed72be343d96484cc5b995025036b3",
+      "dispatchDigest": "97ee9afe8b8bbc1c780d6ba632ee1e3ca31d2181c42861bcf7efbdc69f8c729b"
+    },
+    "authorAgentId": "product-owner",
+    "readOnly": true
+  },
+  "submittedAt": "2026-12-29T13:34:53.363Z",
+  "recordSha256": "10db915c2f3c153a2206fe60258b27fe46c728df7fcc288f8e14884aa35669be"
+}
