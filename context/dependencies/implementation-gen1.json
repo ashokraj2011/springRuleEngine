@@ -1,0 +1,118 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "TASK-1",
+  "phase": "implementation",
+  "generation": 1,
+  "publishedAt": "2026-12-29T16:30:21.849Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:79774ca899e4e43cd49003e4c0a516e5b73381911dbf7877aac3b5a5c01b75ef"
+  },
+  "receipt": {
+    "path": "context/implementation-gen1.json",
+    "sha256": "sha256:52deda2a118c47a948c3d02c67a296b6b3102735b0ec77033a3fc0b73c423c0e"
+  },
+  "claimMaps": [
+    {
+      "phase": "intake",
+      "kind": "planned",
+      "generation": 1,
+      "path": "context/claims/intake-gen1-planned.json",
+      "sha256": "9d0c05013d3cf58b1e7c658816108fc4befc2a1ae26bb5aabacb29456d747681"
+    }
+  ],
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:b7223a70ebcab976db05cd65c1f26e308e525a9e3e4bb6755837f0b8883efd70"
+  },
+  "edges": [
+    {
+      "kind": "input",
+      "clause": "TASK-1:REQ-001",
+      "statementSha256": "a0275a4f47cd8965345d2c0f67ada5e9bc01d609d90bbdea88656d9a81c0fe95"
+    },
+    {
+      "kind": "input",
+      "clause": "TASK-1:REQ-002",
+      "statementSha256": "348fbf4e10b6beca44d502af2be73a5516a9d76174625a0a53fbf4bf04e43609"
+    },
+    {
+      "kind": "claim",
+      "clause": "TASK-1:REQ-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "TASK-1:REQ-002"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/model/RuleDefinition.java"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-002",
+      "path": "src/main/java/com/ruleengine/api/RuleController.java"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-002",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "path",
+      "clause": "TASK-1:REQ-002",
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/engine/RuleEvaluator.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/model/RuleDefinition.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "TASK-1:REQ-001",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "TASK-1:REQ-002",
+      "path": "src/main/java/com/ruleengine/api/RuleController.java"
+    },
+    {
+      "kind": "binding",
+      "clause": "TASK-1:REQ-002",
+      "path": "src/main/java/com/ruleengine/service/RuleService.java"
+    }
+  ],
+  "unclaimedPaths": [
+    "src/main/java/com/ruleengine/model/FilteredEvaluationRequest.java"
+  ],
+  "coverage": {
+    "state": "unresolved",
+    "reasons": [
+      "unclaimed-paths"
+    ]
+  },
+  "recordSha256": "sha256:20c938f14c43797023dd04d22ca18e3d59f308d208fe24a53864f2db896534cc"
+}
