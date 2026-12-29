@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "TASK-1",
+  "phase": "intake",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/intake-gen1.md",
+  "promptSha256": "eb6eca3c1ef9aad4e0702a1c721ed220273ee6d1cd83c73ecc4417a96154f89d",
+  "groundingRecordPath": "context/intake-gen1.json",
+  "groundingRecordSha256": "ba7a454fcba1b472da801e741f361611ae7c05ddb87f25f28f67316f3d5d5b60",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "For the new Story about the Filter idea, what collection should be ordered and limited?",
+      "answer": "Multiple input records before evaluating rules.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "Also clarify how first/last and N should be chosen; these choices affect which items enter evaluation and the request/rule contract.",
+      "answer": "Each evaluation request supplies direction and N.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Which record field should be used to order the input records, and should the request choose ascending/descending order or should that be fixed?",
+      "answer": "The sort field should be given in the rule definition; each evaluation request supplies ascending or descending order.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "After filtering the input records, how should the rule be evaluated and reported?",
+      "answer": "Evaluate the rule once per selected record and return one result per record.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "How should selection behave when records tie on the rule-defined sort field or a record lacks that field?",
+      "answer": "Keep records with equal sort-field values in their original input order.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-29T13:31:56.757Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "product-owner"
+}
