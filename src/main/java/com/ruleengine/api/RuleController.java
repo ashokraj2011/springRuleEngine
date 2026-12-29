@@ -24,6 +24,12 @@ public class RuleController {
         return service.evaluateAdHoc(request);
     }
 
+    // @clause:TASK-1:REQ-002 Exposes filtered ad-hoc evaluation as one response per selected record.
+    @PostMapping("/evaluate/filtered")
+    public List<EvaluationResponse> evaluateFiltered(@Valid @RequestBody FilteredEvaluationRequest request) {
+        return service.evaluateFiltered(request);
+    }
+
     @PostMapping("/evaluate/batch")
     public BatchEvaluationResponse evaluateBatch(@Valid @RequestBody BatchEvaluationRequest request) {
         return service.evaluateBatch(request);

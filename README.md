@@ -31,6 +31,12 @@ mvn test
 ```
 Response contains `matched`, resolved `output`, timing and a per-condition `trace`.
 
+## Evaluate filtered records
+`POST /api/evaluate/filtered` evaluates a rule for the selected records after sorting by the rule's `sortField`.
+The request supplies `records`, `sortOrder` (`ASC` or `DESC`), `selectionEnd` (`FIRST` or `LAST`), and a positive `n`.
+Equal sort values retain input order; missing, null, or unorderable sort values reject the request. If `n` exceeds
+the record count, all available records are selected. The response is an array with one evaluation result per record.
+
 ## Rule format
 - Groups: `logic` = `ALL`/`AND`, `ANY`/`OR`, `NOT` with `conditions` (or `condition` for NOT). Nest freely.
 - Leaves: `field`, `operator`, `value` (or `valueField` to compare with another field), optional `caseSensitive`.

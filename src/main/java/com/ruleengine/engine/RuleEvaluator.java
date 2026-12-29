@@ -5,6 +5,7 @@ import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.ConditionNode;
 import com.ruleengine.model.ConditionTrace;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.FilteredEvaluationRequest;
 import com.ruleengine.model.LogicalOperator;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.ValidationResult;
@@ -47,6 +48,42 @@ public class RuleEvaluator {
             throw new RuleValidationException(validation.errors());
         }
 
+        return evaluateValidated(rule, data, includeTrace);
+    }
+
+    // @clause:TASK-1:REQ-002 Evaluates every selected record independently and returns one response per record.
+    public List<EvaluationResponse> evaluateRecords(
+            RuleDefinition rule,
+            List<Map<String, Object>> records,
+            int n,
+            FilteredEvaluationRequest.SelectionEnd selectionEnd,
+            FilteredEvaluationRequest.SortOrder sortOrder,
+            boolean includeTrace
+    ) {
+        ValidationResult validation = ruleValidator.validate(rule);
+        if (!validation.valid()) {
+            throw new RuleValidationException(validation.errors());
+        }
+        if (rule.getSortField() == null || rule.getSortField().isBlank()) {
+            throw new RuleValidationException(List.of("Rule sortField must not be blank for filtered evaluation"));
+        }
+        if (records == null || records.isEmpty()) {
+            throw new RuleValidationException(List.of("Input records must not be empty"));
+        }
+        if (n <= 0) {
+            throw new RuleValidationException(List.of("N must be greater than zero"));
+        }
+        if (selectionEnd == null || sortOrder == null) {
+            throw new RuleValidationException(List.of("Sort order and selection end must be provided"));
+        }
+
+        List<Map<String, Object>> selected = selectRecords(records, rule.getSortField(), n, selectionEnd, sortOrder);
+        return selected.stream()
+                .map(record -> evaluateValidated(rule, record, includeTrace))
+                .toList();
+    }
+
+    private EvaluationResponse evaluateValidated(RuleDefinition rule, Map<String, Object> data, boolean includeTrace) {
         long startNanos = System.nanoTime();
         Map<String, Object> safeData = data != null ? data : Map.of();
 
@@ -83,6 +120,54 @@ public class RuleEvaluator {
                 elapsedMs,
                 includeTrace ? trace : null
         );
+    }
+
+    // @clause:TASK-1:REQ-001 Orders by the rule field, rejects unorderable values, and selects the requested end.
+    private List<Map<String, Object>> selectRecords(
+            List<Map<String, Object>> records,
+            String sortField,
+            int n,
+            FilteredEvaluationRequest.SelectionEnd selectionEnd,
+            FilteredEvaluationRequest.SortOrder sortOrder
+    ) {
+        List<OrderedRecord> ordered = new ArrayList<>(records.size());
+        for (int index = 0; index < records.size(); index++) {
+            Map<String, Object> record = records.get(index);
+            FieldResolver.ResolvedField resolved = fieldResolver.resolve(record, sortField);
+            if (!resolved.exists() || resolved.value() == null) {
+                throw new RuleValidationException(List.of(
+                        "records[" + index + "] is missing a non-null sortField value: " + sortField));
+            }
+            if (!ordered.isEmpty()
+                    && comparator.compare(ordered.get(0).sortValue(), resolved.value(), false).isEmpty()) {
+                throw new RuleValidationException(List.of(
+                        "records[" + index + "] has a sortField value that cannot be ordered with other records"));
+            }
+            ordered.add(new OrderedRecord(record, resolved.value(), index));
+        }
+
+        ordered.sort((left, right) -> {
+            OptionalInt compared = comparator.compare(left.sortValue(), right.sortValue(), false);
+            if (compared.isEmpty()) {
+                throw new RuleValidationException(List.of("Sort field values cannot be ordered consistently"));
+            }
+            int result = compared.getAsInt();
+            if (sortOrder == FilteredEvaluationRequest.SortOrder.DESC) {
+                result = Integer.compare(0, result);
+            }
+            return result != 0 ? result : Integer.compare(left.inputIndex(), right.inputIndex());
+        });
+
+        int selectedCount = Math.min(n, ordered.size());
+        int start = selectionEnd == FilteredEvaluationRequest.SelectionEnd.FIRST
+                ? 0
+                : ordered.size() - selectedCount;
+        return ordered.subList(start, start + selectedCount).stream()
+                .map(OrderedRecord::data)
+                .toList();
+    }
+
+    private record OrderedRecord(Map<String, Object> data, Object sortValue, int inputIndex) {
     }
 
     public BatchEvaluationResponse evaluateBatch(

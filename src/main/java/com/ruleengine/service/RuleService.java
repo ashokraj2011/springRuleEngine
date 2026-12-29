@@ -9,6 +9,7 @@ import com.ruleengine.model.BatchEvaluationResponse;
 import com.ruleengine.model.ComparisonOperator;
 import com.ruleengine.model.EvaluationRequest;
 import com.ruleengine.model.EvaluationResponse;
+import com.ruleengine.model.FilteredEvaluationRequest;
 import com.ruleengine.model.OperatorInfo;
 import com.ruleengine.model.RuleDefinition;
 import com.ruleengine.model.SavedRuleEvaluationRequest;
@@ -38,6 +39,18 @@ public class RuleService {
 
     public EvaluationResponse evaluateAdHoc(EvaluationRequest request) {
         return evaluator.evaluate(request.getRule(), request.getData(), request.isIncludeTrace());
+    }
+
+    // @clause:TASK-1:REQ-002 Routes filtered ad-hoc requests to one independent evaluation per selected record.
+    public List<EvaluationResponse> evaluateFiltered(FilteredEvaluationRequest request) {
+        return evaluator.evaluateRecords(
+                request.getRule(),
+                request.getRecords(),
+                request.getN(),
+                request.getSelectionEnd(),
+                request.getSortOrder(),
+                request.isIncludeTrace()
+        );
     }
 
     public BatchEvaluationResponse evaluateBatch(BatchEvaluationRequest request) {

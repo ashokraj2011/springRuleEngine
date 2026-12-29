@@ -16,6 +16,9 @@ public class RuleDefinition {
 
     private String description;
 
+    // @clause:TASK-1:REQ-001 Carries the field used to order records for filtered evaluation.
+    private String sortField;
+
     private int priority = 0;
 
     private boolean enabled = true;
@@ -54,6 +57,14 @@ public class RuleDefinition {
 
     public void setDescription(String description) {
         this.description = description;
+    }
+
+    public String getSortField() {
+        return sortField;
+    }
+
+    public void setSortField(String sortField) {
+        this.sortField = sortField;
     }
 
     public int getPriority() {
