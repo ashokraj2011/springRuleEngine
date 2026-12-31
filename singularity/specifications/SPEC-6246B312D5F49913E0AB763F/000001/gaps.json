@@ -1,0 +1,296 @@
+{
+  "events": [
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "clauses": [
+        "SPEC-6246B312D5F49913E0AB763F:REQ-002",
+        "SPEC-6246B312D5F49913E0AB763F:AC-002"
+      ],
+      "event": "opened",
+      "evidence": [
+        "R-006"
+      ],
+      "gap": "GAP-001",
+      "kind": "vague-term",
+      "options": [
+        {
+          "changesCode": true,
+          "id": "O1",
+          "why": "It gives callers the same comparisons and logical groups they already use for rules.",
+          "wording": "Support the existing `ConditionNode` condition language."
+        },
+        {
+          "changes": [
+            {
+              "after": "A supplied non-null `preFilter` SHALL be a single `ConditionNode` leaf using `EQUALS`, with existing validation and matching semantics, and other operators or logical groups SHALL be rejected with HTTP 400. [SPEC-6246B312D5F49913E0AB763F:REQ-002]",
+              "before": "A supplied non-null `preFilter` SHALL use the existing `ConditionNode` format, validation rules and condition-matching semantics. [SPEC-6246B312D5F49913E0AB763F:REQ-002]"
+            },
+            {
+              "after": "Using the request in AC-001 with `n` set to 5 and `preFilter` set to `{\"field\":\"score\",\"operator\":\"GT\",\"value\":1}` returns HTTP 400. [SPEC-6246B312D5F49913E0AB763F:AC-002]",
+              "before": "Using the request in AC-001 with `n` set to 5 and `preFilter` set to `{\"field\":\"score\",\"operator\":\"GT\",\"value\":1}` returns HTTP 200 with results for `b` and `c`. [SPEC-6246B312D5F49913E0AB763F:AC-002]"
+            }
+          ],
+          "changesCode": true,
+          "id": "O2",
+          "why": "Choose this if equality filtering is sufficient and a smaller contract is preferred.",
+          "wording": "Support only a single `EQUALS` leaf condition."
+        }
+      ],
+      "proposal": "P-010",
+      "question": "What conditions should a caller be able to express in `preFilter`?",
+      "recommended": "O1",
+      "why": "The request does not say whether filtering needs the engine's full condition language or only equality checks."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "choice": "Support the existing `ConditionNode` condition language.",
+      "event": "decided",
+      "gap": "GAP-001",
+      "option": "O1",
+      "reason": "It gives callers the same comparisons and logical groups they already use for rules."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "clauses": [
+        "SPEC-6246B312D5F49913E0AB763F:REQ-003",
+        "SPEC-6246B312D5F49913E0AB763F:AC-001"
+      ],
+      "event": "opened",
+      "evidence": [
+        "R-002",
+        "R-004",
+        "R-005"
+      ],
+      "gap": "GAP-002",
+      "kind": "missing-boundary",
+      "options": [
+        {
+          "changesCode": true,
+          "id": "O1",
+          "why": "The selection limit applies to eligible records and excluded records do not need sort values.",
+          "wording": "Filter first, then validate sort values, sort and select."
+        },
+        {
+          "changes": [
+            {
+              "after": "The service SHALL validate sort values, sort and select up to `n` records before applying `preFilter`, and SHALL evaluate the rule independently for each selected record that passes the filter. [SPEC-6246B312D5F49913E0AB763F:REQ-003]",
+              "before": "The service SHALL apply `preFilter` to `records` before validating sort values, sorting and selecting up to `n` records, and SHALL evaluate the rule independently for each selected record. [SPEC-6246B312D5F49913E0AB763F:REQ-003]"
+            },
+            {
+              "after": "Using `POST /api/evaluate/filtered` with `{\"rule\":{\"name\":\"r\",\"sortField\":\"score\",\"condition\":{\"field\":\"pass\",\"operator\":\"EQUALS\",\"value\":true},\"onMatch\":{\"id\":\"${id}\"},\"onNoMatch\":{\"id\":\"${id}\"}},\"records\":[{\"id\":\"a\",\"score\":1,\"active\":false,\"pass\":true},{\"id\":\"b\",\"score\":2,\"active\":true,\"pass\":false},{\"id\":\"c\",\"score\":3,\"active\":true,\"pass\":true}],\"sortOrder\":\"ASC\",\"selectionEnd\":\"FIRST\",\"n\":2,\"includeTrace\":false,\"preFilter\":{\"field\":\"active\",\"operator\":\"EQUALS\",\"value\":true}}` returns HTTP 200 and one result, with `output.id` equal to `b` and `matched` equal to `false`. [SPEC-6246B312D5F49913E0AB763F:AC-001]",
+              "before": "Using `POST /api/evaluate/filtered` with `{\"rule\":{\"name\":\"r\",\"sortField\":\"score\",\"condition\":{\"field\":\"pass\",\"operator\":\"EQUALS\",\"value\":true},\"onMatch\":{\"id\":\"${id}\"},\"onNoMatch\":{\"id\":\"${id}\"}},\"records\":[{\"id\":\"a\",\"score\":1,\"active\":false,\"pass\":true},{\"id\":\"b\",\"score\":2,\"active\":true,\"pass\":false},{\"id\":\"c\",\"score\":3,\"active\":true,\"pass\":true}],\"sortOrder\":\"ASC\",\"selectionEnd\":\"FIRST\",\"n\":2,\"includeTrace\":false,\"preFilter\":{\"field\":\"active\",\"operator\":\"EQUALS\",\"value\":true}}` returns HTTP 200 and two results, with `output.id` values `b`, `c` and `matched` values `false`, `true`, respectively. [SPEC-6246B312D5F49913E0AB763F:AC-001]"
+            }
+          ],
+          "changesCode": true,
+          "id": "O2",
+          "why": "Choose this if `n` must continue to apply to the original input before the predicate.",
+          "wording": "Validate sort values, sort and select first, then filter the selected records."
+        }
+      ],
+      "proposal": "P-011",
+      "question": "Should the pre-filter run before or after the existing sort and `n` selection?",
+      "recommended": "O1",
+      "why": "The order determines which records are evaluated and whether excluded records need valid sort values."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "choice": "Filter first, then validate sort values, sort and select.",
+      "event": "decided",
+      "gap": "GAP-002",
+      "option": "O1",
+      "reason": "The selection limit applies to eligible records and excluded records do not need sort values."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "clauses": [
+        "SPEC-6246B312D5F49913E0AB763F:REQ-004",
+        "SPEC-6246B312D5F49913E0AB763F:AC-003"
+      ],
+      "event": "opened",
+      "evidence": [
+        "R-002",
+        "R-003"
+      ],
+      "gap": "GAP-003",
+      "kind": "missing-unwanted-path",
+      "options": [
+        {
+          "changesCode": true,
+          "id": "O1",
+          "why": "No surviving records is a valid filtering result.",
+          "wording": "Return HTTP 200 with an empty result array."
+        },
+        {
+          "changes": [
+            {
+              "after": "WHEN no record survives the pre-filter, the service SHALL return HTTP 400 after validating the request and rule. [SPEC-6246B312D5F49913E0AB763F:REQ-004]",
+              "before": "WHEN no record survives the pre-filter, the service SHALL return HTTP 200 with an empty array after validating the request and rule. [SPEC-6246B312D5F49913E0AB763F:REQ-004]"
+            },
+            {
+              "after": "Using the request in AC-001 with `records` set to `[{\"id\":\"a\",\"score\":1,\"active\":false,\"pass\":true}]` returns HTTP 400. [SPEC-6246B312D5F49913E0AB763F:AC-003]",
+              "before": "Using the request in AC-001 with `records` set to `[{\"id\":\"a\",\"score\":1,\"active\":false,\"pass\":true}]` returns HTTP 200 and `[]`. [SPEC-6246B312D5F49913E0AB763F:AC-003]"
+            }
+          ],
+          "changesCode": true,
+          "id": "O2",
+          "why": "Choose this if callers must treat an empty filtered set as an invalid request.",
+          "wording": "Return HTTP 400 when no record survives."
+        }
+      ],
+      "proposal": "P-012",
+      "question": "What should happen when no record survives the pre-filter?",
+      "recommended": "O1",
+      "why": "A valid non-empty input can become empty after filtering, which the current request validation does not describe."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "choice": "Return HTTP 200 with an empty result array.",
+      "event": "decided",
+      "gap": "GAP-003",
+      "option": "O1",
+      "reason": "No surviving records is a valid filtering result."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "clauses": [
+        "SPEC-6246B312D5F49913E0AB763F:REQ-007",
+        "SPEC-6246B312D5F49913E0AB763F:AC-006"
+      ],
+      "event": "opened",
+      "evidence": [
+        "R-002"
+      ],
+      "gap": "GAP-004",
+      "kind": "missing-boundary",
+      "options": [
+        {
+          "changesCode": true,
+          "id": "O1",
+          "why": "It preserves the same no-filter behavior for both common representations of an absent optional field.",
+          "wording": "Treat null and omission alike."
+        },
+        {
+          "changes": [
+            {
+              "after": "An omitted `preFilter` SHALL leave all records eligible for the existing sorting and selection behavior, and an explicit null `preFilter` SHALL be rejected with HTTP 400. [SPEC-6246B312D5F49913E0AB763F:REQ-007]",
+              "before": "An omitted or null `preFilter` SHALL leave all records eligible for the existing sorting and selection behavior. [SPEC-6246B312D5F49913E0AB763F:REQ-007]"
+            },
+            {
+              "after": "Using the request in AC-001 with `preFilter` omitted returns HTTP 200 with results for `a` and `b` in that order; setting `preFilter` to null instead returns HTTP 400. [SPEC-6246B312D5F49913E0AB763F:AC-006]",
+              "before": "Using the request in AC-001 with `preFilter` omitted, or with `preFilter` set to null, returns HTTP 200 with results for `a` and `b` in that order. [SPEC-6246B312D5F49913E0AB763F:AC-006]"
+            }
+          ],
+          "changesCode": true,
+          "id": "O2",
+          "why": "Choose this if explicitly supplied filters must always contain a condition.",
+          "wording": "Allow omission but reject explicit null with HTTP 400."
+        }
+      ],
+      "proposal": "P-013",
+      "question": "Should an explicit null `preFilter` behave like an omitted field?",
+      "recommended": "O1",
+      "why": "Clients may serialize optional fields as null, and rejecting them differs from omitting the field."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "choice": "Treat null and omission alike.",
+      "event": "decided",
+      "gap": "GAP-004",
+      "option": "O1",
+      "reason": "It preserves the same no-filter behavior for both common representations of an absent optional field."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "clauses": [
+        "SPEC-6246B312D5F49913E0AB763F:REQ-009",
+        "SPEC-6246B312D5F49913E0AB763F:AC-009"
+      ],
+      "event": "opened",
+      "evidence": [
+        "R-001",
+        "R-007"
+      ],
+      "gap": "GAP-005",
+      "kind": "open-question",
+      "options": [
+        {
+          "changesCode": true,
+          "id": "O1",
+          "why": "It builds on the endpoint that already accepts and selects multiple records.",
+          "wording": "Support pre-filtering only through the existing filtered ad-hoc endpoint."
+        },
+        {
+          "changes": [
+            {
+              "after": "`POST /api/rules/{id}/evaluate/filtered` SHALL apply the same filtered-evaluation contract using the stored rule identified by `id` and the filtered request fields other than `rule`, returning HTTP 404 for an unknown rule; existing other evaluation endpoints SHALL retain their current behavior. [SPEC-6246B312D5F49913E0AB763F:REQ-009]",
+              "before": "Only `POST /api/evaluate/filtered` SHALL accept `preFilter` for this feature; existing other evaluation endpoints SHALL retain their current behavior. [SPEC-6246B312D5F49913E0AB763F:REQ-009]"
+            },
+            {
+              "after": "`POST /api/evaluate` with `{\"rule\":{\"name\":\"r\",\"condition\":{\"field\":\"pass\",\"operator\":\"EQUALS\",\"value\":true}},\"data\":{\"pass\":true},\"includeTrace\":false}` returns HTTP 200 with `matched` equal to `true`; after storing the rule from AC-001 with id `r1`, `POST /api/rules/r1/evaluate/filtered` with the request from AC-001 without `rule` returns the same results as AC-001, and using an unknown id returns HTTP 404. [SPEC-6246B312D5F49913E0AB763F:AC-009]",
+              "before": "`POST /api/evaluate` with `{\"rule\":{\"name\":\"r\",\"condition\":{\"field\":\"pass\",\"operator\":\"EQUALS\",\"value\":true}},\"data\":{\"pass\":true},\"includeTrace\":false}` returns HTTP 200 with `matched` equal to `true`. [SPEC-6246B312D5F49913E0AB763F:AC-009]"
+            }
+          ],
+          "changesCode": true,
+          "id": "O2",
+          "why": "Choose this if callers need the same record filtering without resending a stored rule.",
+          "wording": "Also provide filtered evaluation for an individual stored rule."
+        }
+      ],
+      "proposal": "P-014",
+      "question": "Should callers also be able to pre-filter records against an individual stored rule?",
+      "recommended": "O1",
+      "why": "The existing filtered endpoint accepts an ad-hoc rule, while stored-rule evaluation currently accepts one data object."
+    },
+    {
+      "at": "2026-12-31T10:19:59.838Z",
+      "by": {
+        "email": "88361104+ashokraj2011@users.noreply.github.com",
+        "name": "Ashok Raj"
+      },
+      "choice": "Support pre-filtering only through the existing filtered ad-hoc endpoint.",
+      "event": "decided",
+      "gap": "GAP-005",
+      "option": "O1",
+      "reason": "It builds on the endpoint that already accepts and selects multiple records."
+    }
+  ],
+  "revision": 1,
+  "schemaVersion": 1,
+  "specId": "SPEC-6246B312D5F49913E0AB763F"
+}

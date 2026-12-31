@@ -1,0 +1,601 @@
+{
+  "analyzer": {
+    "advisories": [
+      "SPEC-6246B312D5F49913E0AB763F:REQ-005 states rejection/error behavior but has no recognized complete failure acceptance scenario. Review the pinned request and clarifications; add a distinct Given/When/Then case with the invalid condition, action, and observable error. This lexical hint is not a semantic verdict or a new requirement."
+    ],
+    "clauseCount": 18,
+    "clauseIds": [
+      "SPEC-6246B312D5F49913E0AB763F:REQ-001",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-002",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-003",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-004",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-005",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-006",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-007",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-008",
+      "SPEC-6246B312D5F49913E0AB763F:REQ-009",
+      "SPEC-6246B312D5F49913E0AB763F:AC-001",
+      "SPEC-6246B312D5F49913E0AB763F:AC-002",
+      "SPEC-6246B312D5F49913E0AB763F:AC-003",
+      "SPEC-6246B312D5F49913E0AB763F:AC-004",
+      "SPEC-6246B312D5F49913E0AB763F:AC-005",
+      "SPEC-6246B312D5F49913E0AB763F:AC-006",
+      "SPEC-6246B312D5F49913E0AB763F:AC-007",
+      "SPEC-6246B312D5F49913E0AB763F:AC-008",
+      "SPEC-6246B312D5F49913E0AB763F:AC-009"
+    ],
+    "disclaimer": "Deterministic analysis only. It reports checkable defects and makes no claim that the specification is complete, clear, consistent, or correct.",
+    "mode": "enforce"
+  },
+  "assisted": {
+    "pending": [],
+    "settled": [],
+    "status": "not-run"
+  },
+  "blocking": [],
+  "counts": {
+    "a": {
+      "pending": 0,
+      "status": "not-run"
+    },
+    "d": {
+      "passed": 12,
+      "total": 12
+    },
+    "h": {
+      "deferred": 0,
+      "open": 0
+    }
+  },
+  "deterministic": {
+    "passed": 12,
+    "rules": [
+      {
+        "findings": [],
+        "id": "analyzer",
+        "label": "Specification analyzer (enforce)",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "sections",
+        "label": "Library sections present",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "clauses",
+        "label": "At least one clause",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "anchors",
+        "label": "Literal clause anchors in the specification's namespace",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "ids",
+        "label": "No requirement has the ID of one that was taken out",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "placeholders",
+        "label": "No template placeholders left",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "decisions-stated",
+        "label": "Every decided or deferred gap is stated",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "research-current",
+        "label": "Cited code still matches",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "citations",
+        "label": "Every code fact is cited",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "origin-coverage",
+        "label": "Every parent requirement has an explicit outcome",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "path-notes",
+        "label": "Spec Studio's path notes are readable",
+        "passed": true
+      },
+      {
+        "findings": [],
+        "id": "rules-read",
+        "label": "Every requirement can be read for the rules a check can run",
+        "passed": true
+      }
+    ],
+    "total": 12
+  },
+  "draftSequence": 5,
+  "human": {
+    "articles": [
+      {
+        "article": "completeness",
+        "decision": "satisfied",
+        "reason": null
+      },
+      {
+        "article": "ambiguity",
+        "decision": "satisfied",
+        "reason": null
+      },
+      {
+        "article": "consistency",
+        "decision": "satisfied",
+        "reason": null
+      },
+      {
+        "article": "verifiability",
+        "decision": "satisfied",
+        "reason": null
+      },
+      {
+        "article": "boundary-conditions",
+        "decision": "satisfied",
+        "reason": null
+      },
+      {
+        "article": "non-functional",
+        "decision": "satisfied",
+        "reason": null
+      }
+    ],
+    "clauseReview": {
+      "clauses": [
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:694870fb840b5388189d7c0e7183a50f3f6aff17ace6ff6212db52ad94025cb6",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-001",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:236ab498e88460953762da70f9bed4308c033e0a9df4e4cc545a5d5aaea182c8",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-002",
+          "decisionRefs": [
+            {
+              "gap": "GAP-001",
+              "position": 1,
+              "sha256": "sha256:92cc5ea5bd8e7cbc44bc31456b89e68090d01cc3e06fc7d9342d401b7de039a7"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:09d22fc54244bfbf472ff77ceccf8f6532fe8c713c2fa9cff460c10328f7e60b",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-003",
+          "decisionRefs": [
+            {
+              "gap": "GAP-002",
+              "position": 3,
+              "sha256": "sha256:d1fddadaf9128946f9c41c3b47a599507e6f472b4ca70ee2121c76afa3035408"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:46185e88962f09fbdb3d88272b30c4fc01e29810780cc8b6dce11f019b0ab00d",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-004",
+          "decisionRefs": [
+            {
+              "gap": "GAP-003",
+              "position": 5,
+              "sha256": "sha256:0a93bf1d344e8268ee671a60e25b38cf6cc9419385ca47f0782b7f40b7f20eee"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:262c97c56e2c215a7d813b26b750c18c285b1e1837a21ea5e9b47b134e7961c6",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-005",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:12e3d9950f9ba9be9538b4e921a32cd34b2257ab87c92587002d0002fed8e404",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-006",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:e2f17fabb35e32c5e8f888cdd533f85de13fe485c34bdbd57887e8d9d38d8cc7",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-007",
+          "decisionRefs": [
+            {
+              "gap": "GAP-004",
+              "position": 7,
+              "sha256": "sha256:a1e1d8b103b9b1cc7d991a9b0e714b032e038268bcf6d84e76acb643188a578c"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:a8b0a91d0e82b64c51462e3a4bb05c6fe2b4995bfc857e44b5674f78b0c7f66f",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-008",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:b24c7b55d232e7eceb97c80f3d824175c0c7fecd358eb68e8625186913e6fd35",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:REQ-009",
+          "decisionRefs": [
+            {
+              "gap": "GAP-005",
+              "position": 9,
+              "sha256": "sha256:877f9eb361982bbbd26955a18cd555e959b783cc234adc086f4f951677143555"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:5ef8ba7cd86289ca9aa90b598a4a3f2bddb1efc3d42a011bdbd39bf318a18120",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-001",
+          "decisionRefs": [
+            {
+              "gap": "GAP-002",
+              "position": 3,
+              "sha256": "sha256:d1fddadaf9128946f9c41c3b47a599507e6f472b4ca70ee2121c76afa3035408"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:98995bcb601e5b9a1d783da1f52cd79f793dbc1508683aff11f77b0bac108024",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-002",
+          "decisionRefs": [
+            {
+              "gap": "GAP-001",
+              "position": 1,
+              "sha256": "sha256:92cc5ea5bd8e7cbc44bc31456b89e68090d01cc3e06fc7d9342d401b7de039a7"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:ac6ce5e356c418cd9a7da021c42717a32524fcc971ae1df72606f1702bc713fe",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-003",
+          "decisionRefs": [
+            {
+              "gap": "GAP-003",
+              "position": 5,
+              "sha256": "sha256:0a93bf1d344e8268ee671a60e25b38cf6cc9419385ca47f0782b7f40b7f20eee"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:1886b863d3b0b7b6b7a1b6c894669c4c87dade093802e5a105f1306e92cbb8da",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-004",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:e113fd15521eec791766eb62e505ed4c87c529f23673f53ce15419920907ab79",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-005",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:84a7c207cb69b37e62efeb33cff5a119ea8dbc69969aef5494bac78953b8a4f9",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-006",
+          "decisionRefs": [
+            {
+              "gap": "GAP-004",
+              "position": 7,
+              "sha256": "sha256:a1e1d8b103b9b1cc7d991a9b0e714b032e038268bcf6d84e76acb643188a578c"
+            }
+          ],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:2d4f785cd65070e89099c5e33c983d54e7d033c3d078cd1af386fcafc4d8e357",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-007",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:c81274192eb00642dd9f99208b3844b7c139e7581773b27248421d07ae6db4b7",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-008",
+          "decisionRefs": [],
+          "reviewed": true
+        },
+        {
+          "at": "2026-12-31T10:21:33.319Z",
+          "basisSha256": "sha256:0d7926f9fcbcc63b0ad09ec47f8e3d108f5c7732a827aabc8c7b5cf22a7c812a",
+          "by": {
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "name": "Ashok Raj"
+          },
+          "clause": "SPEC-6246B312D5F49913E0AB763F:AC-009",
+          "decisionRefs": [
+            {
+              "gap": "GAP-005",
+              "position": 9,
+              "sha256": "sha256:877f9eb361982bbbd26955a18cd555e959b783cc234adc086f4f951677143555"
+            }
+          ],
+          "reviewed": true
+        }
+      ],
+      "gaps": [
+        {
+          "clauses": [
+            "SPEC-6246B312D5F49913E0AB763F:REQ-002",
+            "SPEC-6246B312D5F49913E0AB763F:AC-002"
+          ],
+          "entries": [
+            {
+              "line": 57,
+              "states": true,
+              "text": "GAP-001: Support the existing `ConditionNode` condition language."
+            }
+          ],
+          "gap": "GAP-001",
+          "status": "decided"
+        },
+        {
+          "clauses": [
+            "SPEC-6246B312D5F49913E0AB763F:REQ-003",
+            "SPEC-6246B312D5F49913E0AB763F:AC-001"
+          ],
+          "entries": [
+            {
+              "line": 58,
+              "states": true,
+              "text": "GAP-002: Filter first, then validate sort values, sort and select."
+            }
+          ],
+          "gap": "GAP-002",
+          "status": "decided"
+        },
+        {
+          "clauses": [
+            "SPEC-6246B312D5F49913E0AB763F:REQ-004",
+            "SPEC-6246B312D5F49913E0AB763F:AC-003"
+          ],
+          "entries": [
+            {
+              "line": 59,
+              "states": true,
+              "text": "GAP-003: Return HTTP 200 with an empty result array."
+            }
+          ],
+          "gap": "GAP-003",
+          "status": "decided"
+        },
+        {
+          "clauses": [
+            "SPEC-6246B312D5F49913E0AB763F:REQ-007",
+            "SPEC-6246B312D5F49913E0AB763F:AC-006"
+          ],
+          "entries": [
+            {
+              "line": 60,
+              "states": true,
+              "text": "GAP-004: Treat null and omission alike."
+            }
+          ],
+          "gap": "GAP-004",
+          "status": "decided"
+        },
+        {
+          "clauses": [
+            "SPEC-6246B312D5F49913E0AB763F:REQ-009",
+            "SPEC-6246B312D5F49913E0AB763F:AC-009"
+          ],
+          "entries": [
+            {
+              "line": 61,
+              "states": true,
+              "text": "GAP-005: Support pre-filtering only through the existing filtered ad-hoc endpoint."
+            }
+          ],
+          "gap": "GAP-005",
+          "status": "decided"
+        }
+      ],
+      "unlinked": [],
+      "unread": null
+    },
+    "gaps": {
+      "decided": [
+        "GAP-001",
+        "GAP-002",
+        "GAP-003",
+        "GAP-004",
+        "GAP-005"
+      ],
+      "deferred": [],
+      "open": []
+    },
+    "toRead": [],
+    "undecided": []
+  },
+  "originCoverage": [],
+  "propertyRules": {
+    "ambiguousClauses": [
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:REQ-003",
+        "clauseText": "The service SHALL apply `preFilter` to `records` before validating sort values, sorting and selecting up to `n` records, and SHALL evaluate the rule independently for each selected record.",
+        "suggestion": "Add `For any: <domain>` and `Rule: <expression>` under this clause (or state explicit bounds / expected error value)."
+      },
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:REQ-004",
+        "clauseText": "WHEN no record survives the pre-filter, the service SHALL return HTTP 200 with an empty array after validating the request and rule.",
+        "suggestion": "Add `For any: <domain>` and `Rule: <expression>` under this clause (or state explicit bounds / expected error value)."
+      },
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:REQ-005",
+        "clauseText": "The service SHALL reject an invalid `preFilter` with HTTP 400 without evaluating the rule.",
+        "suggestion": "How is an error shown? (thrown, a returned value like \"Error\", or an error field such as errorField: error)"
+      },
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:REQ-006",
+        "clauseText": "Existing validation of `rule`, non-empty `records`, `sortOrder`, `selectionEnd` and positive `n` SHALL continue to apply.",
+        "suggestion": "Add `For any: <domain>` and `Rule: <expression>` under this clause (or state explicit bounds / expected error value)."
+      },
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:REQ-007",
+        "clauseText": "An omitted or null `preFilter` SHALL leave all records eligible for the existing sorting and selection behavior.",
+        "suggestion": "Add `For any: <domain>` and `Rule: <expression>` under this clause (or state explicit bounds / expected error value)."
+      },
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:REQ-009",
+        "clauseText": "Only `POST /api/evaluate/filtered` SHALL accept `preFilter` for this feature; existing other evaluation endpoints SHALL retain their current behavior.",
+        "suggestion": "Add `For any: <domain>` and `Rule: <expression>` under this clause (or state explicit bounds / expected error value)."
+      },
+      {
+        "clauseId": "SPEC-6246B312D5F49913E0AB763F:AC-005",
+        "clauseText": "Using the request in AC-001 with `records` set to `[]`, or with `n` set to 0, or with `n` omitted, returns HTTP 400 in each case.",
+        "suggestion": "Add `For any: <domain>` and `Rule: <expression>` under this clause (or state explicit bounds / expected error value)."
+      }
+    ],
+    "ambiguousCount": 7,
+    "compiledCount": 0,
+    "exemptCount": 0,
+    "irSha256": "sha256:b48c0c94c5facf1e6400a7e53d0ddb4c1f623f767e19aa3548ae432acfcb8960",
+    "rules": []
+  },
+  "research": [
+    {
+      "id": "R-001",
+      "status": "current"
+    },
+    {
+      "id": "R-002",
+      "status": "current"
+    },
+    {
+      "id": "R-003",
+      "status": "current"
+    },
+    {
+      "id": "R-004",
+      "status": "current"
+    },
+    {
+      "id": "R-005",
+      "status": "current"
+    },
+    {
+      "id": "R-006",
+      "status": "current"
+    },
+    {
+      "id": "R-007",
+      "status": "current"
+    },
+    {
+      "id": "R-008",
+      "status": "current"
+    }
+  ],
+  "reviewReady": true,
+  "revision": 1,
+  "schemaVersion": 1,
+  "specId": "SPEC-6246B312D5F49913E0AB763F",
+  "verifiedAt": "8ba1c7fe9036b0170a84f03fe3834d88a7f58090"
+}
