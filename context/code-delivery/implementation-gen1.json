@@ -1,0 +1,1468 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "ashok-2701",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "02598439-2339-4d85-81a1-ef74920d940f",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:54c4e9d49a9215dc4114e6c8e96ad12f79a384699d8fdcaf22cf47acf942b96d",
+    "sourcePaths": [
+      "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+      "src/main/java/com/ruleengine/engine/PreFilterException.java",
+      "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+      "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+      "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+      "src/main/java/com/ruleengine/model/PreFilter.java",
+      "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+      "src/main/java/com/ruleengine/service/RuleService.java"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [],
+    "executableTestPaths": [
+      "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "product-source": 8,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:4bef8a04a10872591f7a869b3fe28e3a2ec1ec540ff429cd38c24cfeb9683978",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/PreFilterException.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:a961c2a76b1fb36257c224782302a3203f1b102b763468e0583144afc1b03491",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:628d4a68a886e7ef853d3b0ea974fb102ce6feecd4a64ab8b00887bc34c8903d",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/main/java/com/ruleengine/model/PreFilter.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:2aa1657c583d329af9babc6188bef26588f777d2d84be886617045e9d3be1ba8",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:04a36a97eba789a7273b0c7dbcc5909c52853af6c5f241b753d6488fd1a5e0b5",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+        "newPath": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:70f49dc8059e6b0f2bba33885785451fd37d9d522f4477cf09cb15cd2ff90b8f",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "newPath": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:817967fc1b334fefb95ef8143700faeff2650ab3c39ed8b9faa313a78d22c933",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+        "newPath": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:35b4442f62781816dd60ea38aac1fbdca17e3bb61e23dd5ed72c8e82fd595c26",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+        "newPath": "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:7326fbfc01484ecdf5769fbc1e8fb48e86b58df114b8b9bfe3f872e6b59db2ff",
+        "status": "modified",
+        "oldPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "newPath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:fed9cbacd3a6da6cb0761c67e5cd8887ea21fc7c3ebf7eaadaf1bbea0891733e",
+        "status": "modified",
+        "oldPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "newPath": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "ASHOK-2701:AC-001"
+    ],
+    "bound": [
+      "ASHOK-2701:AC-001"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "ASHOK-2701:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "ASHOK-2701:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [
+      {
+        "clauseId": "ASHOK-2701:AC-001",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.PreFilterProcessorTest",
+          "methodName": "acceptanceBehaviorPreservesCopyAndNoFilterSemantics",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:4ada1644e07049fe1c8569df82a0629da4259298594d6502ab12c1f78eefd5d1",
+        "declarationSha256": "sha256:115836dfab7a226dde61305b9d5165c6cd350c4312370dc71542987273c5a0cc",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 146,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:AC-001",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "preFilterSelectsFirstAndLastItemsBeforeRuleEvaluation",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:695d87d3da62448466d3b8c4f43afeec70e9afc6ecc6c885beb01bcd7a9f8391",
+        "declarationSha256": "sha256:a6565c829144d6ff9f10126800b40046d98eaa1a4407f295515c4b8d0934e839",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 46,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "unattachedTags": [],
+    "requirementTests": [
+      {
+        "clauseId": "ASHOK-2701:REQ-001",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.PreFilterProcessorTest",
+          "methodName": "p1OrdersSupportedValuesStablyAcrossSeededInputs",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:bc742a8bc63260216e04d2362e9bc22cf9d39dabe8dbb4e1f13e701c526696fa",
+        "declarationSha256": "sha256:0b370d9f99dc851e907bdfa0d2bfbb698e93b4968b4b5ae78799bf3ddad9916e",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "adequacy": "adequate",
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 24,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-001",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.PreFilterProcessorTest",
+          "methodName": "ordersTemporalAndStringValuesAndRetainsInputOrderForTies",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:0ab42f565014669854b9872b720e64f465b842b4171a721d2244871bf7f2935e",
+        "declarationSha256": "sha256:e90a01ed684cdd964cede1b5643f8a3d424cdddefbbcc7a11ca1e89da2fc2dc2",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 99,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.PreFilterProcessorTest",
+          "methodName": "p2SelectsTheRequestedStablePrefixOrSuffixAcrossSeededInputs",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:26b367cd5d45b06b010012988f60f35a7b6047ee6f639308322aca7ba6369d0e",
+        "declarationSha256": "sha256:dd23b06028b9a45862155002a9b8a83b557b362d87bd203b2a92e7b3aa66d514",
+        "supportSha256": null,
+        "assertions": {
+          "count": 1,
+          "tautological": 0,
+          "adequacy": "adequate",
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 44,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "preFilterSelectsFirstAndLastItemsBeforeRuleEvaluation",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:695d87d3da62448466d3b8c4f43afeec70e9afc6ecc6c885beb01bcd7a9f8391",
+        "declarationSha256": "sha256:a6565c829144d6ff9f10126800b40046d98eaa1a4407f295515c4b8d0934e839",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 46,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "preFilterIsAppliedToBatchAndStoredRuleEvaluation",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:478b3b0232f51688d93e918c81458c9b4f1ea4f02ce86954431146118c4ce60f",
+        "declarationSha256": "sha256:973bc3bbf29359ed89a591cfb3d45cfc61befafc93c3dd1c85f184a977109ebd",
+        "supportSha256": null,
+        "assertions": {
+          "count": 7,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 67,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "matchesNestedRuleAndResolvesOutput",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:3f69c39f0152a8ab308c4484626e7d566b9c4028ef0d1638ed67b147f314fc8b",
+        "declarationSha256": "sha256:97ee029de9cafb4b3ebeaddab761fb2d578fe0d9e9251407a87ff467a04a0366",
+        "supportSha256": null,
+        "assertions": {
+          "count": 4,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 27,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-004",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.PreFilterProcessorTest",
+          "methodName": "rejectsInvalidFilterConfigurationAndUnsupportedSortValues",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:d53e64883efb10c2777602d2904dfe20b0d634f2877d221987c72a060fb481b5",
+        "declarationSha256": "sha256:832999eaa44823fad061516fc3b80460f14486aaeb4d25e5f6ab893ce9a3ee27",
+        "supportSha256": null,
+        "assertions": {
+          "count": 6,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 124,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-004",
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.RuleEngineApiTest",
+          "methodName": "invalidPreFilterIsRejectedBeforeEvaluation",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:efecc53b4c8d037ad3306f48b010d71265b941ebdb2df8ecc83b3b43f29d8e4d",
+        "declarationSha256": "sha256:1120ced57536111c46dd1ed25912fe315d2a469624073ca2d602e77c681fc872",
+        "supportSha256": null,
+        "assertions": {
+          "count": 3,
+          "tautological": 0,
+          "adequacy": "adequate"
+        },
+        "line": 109,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-005",
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "identity": {
+          "className": "com.ruleengine.engine.PreFilterProcessorTest",
+          "methodName": "p3HandlesZeroAndOversizedNAcrossSeededInputs",
+          "signature": "()void"
+        },
+        "logicalTestId": "sha256:b34e1452997a21024760f1bbd3e47b636896122c96c47c60504bd55b424f5c0e",
+        "declarationSha256": "sha256:02657902fb5f714bfb1628cd8c1deaf30668d406e3cb7d84535f8cfa38c9ea7e",
+        "supportSha256": null,
+        "assertions": {
+          "count": 2,
+          "tautological": 0,
+          "adequacy": "adequate",
+          "propertyTest": {
+            "detected": true,
+            "status": "property",
+            "framework": "deterministic-loop",
+            "iterations": 200
+          }
+        },
+        "line": 70,
+        "parameters": null,
+        "skipped": false,
+        "exact": true,
+        "gaps": []
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+        "profile": "junit5-surefire-v2",
+        "commandId": "maven-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "ASHOK-2701:REQ-001",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+          "src/main/java/com/ruleengine/model/PreFilter.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+          "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+          "src/main/java/com/ruleengine/service/RuleService.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-004",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+          "src/main/java/com/ruleengine/engine/PreFilterException.java",
+          "src/main/java/com/ruleengine/engine/PreFilterProcessor.java"
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-005",
+        "expectedPaths": [
+          "src/main/java/com/ruleengine/engine/PreFilterProcessor.java"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "ASHOK-2701:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "line": 106,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-001",
+        "sourcePath": "src/main/java/com/ruleengine/model/PreFilter.java",
+        "line": 16,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "line": 26,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "line": 45,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "sourcePath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "line": 53,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "line": 21,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+        "line": 19,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+        "line": 14,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "sourcePath": "src/main/java/com/ruleengine/service/RuleService.java",
+        "line": 101,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-004",
+        "sourcePath": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+        "line": 26,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-004",
+        "sourcePath": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "line": 84,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-005",
+        "sourcePath": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "line": 68,
+        "tag": "clause"
+      }
+    ],
+    "sourceComparison": null
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "ASHOK-2701:REQ-001",
+        "explanation": {
+          "text": "orders with evaluator-supported comparisons; List.sort preserves ties.",
+          "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+          "line": 106
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 131
+              }
+            ],
+            "symbols": [
+              {
+                "name": "PreFilterProcessor",
+                "kind": "class",
+                "line": 15
+              },
+              {
+                "name": "PreFilterProcessor",
+                "kind": "constructor",
+                "line": 21
+              },
+              {
+                "name": "apply",
+                "kind": "method",
+                "line": 36
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/PreFilter.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 70
+              }
+            ],
+            "symbols": [
+              {
+                "name": "PreFilter",
+                "kind": "class",
+                "line": 8
+              },
+              {
+                "name": "Selection",
+                "kind": "class",
+                "line": 11
+              },
+              {
+                "name": "getCollectionField",
+                "kind": "method",
+                "line": 32
+              },
+              {
+                "name": "setCollectionField",
+                "kind": "method",
+                "line": 37
+              },
+              {
+                "name": "getSortAttribute",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "setSortAttribute",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "getN",
+                "kind": "method",
+                "line": 52
+              },
+              {
+                "name": "setN",
+                "kind": "method",
+                "line": 57
+              },
+              {
+                "name": "getSelection",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "setSelection",
+                "kind": "method",
+                "line": 67
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-002",
+        "explanation": {
+          "text": "prepares the selected rows before any rule evaluator call.",
+          "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+          "line": 26
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 131
+              }
+            ],
+            "symbols": [
+              {
+                "name": "PreFilterProcessor",
+                "kind": "class",
+                "line": 15
+              },
+              {
+                "name": "PreFilterProcessor",
+                "kind": "constructor",
+                "line": 21
+              },
+              {
+                "name": "apply",
+                "kind": "method",
+                "line": 36
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 5,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 21,
+                "beforeLines": 0,
+                "afterStart": 23,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 29,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 28,
+                "beforeLines": 0,
+                "afterStart": 32,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 36,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 35,
+                "beforeLines": 0,
+                "afterStart": 41,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 38,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 40,
+                "beforeLines": 1,
+                "afterStart": 49,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 42,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 101,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 90,
+                "beforeLines": 1,
+                "afterStart": 106,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 92,
+                "beforeLines": 0,
+                "afterStart": 110,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 97,
+                "beforeLines": 1,
+                "afterStart": 116,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 25
+              },
+              {
+                "name": "RuleService",
+                "kind": "constructor",
+                "line": 33
+              },
+              {
+                "name": "evaluateAdHoc",
+                "kind": "method",
+                "line": 48
+              },
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "evaluateStoredRule",
+                "kind": "method",
+                "line": 104
+              },
+              {
+                "name": "evaluateAllStoredRules",
+                "kind": "method",
+                "line": 112
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-003",
+        "explanation": {
+          "text": "keeps the filter optional for backward-compatible evaluation.",
+          "path": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+          "line": 21
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 9,
+                "beforeLines": 0,
+                "afterStart": 10,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 18,
+                "beforeLines": 0,
+                "afterStart": 20,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 41,
+                "beforeLines": 0,
+                "afterStart": 48,
+                "afterLines": 10
+              }
+            ],
+            "symbols": [
+              {
+                "name": "BatchEvaluationRequest",
+                "kind": "class",
+                "line": 11
+              },
+              {
+                "name": "getPreFilter",
+                "kind": "method",
+                "line": 49
+              },
+              {
+                "name": "setPreFilter",
+                "kind": "method",
+                "line": 54
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 7,
+                "beforeLines": 0,
+                "afterStart": 8,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 16,
+                "beforeLines": 0,
+                "afterStart": 18,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 43,
+                "beforeLines": 0,
+                "afterStart": 50,
+                "afterLines": 10
+              }
+            ],
+            "symbols": [
+              {
+                "name": "EvaluationRequest",
+                "kind": "class",
+                "line": 9
+              },
+              {
+                "name": "getPreFilter",
+                "kind": "method",
+                "line": 51
+              },
+              {
+                "name": "setPreFilter",
+                "kind": "method",
+                "line": 56
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 6,
+                "beforeLines": 0,
+                "afterStart": 7,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 11,
+                "beforeLines": 0,
+                "afterStart": 13,
+                "afterLines": 5
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 33,
+                "afterLines": 10
+              }
+            ],
+            "symbols": [
+              {
+                "name": "SavedRuleEvaluationRequest",
+                "kind": "class",
+                "line": 8
+              },
+              {
+                "name": "getPreFilter",
+                "kind": "method",
+                "line": 34
+              },
+              {
+                "name": "setPreFilter",
+                "kind": "method",
+                "line": 39
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/service/RuleService.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 4,
+                "beforeLines": 0,
+                "afterStart": 5,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 21,
+                "beforeLines": 0,
+                "afterStart": 23,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 26,
+                "beforeLines": 0,
+                "afterStart": 29,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 28,
+                "beforeLines": 0,
+                "afterStart": 32,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 31,
+                "beforeLines": 0,
+                "afterStart": 36,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 35,
+                "beforeLines": 0,
+                "afterStart": 41,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 38,
+                "beforeLines": 0,
+                "afterStart": 45,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 40,
+                "beforeLines": 1,
+                "afterStart": 49,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 42,
+                "beforeLines": 0,
+                "afterStart": 53,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 46,
+                "beforeLines": 1,
+                "afterStart": 59,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 87,
+                "beforeLines": 0,
+                "afterStart": 101,
+                "afterLines": 3
+              },
+              {
+                "beforeStart": 90,
+                "beforeLines": 1,
+                "afterStart": 106,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 92,
+                "beforeLines": 0,
+                "afterStart": 110,
+                "afterLines": 2
+              },
+              {
+                "beforeStart": 97,
+                "beforeLines": 1,
+                "afterStart": 116,
+                "afterLines": 1
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 25
+              },
+              {
+                "name": "RuleService",
+                "kind": "constructor",
+                "line": 33
+              },
+              {
+                "name": "evaluateAdHoc",
+                "kind": "method",
+                "line": 48
+              },
+              {
+                "name": "evaluateBatch",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "evaluateStoredRule",
+                "kind": "method",
+                "line": 104
+              },
+              {
+                "name": "evaluateAllStoredRules",
+                "kind": "method",
+                "line": 112
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-004",
+        "explanation": {
+          "text": "reports invalid pre-filter configuration as a client error.",
+          "path": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+          "line": 26
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+            "change": "modified",
+            "hunks": [
+              {
+                "beforeStart": 3,
+                "beforeLines": 0,
+                "afterStart": 4,
+                "afterLines": 1
+              },
+              {
+                "beforeStart": 24,
+                "beforeLines": 0,
+                "afterStart": 26,
+                "afterLines": 8
+              }
+            ],
+            "symbols": [
+              {
+                "name": "invalidPreFilter",
+                "kind": "method",
+                "line": 30
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/PreFilterException.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 10
+              }
+            ],
+            "symbols": [
+              {
+                "name": "PreFilterException",
+                "kind": "class",
+                "line": 4
+              },
+              {
+                "name": "PreFilterException",
+                "kind": "constructor",
+                "line": 7
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 131
+              }
+            ],
+            "symbols": [
+              {
+                "name": "PreFilterProcessor",
+                "kind": "class",
+                "line": 15
+              },
+              {
+                "name": "PreFilterProcessor",
+                "kind": "constructor",
+                "line": 21
+              },
+              {
+                "name": "apply",
+                "kind": "method",
+                "line": 36
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "ASHOK-2701:REQ-005",
+        "explanation": {
+          "text": "bounds selection so zero is empty and oversized N keeps all rows.",
+          "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+          "line": 68
+        },
+        "regions": [
+          {
+            "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 131
+              }
+            ],
+            "symbols": [
+              {
+                "name": "PreFilterProcessor",
+                "kind": "class",
+                "line": 15
+              },
+              {
+                "name": "PreFilterProcessor",
+                "kind": "constructor",
+                "line": 21
+              },
+              {
+                "name": "apply",
+                "kind": "method",
+                "line": 36
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:682f57bb0f0f792adc92e41689e1cee40872467b3dbdb1284fef9e901ea6f61d"
+  },
+  "testExecutions": [],
+  "security": {
+    "status": "passed",
+    "message": "Security · 4 of 4 required checks passed.",
+    "action": "publish",
+    "owner": null,
+    "passed": 4,
+    "required": 4,
+    "findings": 0,
+    "issues": [],
+    "withheld": [],
+    "digest": "cdf1d80f49e76b1e80100b083452a313004ba0981f59500f12e9534550c63279",
+    "check": {
+      "id": "security",
+      "label": "Security",
+      "stage": "draft",
+      "outcome": "passed",
+      "why": "Security · 4 of 4 required checks passed.",
+      "receipt": "cdf1d80f49e76b1e80100b083452a313004ba0981f59500f12e9534550c63279",
+      "coverage": [
+        "SEC-SECRET-001 · passed",
+        "SEC-SQLI-001 · unavailable · review-only",
+        "SEC-CMD-001 · unavailable · review-only",
+        "SEC-EVAL-001 · unavailable · review-only",
+        "SEC-XSS-001 · unavailable · review-only",
+        "SEC-DESER-001 · unavailable · review-only",
+        "SEC-TLS-001 · passed",
+        "SEC-AUTH-001 · passed",
+        "SEC-CRYPTO-001 · unavailable · review-only",
+        "SEC-COOKIE-001 · unavailable · review-only",
+        "SEC-PATH-001 · unavailable · review-only",
+        "SEC-BIND-001 · unavailable · review-only",
+        "SEC-SUPPRESS-001 · passed",
+        "SEC-PACKAGE-001 · not-applicable",
+        "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+        "SEC-TOOL-BANDIT · not-applicable · outside-scope",
+        "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+        "SEC-TOOL-OSV · not-applicable · outside-scope"
+      ]
+    },
+    "checks": [
+      {
+        "rule": "SEC-SECRET-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SQLI-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CMD-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-EVAL-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-XSS-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-DESER-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-TLS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-AUTH-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CRYPTO-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-COOKIE-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PATH-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-BIND-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SUPPRESS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PACKAGE-001",
+        "status": "not-applicable",
+        "required": false,
+        "reason": null,
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-SEMGREP",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 10,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-BANDIT",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-GOSEC",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-OSV",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      }
+    ]
+  },
+  "tree": {
+    "workingStateDigest": "sha256:a8dedbee1eb54322291663b202a2e2f95814b24d2c7c84e273de2c85e995e7e9",
+    "codeTreeSha256": "sha256:413c1025f2ac3d611d6152163fa6b7a87f1c0f88c1c1f92393e092fc9bf95f61",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2027-01-02T13:32:04.897Z"
+}

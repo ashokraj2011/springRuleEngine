@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 5,
+  "kind": "test-execution",
+  "attemptId": "TA-80b690fe035a7c628077",
+  "nonce": "e8af24d9071b1efd4797ec0e70dc5c24",
+  "parentAttemptId": "TA-d5bc3a20ac39c89f994e",
+  "purpose": "local",
+  "workId": "ashok-2701",
+  "phase": "implementation",
+  "generation": 1,
+  "localRunId": "RUN-20270102T131804Z-32874ef7",
+  "uncommittedChanges": true,
+  "commandId": "maven-tests",
+  "commandSha256": "sha256:62a0390bdedcd54c779505ac48c705ddce997353289142b43f5da46001684e2e",
+  "argvSha256": "f0dd930e7bb59b9fef42d9a9c2814789b6df3ebca6edb4bf5aaae66d0ab447ef",
+  "selection": {
+    "selection": "complete",
+    "gaps": [],
+    "selectionSha256": "sha256:2782bfdc2b9f1e16e315331f9f7f9d6471020f44f8b9567594fdc409d8c2cae3"
+  },
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "ci": "1",
+    "removed": [],
+    "declaredSha256": null,
+    "toolchain": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "host": "node 26.12.0"
+  },
+  "environmentSha256": "sha256:52e1ecb86b3dd7833f6a6799dceb1d169619de6cbdd820d83b8179b6955e9532",
+  "platform": "darwin",
+  "workingDirectory": ".",
+  "affectedRoots": [
+    "."
+  ],
+  "adapter": "junit-xml",
+  "profile": "junit5-surefire-v2",
+  "candidate": {
+    "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+    "treeSha256": "sha256:804206d4b6f0ae9d4836cc6af7108d0f73cda58d0ccfccb0e6cf1d0d52bc6ef3",
+    "codeTreeSha256": "sha256:00f791389b08b39ac1373eac65b6d7aa598b2ddfe6aa1559b903ca9ef3125481"
+  },
+  "process": {
+    "status": "passed",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "infrastructureUnavailable": false,
+    "startedAt": "2027-01-02T13:18:06.728Z",
+    "completedAt": "2027-01-02T13:18:16.717Z"
+  },
+  "status": "passed",
+  "terminal": true,
+  "exitCode": 0,
+  "timedOut": false,
+  "skipped": false,
+  "suppressed": false,
+  "tests": {
+    "discovered": 14,
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0
+  },
+  "result": {
+    "path": "target/surefire-reports",
+    "sha256": "e046e1be91122fe9cabad99b670898b4d0e75ee6f62cb4089b6b3e6aed1a698f",
+    "bytes": 52621,
+    "files": [
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.engine.PreFilterProcessorTest.xml",
+        "sha256": "5fea7e348b15502985d66bfacb7b204f6e555de438bd60e66df3b0cc1f2d9c6f",
+        "bytes": 24749
+      },
+      {
+        "sourcePath": "target/surefire-reports/TEST-com.ruleengine.RuleEngineApiTest.xml",
+        "sha256": "6a331da4f7ee311b6295d0db14a3a87f23f7c30d87281874f9babe8855fd0d45",
+        "bytes": 27871
+      }
+    ]
+  },
+  "rawReports": [
+    {
+      "path": "context/code-delivery/tests/raw/5fea7e348b15502985d66bfacb7b204f6e555de438bd60e66df3b0cc1f2d9c6f.xml",
+      "sha256": "5fea7e348b15502985d66bfacb7b204f6e555de438bd60e66df3b0cc1f2d9c6f",
+      "bytes": 24749
+    },
+    {
+      "path": "context/code-delivery/tests/raw/6a331da4f7ee311b6295d0db14a3a87f23f7c30d87281874f9babe8855fd0d45.xml",
+      "sha256": "6a331da4f7ee311b6295d0db14a3a87f23f7c30d87281874f9babe8855fd0d45",
+      "bytes": 27871
+    }
+  ],
+  "occurrences": [
+    {
+      "className": "com.ruleengine.engine.PreFilterProcessorTest",
+      "name": "acceptanceBehaviorPreservesCopyAndNoFilterSemantics",
+      "outcome": "passed",
+      "durationMs": 7
+    },
+    {
+      "className": "com.ruleengine.engine.PreFilterProcessorTest",
+      "name": "p2SelectsTheRequestedStablePrefixOrSuffixAcrossSeededInputs",
+      "outcome": "passed",
+      "durationMs": 34
+    },
+    {
+      "className": "com.ruleengine.engine.PreFilterProcessorTest",
+      "name": "ordersTemporalAndStringValuesAndRetainsInputOrderForTies",
+      "outcome": "passed",
+      "durationMs": 5
+    },
+    {
+      "className": "com.ruleengine.engine.PreFilterProcessorTest",
+      "name": "rejectsInvalidFilterConfigurationAndUnsupportedSortValues",
+      "outcome": "passed",
+      "durationMs": 6
+    },
+    {
+      "className": "com.ruleengine.engine.PreFilterProcessorTest",
+      "name": "p1OrdersSupportedValuesStablyAcrossSeededInputs",
+      "outcome": "passed",
+      "durationMs": 13
+    },
+    {
+      "className": "com.ruleengine.engine.PreFilterProcessorTest",
+      "name": "p3HandlesZeroAndOversizedNAcrossSeededInputs",
+      "outcome": "passed",
+      "durationMs": 7
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "preFilterSelectsFirstAndLastItemsBeforeRuleEvaluation",
+      "outcome": "passed",
+      "durationMs": 1494
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "matchesNestedRuleAndResolvesOutput",
+      "outcome": "passed",
+      "durationMs": 23
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "invalidRuleReturns400",
+      "outcome": "passed",
+      "durationMs": 18
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "preFilterIsAppliedToBatchAndStoredRuleEvaluation",
+      "outcome": "passed",
+      "durationMs": 100
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "invalidPreFilterIsRejectedBeforeEvaluation",
+      "outcome": "passed",
+      "durationMs": 35
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "doesNotMatchWhenConditionFails",
+      "outcome": "passed",
+      "durationMs": 9
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "storedRuleLifecycle",
+      "outcome": "passed",
+      "durationMs": 14
+    },
+    {
+      "className": "com.ruleengine.RuleEngineApiTest",
+      "name": "wildcardPathAndAliasOperators",
+      "outcome": "passed",
+      "durationMs": 8
+    }
+  ],
+  "reportError": null,
+  "assurance": "module-executed",
+  "dependencies": {
+    "lockfiles": [],
+    "runtime": {
+      "java": "25",
+      "maven": "3.9.16"
+    },
+    "sha256": "sha256:e67a4ffdb370fa74ba9f3fb4244a9304eeecd3d5a9803b1bb8ede41c1bfec737"
+  },
+  "testPolicySha256": "sha256:e6408fd7cb74b021fc5fbefd341787af0effe99904ed55168b7b7c2c2e4683dd",
+  "coverage": {
+    "status": "measured",
+    "format": "lcov",
+    "sourcePath": "java:jacoco-artifactory",
+    "capturedBy": "zero-edit-java-jacoco",
+    "lines": {
+      "executable": 896,
+      "covered": 572
+    },
+    "changed": {
+      "base": "b5510979b346186da936990613781eb71f1ac0dc",
+      "files": [
+        {
+          "path": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+          "inReport": true,
+          "executable": 1,
+          "covered": 0,
+          "coveredLines": "",
+          "uncoveredLines": "29"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/engine/PreFilterException.java",
+          "inReport": true,
+          "executable": 2,
+          "covered": 2,
+          "coveredLines": "6-7",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+          "inReport": true,
+          "executable": 63,
+          "covered": 55,
+          "coveredLines": "1,19-22,27-28,31-33,37-43,45-46,48,51-53,56-57,59-64,66-71,76,79,82,85-86,88,91-92,94,98-99,102,106,109-111,114,116",
+          "uncoveredLines": "34,77,80,83,89,100,107,112"
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+          "inReport": true,
+          "executable": 3,
+          "covered": 3,
+          "coveredLines": "48,52-53",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+          "inReport": true,
+          "executable": 3,
+          "covered": 3,
+          "coveredLines": "50,54-55",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/PreFilter.java",
+          "inReport": true,
+          "executable": 16,
+          "covered": 16,
+          "coveredLines": "7,9-11,30,34-35,38,42-43,46,50-51,54,58-59",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+          "inReport": true,
+          "executable": 3,
+          "covered": 3,
+          "coveredLines": "33,37-38",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "src/main/java/com/ruleengine/service/RuleService.java",
+          "inReport": true,
+          "executable": 7,
+          "covered": 7,
+          "coveredLines": "39,45-46,53,98-99,106",
+          "uncoveredLines": ""
+        }
+      ]
+    },
+    "report": {
+      "path": "context/code-delivery/tests/raw/a60e8daa42c4f718c3d754d88bc76932a775712656594dea00085377d2785ca7.info",
+      "sha256": "a60e8daa42c4f718c3d754d88bc76932a775712656594dea00085377d2785ca7",
+      "bytes": 9541
+    }
+  }
+}
