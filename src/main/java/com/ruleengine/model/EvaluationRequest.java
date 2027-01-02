@@ -5,6 +5,7 @@ import jakarta.validation.constraints.NotNull;
 
 import java.util.Map;
 
+/** Request containing one rule and its input data for ad-hoc evaluation. */
 public class EvaluationRequest {
 
     @NotNull(message = "Rule definition must not be null")
@@ -13,6 +14,11 @@ public class EvaluationRequest {
 
     @NotNull(message = "Input data must not be null")
     private Map<String, Object> data;
+
+    // @clause:ASHOK-2701:REQ-001 accepts optional ordering criteria on the existing evaluation request.
+    // @clause:ASHOK-2701:REQ-003 keeps the filter optional for backward-compatible evaluation.
+    @Valid
+    private PreFilter preFilter;
 
     private boolean includeTrace = true;
 
@@ -39,6 +45,16 @@ public class EvaluationRequest {
 
     public void setData(Map<String, Object> data) {
         this.data = data;
+    }
+
+    /** Returns the optional pre-filter configuration. */
+    public PreFilter getPreFilter() {
+        return preFilter;
+    }
+
+    /** Sets the optional pre-filter configuration. */
+    public void setPreFilter(PreFilter preFilter) {
+        this.preFilter = preFilter;
     }
 
     public boolean isIncludeTrace() {

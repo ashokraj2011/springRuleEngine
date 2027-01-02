@@ -23,6 +23,7 @@ class RuleEngineApiTest {
                 .andReturn().getResponse().getContentAsString();
     }
 
+    // @ac:ASHOK-2701:REQ-003 verifies existing requests remain unchanged when pre-filter is omitted.
     @Test
     void matchesNestedRuleAndResolvesOutput() throws Exception {
         String body = """
@@ -38,6 +39,91 @@ class RuleEngineApiTest {
                 .andExpect(jsonPath("$.matched").value(true))
                 .andExpect(jsonPath("$.output.message").value("Hi Asha"))
                 .andExpect(jsonPath("$.output.discount").value(10));
+    }
+
+    // @ac:ASHOK-2701:AC-001 covers API propagation and evaluation of the selected items.
+    // @ac:ASHOK-2701:REQ-002 verifies selection occurs before evaluating the rule.
+    @Test
+    void preFilterSelectsFirstAndLastItemsBeforeRuleEvaluation() throws Exception {
+        String body = """
+            {"rule":{"name":"selected-row","condition":{"field":"rows[*].id","operator":"CONTAINS","value":"high"},
+              "onMatch":{"selected":true},"onNoMatch":{"selected":false}},
+             "data":{"rows":[{"id":"high","score":9},{"id":"low","score":2}]},
+             "preFilter":{"collectionField":"rows","sortAttribute":"score","n":1,"selection":"FIRST"}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(false))
+                .andExpect(jsonPath("$.output.selected").value(false));
+
+        String lastBody = body.replace("\"selection\":\"FIRST\"", "\"selection\":\"LAST\"");
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(lastBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true))
+                .andExpect(jsonPath("$.output.selected").value(true));
+    }
+
+    // @ac:ASHOK-2701:REQ-002 verifies preprocessing reaches batch and stored-rule evaluation paths.
+    @Test
+    void preFilterIsAppliedToBatchAndStoredRuleEvaluation() throws Exception {
+        String rule = """
+            {"name":"selected-row","condition":{"field":"rows[*].id","operator":"CONTAINS","value":"high"}}
+            """;
+        String data = """
+            {"rows":[{"id":"high","score":9},{"id":"low","score":2}]}
+            """;
+        String firstFilter = """
+            {"collectionField":"rows","sortAttribute":"score","n":1,"selection":"FIRST"}
+            """;
+        String batchBody = """
+            {"rules":[%s],"data":%s,"preFilter":%s}
+            """.formatted(rule, data, firstFilter);
+        mvc.perform(post("/api/evaluate/batch").contentType(MediaType.APPLICATION_JSON).content(batchBody))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.results[0].matched").value(false));
+
+        String storedRule = """
+            {"id":"prefilter-stored","name":"selected-row",
+             "condition":{"field":"rows[*].id","operator":"CONTAINS","value":"high"}}
+            """;
+        mvc.perform(post("/api/rules").contentType(MediaType.APPLICATION_JSON).content(storedRule))
+                .andExpect(status().isCreated());
+
+        String lastFilter = """
+            {"collectionField":"rows","sortAttribute":"score","n":1,"selection":"LAST"}
+            """;
+        String storedRequest = """
+            {"data":%s,"preFilter":%s}
+            """.formatted(data, lastFilter);
+        mvc.perform(post("/api/rules/prefilter-stored/evaluate")
+                        .contentType(MediaType.APPLICATION_JSON).content(storedRequest))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.matched").value(true));
+        mvc.perform(post("/api/rules/evaluate")
+                        .contentType(MediaType.APPLICATION_JSON).content(storedRequest))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.results[0].matched").value(true));
+    }
+
+    // @ac:ASHOK-2701:REQ-004 verifies required pre-filter fields and invalid N are rejected.
+    @Test
+    void invalidPreFilterIsRejectedBeforeEvaluation() throws Exception {
+        String negativeN = """
+            {"rule":{"name":"r","condition":{"field":"x","operator":"EQUALS","value":1}},
+             "data":{"rows":[{"x":1}]},
+             "preFilter":{"collectionField":"rows","sortAttribute":"x","n":-1,"selection":"FIRST"}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(negativeN))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.message").value("Request validation failed"));
+
+        String missingN = """
+            {"rule":{"name":"r","condition":{"field":"x","operator":"EQUALS","value":1}},
+             "data":{"rows":[{"x":1}]},
+             "preFilter":{"collectionField":"rows","sortAttribute":"x","selection":"FIRST"}}
+            """;
+        mvc.perform(post("/api/evaluate").contentType(MediaType.APPLICATION_JSON).content(missingN))
+                .andExpect(status().isBadRequest());
     }
 
     @Test
