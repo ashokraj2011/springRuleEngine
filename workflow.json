@@ -2879,7 +2879,52 @@
       "artifactRegistrationRepairs": [],
       "artifacts": [],
       "checks": [],
-      "remoteOutputs": []
+      "remoteOutputs": [],
+      "generationIntent": {
+        "id": "02598439-2339-4d85-81a1-ef74920d940f",
+        "generation": 1,
+        "status": "open",
+        "path": "context/generation-start/implementation-gen1.json",
+        "receiptSha256": "sha256:416ebeb1c851a61d640de2eb52c537f46d63916457ab248b2b4b1d8fc9cbee0a",
+        "baseline": {
+          "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+          "tree": "b698968cc548c9a9d368d952757042839b295768",
+          "initialChangeSetDigest": "sha256:07ad0703b9f5422fd0425eac1da4e681c0ecf16cd0ebb4dc91be329384474b5a",
+          "mode": "clean",
+          "previousGenerationCommit": null
+        },
+        "startedAt": "2027-01-02T13:14:12.469Z",
+        "startedBy": {
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": "developer"
+        },
+        "scopeRevision": {
+          "revision": 1,
+          "revisionSha256": "sha256:2084d2cdf1be90705586c49e358d04ce301d9b464b5df86456796b846f72c7a7",
+          "amendment": null
+        },
+        "publication": null
+      },
+      "versionOpening": {
+        "operationId": "vo-f27c609fde08935a763fa9a747824fdf",
+        "version": 1,
+        "highWatermark": 1,
+        "reason": "initial",
+        "path": "context/version-openings/implementation-v1.json",
+        "sha256": "sha256:5c00289052e69328ab0a15ce1279fd5a72c451bc0468af767035c805e1ac0546",
+        "consent": null,
+        "writer": {
+          "fence": 1,
+          "writerId": "vw-65a063d6397b497ed21a0a9ef96f87ee",
+          "operationId": "vo-f27c609fde08935a763fa9a747824fdf"
+        },
+        "openedAt": "2027-01-02T13:14:11.168Z"
+      }
     },
     "release": {
       "id": "release",
@@ -3153,6 +3198,14 @@
       "event": "work_interval_started",
       "phase": "implementation",
       "detail": "baseline 148b784c1f7f at b5510979b346"
+    },
+    {
+      "at": "2027-01-02T13:14:11.168Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": "developer",
+      "event": "version_opened",
+      "phase": "implementation",
+      "detail": "version 1 opened (initial)"
     }
   ],
   "measurement": {
@@ -4117,6 +4170,159 @@
           }
         },
         "createdAt": "2027-01-02T13:13:52.913Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "253dd293-b20f-432e-8037-0e4e9bee872b",
+        "type": "version-opened",
+        "subject": {
+          "kind": "story",
+          "id": "ashok-2701",
+          "branch": "ashok-2701"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "operationId": "vo-f27c609fde08935a763fa9a747824fdf",
+          "version": 1,
+          "from": 0,
+          "reason": "initial",
+          "proposalDigest": "sha256:ede6e06fbeb5200d0089daf134deb0cf1edd95429276cb8b7a9f8507d8d48711",
+          "consentReceiptId": null,
+          "writerFence": 1,
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2027-01-02T13:14:11.291Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "253dd293-b20f-432e-8037-0e4e9bee872b",
+        "eventType": "version-opened",
+        "capabilityId": "spring-rulengine",
+        "subject": {
+          "aliases": [
+            "ashok-2701"
+          ],
+          "branch": "ashok-2701",
+          "canonicalBranch": "ashok-2701",
+          "createdAt": "2027-01-02T13:03:19.344Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "Introduce pre-filter (copy)",
+          "updatedAt": "2027-01-02T13:14:11.168Z",
+          "workId": "ashok-2701",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "03261d6a799b4d8da19fa52b8fbaea62567935628ccd3c038e96afa9c935caa6",
+          "lifecycleEventId": "253dd293-b20f-432e-8037-0e4e9bee872b",
+          "lifecyclePayload": {
+            "consentReceiptId": null,
+            "decision": null,
+            "from": 0,
+            "operationId": "vo-f27c609fde08935a763fa9a747824fdf",
+            "proposalDigest": "sha256:ede6e06fbeb5200d0089daf134deb0cf1edd95429276cb8b7a9f8507d8d48711",
+            "reason": "initial",
+            "reviewPacketSha256": null,
+            "version": 1,
+            "writerFence": 1
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "253dd293-b20f-432e-8037-0e4e9bee872b",
+            "type": "version-opened",
+            "subject": {
+              "kind": "story",
+              "id": "ashok-2701",
+              "branch": "ashok-2701"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "operationId": "vo-f27c609fde08935a763fa9a747824fdf",
+              "version": 1,
+              "from": 0,
+              "reason": "initial",
+              "proposalDigest": "sha256:ede6e06fbeb5200d0089daf134deb0cf1edd95429276cb8b7a9f8507d8d48711",
+              "consentReceiptId": null,
+              "writerFence": 1,
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2027-01-02T13:14:11.291Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/ashok-2701",
+            "parent": "0666a8831a937c94c596dcad64ff16d9091c4ecf"
+          }
+        },
+        "createdAt": "2027-01-02T13:14:11.292Z"
       }
     }
   ],
