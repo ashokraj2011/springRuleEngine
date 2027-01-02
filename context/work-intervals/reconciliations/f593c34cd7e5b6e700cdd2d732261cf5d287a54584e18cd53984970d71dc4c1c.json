@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "ashok-2701",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "148b784c1f7f87237d3aea55b2add43bdab7db4284ecf55858d56e32623a559b",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "148b784c1f7f87237d3aea55b2add43bdab7db4284ecf55858d56e32623a559b",
+    "verified": true,
+    "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc"
+  },
+  "sourceBaseCommit": "b5510979b346186da936990613781eb71f1ac0dc",
+  "target": {
+    "branch": "ashok-2701",
+    "head": "3bc7208329778ecb52a5f4665f31da6c8905834e",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+      "status": "present",
+      "sha256": "26e1fbace0eb140788446afb051ac73ce71799e966ac6fc2ea343b534bfb62c3",
+      "bytes": 2826,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/PreFilterException.java",
+      "status": "present",
+      "sha256": "51d6cc740209c4f54ae308e80fe39dd5305428ae61cc3612158199e14fe61477",
+      "bytes": 329,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+      "status": "present",
+      "sha256": "cd759b5bb8f56e0c6385bdfa99e9266f91c0e24124c961d489ba5adc1cd15c38",
+      "bytes": 5629,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-001",
+        "ASHOK-2701:REQ-002",
+        "ASHOK-2701:REQ-004",
+        "ASHOK-2701:REQ-005"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+      "status": "present",
+      "sha256": "cb221900a27fe8d8847a4748d3edcb62b3378c9cd56b584d8ba7e08a19f9531e",
+      "bytes": 1872,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+      "status": "present",
+      "sha256": "bd15235eacb2678bf54de2a84c4f5d0330bf9b3e5e75df37f869cfdd27142b46",
+      "bytes": 1733,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/PreFilter.java",
+      "status": "present",
+      "sha256": "338d826e1ced264bc9e3108edd0e855ffd64b9113b73442cfd7fa00d4a80dc36",
+      "bytes": 1950,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+      "status": "present",
+      "sha256": "3e0377a7ecbee3260d48c90629cb6a7af073dce74835d86e99c139cb113a6cd4",
+      "bytes": 1522,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/main/java/com/ruleengine/service/RuleService.java",
+      "status": "present",
+      "sha256": "62ba6eafb922b715fa4467a41a3ff1374e26e60ca8599c02d06bbe2c8f1922ec",
+      "bytes": 5619,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:REQ-002",
+        "ASHOK-2701:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+      "status": "present",
+      "sha256": "cafcbc9bdc69c2ebacff1e92daf1ba7e3355e8dd2e473fe3e1d3bff01a0cc3cc",
+      "bytes": 8765,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:AC-001",
+        "ASHOK-2701:REQ-002",
+        "ASHOK-2701:REQ-003",
+        "ASHOK-2701:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java",
+      "status": "present",
+      "sha256": "446715d41e37fbec94582a1750129d39a5a8e421a54b31c9892317aa91c64647",
+      "bytes": 9391,
+      "verdict": "planned",
+      "clauseIds": [
+        "ASHOK-2701:AC-001",
+        "ASHOK-2701:REQ-001",
+        "ASHOK-2701:REQ-002",
+        "ASHOK-2701:REQ-004",
+        "ASHOK-2701:REQ-005"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 10,
+    "planned": 10,
+    "unplanned": 0,
+    "protected": 0
+  },
+  "decision": {
+    "status": "aligned",
+    "summaryStatus": "clear",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "f593c34cd7e5b6e700cdd2d732261cf5d287a54584e18cd53984970d71dc4c1c",
+  "reconciledAt": "2027-01-02T13:32:17.125Z",
+  "final": true,
+  "recordedAt": "2027-01-02T13:32:17.127Z",
+  "path": "context/work-intervals/reconciliations/f593c34cd7e5b6e700cdd2d732261cf5d287a54584e18cd53984970d71dc4c1c.json"
+}

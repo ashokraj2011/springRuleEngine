@@ -25,53 +25,53 @@
 ### `H-002` — `src/main/java/com/ruleengine/api/GlobalExceptionHandler.java` (modified, L23–36)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `O-001` — `src/main/java/com/ruleengine/engine/PreFilterException.java` (added, untracked-content-not-projected)
+### `H-003` — `src/main/java/com/ruleengine/engine/PreFilterException.java` (added, L1–10)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `O-002` — `src/main/java/com/ruleengine/engine/PreFilterProcessor.java` (added, untracked-content-not-projected)
+### `H-004` — `src/main/java/com/ruleengine/engine/PreFilterProcessor.java` (added, L1–131)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-003` — `src/main/java/com/ruleengine/model/BatchEvaluationRequest.java` (modified, L7–13)
+### `H-005` — `src/main/java/com/ruleengine/model/BatchEvaluationRequest.java` (modified, L7–13)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-004` — `src/main/java/com/ruleengine/model/BatchEvaluationRequest.java` (modified, L17–27)
+### `H-006` — `src/main/java/com/ruleengine/model/BatchEvaluationRequest.java` (modified, L17–27)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-005` — `src/main/java/com/ruleengine/model/BatchEvaluationRequest.java` (modified, L45–60)
+### `H-007` — `src/main/java/com/ruleengine/model/BatchEvaluationRequest.java` (modified, L45–60)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-006` — `src/main/java/com/ruleengine/model/EvaluationRequest.java` (modified, L5–11)
+### `H-008` — `src/main/java/com/ruleengine/model/EvaluationRequest.java` (modified, L5–11)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-007` — `src/main/java/com/ruleengine/model/EvaluationRequest.java` (modified, L15–25)
+### `H-009` — `src/main/java/com/ruleengine/model/EvaluationRequest.java` (modified, L15–25)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-008` — `src/main/java/com/ruleengine/model/EvaluationRequest.java` (modified, L47–62)
+### `H-010` — `src/main/java/com/ruleengine/model/EvaluationRequest.java` (modified, L47–62)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `O-003` — `src/main/java/com/ruleengine/model/PreFilter.java` (added, untracked-content-not-projected)
+### `H-011` — `src/main/java/com/ruleengine/model/PreFilter.java` (added, L1–70)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-009` — `src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java` (modified, L4–20)
+### `H-012` — `src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java` (modified, L4–20)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-010` — `src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java` (modified, L30–45)
+### `H-013` — `src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java` (modified, L30–45)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-011` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L2–8)
+### `H-014` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L2–8)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-012` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L20–62)
+### `H-015` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L20–62)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-013` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L98–119)
+### `H-016` — `src/main/java/com/ruleengine/service/RuleService.java` (modified, L98–119)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-014` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L23–29)
+### `H-017` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L23–29)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `H-015` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L41–131)
+### `H-018` — `src/test/java/com/ruleengine/RuleEngineApiTest.java` (modified, L41–131)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
 
-### `O-004` — `src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java` (added, untracked-content-not-projected)
+### `H-019` — `src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java` (added, L1–202)
 - **Why:** not recorded; no reason is recorded for each separate edit; CHANGE-STORY.md says what the change does
