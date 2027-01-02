@@ -1,0 +1,134 @@
+{
+  "clauses": [
+    {
+      "anchor": "[ASHOK-2701:REQ-001]",
+      "body": "The optional pre-filter on the existing rule-evaluation input orders items by a selected attribute using attribute value types already supported by the evaluator; equal values retain original input order. *(S1)*",
+      "bodySha256": "c9a55981fb10dda9c7391b75a5b2a8ff9bbf778f3f66f06818a63e9b4fe0d941",
+      "dependsOn": [],
+      "id": "ASHOK-2701:REQ-001",
+      "namespace": "ASHOK-2701",
+      "number": 1,
+      "source": {
+        "line": 80,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-2701:REQ-002]",
+      "body": "Before rule evaluation, the filter selects the first or last N items from the ordered items and supplies only those selected items to evaluation. *(S1)*",
+      "bodySha256": "14c35f76774ad0f315ce4b500bd7d063c7e40bf97a2b8f644296d7afb33d0573",
+      "dependsOn": [],
+      "id": "ASHOK-2701:REQ-002",
+      "namespace": "ASHOK-2701",
+      "number": 2,
+      "source": {
+        "line": 81,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-2701:REQ-003]",
+      "body": "When the pre-filter is omitted, rule evaluation proceeds unchanged. *(S2)*",
+      "bodySha256": "b313f788dea7301b9406f456d38127015b52ea21242f85580d7af2e99bbe8234",
+      "dependsOn": [],
+      "id": "ASHOK-2701:REQ-003",
+      "namespace": "ASHOK-2701",
+      "number": 3,
+      "source": {
+        "line": 82,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-2701:REQ-004]",
+      "body": "Invalid pre-filter configuration, including invalid N, is rejected before rule evaluation. *(S3)*",
+      "bodySha256": "83b26d6e90c3a910354a1d6a4834e993f5ecc4ad57e375b84815e795d5fd3c91",
+      "dependsOn": [],
+      "id": "ASHOK-2701:REQ-004",
+      "namespace": "ASHOK-2701",
+      "number": 4,
+      "source": {
+        "line": 83,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-2701:REQ-005]",
+      "body": "N = 0 selects no items, while N greater than the available item count selects all available items. *(S2)*",
+      "bodySha256": "d67dcc75a56046f98c97463a77fe15ae06aa51e90df01f2182547c1a514e05d8",
+      "dependsOn": [],
+      "id": "ASHOK-2701:REQ-005",
+      "namespace": "ASHOK-2701",
+      "number": 5,
+      "source": {
+        "line": 84,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[ASHOK-2701:AC-001]",
+      "body": "Unit tests verify ordering and tie behavior, first/last selection before rule evaluation, omitted-filter behavior, N boundary behavior, and rejection of invalid configuration. *(S1, S2, S3)* [scope:SRI-302075ced360]",
+      "bodySha256": "482023a88255c14b6b528d7621711900266f43626df27792fb08fbdd8f91af7f",
+      "dependsOn": [],
+      "id": "ASHOK-2701:AC-001",
+      "namespace": "ASHOK-2701",
+      "number": 1,
+      "source": {
+        "line": 85,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "ASHOK-2701:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "a8a877922c0904f0b4ba4400701a8306c31c7294945e1e917fb78dfb940b6ad7",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 6198,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "91d77a0a2c8f576a130c4e1bf7d05cf71e3380d093f6c42eb47f1849ce912707"
+  },
+  "workId": "ashok-2701"
+}

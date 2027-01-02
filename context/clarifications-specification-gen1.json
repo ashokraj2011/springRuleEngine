@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "ashok-2701",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "df20f11a18f329c016a1f6d9bf46975e0f39a95821018c5f6b29ff966ecc6dee",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "b645713c7ba143a1e49f4e51848405d464726e3f020d72c19f55522f9cfaa640",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "How should callers configure pre-filtering?",
+      "answer": "existing_eval_input",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "How should ordering and N-row selection work?",
+      "answer": "Deterministic ordering by selected attribute; first/last refer to the resulting order. Please specify tie handling and supported value types, or say unknown/defer.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What if filtering is omitted or invalid?",
+      "answer": "Omitted means unchanged evaluation; reject invalid configuration before rule evaluation. Please confirm or specify another behavior.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Supported values and tie handling",
+      "answer": "Support the attribute types already supported by the existing evaluator; break ties by preserving original input order.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "What should the selection do for N = 0 or N greater than the available row count?",
+      "answer": "N = 0 selects no rows; N greater than the row count selects all available rows.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2027-01-02T13:09:25.097Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}
