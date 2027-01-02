@@ -5,17 +5,19 @@
 - Capability: **ruleengine** (`spring-rulengine`)
 - Capability map: `b4acb19e36350f09d43e3327601c943322e3754d76a89d048cc7b27b4d79b2a0`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Build & review (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2027-01-02T13:32:24.975Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): the reviewer said ready; its checks passed; nothing was open for it; Bug stress test ran in part: it did not finish every planted bug; Property checks ran in part: the property checks verified 2 of 3 planned properties; SFlow did not run the check that the test can fail for 1: P3 (The test ran and can fail, but SFlow could not count the inputs it checked: 200 declared, not measured (SFlow's limit, not the test).). That is SFlow's limit, not the tests, but it is not passed. Way on: the approver weighs it on the code approval, or run the checks again once what stopped it is fixed; Independent check not run: Private examples need a declared Java interface. Use inputStyle "scalar" for one scalar input and result, a typed JUnit fixture for structured calls, or an approved HTTP fixture for a service; Edge cases and assertions ran in part: SFlow can't tell whether a test covers 15 changed edge cases: no changed test calls validateConfiguration; compareValues by name; advanced to release
+- 2027-01-02T13:32:24.975Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2027-01-02T13:32:17.128Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 11 artifacts
 - 2027-01-02T13:32:17.127Z — **work_interval_reconciled** (implementation) by system: aligned; 10 changed path(s)
 - 2027-01-02T13:32:05.325Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
