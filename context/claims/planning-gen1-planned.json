@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2027-01-02T13:13:39.371Z",
+  "claims": {
+    "ASHOK-2701:AC-001": {
+      "expectedPaths": [],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Unit tests cover ordering, ties, first/last N, evaluation ordering, omitted configuration, N boundaries, and invalid configuration."
+    },
+    "ASHOK-2701:REQ-001": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "src/main/java/com/ruleengine/model/PreFilter.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Supported numeric, temporal, and string keys order deterministically; equal keys retain input order."
+    },
+    "ASHOK-2701:REQ-002": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/PreFilterProcessor.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The selected first/last N items are in the data passed to rule evaluation, before evaluator invocation."
+    },
+    "ASHOK-2701:REQ-003": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/model/BatchEvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/EvaluationRequest.java",
+        "src/main/java/com/ruleengine/model/SavedRuleEvaluationRequest.java",
+        "src/main/java/com/ruleengine/service/RuleService.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "modified",
+      "observableResult": "Requests without filter configuration retain existing evaluation behavior."
+    },
+    "ASHOK-2701:REQ-004": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/api/GlobalExceptionHandler.java",
+        "src/main/java/com/ruleengine/engine/PreFilterException.java",
+        "src/main/java/com/ruleengine/engine/PreFilterProcessor.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/RuleEngineApiTest.java",
+        "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Invalid N, collection path, row attribute, or incomparable key fails before evaluation and is reported as HTTP 400."
+    },
+    "ASHOK-2701:REQ-005": {
+      "expectedPaths": [
+        "src/main/java/com/ruleengine/engine/PreFilterProcessor.java"
+      ],
+      "tests": [
+        "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "N = 0 yields an empty collection; N above collection size yields all available items."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "ASHOK-2701:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "prefilter-unit",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "src/test/java/com/ruleengine/engine/PreFilterProcessorTest.java"
+          },
+          "requiredAssurance": "exact-local-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "ashok-2701",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "5c367bfad66ddc881ade59ea6d14ffc3ef6ee630a5997c88f06985952cc1bb06",
+    "bytes": 15139
+  }
+}
